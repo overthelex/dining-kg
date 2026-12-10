@@ -1,0 +1,2276 @@
+{
+ "chain": "P.F. Chang's",
+ "country": "US",
+ "cuisine": "Chinese / pan-Asian",
+ "source_url": "https://www.pfchangs.com/docs/default-source/pdf/pfc-national-menu-allergens-holiday-2026.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "Revised October, 2026",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "sesame",
+  "sulfite"
+ ],
+ "legend": "'X' in a column = item contains that allergen. Columns as printed: Wheat, Soy, Milk, Egg, Fish, Shellfish, Tree Nuts, Peanuts, Corn, Sulfites, Sesame, Legume, Onion, Mushroom. Wheat -> gluten. The single combined 'Shellfish' column is mapped to crustacean only (mollusc is unknown). Corn/Legume/Onion/Mushroom columns are kept in 'raw' only. No 'may contain' marks in this table. raw = item name | column labels marked.",
+ "items": [
+  {
+   "category": "APPETIZERS",
+   "name": "Chang's Chicken Lettuce Wraps",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Chang's Chicken Lettuce Wraps | Wheat, Soy, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "BBQ Spare Ribs (6)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "BBQ Spare Ribs (6) | Wheat, Soy, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Pork Belly Bao Buns",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Pork Belly Bao Buns | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Northern-Style Spare Ribs (6)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Northern-Style Spare Ribs (6) | Wheat, Soy, Shellfish, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Crispy Green Beans",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Green Beans | Wheat, Soy, Egg, Shellfish, Corn, Sulfites, Legume, Onion"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Edamame",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Edamame | Wheat, Soy, Egg, Fish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Duck Wings",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Duck Wings | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Crispy Eggplant",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Eggplant | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Japanese Wok-Fired Calamari",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Japanese Wok-Fired Calamari | Wheat, Soy, Egg, Shellfish, Corn, Sesame, Legume, Onion"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Dynamite Shrimp",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Dynamite Shrimp | Wheat, Soy, Egg, Shellfish, Corn, Sulfites, Legume, Onion"
+  },
+  {
+   "category": "DIM SUM",
+   "name": "Pork Dumplings Pan-Fried (6)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Pork Dumplings Pan-Fried (6) | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "DIM SUM",
+   "name": "Pork Dumplings Steamed (6)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Pork Dumplings Steamed (6) | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "DIM SUM",
+   "name": "Shrimp Dumplings Steamed (6)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Shrimp Dumplings Steamed (6) | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "DIM SUM",
+   "name": "King Crab Gyoza",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "King Crab Gyoza | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sesame, Legume, Onion"
+  },
+  {
+   "category": "DIM SUM",
+   "name": "Wagyu Egg Rolls",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Wagyu Egg Rolls | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "DIM SUM",
+   "name": "Vegetable Spring Rolls",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Vegetable Spring Rolls | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "DIM SUM",
+   "name": "Pork Egg Rolls",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Pork Egg Rolls | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "DIM SUM",
+   "name": "Crab Wontons (6)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Crab Wontons (6) | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SUSHI",
+   "name": "Shrimp Tempura Roll*",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Shrimp Tempura Roll* | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SUSHI",
+   "name": "Tiger Roll*",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Tiger Roll* | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SUSHI",
+   "name": "Japanese Philly Roll*",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Japanese Philly Roll* | Wheat, Soy, Milk, Egg, Fish, Shellfish, Peanuts, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SUSHI",
+   "name": "Spicy Tuna Crispy Rice*",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Spicy Tuna Crispy Rice* | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SUSHI",
+   "name": "Spicy Tuna Roll*",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Spicy Tuna Roll* | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "SUSHI",
+   "name": "Kung Pao Dragon Roll*",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Kung Pao Dragon Roll* | Wheat, Soy, Milk, Egg, Fish, Shellfish, Peanuts, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "SUSHI",
+   "name": "California Roll*",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "California Roll* | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "SHAREABLE SIDES",
+   "name": "Garlic Noodles",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Garlic Noodles | Wheat, Soy, Milk, Shellfish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SHAREABLE SIDES",
+   "name": "Cold Cucumber Salad",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Cold Cucumber Salad | Wheat, Soy, Shellfish, Sesame"
+  },
+  {
+   "category": "SHAREABLE SIDES",
+   "name": "Kung Pao Brussels Sprouts",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Kung Pao Brussels Sprouts | Wheat, Soy, Milk, Egg, Fish, Shellfish, Peanuts, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SHAREABLE SIDES",
+   "name": "Chili Garlic Green Beans",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Chili Garlic Green Beans | Wheat, Soy, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SALADS & SOUP",
+   "name": "Thai Peanut Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Thai Peanut Salad | Wheat, Soy, Milk, Egg, Shellfish, Peanuts, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SALADS & SOUP",
+   "name": "Mandarin Crunch Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Mandarin Crunch Salad | Wheat, Soy, Milk, Egg, Shellfish, Tree Nuts, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SALADS & SOUP",
+   "name": "Asian Caesar Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Asian Caesar Salad | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SALADS & SOUP",
+   "name": "House Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "House Salad | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "CHOOSE YOUR PROTEIN",
+   "name": "Chicken",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Chicken | Wheat, Soy, Fish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "CHOOSE YOUR PROTEIN",
+   "name": "Salmon*",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Salmon* | Wheat, Soy, Fish, Legume, Onion"
+  },
+  {
+   "category": "CHOOSE YOUR PROTEIN",
+   "name": "Wonton Soup (Cup or Bowl)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Wonton Soup (Cup or Bowl) | Wheat, Soy, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "CHOOSE YOUR PROTEIN",
+   "name": "Egg Drop Soup (Cup or Bowl)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Egg Drop Soup (Cup or Bowl) | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sesame, Onion, Mushroom"
+  },
+  {
+   "category": "CHOOSE YOUR PROTEIN",
+   "name": "Hot & Sour Soup (Cup or Bowl)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Hot & Sour Soup (Cup or Bowl) | Wheat, Soy, Milk, Egg, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "BEEF",
+   "name": "Mongolian Beef",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Mongolian Beef | Wheat, Soy, Egg, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "BEEF",
+   "name": "Hong Kong Beef",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Hong Kong Beef | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "BEEF",
+   "name": "NY Prime Strip Steak Tataki*",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "NY Prime Strip Steak Tataki* | Wheat, Soy, Milk, Egg, Fish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "BEEF",
+   "name": "Black Pepper Filet*",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Black Pepper Filet* | Wheat, Soy, Shellfish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "BEEF",
+   "name": "Beef with Broccoli",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Beef with Broccoli | Wheat, Soy, Egg, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "BEEF",
+   "name": "Pepper Steak",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Pepper Steak | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "BEEF",
+   "name": "Teriyaki Beef",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Teriyaki Beef | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "BEEF",
+   "name": "Sesame Beef",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Sesame Beef | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "BEEF",
+   "name": "Kung Pao Beef",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Kung Pao Beef | Wheat, Soy, Milk, Egg, Shellfish, Peanuts, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "CHICKEN",
+   "name": "Chang's Spicy Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Chang's Spicy Chicken | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "CHICKEN",
+   "name": "Teriyaki Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Teriyaki Chicken | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "CHICKEN",
+   "name": "Crispy Honey Chicken",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Honey Chicken | Wheat, Soy, Egg, Corn, Sesame, Legume, Onion"
+  },
+  {
+   "category": "CHICKEN",
+   "name": "Sweet & Sour Chicken",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Sweet & Sour Chicken | Wheat, Soy, Egg, Corn, Sesame, Legume, Onion"
+  },
+  {
+   "category": "CHICKEN",
+   "name": "Chicken with Broccoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Chicken with Broccoli | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "CHICKEN",
+   "name": "Sesame Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Sesame Chicken | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "CHICKEN",
+   "name": "Orange Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Orange Chicken | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "CHICKEN",
+   "name": "Black Pepper Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Black Pepper Chicken | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SEAFOOD",
+   "name": "Salt & Pepper Prawns",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Salt & Pepper Prawns | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "SEAFOOD",
+   "name": "FIrecracker Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "FIrecracker Shrimp | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SEAFOOD",
+   "name": "Miso Glazed Salmon*",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Miso Glazed Salmon* | Wheat, Soy, Milk, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SEAFOOD",
+   "name": "Oolong Chilean Seabass*",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Oolong Chilean Seabass* | Wheat, Soy, Fish, Shellfish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SEAFOOD",
+   "name": "Crispy Honey Shrimp",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Honey Shrimp | Wheat, Soy, Egg, Shellfish, Corn, Sesame, Legume, Onion"
+  },
+  {
+   "category": "SEAFOOD",
+   "name": "Kung Pao Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Kung Pao Shrimp | Wheat, Soy, Milk, Egg, Shellfish, Peanuts, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "VEGETARIAN",
+   "name": "Mongolian Tofu",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Mongolian Tofu | Wheat, Soy, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "VEGETARIAN",
+   "name": "Ma Po Tofu",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Ma Po Tofu | Wheat, Soy, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "VEGETARIAN",
+   "name": "Stir-Fried Eggplant",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Stir-Fried Eggplant | Wheat, Soy, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "VEGETARIAN",
+   "name": "Buddha's Feast (Steamed)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Buddha's Feast (Steamed) | Wheat, Soy, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "VEGETARIAN",
+   "name": "Buddha's Feast (Stir-Fried)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Buddha's Feast (Stir-Fried) | Wheat, Soy, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "CHEF'S FAVORITES",
+   "name": "Dashi Risotto w/ Scallops",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Dashi Risotto w/ Scallops | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "CHEF'S FAVORITES",
+   "name": "Crispy Roasted Duck",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Roasted Duck | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "CHEF'S FAVORITES",
+   "name": "Mongolian Trio",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Mongolian Trio | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "CHEF'S FAVORITES",
+   "name": "Teriyaki Trio",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Teriyaki Trio | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Pad Thai Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Pad Thai Chicken | Wheat, Soy, Milk, Egg, Fish, Shellfish, Peanuts, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Pad Thai Beef",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Pad Thai Beef | Wheat, Soy, Milk, Egg, Fish, Shellfish, Peanuts, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Pad Thai Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Pad Thai Shrimp | Wheat, Soy, Milk, Egg, Fish, Shellfish, Peanuts, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Pad Thai Tofu",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Pad Thai Tofu | Wheat, Soy, Milk, Egg, Fish, Shellfish, Peanuts, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Pad Thai Combo",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Pad Thai Combo | Wheat, Soy, Milk, Egg, Fish, Shellfish, Peanuts, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Pad Thai",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Pad Thai | Wheat, Soy, Milk, Egg, Fish, Shellfish, Peanuts, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Fried Rice Chicken",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Fried Rice Chicken | Wheat, Soy, Egg, Corn, Sulfites, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Fried Rice Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Fried Rice Shrimp | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Fried Rice Vegetable",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Fried Rice Vegetable | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Fried Rice Tofu",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Fried Rice Tofu | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Fried Rice Combo",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Fried Rice Combo | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Duck Fried Rice",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Duck Fried Rice | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Lobster & Prawn Fried Rice",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Lobster & Prawn Fried Rice | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Singapore Street Noodles",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Singapore Street Noodles | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Signature Lo Mein Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Signature Lo Mein Chicken | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Signature Lo Mein Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Signature Lo Mein Shrimp | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Signature Lo Mein Vegetable",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Signature Lo Mein Vegetable | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "NOODLES & RICE",
+   "name": "Signature Lo Mein Combo",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Signature Lo Mein Combo | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SIDES",
+   "name": "Brown Rice, steamed",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Brown Rice, steamed | Wheat"
+  },
+  {
+   "category": "SIDES",
+   "name": "White Rice, steamed",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "White Rice, steamed | Wheat"
+  },
+  {
+   "category": "SIDES",
+   "name": "Teriyaki Beef",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Teriyaki Beef | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SIDES",
+   "name": "Teriyaki Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Teriyaki Chicken | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SIDES",
+   "name": "Sesame Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Sesame Chicken | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SIDES",
+   "name": "Chang's Spicy Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Chang's Spicy Chicken | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SIDES",
+   "name": "Kung Pao Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Kung Pao Chicken | Wheat, Soy, Milk, Egg, Shellfish, Peanuts, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SIDES",
+   "name": "Miso Glazed Salmon*",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Miso Glazed Salmon* | Wheat, Soy, Milk, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SIDES",
+   "name": "FIrecracker Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "FIrecracker Shrimp | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SIDES",
+   "name": "Orange Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Orange Chicken | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "SIDES",
+   "name": "Mongolian Tofu",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Mongolian Tofu | Wheat, Soy, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SERVED WITH CHOICE OF…",
+   "name": "Brown Rice, steamed",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Brown Rice, steamed | Wheat"
+  },
+  {
+   "category": "SERVED WITH CHOICE OF…",
+   "name": "White Rice, steamed",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "White Rice, steamed | Wheat"
+  },
+  {
+   "category": "SERVED WITH CHOICE OF…",
+   "name": "Fried Rice",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Fried Rice | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "SERVED WITH CHOICE OF…",
+   "name": "Noodles",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Noodles | Wheat, Soy, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "ADD A SIDE",
+   "name": "House Side Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "House Side Salad | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "ADD A SIDE",
+   "name": "Egg Drop Soup Cup",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Egg Drop Soup Cup | Wheat, Egg, Shellfish, Corn, Sesame, Onion"
+  },
+  {
+   "category": "ADD A SIDE",
+   "name": "Hot & Sour Soup Cup",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Hot & Sour Soup Cup | Wheat, Soy, Milk, Egg, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "ADD A SIDE",
+   "name": "Vegetable Spring Roll",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Vegetable Spring Roll | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "ADD A SIDE",
+   "name": "Pork Egg Roll",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Pork Egg Roll | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "GLUTEN-FREE LUNCH",
+   "name": "GF Chang's Spicy Chicken Bowl",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "GF Chang's Spicy Chicken Bowl | Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "GLUTEN-FREE LUNCH",
+   "name": "GF Mongolian Beef Bowl",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "GF Mongolian Beef Bowl | Soy, Milk, Egg, Shellfish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "GLUTEN-FREE LUNCH",
+   "name": "GF Beef with Broccoli Bowl",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "GF Beef with Broccoli Bowl | Soy, Milk, Egg, Shellfish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "GF LUNCH ENTRÉES ARE SERVED WITH…",
+   "name": "GF Fried Rice",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "GF Fried Rice | Soy, Milk, Egg, Shellfish, Corn, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "ADD ON",
+   "name": "GF Egg Drop Soup Cup",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "GF Egg Drop Soup Cup | Soy, Milk, Egg, Shellfish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "KIDS MENU",
+   "name": "Kid's Honey Chicken",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Kid's Honey Chicken | Wheat, Soy, Egg, Shellfish, Corn, Legume, Onion"
+  },
+  {
+   "category": "KIDS MENU",
+   "name": "Kid's Teriyaki Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Kid's Teriyaki Chicken | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "KIDS MENU",
+   "name": "Kid's Teriyaki Beef",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Kid's Teriyaki Beef | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "KIDS MENU",
+   "name": "Kid's Orange Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Kid's Orange Chicken | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "KIDS MENU",
+   "name": "Kid's Chicken Lo Mein",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Kid's Chicken Lo Mein | Wheat, Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "KIDS MENU",
+   "name": "Baby Buddha’s Feast: Steamed",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Baby Buddha’s Feast: Steamed | Wheat, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "KIDS MENU",
+   "name": "Baby Buddha’s Feast: Stir-fried",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Baby Buddha’s Feast: Stir-fried | Wheat, Soy, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "KIDS MENU",
+   "name": "Kid's California Roll",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Kid's California Roll | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "KIDS MENU",
+   "name": "Kids Avocado Roll",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Kids Avocado Roll | Wheat, Soy, Milk, Egg, Fish, Shellfish, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "KIDS DESSERTS",
+   "name": "Kids Coconut Pineapple Ice Cream",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Kids Coconut Pineapple Ice Cream | Wheat, Soy, Milk, Egg, Tree Nuts, Peanuts, Corn"
+  },
+  {
+   "category": "KIDS DESSERTS",
+   "name": "Vanilla Bean Ice Cream",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Vanilla Bean Ice Cream | Wheat, Soy, Milk, Egg, Tree Nuts, Peanuts, Corn"
+  },
+  {
+   "category": "GLUTEN-FREE KIDS MENU",
+   "name": "GF Kid's Chicken Fried Rice",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "GF Kid's Chicken Fried Rice | Soy, Milk, Egg, Shellfish, Corn, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "GLUTEN-FREE KIDS DESSERTS",
+   "name": "GF Kids Coconut Pineapple Ice Cream",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "GF Kids Coconut Pineapple Ice Cream | Soy, Milk, Egg, Tree Nuts, Peanuts, Corn"
+  },
+  {
+   "category": "GLUTEN-FREE KIDS DESSERTS",
+   "name": "GF Kids Vanilla Bean Ice Cream",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "GF Kids Vanilla Bean Ice Cream | Soy, Milk, Egg, Tree Nuts, Peanuts, Corn"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Key Lime Pie",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Key Lime Pie | Wheat, Soy, Milk, Egg, Tree Nuts, Peanuts, Corn, Legume"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Red Velvet Cake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Red Velvet Cake | Wheat, Soy, Milk, Egg, Tree Nuts, Peanuts, Corn, Legume"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Chocolate Peanut Butter Cream Pie",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chocolate Peanut Butter Cream Pie | Wheat, Soy, Milk, Egg, Tree Nuts, Peanuts, Corn, Legume"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Honey Sesame Crème Brulee",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Honey Sesame Crème Brulee | Wheat, Soy, Milk, Sesame, Legume"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "The Great Wall of Chocolate",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "The Great Wall of Chocolate | Wheat, Soy, Milk, Egg, Tree Nuts, Peanuts, Corn, Legume"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "New York-Style Cheesecake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "New York-Style Cheesecake | Wheat, Soy, Milk, Egg, Tree Nuts, Peanuts, Legume"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Chocolate Souffle",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chocolate Souffle | Wheat, Soy, Milk, Egg, Tree Nuts, Peanuts, Legume"
+  },
+  {
+   "category": "GLUTEN-FREE APPETIZERS",
+   "name": "GF Chang's Chicken Lettuce Wraps",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "GF Chang's Chicken Lettuce Wraps | Soy, Milk, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "GLUTEN-FREE SOUPS",
+   "name": "GF Egg Drop Soup (Cup or Bowl)",
+   "description": "",
+   "contains": [
+    "egg",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "GF Egg Drop Soup (Cup or Bowl) | Egg, Shellfish, Corn, Sesame, Onion, Mushroom"
+  },
+  {
+   "category": "GLUTEN-FREE MAIN ENTRÉES",
+   "name": "GF Chang's Spicy Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "GF Chang's Spicy Chicken | Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "GLUTEN-FREE MAIN ENTRÉES",
+   "name": "GF Chicken with Broccoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "GF Chicken with Broccoli | Soy, Milk, Egg, Shellfish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "GLUTEN-FREE MAIN ENTRÉES",
+   "name": "GF Mongolian Beef",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "GF Mongolian Beef | Soy, Milk, Egg, Shellfish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "GLUTEN-FREE MAIN ENTRÉES",
+   "name": "GF Beef with Broccoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "GF Beef with Broccoli | Soy, Milk, Egg, Shellfish, Corn, Sesame, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "GLUTEN-FREE NOODLES & RICE",
+   "name": "GF Pad Thai Beef",
+   "description": "",
+   "contains": [
+    "egg",
+    "peanut",
+    "soy",
+    "fish",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "GF Pad Thai Beef | Soy, Egg, Fish, Peanuts, Corn, Sulfites, Legume, Onion"
+  },
+  {
+   "category": "GLUTEN-FREE NOODLES & RICE",
+   "name": "GF Pad Thai Tofu",
+   "description": "",
+   "contains": [
+    "egg",
+    "peanut",
+    "soy",
+    "fish",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "GF Pad Thai Tofu | Soy, Egg, Fish, Peanuts, Corn, Sulfites, Legume, Onion"
+  },
+  {
+   "category": "GLUTEN-FREE NOODLES & RICE",
+   "name": "GF Pad Thai",
+   "description": "",
+   "contains": [
+    "egg",
+    "peanut",
+    "soy",
+    "fish",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "GF Pad Thai | Soy, Egg, Fish, Peanuts, Corn, Sulfites, Legume, Onion"
+  },
+  {
+   "category": "GLUTEN-FREE NOODLES & RICE",
+   "name": "GF Singapore Street Noodles",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "GF Singapore Street Noodles | Soy, Milk, Egg, Shellfish, Corn, Sulfites, Sesame, Legume, Onion"
+  },
+  {
+   "category": "GLUTEN-FREE NOODLES & RICE",
+   "name": "GF Chang's Fried Rice Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "GF Chang's Fried Rice Shrimp | Soy, Milk, Egg, Shellfish, Corn, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "GLUTEN-FREE NOODLES & RICE",
+   "name": "GF Fried Rice Tofu",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "GF Fried Rice Tofu | Soy, Milk, Egg, Shellfish, Corn, Sulfites, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "GLUTEN-FREE NOODLES & RICE",
+   "name": "GF Chang's Fried Rice Combo",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "GF Chang's Fried Rice Combo | Soy, Milk, Egg, Shellfish, Corn, Sulfites, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "GLUTEN-FREE NOODLES & RICE",
+   "name": "GF Chang's Fried Rice Vegetable",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "GF Chang's Fried Rice Vegetable | Soy, Milk, Egg, Shellfish, Corn, Sulfites, Legume, Onion, Mushroom"
+  },
+  {
+   "category": "GLUTEN-FREE SIDES",
+   "name": "Gluten-Free Fried Rice",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Gluten-Free Fried Rice | Soy, Milk, Egg, Shellfish, Corn, Legume, Onion"
+  },
+  {
+   "category": "GLUTEN-FREE DESSERT",
+   "name": "GF Chocolate Souffle",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "GF Chocolate Souffle | Soy, Milk, Egg, Tree Nuts, Peanuts, Legume"
+  }
+ ]
+}

@@ -1,0 +1,1307 @@
+{
+ "chain": "Olive Garden",
+ "country": "US",
+ "cuisine": "Italian-American",
+ "source_url": "https://media.olivegarden.com/en_us/pdf/allergen_guide.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "US_112326 (footer code)",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "sulfite"
+ ],
+ "legend": "Allergen Guide (U.S. Restaurants, excludes Hawaii). As printed: 'KEY TO THIS GUIDE: Y Menu item contains this specific allergen (includes all cooking sauces and condiments)'. Columns: PREP (Fried in soy oil, Grilled — bullet marks, kept in raw only) and COMMON ALLERGENS: Dairy, Eggs, Fish, Crustacean, Mollusk, Tree Nuts, Peanuts, Wheat, Gluten, Soy, Sesame, Sulfites. The table has BOTH Wheat and Gluten columns: our 'gluten' is set when either is marked. The guide states it does not indicate items made in a facility with an allergen, and that highly refined soybean oil is not listed as soy. No 'may contain' marks. raw = item name | column labels marked ('(no marks)' = row printed with no marks).",
+ "items": [
+  {
+   "category": "APPETIZERS",
+   "name": "Calamari",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "mollusc"
+   ],
+   "may_contain": [],
+   "raw": "Calamari | Dairy, Eggs, Mollusk, Wheat, Gluten, Soy, Fried in soy oil"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Fried Mozzarella",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Fried Mozzarella | Dairy, Wheat, Gluten, Soy, Fried in soy oil"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Lasagna Fritta",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Lasagna Fritta | Dairy, Eggs, Wheat, Gluten, Soy, Fried in soy oil"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Meatballs Parmigiana",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Meatballs Parmigiana | Dairy, Eggs, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Shrimp Fritto Misto",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Shrimp Fritto Misto | Dairy, Eggs, Crustacean, Wheat, Gluten, Soy, Sulfites, Fried in soy oil"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Spinach-Artichoke Dip with flatbread crisps",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Spinach-Artichoke Dip with flatbread crisps | Dairy, Wheat, Gluten, Fried in soy oil"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Stuffed Ziti Fritta",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Stuffed Ziti Fritta | Dairy, Eggs, Wheat, Gluten, Soy, Fried in soy oil"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Toasted Ravioli",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Toasted Ravioli | Dairy, Eggs, Wheat, Gluten, Soy, Fried in soy oil"
+  },
+  {
+   "category": "SOUPS, SALAD & BREADSTICKS",
+   "name": "Breadstick with garlic topping",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Breadstick with garlic topping | Wheat, Gluten, Soy"
+  },
+  {
+   "category": "SOUPS, SALAD & BREADSTICKS",
+   "name": "Salad with Signature Italian Dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Salad with Signature Italian Dressing | Dairy, Eggs, Wheat, Gluten, Sulfites"
+  },
+  {
+   "category": "SOUPS, SALAD & BREADSTICKS",
+   "name": "Chicken & Gnocchi Soup",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Chicken & Gnocchi Soup | Dairy, Eggs, Wheat, Gluten, Sulfites"
+  },
+  {
+   "category": "SOUPS, SALAD & BREADSTICKS",
+   "name": "Minestrone Soup",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Minestrone Soup | Wheat, Gluten, Soy, Sulfites"
+  },
+  {
+   "category": "SOUPS, SALAD & BREADSTICKS",
+   "name": "Pasta Fagioli Soup",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Pasta Fagioli Soup | Wheat, Gluten, Soy"
+  },
+  {
+   "category": "SOUPS, SALAD & BREADSTICKS",
+   "name": "Stellini Soup (Regional)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Stellini Soup (Regional) | Dairy, Eggs, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "SOUPS, SALAD & BREADSTICKS",
+   "name": "Zuppa Toscana Soup",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Zuppa Toscana Soup | Dairy"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Angel Hair",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Angel Hair | Wheat, Gluten"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Bucatini",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Bucatini | Wheat, Gluten"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Fettuccine",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Fettuccine | Wheat, Gluten"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Gluten-Free Rotini",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Gluten-Free Rotini | Eggs"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Rigatoni",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Rigatoni | Wheat, Gluten"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Small Shells",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Small Shells | Wheat, Gluten"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Spaghetti",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Spaghetti | Wheat, Gluten"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Alfredo Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Alfredo Sauce | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Creamy Mushroom Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Creamy Mushroom Sauce | Dairy, Wheat, Gluten, Soy, Sulfites"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Five Cheese Marinara Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Five Cheese Marinara Sauce | Dairy, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Marinara",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Marinara | Soy"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Meat Sauce",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Meat Sauce | Soy"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Tomato Sauce",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Tomato Sauce | (no marks)"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Crispy Chicken Fritta",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Chicken Fritta | Dairy, Wheat, Gluten, Fried in soy oil"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Grilled Chicken",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Grilled Chicken | Grilled"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Italian Sausage",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Italian Sausage | (no marks)"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Meatballs",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Meatballs | Dairy, Eggs, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Sautéed Shrimp",
+   "description": "",
+   "contains": [
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Sautéed Shrimp | Crustacean, Sulfites"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Seasoned Broccoli",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Seasoned Broccoli | (no marks)"
+  },
+  {
+   "category": "CREATE YOUR OWN PASTA",
+   "name": "Italian Sausage (Served with marinara. Catering CYO Pasta Station)",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Italian Sausage (Served with marinara. Catering CYO Pasta Station) | Soy"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Limited Time Chicken Lombardy",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Limited Time Chicken Lombardy | Dairy, Wheat, Gluten, Grilled"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Limited Time Braised Beef Tortelloni",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Limited Time Braised Beef Tortelloni | Dairy, Eggs, Wheat, Gluten, Soy, Sulfites"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Calabrian Steak & Shrimp Bucatini",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Calabrian Steak & Shrimp Bucatini | Dairy, Crustacean, Wheat, Gluten, Soy, Sulfites, Grilled"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Calabrian Steak Bucatini",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Calabrian Steak Bucatini | Dairy, Wheat, Gluten, Soy, Sulfites, Grilled"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Calabrian Shrimp Bucatini",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Calabrian Shrimp Bucatini | Dairy, Crustacean, Wheat, Gluten, Soy, Sulfites, Grilled"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Cheese Ravioli (No Sauce)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Cheese Ravioli (No Sauce) | Dairy, Eggs, Wheat, Gluten"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Cheese Ravioli with Marinara Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Cheese Ravioli with Marinara Sauce | Dairy, Eggs, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Cheese Ravioli with Meat Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Cheese Ravioli with Meat Sauce | Dairy, Eggs, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Chicken & Shrimp Carbonara",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Chicken & Shrimp Carbonara | Dairy, Crustacean, Wheat, Gluten, Soy, Sulfites"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Chicken Alfredo (with grilled chicken)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Alfredo (with grilled chicken) | Dairy, Wheat, Gluten, Grilled"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Chicken Alfredo (with crispy chicken fritta)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Alfredo (with crispy chicken fritta) | Dairy, Wheat, Gluten, Fried in soy oil"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Chicken Parmigiana",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Parmigiana | Dairy, Wheat, Gluten, Soy, Fried in soy oil"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Chicken Scampi",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Scampi | Dairy, Wheat, Gluten, Soy, Sulfites"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Chicken Tortelloni Alfredo",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Tortelloni Alfredo | Dairy, Eggs, Wheat, Gluten, Soy, Grilled"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Eggplant Parmigiana",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Eggplant Parmigiana | Dairy, Wheat, Gluten, Soy, Fried in soy oil"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Fettuccine Alfredo",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Fettuccine Alfredo | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Five Cheese Ziti al Forno",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Five Cheese Ziti al Forno | Dairy, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Grilled Chicken Margherita",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Chicken Margherita | Dairy, Wheat, Gluten, Soy, Sulfites, Grilled"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Herb-Grilled Salmon",
+   "description": "",
+   "contains": [
+    "milk",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Herb-Grilled Salmon | Dairy, Fish, Grilled"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Lasagna Classico",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Lasagna Classico | Dairy, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Ravioli Carbonara",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Ravioli Carbonara | Dairy, Eggs, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Seafood Alfredo",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "crustacean",
+    "mollusc",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Seafood Alfredo | Dairy, Crustacean, Mollusk, Wheat, Gluten, Sulfites"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Shrimp Alfredo",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Shrimp Alfredo | Dairy, Crustacean, Wheat, Gluten, Sulfites"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Shrimp Carbonara",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Shrimp Carbonara | Dairy, Crustacean, Wheat, Gluten, Sulfites"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Shrimp Scampi",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Shrimp Scampi | Dairy, Crustacean, Wheat, Gluten, Soy, Sulfites"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Spaghetti with Marinara Sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Spaghetti with Marinara Sauce | Wheat, Gluten, Soy"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Spaghetti with Marinara Sauce & Meatballs",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Spaghetti with Marinara Sauce & Meatballs | Dairy, Eggs, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Spaghetti with Marinara Sauce & Italian Sausage",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Spaghetti with Marinara Sauce & Italian Sausage | Wheat, Gluten, Soy"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Spaghetti with Meat Sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Spaghetti with Meat Sauce | Wheat, Gluten, Soy"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Spaghetti with Meat Sauce & Meatballs",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Spaghetti with Meat Sauce & Meatballs | Dairy, Eggs, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Spaghetti with Meat Sauce & Italian Sausage",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Spaghetti with Meat Sauce & Italian Sausage | Wheat, Gluten, Soy"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Steak Gorgonzola Alfredo",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Steak Gorgonzola Alfredo | Dairy, Wheat, Gluten, Sulfites, Grilled"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Stuffed Chicken Marsala",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Stuffed Chicken Marsala | Dairy, Wheat, Gluten, Soy, Sulfites, Grilled"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "6 oz. Sirloin",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "6 oz. Sirloin | Dairy, Wheat, Gluten, Grilled"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Tour of Italy",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Tour of Italy | Dairy, Wheat, Gluten, Soy, Fried in soy oil"
+  },
+  {
+   "category": "Lunch Sandwiches & Flatbreads (where available)",
+   "name": "Chicken Parmigiana Sandwich (with fries)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Parmigiana Sandwich (with fries) | Dairy, Wheat, Gluten, Soy, Sulfites, Fried in soy oil"
+  },
+  {
+   "category": "Lunch Sandwiches & Flatbreads (where available)",
+   "name": "Grilled Chicken Parmigiana Sandwich (with fries)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Chicken Parmigiana Sandwich (with fries) | Dairy, Wheat, Gluten, Soy, Sulfites, Grilled, Fried in soy oil"
+  },
+  {
+   "category": "Lunch Sandwiches & Flatbreads (where available)",
+   "name": "Eggplant Parmigiana Sandwich (with fries)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Eggplant Parmigiana Sandwich (with fries) | Dairy, Wheat, Gluten, Soy, Sulfites, Fried in soy oil"
+  },
+  {
+   "category": "Lunch Sandwiches & Flatbreads (where available)",
+   "name": "Italian Grilled Chicken Sandwich (with fries)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Italian Grilled Chicken Sandwich (with fries) | Dairy, Eggs, Wheat, Gluten, Sulfites, Grilled, Fried in soy oil"
+  },
+  {
+   "category": "Lunch Sandwiches & Flatbreads (where available)",
+   "name": "Chicken Alfredo Flatbread",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Alfredo Flatbread | Dairy, Wheat, Gluten, Sulfites"
+  },
+  {
+   "category": "Lunch Sandwiches & Flatbreads (where available)",
+   "name": "Five Cheese Flatbread",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Five Cheese Flatbread | Dairy, Wheat, Gluten, Soy, Sulfites"
+  },
+  {
+   "category": "Lunch Sandwiches & Flatbreads (where available)",
+   "name": "Classic Pepperoni Flatbread",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Classic Pepperoni Flatbread | Dairy, Wheat, Gluten, Soy, Sulfites"
+  },
+  {
+   "category": "KIDS ENTRÉES",
+   "name": "Cheese Ravioli",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Cheese Ravioli | Dairy, Eggs, Wheat, Gluten"
+  },
+  {
+   "category": "KIDS ENTRÉES",
+   "name": "Cheese Pizza",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Cheese Pizza | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "KIDS ENTRÉES",
+   "name": "add Pepperoni",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "add Pepperoni | (no marks)"
+  },
+  {
+   "category": "KIDS ENTRÉES",
+   "name": "Chicken Fingers",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Fingers | Wheat, Gluten, Fried in soy oil"
+  },
+  {
+   "category": "KIDS ENTRÉES",
+   "name": "Macaroni & Cheese",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Macaroni & Cheese | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "SIDES",
+   "name": "French Fries",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "French Fries | Fried in soy oil"
+  },
+  {
+   "category": "SIDES",
+   "name": "Grapes",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Grapes | (no marks)"
+  },
+  {
+   "category": "SIDES",
+   "name": "Italian Sausage (with marinara)",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Italian Sausage (with marinara) | Soy"
+  },
+  {
+   "category": "SIDES",
+   "name": "Mashed Potatoes",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Mashed Potatoes | Dairy"
+  },
+  {
+   "category": "SIDES",
+   "name": "Meatballs (with marinara)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Meatballs (with marinara) | Dairy, Eggs, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "SIDES",
+   "name": "Parmesan Garlic Broccoli",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Parmesan Garlic Broccoli | Dairy"
+  },
+  {
+   "category": "SIDES",
+   "name": "Spaghetti with Tomato Sauce",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Spaghetti with Tomato Sauce | Wheat, Gluten"
+  },
+  {
+   "category": "GLUTEN-SENSITIVE",
+   "name": "Famous House Salad without Croutons",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Famous House Salad without Croutons | Dairy, Eggs, Sulfites"
+  },
+  {
+   "category": "GLUTEN-SENSITIVE",
+   "name": "Zuppa Toscana Soup",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Zuppa Toscana Soup | Dairy"
+  },
+  {
+   "category": "GLUTEN-SENSITIVE",
+   "name": "6 oz. Sirloin",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "6 oz. Sirloin | Dairy, Grilled"
+  },
+  {
+   "category": "GLUTEN-SENSITIVE",
+   "name": "Grilled Chicken Parmigiana with Rotini & Marinara",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Chicken Parmigiana with Rotini & Marinara | Dairy, Eggs, Soy, Grilled"
+  },
+  {
+   "category": "GLUTEN-SENSITIVE",
+   "name": "Herb-Grilled Salmon",
+   "description": "",
+   "contains": [
+    "milk",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Herb-Grilled Salmon | Dairy, Fish, Grilled"
+  },
+  {
+   "category": "GLUTEN-SENSITIVE",
+   "name": "Rotini Pasta with Marinara",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Rotini Pasta with Marinara | Eggs, Soy"
+  },
+  {
+   "category": "GLUTEN-SENSITIVE",
+   "name": "Rotini Pasta with Meat Sauce",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Rotini Pasta with Meat Sauce | Eggs, Soy"
+  },
+  {
+   "category": "GLUTEN-SENSITIVE",
+   "name": "add Grilled Chicken",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "add Grilled Chicken | Grilled"
+  },
+  {
+   "category": "GLUTEN-SENSITIVE",
+   "name": "add Shrimp",
+   "description": "",
+   "contains": [
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "add Shrimp | Crustacean, Sulfites"
+  },
+  {
+   "category": "GLUTEN-SENSITIVE",
+   "name": "add Italian Sausage",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "add Italian Sausage | (no marks)"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Limited Time Apple Breadstick Pudding",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Limited Time Apple Breadstick Pudding | Dairy, Eggs, Wheat, Gluten"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Limited Time Pumpkin Cookie Butter Cheesecake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Limited Time Pumpkin Cookie Butter Cheesecake | Dairy, Eggs, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Black Tie Mousse Cake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Black Tie Mousse Cake | Dairy, Eggs, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Chocolate Lasagna",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chocolate Lasagna | Dairy, Eggs, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Sicilian Cheesecake with Strawberry Topping",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Sicilian Cheesecake with Strawberry Topping | Dairy, Eggs, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Strawberry Cream Cake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Strawberry Cream Cake | Dairy, Eggs, Wheat, Gluten"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Tiramisu",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Tiramisu | Dairy, Eggs, Wheat, Gluten, Soy"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Warm Italian Doughnuts",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Warm Italian Doughnuts | Dairy, Wheat, Gluten, Soy, Fried in soy oil"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "chocolate sauce",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "chocolate sauce | Dairy"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "raspberry sauce",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "raspberry sauce | (no marks)"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Almond Biscotti (served on the side with specialty coffee)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Almond Biscotti (served on the side with specialty coffee) | Dairy, Eggs, Tree Nuts, Wheat, Gluten"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Mint candy",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Mint candy | Dairy, Soy"
+  }
+ ]
+}

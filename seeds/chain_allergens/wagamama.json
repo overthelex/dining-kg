@@ -1,0 +1,2058 @@
+{
+ "chain": "Wagamama",
+ "country": "UK",
+ "cuisine": "Japanese-inspired / pan-Asian",
+ "source_url": "https://menus.tenkites.com/wagamamauk/wagamamainternalallergymatrix",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "document_date": "allergen information and dietary guide for november main menu | 18 november 2026",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "celery",
+  "mustard",
+  "lupin",
+  "sulfite"
+ ],
+ "legend": "Interactive matrix linked from https://www.wagamama.com/allergen-information. As printed: '✓ tick – means that the dish contains the specified allergen'; 'M – means the dish/drink may contain allergens' (cross-contamination from manufacturing, handling, storage or cooking incl. fryer oil). 14 allergen columns: celery, cereals containing gluten, crustaceans, eggs, fish, lupin, milk, molluscs, mustard, sesame, soya, sulphites, tree nuts, peanuts (plus vegan/vegetarian, kept in raw only). raw = dish name | every non-empty cell.",
+ "items": [
+  {
+   "category": "festive menu / small plates",
+   "name": "sweet heat sprouts",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "sweet heat sprouts | vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "festive menu / ramen",
+   "name": "roast dinner ramen",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "sulfite"
+   ],
+   "raw": "roast dinner ramen | cereals containing gluten=✓; crustaceans=M; eggs=✓; fish=✓; milk=✓; molluscs=M; sesame=M; soya=✓; sulphites=M"
+  },
+  {
+   "category": "festive menu / curries",
+   "name": "cranberry chicken katsu curry",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "celery",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "cranberry chicken katsu curry | celery=M; cereals containing gluten=✓; crustaceans=M; eggs=✓; fish=M; lupin=M; molluscs=M; mustard=✓; sesame=M; soya=✓; sulphites=M; tree nuts=M; peanuts=M"
+  },
+  {
+   "category": "festive menu / curries",
+   "name": "cranberry yasai katsu curry",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame",
+    "celery",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "cranberry yasai katsu curry | celery=M; cereals containing gluten=✓; lupin=M; mustard=✓; sesame=M; soya=✓; sulphites=M; tree nuts=M; peanuts=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "festive menu / lunch",
+   "name": "cranberry katsu chicken wrap",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "celery",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "cranberry katsu chicken wrap | celery=M; cereals containing gluten=✓; crustaceans=M; eggs=✓; fish=M; lupin=M; molluscs=M; mustard=✓; sesame=M; soya=✓; sulphites=M; tree nuts=M; peanuts=M"
+  },
+  {
+   "category": "festive menu / lunch",
+   "name": "cranberry yasai katsu wrap",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame",
+    "celery",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "cranberry yasai katsu wrap | celery=M; cereals containing gluten=✓; eggs=✓; lupin=M; mustard=✓; sesame=M; soya=✓; sulphites=M; tree nuts=M; peanuts=M; vegetarian=yes"
+  },
+  {
+   "category": "festive menu / desserts",
+   "name": "chocolate orange bao nut",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "raw": "chocolate orange bao nut | cereals containing gluten=✓; milk=✓; sesame=M; soya=M; sulphites=M; vegetarian=yes"
+  },
+  {
+   "category": "festive menu / extras",
+   "name": "festive 'gravy'",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "festive 'gravy' | cereals containing gluten=✓; soya=✓; sulphites=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "festive menu / extras",
+   "name": "cranberry katsu curry sauce",
+   "description": "",
+   "contains": [
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "soy",
+    "sesame",
+    "celery",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "cranberry katsu curry sauce | celery=M; cereals containing gluten=✓; lupin=M; mustard=✓; sesame=M; soya=M; sulphites=M; tree nuts=M; peanuts=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "small plates / big flavour bites",
+   "name": "gochujang tamarind pork ribs",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "egg",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "raw": "gochujang tamarind pork ribs | cereals containing gluten=M; crustaceans=M; eggs=M; fish=M; molluscs=M; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "small plates / big flavour bites",
+   "name": "gochujang tamarind corn ribs",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "gochujang tamarind corn ribs | sesame=✓; soya=✓; sulphites=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "small plates / big flavour bites",
+   "name": "hot honey fried chicken | yuzu",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "raw": "hot honey fried chicken | yuzu | cereals containing gluten=✓; crustaceans=M; eggs=M; fish=M; molluscs=M; sesame=M; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "small plates / big flavour bites",
+   "name": "bang bang cauliflower",
+   "description": "",
+   "contains": [
+    "soy",
+    "sulfite"
+   ],
+   "may_contain": [
+    "gluten",
+    "sesame"
+   ],
+   "raw": "bang bang cauliflower | cereals containing gluten=M; sesame=M; soya=✓; sulphites=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "small plates / bao buns",
+   "name": "tonkatsu pork",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "sulfite"
+   ],
+   "raw": "tonkatsu pork | cereals containing gluten=✓; crustaceans=M; eggs=✓; fish=M; molluscs=M; sesame=M; soya=✓; sulphites=M"
+  },
+  {
+   "category": "small plates / bao buns",
+   "name": "Korean barbecue brisket",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Korean barbecue brisket | cereals containing gluten=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "small plates / bao buns",
+   "name": "oyster + shiitake mushrooms",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "oyster + shiitake mushrooms | cereals containing gluten=✓; sesame=✓; soya=✓; sulphites=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "small plates / bao buns",
+   "name": "Hoisin pulled duck",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Hoisin pulled duck | cereals containing gluten=✓; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "small plates / gyoza",
+   "name": "duck",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "raw": "duck | cereals containing gluten=✓; crustaceans=M; eggs=M; fish=M; molluscs=M; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "small plates / gyoza",
+   "name": "chicken",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "chicken | cereals containing gluten=✓; sesame=✓; soya=✓"
+  },
+  {
+   "category": "small plates / gyoza",
+   "name": "yasai | vegetable",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "yasai | vegetable | cereals containing gluten=✓; sesame=✓; soya=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "small plates / lighter bites",
+   "name": "spicy smashed cucumber",
+   "description": "",
+   "contains": [
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "spicy smashed cucumber | sesame=✓; sulphites=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "small plates / lighter bites",
+   "name": "wok-fried greens",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "wok-fried greens | soya=✓; sulphites=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "small plates / lighter bites",
+   "name": "edamame with salt",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [
+    "gluten"
+   ],
+   "raw": "edamame with salt | cereals containing gluten=M; soya=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "small plates / lighter bites",
+   "name": "edamame with chilli + garlic salt",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [
+    "gluten",
+    "sulfite"
+   ],
+   "raw": "edamame with chilli + garlic salt | cereals containing gluten=M; soya=✓; sulphites=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "small plates / lighter bites",
+   "name": "koko 'prawn' crackers",
+   "description": "",
+   "contains": [
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "raw": "koko 'prawn' crackers | cereals containing gluten=M; sesame=M; soya=M; sulphites=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "chef's picks",
+   "name": "signature seafood ramen (may contain small bones)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "signature seafood ramen (may contain small bones) | cereals containing gluten=✓; crustaceans=✓; eggs=✓; fish=✓; molluscs=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "chef's picks",
+   "name": "duck akakare",
+   "description": "",
+   "contains": [
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "duck akakare | mustard=✓; sesame=✓"
+  },
+  {
+   "category": "chef's picks",
+   "name": "pork tonkatsu",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "sulfite"
+   ],
+   "raw": "pork tonkatsu | cereals containing gluten=✓; crustaceans=M; eggs=✓; fish=M; molluscs=M; sesame=M; soya=✓; sulphites=M"
+  },
+  {
+   "category": "curries",
+   "name": "chicken katsu curry",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "celery",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "chicken katsu curry | celery=M; cereals containing gluten=✓; crustaceans=M; eggs=✓; fish=M; lupin=M; molluscs=M; mustard=✓; sesame=M; soya=✓; sulphites=M; tree nuts=M; peanuts=M"
+  },
+  {
+   "category": "curries",
+   "name": "hot chicken katsu curry",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "celery",
+    "lupin"
+   ],
+   "raw": "hot chicken katsu curry | celery=M; cereals containing gluten=✓; crustaceans=M; eggs=✓; fish=M; lupin=M; molluscs=M; mustard=✓; sesame=M; soya=✓; sulphites=✓; tree nuts=M; peanuts=M"
+  },
+  {
+   "category": "curries",
+   "name": "hot yasai katsu curry",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame",
+    "celery",
+    "lupin"
+   ],
+   "raw": "hot yasai katsu curry | celery=M; cereals containing gluten=✓; lupin=M; mustard=✓; sesame=M; soya=✓; sulphites=✓; tree nuts=M; peanuts=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "curries",
+   "name": "prawn raisukaree",
+   "description": "",
+   "contains": [
+    "soy",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "prawn raisukaree | crustaceans=✓; sesame=✓; soya=✓; sulphites=M"
+  },
+  {
+   "category": "curries",
+   "name": "chicken raisukaree",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "chicken raisukaree | sesame=✓; soya=✓; sulphites=M"
+  },
+  {
+   "category": "curries",
+   "name": "tofu raisukaree",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "tofu raisukaree | sesame=✓; soya=✓; sulphites=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "curries / switch up your steamed rice",
+   "name": "sticky rice | 250g",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "sticky rice | 250g | vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "curries / switch up your steamed rice",
+   "name": "white rice | 250g",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "white rice | 250g | vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "curries / switch up your steamed rice",
+   "name": "cauliflower 'rice'",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "cauliflower 'rice' | vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "donburi",
+   "name": "chicken + prawn turmeric rice bowl",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "chicken + prawn turmeric rice bowl | crustaceans=✓; eggs=✓; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "donburi",
+   "name": "gochujang salmon rice bowl (may contain small bones)",
+   "description": "",
+   "contains": [
+    "soy",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "gochujang salmon rice bowl (may contain small bones) | fish=✓; sesame=✓; soya=✓; sulphites=M"
+  },
+  {
+   "category": "donburi",
+   "name": "grilled duck donburi",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "celery",
+    "mustard"
+   ],
+   "raw": "grilled duck donburi | celery=M; eggs=✓; mustard=M; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "donburi",
+   "name": "Beef brisket teriyaki donburi",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "celery",
+    "mustard"
+   ],
+   "raw": "Beef brisket teriyaki donburi | celery=M; mustard=M; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "donburi",
+   "name": "Chicken thigh teriyaki donburi",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "celery",
+    "mustard"
+   ],
+   "raw": "Chicken thigh teriyaki donburi | celery=M; mustard=M; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "donburi",
+   "name": "pulled shiitake donburi",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "gluten",
+    "celery",
+    "mustard"
+   ],
+   "raw": "pulled shiitake donburi | celery=M; cereals containing gluten=M; mustard=M; sesame=✓; soya=✓; sulphites=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "teppanyaki",
+   "name": "saku saku duck soba",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sulfite"
+   ],
+   "raw": "saku saku duck soba | cereals containing gluten=✓; crustaceans=M; eggs=✓; fish=M; molluscs=M; sesame=✓; soya=✓; sulphites=M"
+  },
+  {
+   "category": "teppanyaki",
+   "name": "katsu udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame",
+    "celery",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "katsu udon | celery=M; cereals containing gluten=✓; lupin=M; mustard=✓; sesame=M; soya=✓; sulphites=M; tree nuts=M; peanuts=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "teppanyaki",
+   "name": "swap to hot katsu sauce (15ml)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame",
+    "celery",
+    "lupin"
+   ],
+   "raw": "swap to hot katsu sauce (15ml) | celery=M; cereals containing gluten=✓; lupin=M; mustard=✓; sesame=M; soya=✓; sulphites=✓; tree nuts=M; peanuts=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "teppanyaki",
+   "name": "chicken + prawn yaki soba",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "chicken + prawn yaki soba | cereals containing gluten=✓; crustaceans=✓; eggs=✓; sesame=✓; soya=✓"
+  },
+  {
+   "category": "teppanyaki",
+   "name": "chicken yaki soba",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "chicken yaki soba | cereals containing gluten=✓; eggs=✓; sesame=✓; soya=✓"
+  },
+  {
+   "category": "teppanyaki",
+   "name": "yasai yaki soba | udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "yasai yaki soba | udon | cereals containing gluten=✓; sesame=✓; soya=✓; sulphites=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "teppanyaki",
+   "name": "salmon teriyaki soba",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "salmon teriyaki soba | cereals containing gluten=✓; eggs=✓; fish=✓; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "teppanyaki",
+   "name": "chicken teriyaki soba",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "chicken teriyaki soba | cereals containing gluten=✓; eggs=✓; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "teppanyaki",
+   "name": "chicken + prawn yaki udon",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "chicken + prawn yaki udon | cereals containing gluten=✓; crustaceans=✓; eggs=✓; fish=✓; sesame=✓; soya=✓"
+  },
+  {
+   "category": "teppanyaki",
+   "name": "chicken yaki udon",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "chicken yaki udon | cereals containing gluten=✓; eggs=✓; fish=✓; sesame=✓; soya=✓"
+  },
+  {
+   "category": "teppanyaki / customise my noodles",
+   "name": "on soba noodles",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "on soba noodles | cereals containing gluten=✓; eggs=✓; vegetarian=yes"
+  },
+  {
+   "category": "teppanyaki / customise my noodles",
+   "name": "on udon noodles",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "on udon noodles | cereals containing gluten=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "teppanyaki / customise my noodles",
+   "name": "on rice noodles",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "on rice noodles | vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "ramen",
+   "name": "tantanmen beef brisket ramen",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "crustacean",
+    "mollusc",
+    "celery",
+    "mustard"
+   ],
+   "raw": "tantanmen beef brisket ramen | celery=M; cereals containing gluten=✓; crustaceans=M; eggs=✓; fish=✓; molluscs=M; mustard=M; soya=✓"
+  },
+  {
+   "category": "ramen",
+   "name": "chilli chicken ramen",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "chilli chicken ramen | cereals containing gluten=✓; eggs=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "ramen",
+   "name": "kare burosu ramen",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "celery",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "kare burosu ramen | celery=M; cereals containing gluten=✓; lupin=M; mustard=✓; sesame=✓; soya=✓; sulphites=M; tree nuts=M; peanuts=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "ramen / customise my broth",
+   "name": "chicken stock",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "chicken stock | "
+  },
+  {
+   "category": "ramen / customise my broth",
+   "name": "spicy chicken broth",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "spicy chicken broth | cereals containing gluten=✓; sulphites=✓"
+  },
+  {
+   "category": "ramen / customise my broth",
+   "name": "spicy vegetable broth",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "spicy vegetable broth | cereals containing gluten=✓; sulphites=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "lunch menu",
+   "name": "katsu chicken wrap",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "celery",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "katsu chicken wrap | celery=M; cereals containing gluten=✓; crustaceans=M; eggs=✓; fish=M; lupin=M; molluscs=M; mustard=✓; sesame=M; soya=✓; sulphites=M; tree nuts=M; peanuts=M"
+  },
+  {
+   "category": "lunch menu",
+   "name": "yasai katsu wrap",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame",
+    "celery",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "yasai katsu wrap | celery=M; cereals containing gluten=✓; eggs=✓; lupin=M; mustard=✓; sesame=M; soya=✓; sulphites=M; tree nuts=M; peanuts=M; vegetarian=yes"
+  },
+  {
+   "category": "lunch menu",
+   "name": "miso k-chicken lunch box",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "celery",
+    "mustard"
+   ],
+   "raw": "miso k-chicken lunch box | celery=M; cereals containing gluten=✓; crustaceans=M; eggs=M; fish=M; molluscs=M; mustard=M; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "lunch menu",
+   "name": "nasi goreng lunch box",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "celery",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "nasi goreng lunch box | celery=M; cereals containing gluten=✓; eggs=✓; lupin=M; mustard=✓; sesame=✓; soya=✓; sulphites=M; tree nuts=M; peanuts=M"
+  },
+  {
+   "category": "lunch menu",
+   "name": "extra k-pop chicken",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "raw": "extra k-pop chicken | cereals containing gluten=✓; crustaceans=M; eggs=M; fish=M; molluscs=M; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "delivery exclusives",
+   "name": "steak street wrap",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "mustard"
+   ],
+   "raw": "steak street wrap | cereals containing gluten=✓; mustard=M; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "delivery exclusives",
+   "name": "pulled shiitake street wrap",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "mustard"
+   ],
+   "raw": "pulled shiitake street wrap | cereals containing gluten=✓; mustard=M; soya=✓; sulphites=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "desserts",
+   "name": "ube + cherry bao nut",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "sesame",
+    "sulfite"
+   ],
+   "raw": "ube + cherry bao nut | cereals containing gluten=✓; sesame=M; soya=✓; sulphites=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "desserts",
+   "name": "miso caramel + toffee bao nut",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "sesame",
+    "sulfite"
+   ],
+   "raw": "miso caramel + toffee bao nut | cereals containing gluten=✓; sesame=M; soya=✓; sulphites=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "desserts",
+   "name": "banana katsu",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "sesame",
+    "sulfite"
+   ],
+   "raw": "banana katsu | cereals containing gluten=✓; sesame=M; soya=✓; sulphites=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "desserts",
+   "name": "white chocolate + ginger cheesecake",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "white chocolate + ginger cheesecake | cereals containing gluten=✓; milk=✓; soya=✓; tree nuts=M; peanuts=M; vegetarian=yes"
+  },
+  {
+   "category": "desserts",
+   "name": "miso caramel banana bread",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "miso caramel banana bread | cereals containing gluten=✓; eggs=✓; milk=✓; soya=✓; vegetarian=yes"
+  },
+  {
+   "category": "desserts",
+   "name": "smoked chocolate caramel cake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "smoked chocolate caramel cake | cereals containing gluten=✓; eggs=✓; milk=✓; soya=✓; tree nuts=M; peanuts=M; vegetarian=yes"
+  },
+  {
+   "category": "desserts / ice cream",
+   "name": "popcorn affogato",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "popcorn affogato | milk=✓; vegetarian=yes"
+  },
+  {
+   "category": "desserts / ice cream",
+   "name": "coconut reika ice cream",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "coconut reika ice cream | vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "desserts / ice cream",
+   "name": "miso caramel ice cream",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "miso caramel ice cream | soya=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "desserts / a little something sweet",
+   "name": "miso chocolate brownie",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "miso chocolate brownie | eggs=✓; milk=✓; soya=✓; vegetarian=yes"
+  },
+  {
+   "category": "desserts / a little something sweet",
+   "name": "miso caramel cookie",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut"
+   ],
+   "raw": "miso caramel cookie | cereals containing gluten=✓; eggs=✓; milk=✓; soya=✓; tree nuts=M; vegetarian=yes"
+  },
+  {
+   "category": "delivery/click & collect only desserts",
+   "name": "smoked chocolate caramel cake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "smoked chocolate caramel cake | cereals containing gluten=✓; eggs=✓; milk=✓; soya=✓; tree nuts=M; peanuts=M; vegetarian=yes"
+  },
+  {
+   "category": "delivery/click & collect only desserts",
+   "name": "miso caramel banana bread",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "miso caramel banana bread | cereals containing gluten=✓; eggs=✓; milk=✓; soya=✓; vegetarian=yes"
+  },
+  {
+   "category": "dips",
+   "name": "teriyaki mayo",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "teriyaki mayo | sesame=✓; soya=✓; sulphites=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "dips",
+   "name": "chilli honey",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "chilli honey | vegetarian=yes"
+  },
+  {
+   "category": "dips",
+   "name": "gochujang mayo",
+   "description": "",
+   "contains": [
+    "soy",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "gochujang mayo | soya=✓; sulphites=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "extras",
+   "name": "chillies",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "chillies | vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "extras",
+   "name": "katsu pickles",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "katsu pickles | cereals containing gluten=✓; soya=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "extras",
+   "name": "raisukaree sauce",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "raisukaree sauce | soya=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "extras",
+   "name": "firecracker sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "firecracker sauce | soya=✓; sulphites=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "extras",
+   "name": "hot katsu sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame",
+    "celery",
+    "lupin"
+   ],
+   "raw": "hot katsu sauce | celery=M; cereals containing gluten=✓; lupin=M; mustard=✓; sesame=M; soya=✓; sulphites=✓; tree nuts=M; peanuts=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "extras",
+   "name": "on soba noodles",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "on soba noodles | cereals containing gluten=✓; eggs=✓; vegetarian=yes"
+  },
+  {
+   "category": "extras",
+   "name": "on udon noodles",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "on udon noodles | cereals containing gluten=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "extras",
+   "name": "on rice noodles",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "on rice noodles | vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "extras",
+   "name": "shichimi",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "shichimi | sesame=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "extras",
+   "name": "chilli oil (vg)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "chilli oil (vg) | vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "extras",
+   "name": "soy sauce (oor)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "soy sauce (oor) | cereals containing gluten=✓; soya=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "extras",
+   "name": "teriyaki sauce",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "teriyaki sauce | soya=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "extras",
+   "name": "extra mushroom",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "extra mushroom | vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "extras",
+   "name": "extra katsu chicken",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "sulfite"
+   ],
+   "raw": "extra katsu chicken | cereals containing gluten=✓; crustaceans=M; eggs=✓; fish=M; molluscs=M; sesame=M; soya=M; sulphites=M"
+  },
+  {
+   "category": "extras",
+   "name": "extra ramen chicken",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "extra ramen chicken | soya=✓"
+  },
+  {
+   "category": "extras",
+   "name": "extra prawns",
+   "description": "",
+   "contains": [
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "extra prawns | crustaceans=✓"
+  },
+  {
+   "category": "extras",
+   "name": "extra beef brisket",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "extra beef brisket | "
+  },
+  {
+   "category": "extras",
+   "name": "extra teriyaki beef",
+   "description": "",
+   "contains": [
+    "soy",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "extra teriyaki beef | soya=✓; sulphites=✓"
+  },
+  {
+   "category": "extras",
+   "name": "extra crispy duck",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "sulfite"
+   ],
+   "raw": "extra crispy duck | cereals containing gluten=M; crustaceans=M; eggs=M; fish=M; molluscs=M; sesame=M; soya=M; sulphites=M"
+  },
+  {
+   "category": "extras",
+   "name": "extra steak",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "extra steak | soya=✓"
+  },
+  {
+   "category": "extras",
+   "name": "extra yaki chicken + prawns",
+   "description": "",
+   "contains": [
+    "soy",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "extra yaki chicken + prawns | crustaceans=✓; soya=✓"
+  },
+  {
+   "category": "gluten free menu / small plates (gluten free)",
+   "name": "wok-fried greens",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "wok-fried greens | soya=✓; sulphites=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "gluten free menu / small plates (gluten free)",
+   "name": "spicy smashed cucumber",
+   "description": "",
+   "contains": [
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "spicy smashed cucumber | sesame=✓; sulphites=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "gluten free menu / small plates (gluten free)",
+   "name": "gochujang tamarind corn ribs",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "gochujang tamarind corn ribs | sesame=✓; soya=✓; sulphites=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "gluten free menu / curries (gluten free)",
+   "name": "prawn raisukaree curry",
+   "description": "",
+   "contains": [
+    "soy",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "prawn raisukaree curry | crustaceans=✓; sesame=✓; soya=✓; sulphites=M"
+  },
+  {
+   "category": "gluten free menu / curries (gluten free)",
+   "name": "tofu raisukaree curry",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "tofu raisukaree curry | sesame=✓; soya=✓; sulphites=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "gluten free menu / curries (gluten free)",
+   "name": "prawn firecracker",
+   "description": "",
+   "contains": [
+    "soy",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "prawn firecracker | crustaceans=✓; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "gluten free menu / curries (gluten free)",
+   "name": "chicken firecracker",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "chicken firecracker | sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "gluten free menu / curries (gluten free)",
+   "name": "tofu firecracker",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "tofu firecracker | sesame=✓; soya=✓; sulphites=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "gluten free menu / ramen (gluten free)",
+   "name": "grilled chicken ramen",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "grilled chicken ramen | soya=✓"
+  },
+  {
+   "category": "gluten free menu / ramen (gluten free)",
+   "name": "signature seafood ramen (may contain small bones)",
+   "description": "",
+   "contains": [
+    "soy",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "signature seafood ramen (may contain small bones) | crustaceans=✓; fish=✓; molluscs=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "gluten free menu / ramen (gluten free)",
+   "name": "gochujang pork belly ramen",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "gochujang pork belly ramen | eggs=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "gluten free menu / donburi (gluten free)",
+   "name": "grilled duck",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "celery",
+    "mustard"
+   ],
+   "raw": "grilled duck | celery=M; eggs=✓; mustard=M; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "gluten free menu / donburi (gluten free)",
+   "name": "beef brisket teriyaki",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "celery",
+    "mustard"
+   ],
+   "raw": "beef brisket teriyaki | celery=M; mustard=M; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "gluten free menu / donburi (gluten free)",
+   "name": "chicken teriyaki",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "celery",
+    "mustard"
+   ],
+   "raw": "chicken teriyaki | celery=M; mustard=M; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "gluten free menu / donburi (gluten free)",
+   "name": "chicken + prawn turmeric rice bowl",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "chicken + prawn turmeric rice bowl | crustaceans=✓; eggs=✓; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "gluten free menu / donburi (gluten free)",
+   "name": "chicken turmeric rice bowl gf",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "chicken turmeric rice bowl gf | eggs=✓; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "gluten free menu / donburi (gluten free)",
+   "name": "prawn turmeric rice bowl",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "crustacean",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "prawn turmeric rice bowl | crustaceans=✓; eggs=✓; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "gluten free menu / donburi (gluten free)",
+   "name": "gochujang salmon rice bowl (may contain small bones)",
+   "description": "",
+   "contains": [
+    "soy",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "gochujang salmon rice bowl (may contain small bones) | fish=✓; sesame=✓; soya=✓; sulphites=M"
+  },
+  {
+   "category": "gluten free menu / dips",
+   "name": "teriyaki mayo",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "teriyaki mayo | sesame=✓; soya=✓; sulphites=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "gluten free menu / dips",
+   "name": "gochujang mayo",
+   "description": "",
+   "contains": [
+    "soy",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "gochujang mayo | soya=✓; sulphites=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "gluten free menu / dips",
+   "name": "chilli honey",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "chilli honey | vegetarian=yes"
+  },
+  {
+   "category": "gluten free menu / desserts (gluten free)",
+   "name": "coconut reika ice cream",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "coconut reika ice cream | vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "gluten free menu / desserts (gluten free)",
+   "name": "miso caramel ice cream",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "miso caramel ice cream | soya=✓; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "gluten free menu / sweet treat (gluten free)",
+   "name": "gf miso chocolate brownie",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "gf miso chocolate brownie | eggs=✓; milk=✓; soya=✓; vegetarian=yes"
+  },
+  {
+   "category": "modification dishes / small plates",
+   "name": "mod prawn kushiyaki (sulphite allergy - remove spicy vinegar)",
+   "description": "",
+   "contains": [
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "mod prawn kushiyaki (sulphite allergy - remove spicy vinegar) | crustaceans=✓; fish=✓"
+  },
+  {
+   "category": "modification dishes / curries",
+   "name": "mod prawn raisukaree curry (sesame allergy - remove sesame seeds)",
+   "description": "",
+   "contains": [
+    "soy",
+    "crustacean"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "mod prawn raisukaree curry (sesame allergy - remove sesame seeds) | crustaceans=✓; soya=✓; sulphites=M"
+  },
+  {
+   "category": "modification dishes / curries",
+   "name": "mod chicken raisukaree (sesame allergy - remove sesame seeds)",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "mod chicken raisukaree (sesame allergy - remove sesame seeds) | soya=✓; sulphites=M"
+  },
+  {
+   "category": "modification dishes / curries",
+   "name": "mod tofu raisukaree (sesame allergy - remove sesame seeds)",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "mod tofu raisukaree (sesame allergy - remove sesame seeds) | soya=✓; sulphites=M; vegan=yes; vegetarian=yes"
+  },
+  {
+   "category": "modification dishes / donburi",
+   "name": "mod beef brisket teriyaki donburi (sesame allergy - remove sesame seeds)",
+   "description": "",
+   "contains": [
+    "soy",
+    "sulfite"
+   ],
+   "may_contain": [
+    "celery",
+    "mustard"
+   ],
+   "raw": "mod beef brisket teriyaki donburi (sesame allergy - remove sesame seeds) | celery=M; mustard=M; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "modification dishes / donburi",
+   "name": "mod grilled duck donburi (egg allergy - remove egg)",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "celery",
+    "mustard"
+   ],
+   "raw": "mod grilled duck donburi (egg allergy - remove egg) | celery=M; mustard=M; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "modification dishes / donburi",
+   "name": "mod grilled duck donburi (sulphite allergy - remove yakitori sauce)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "sesame"
+   ],
+   "may_contain": [
+    "celery",
+    "mustard"
+   ],
+   "raw": "mod grilled duck donburi (sulphite allergy - remove yakitori sauce) | celery=M; eggs=✓; mustard=M; sesame=✓; soya=✓"
+  },
+  {
+   "category": "modification dishes / teppanyaki",
+   "name": "mod chicken + prawn yaki soba (sesame allergy - remove sesame seeds)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "mod chicken + prawn yaki soba (sesame allergy - remove sesame seeds) | cereals containing gluten=✓; crustaceans=✓; eggs=✓; soya=✓"
+  },
+  {
+   "category": "modification dishes / teppanyaki",
+   "name": "mod chicken + prawn yaki soba (egg allergy - with udon noodles",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "mod chicken + prawn yaki soba (egg allergy - with udon noodles | cereals containing gluten=✓; crustaceans=✓; sesame=✓; soya=✓"
+  },
+  {
+   "category": "modification dishes / teppanyaki",
+   "name": "mod yasai yaki soba (v) (sesame allergy - remove sesame seeds)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "mod yasai yaki soba (v) (sesame allergy - remove sesame seeds) | cereals containing gluten=✓; eggs=✓; soya=✓; sulphites=M; vegetarian=yes"
+  },
+  {
+   "category": "modification dishes / teppanyaki",
+   "name": "mod steak teriyaki soba (egg allergy - on rice noodles",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "mod steak teriyaki soba (egg allergy - on rice noodles | cereals containing gluten=✓; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "modification dishes / teppanyaki",
+   "name": "mod steak teriyaki soba (egg allergy - on udon noodles)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "mod steak teriyaki soba (egg allergy - on udon noodles) | cereals containing gluten=✓; sesame=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "modification dishes / teppanyaki",
+   "name": "mod steak teriyaki soba (sesame allergy (remove sesame seeds)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "mod steak teriyaki soba (sesame allergy (remove sesame seeds) | cereals containing gluten=✓; eggs=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "modification dishes / teppanyaki",
+   "name": "mod steak teriyaki soba (sulphite allergy - remove yakitori sauce)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "mod steak teriyaki soba (sulphite allergy - remove yakitori sauce) | cereals containing gluten=✓; eggs=✓; sesame=✓; soya=✓"
+  },
+  {
+   "category": "modification dishes / teppanyaki",
+   "name": "mod chicken teriyaki soba (sesame allergy - remove sesame seeds)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "mod chicken teriyaki soba (sesame allergy - remove sesame seeds) | cereals containing gluten=✓; eggs=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "modification dishes / teppanyaki",
+   "name": "mod chicken teriyaki soba (sulphite allergy - remove yakitori sauce)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "mod chicken teriyaki soba (sulphite allergy - remove yakitori sauce) | cereals containing gluten=✓; eggs=✓; sesame=✓; soya=✓"
+  },
+  {
+   "category": "modification dishes / teppanyaki",
+   "name": "mod yaki udon (sesame allergy - remove sesame seeds)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "mod yaki udon (sesame allergy - remove sesame seeds) | cereals containing gluten=✓; crustaceans=✓; eggs=✓; fish=✓; soya=✓"
+  },
+  {
+   "category": "modification dishes / ramen",
+   "name": "mod grilled chicken ramen (egg allergy - on udon noodles",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "crustacean",
+    "mollusc"
+   ],
+   "raw": "mod grilled chicken ramen (egg allergy - on udon noodles | cereals containing gluten=✓; crustaceans=M; fish=✓; molluscs=M; soya=✓"
+  },
+  {
+   "category": "modification dishes / ramen",
+   "name": "mod chilli chicken ramen (egg allergy - on rice noodles)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "mod chilli chicken ramen (egg allergy - on rice noodles) | cereals containing gluten=✓; soya=✓; sulphites=✓"
+  },
+  {
+   "category": "modification dishes / ramen",
+   "name": "mod chilli chicken ramen (egg allergy - on udon noodles)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "mod chilli chicken ramen (egg allergy - on udon noodles) | cereals containing gluten=✓; soya=✓; sulphites=✓"
+  }
+ ]
+}

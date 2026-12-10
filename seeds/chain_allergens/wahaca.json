@@ -1,0 +1,1465 @@
+{
+ "chain": "Wahaca",
+ "country": "UK",
+ "cuisine": "Mexican",
+ "source_url": "https://www.wahaca.co.uk/wp-content/uploads/2026/05/FOH-allergy-guides-Summer-menu-2026-V2-Spring-specials.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "WAH.SUM2026.V2",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "celery",
+  "mustard",
+  "lupin",
+  "sulfite"
+ ],
+ "legend": "Wahaca's Allergen & Dietary Requirements Guide (https://www.wahaca.co.uk/allergens/ redirects to this PDF). As printed: 'A black dot (●) means that the specified allergen IS present ... In some instances, our chefs can prepare a dish in a way that removes the allergen – this is shown with a pink dot (●)'. Both black and pink dots are recorded as contains (the dish as normally served contains it; dot colour is not preserved). Dots may carry letters: ●w/s/b/o/r = gluten source (wheat, spelt, barley, oats, rye), ●p/c/a/m = tree nut (pecan, cashew, almond, macadamia); kept in raw. An asterisk next to a dish name means, as printed, 'Part of the dish has been fried in oil that may contain traces of Allergens not in the dish itself'; the guide lists those traces as 'Gluten, Fish, Milk, Mustard, Soya, Sulphites, as well garlic and onion' — for asterisked dishes these six are recorded as may_contain (minus any already in contains). Columns: Vegetarian?, Vegan?, Deep fried?, Gluten, Celery, Crustaceans, Eggs, Fish, Lupin, Milk, Molluscs, Mustard, Nuts, Peanuts, Sesame, Soya, Sulphites, Garlic, Onion. raw = PLU + name cell | non-empty cells.",
+ "items": [
+  {
+   "category": "VEGAN MENU / ENTRADAS & SIDES",
+   "name": "Butter bean & confit garlic dip with jalapeño oil",
+   "description": "",
+   "contains": [
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": "6221 Butter bean & confit garlic dip with * jalapeño oil | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; SULPHITES=●; GARLIC=●"
+  },
+  {
+   "category": "VEGAN MENU / ENTRADAS & SIDES",
+   "name": "Guacamole",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "1453 Guacamole | VEGETARIAN=✓; VEGAN=✓; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / ENTRADAS & SIDES",
+   "name": "Guacamole with chilli oil",
+   "description": "",
+   "contains": [
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "5366 Guacamole with chilli oil | VEGETARIAN=✓; VEGAN=✓; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / ENTRADAS & SIDES",
+   "name": "Homemade tortilla chips",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "5851 * Homemade tortilla chips | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓"
+  },
+  {
+   "category": "VEGAN MENU / ENTRADAS & SIDES",
+   "name": "Gluten-free tortilla chips",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "1106 Gluten-free tortilla chips | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓"
+  },
+  {
+   "category": "VEGAN MENU / ENTRADAS & SIDES",
+   "name": "Vegan nachos",
+   "description": "",
+   "contains": [
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": "5664 * Vegan nachos | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / ENTRADAS & SIDES",
+   "name": "Sweet potato side",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "132 * Sweet potato side | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / ENTRADAS & SIDES",
+   "name": "Avocado, cos & rocket salad",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "6193 Avocado, cos & rocket salad | VEGETARIAN=✓; VEGAN=✓; MUSTARD=●; NUTS=a ●; SESAME=●; SULPHITES=●"
+  },
+  {
+   "category": "VEGAN MENU / ENTRADAS & SIDES",
+   "name": "Vegan frijoles",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "6125 Vegan frijoles | VEGETARIAN=✓; VEGAN=✓; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / ENTRADAS & SIDES",
+   "name": "Salsa trio",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "5712 Salsa trio | VEGETARIAN=✓; VEGAN=✓; NUTS=a,p ●; SESAME=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / ENTRADAS & SIDES",
+   "name": "Grilled tenderstem broccoli",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "6113 Grilled tenderstem broccoli | VEGETARIAN=✓; VEGAN=✓; NUTS=a ●; SESAME=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / STREET FOOD",
+   "name": "Vegan plantain taco",
+   "description": "",
+   "contains": [
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "raw": "1249 * Vegan plantain taco | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; MUSTARD=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / STREET FOOD",
+   "name": "Roast mushroom tacos",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": "6230 * Roast mushroom tacos | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; NUTS=a,p ●; SESAME=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / STREET FOOD",
+   "name": "Vegan black bean quesadilla",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "5725 Vegan black bean quesadilla | VEGETARIAN=✓; VEGAN=✓; GLUTEN=w ●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / STREET FOOD",
+   "name": "Vegan chipotle glazed aubergine",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "6253 Vegan chipotle glazed aubergine | VEGETARIAN=✓; VEGAN=✓; NUTS=a, ● m,c; SESAME=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / STREET FOOD",
+   "name": "Corn & bean tostada",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "6233 * Corn & bean tostada | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; NUTS=a,p ●; SESAME=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / BURRTITO & BOWLS",
+   "name": "Vegan mushroom burrito",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "fish",
+    "mustard"
+   ],
+   "raw": "6196 * Vegan mushroom burrito | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; GLUTEN=w ●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / BURRTITO & BOWLS",
+   "name": "Sunshine bowl base",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "raw": "6199 * Sunshine bowl base | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; MUSTARD=●; NUTS=a ●; SESAME=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / BURRTITO & BOWLS",
+   "name": "Sunshine bowl with sweet potato",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "raw": "6191 * Sunshine bowl with sweet potato | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; MUSTARD=●; NUTS=a ●; SESAME=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / VEGAN WAHACA FOR 1",
+   "name": "Guacamole",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": " Guacamole | VEGETARIAN=✓; VEGAN=✓; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / VEGAN WAHACA FOR 1",
+   "name": "Butter bean dip with jalapeño oil",
+   "description": "",
+   "contains": [
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": " * Butter bean dip with jalapeño oil | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; SULPHITES=●; GARLIC=●"
+  },
+  {
+   "category": "VEGAN MENU / VEGAN WAHACA FOR 1",
+   "name": "Homemade tortilla chips",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": " * Homemade tortilla chips | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓"
+  },
+  {
+   "category": "VEGAN MENU / VEGAN WAHACA FOR 1",
+   "name": "Corn & bean tostada",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": " * Corn & bean tostada | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; NUTS=a,p ●; SESAME=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / VEGAN WAHACA FOR 1",
+   "name": "Vegan plantain tacos",
+   "description": "",
+   "contains": [
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "raw": " * Vegan plantain tacos | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; MUSTARD=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / VEGAN WAHACA FOR 1",
+   "name": "Roast mushroom tacos",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": " * Roast mushroom tacos | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; NUTS=a,p ●; SESAME=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "VEGAN MENU / DESSERTS",
+   "name": "Vegan churros",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "4226 * Vegan churros | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; GLUTEN=w ●; SOYA=●"
+  },
+  {
+   "category": "VEGAN MENU / DESSERTS",
+   "name": "Jude's ice cream",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "6018 Jude's ice cream | VEGETARIAN=✓; VEGAN=✓; SOYA=●"
+  },
+  {
+   "category": "VEGAN MENU / DESSERTS",
+   "name": "Mango sorbet with tajin",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "6240 Mango sorbet with tajin | VEGETARIAN=✓; VEGAN=✓"
+  },
+  {
+   "category": "VEGAN MENU / DESSERTS",
+   "name": "Lime & agave sorbet with GC blanco",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "6242 Lime & agave sorbet with GC blanco | VEGETARIAN=✓; VEGAN=✓"
+  },
+  {
+   "category": "VEGAN MENU / DESSERTS",
+   "name": "Vegan chocolate ice cream scoop",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "5745 Vegan chocolate ice cream scoop | VEGETARIAN=✓; VEGAN=✓"
+  },
+  {
+   "category": "MAIN MENU / ENTRADAS",
+   "name": "Butter Bean & Confit Garlic Dip with jalapeño oil",
+   "description": "",
+   "contains": [
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": "6221 Butter Bean & Confit Garlic Dip with * jalapeño oil | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; SULPHITES=●; GARLIC=●"
+  },
+  {
+   "category": "MAIN MENU / ENTRADAS",
+   "name": "Butter Bean & Confit Garlic Dip with sobrasada",
+   "description": "",
+   "contains": [
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": "6222 Butter Bean & Confit Garlic Dip with * sobrasada | DEEPFRIED=✓; SULPHITES=●; GARLIC=●"
+  },
+  {
+   "category": "MAIN MENU / ENTRADAS",
+   "name": "Guacamole",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "1453 Guacamole | VEGETARIAN=✓; VEGAN=✓; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / ENTRADAS",
+   "name": "Guacamole with chilli oil",
+   "description": "",
+   "contains": [
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "5366 Guacamole with chilli oil | VEGETARIAN=✓; VEGAN=✓; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / ENTRADAS",
+   "name": "Homemade tortilla chips",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "5851 * Homemade tortilla chips | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓"
+  },
+  {
+   "category": "MAIN MENU / ENTRADAS",
+   "name": "Gluten-free tortilla chips",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "1106 Gluten-free tortilla chips | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓"
+  },
+  {
+   "category": "MAIN MENU / ENTRADAS",
+   "name": "House nachos",
+   "description": "",
+   "contains": [
+    "milk",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": "6159 * House nachos | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; MILK=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / ENTRADAS",
+   "name": "House nachos with chorizo",
+   "description": "",
+   "contains": [
+    "milk",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": "6158 * House nachos with chorizo | DEEPFRIED=✓; MILK=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / ENTRADAS",
+   "name": "House hot sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "6236 House hot sauce | VEGETARIAN=✓; VEGAN=✓; SOYA=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / ENTRADAS",
+   "name": "Salsa trio",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "5712 Salsa trio | VEGETARIAN=✓; VEGAN=✓; NUTS=a,p ●; SESAME=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / TACOS",
+   "name": "Pork pibil",
+   "description": "",
+   "contains": [
+    "milk",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "6114 Pork pibil | MILK=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / TACOS",
+   "name": "Plantain",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [
+    "soy",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "4213 * Plantain | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; MILK=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / TACOS",
+   "name": "Grilled chicken and avocado",
+   "description": "",
+   "contains": [
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "6188 Grilled chicken and avocado | SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / TACOS",
+   "name": "Beef gringa",
+   "description": "",
+   "contains": [
+    "milk",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "6011 Beef gringa | MILK=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / TACOS",
+   "name": "Halloumi Al Pastor",
+   "description": "",
+   "contains": [
+    "milk",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "6115 Halloumi Al Pastor | VEGETARIAN=✓; MILK=●; MUSTARD=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / TACOS",
+   "name": "Roast ancho mushroom",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": "6230 * Roast ancho mushroom | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; NUTS=a,p ●; SESAME=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / TACOS",
+   "name": "Grilled achiote seabass",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "fish",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "raw": "6192 * Grilled achiote seabass | DEEPFRIED=✓; FISH=●; NUTS=a,p ●; SESAME=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / BAJA TACOS",
+   "name": "Buttermilk chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy",
+    "fish"
+   ],
+   "raw": "6186 * Buttermilk chicken | DEEPFRIED=✓; GLUTEN=w ●; EGGS=●; MILK=●; MUSTARD=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / BAJA TACOS",
+   "name": "Baja fish",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "4232 * Baja fish | DEEPFRIED=✓; GLUTEN=w ●; EGGS=●; FISH=●; MILK=●; MUSTARD=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / QUESADILLAS",
+   "name": "Grilled ajillo chicken club",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "5359 Grilled ajillo chicken club | GLUTEN=w ●; EGGS=●; MILK=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / QUESADILLAS",
+   "name": "Grilled chorizo",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "6047 Grilled chorizo | GLUTEN=w ●; MILK=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / QUESADILLAS",
+   "name": "Black bean & three cheese",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "5505 Black bean & three cheese | VEGETARIAN=✓; VEGAN=✓; GLUTEN=w ●; MILK=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / PLATITOS",
+   "name": "Sweet potato & feta taquito",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "sulfite"
+   ],
+   "may_contain": [
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": "948 * Sweet potato & feta taquito | VEGETARIAN=✓; DEEPFRIED=✓; EGGS=●; MILK=●; SOYA=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / PLATITOS",
+   "name": "Crispy cauliflower bites",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "sulfite"
+   ],
+   "raw": "5534 * Crispy cauliflower bites | VEGETARIAN=✓; DEEPFRIED=✓; GLUTEN=w ●; EGGS=●; MILK=●; MUSTARD=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / PLATITOS",
+   "name": "Yellowfin tuna tostadas",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "fish",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "gluten",
+    "mustard"
+   ],
+   "raw": "6251 * Yellowfin tuna tostadas | DEEPFRIED=✓; EGGS=●; FISH=●; MILK=●; NUTS=a,p ●; SESAME=●; SOYA=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / PLATITOS",
+   "name": "Chipotle glazed aubergine",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "6252 Chipotle glazed aubergine | VEGETARIAN=✓; VEGAN=✓; MILK=●; NUTS=a, ● m,c; SESAME=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / PLATITOS",
+   "name": "Smoky pork belly skewer",
+   "description": "",
+   "contains": [
+    "soy",
+    "celery",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": "6225 * Smoky pork belly skewer | DEEPFRIED=✓; CELERY=●; SOYA=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / PLATITOS",
+   "name": "Corn, bean & feta tostada",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "sesame"
+   ],
+   "may_contain": [
+    "soy",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "6232 * Corn, bean & feta tostada | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; MILK=●; NUTS=a,p ●; SESAME=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / SUNSHINE BOWLS",
+   "name": "Sunshine bowl base",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "raw": "6199 Sunshine bowl base * | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; MUSTARD=●; NUTS=a ●; SESAME=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / SUNSHINE BOWLS",
+   "name": "With grilled chicken",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "raw": "6189 With grilled chicken * | DEEPFRIED=✓; MUSTARD=●; NUTS=a ●; SESAME=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / SUNSHINE BOWLS",
+   "name": "With halloumi",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "raw": "6190 With halloumi * | VEGETARIAN=✓; DEEPFRIED=✓; MILK=●; MUSTARD=●; NUTS=a ●; SESAME=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / SUNSHINE BOWLS",
+   "name": "With sweet potato",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "raw": "6191 With sweet potato * | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; MUSTARD=●; NUTS=a ●; SESAME=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / BURRITOS",
+   "name": "Grilled chicken burrito",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "mustard"
+   ],
+   "raw": "6108 * Grilled chicken burrito | DEEPFRIED=✓; GLUTEN=w ●; MILK=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / BURRITOS",
+   "name": "Pork pibil burrito",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "mustard"
+   ],
+   "raw": "6110 * Pork pibil burrito | DEEPFRIED=✓; GLUTEN=w ●; MILK=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / BURRITOS",
+   "name": "Slow-cooked beef burrito",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "mustard"
+   ],
+   "raw": "6107 * Slow-cooked beef burrito | DEEPFRIED=✓; GLUTEN=w ●; MILK=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / BURRITOS",
+   "name": "Mushroom burrito",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "mustard"
+   ],
+   "raw": "6228 * Mushroom burrito | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; GLUTEN=w ●; MILK=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / WAHACA FOR 1",
+   "name": "Guacamole",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": " Guacamole | VEGETARIAN=✓; VEGAN=✓; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / WAHACA FOR 1",
+   "name": "Butter bean dip with jalapeño oil",
+   "description": "",
+   "contains": [
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": " * Butter bean dip with jalapeño oil | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; SULPHITES=●; GARLIC=●"
+  },
+  {
+   "category": "MAIN MENU / WAHACA FOR 1",
+   "name": "Homemade tortilla chips",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": " * Homemade tortilla chips | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓"
+  },
+  {
+   "category": "MAIN MENU / WAHACA FOR 1",
+   "name": "Sweet potato & feta taquito",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "sulfite"
+   ],
+   "may_contain": [
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": " * Sweet potato & feta taquito | VEGETARIAN=✓; DEEPFRIED=✓; EGGS=●; MILK=●; SOYA=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / WAHACA FOR 1",
+   "name": "Buttermilk chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy",
+    "fish"
+   ],
+   "raw": "s o c a t o w t fo e c io h C * Buttermilk chicken | DEEPFRIED=✓; GLUTEN=w ●; EGGS=●; MILK=●; MUSTARD=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / WAHACA FOR 1",
+   "name": "Baja fish",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": " * Baja fish | DEEPFRIED=✓; GLUTEN=w ●; EGGS=●; FISH=●; MILK=●; MUSTARD=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / WAHACA FOR 1",
+   "name": "Beef Gringa",
+   "description": "",
+   "contains": [
+    "milk",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": " Beef Gringa | MILK=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / WAHACA FOR 1",
+   "name": "Pork pibil",
+   "description": "",
+   "contains": [
+    "milk",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": " Pork pibil | MILK=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / WAHACA FOR 1",
+   "name": "Plantain",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [
+    "soy",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": " * Plantain | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; MILK=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / WAHACA FOR 1",
+   "name": "Roast ancho mushroom",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": " * Roast ancho mushroom | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; NUTS=a,p ●; SESAME=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / SIDES",
+   "name": "Sweet potato",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "132 * Sweet potato | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / SIDES",
+   "name": "Sweet potato bravas",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "5718 * Sweet potato bravas | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; EGGS=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / SIDES",
+   "name": "Frijoles",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "192 Frijoles | VEGETARIAN=✓; VEGAN=✓; MILK=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / SIDES",
+   "name": "Frijoles with sobrasada",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "1164 Frijoles with sobrasada | GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / SIDES",
+   "name": "Avocado, cos & rocket salad",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "6193 Avocado, cos & rocket salad | VEGETARIAN=✓; VEGAN=✓; MUSTARD=●; NUTS=a ●; SESAME=●; SULPHITES=●"
+  },
+  {
+   "category": "MAIN MENU / SIDES",
+   "name": "Grilled tenderstem broccoli",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "6113 Grilled tenderstem broccoli | VEGETARIAN=✓; VEGAN=✓; NUTS=a ●; SESAME=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / SPECIALS",
+   "name": "Hibiscus Glazed Wings",
+   "description": "",
+   "contains": [
+    "sesame",
+    "celery",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "raw": "6259 * Hibiscus Glazed Wings | DEEPFRIED=✓; CELERY=●; SESAME=●; SULPHITES=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / SPECIALS",
+   "name": "Crispy Potato Esquites",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [
+    "soy",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "6037 * Crispy Potato Esquites | VEGETARIAN=✓; DEEPFRIED=✓; EGGS=●; MILK=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / DESSERTS",
+   "name": "Churros y chocolate",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "271 * Churros y chocolate | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; GLUTEN=w ●; MILK=●; SOYA=●"
+  },
+  {
+   "category": "MAIN MENU / DESSERTS",
+   "name": "Churros y cajeta caramel",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "276 * Churros y cajeta caramel | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; GLUTEN=w ●; MILK=●"
+  },
+  {
+   "category": "MAIN MENU / DESSERTS",
+   "name": "Chocolate mole cake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "6234 Chocolate mole cake | VEGETARIAN=✓; GLUTEN=w ●; EGGS=●; MILK=●; NUTS=p ●; SESAME=●; SOYA=●"
+  },
+  {
+   "category": "MAIN MENU / DESSERTS",
+   "name": "Ice cream sundae",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "6016 Ice cream sundae | VEGETARIAN=✓; GLUTEN=w ●; EGGS=●; MILK=●; NUTS=p ●; SESAME=●; SOYA=●"
+  },
+  {
+   "category": "MAIN MENU / DESSERTS",
+   "name": "The frozen flight",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "6235 The frozen flight | VEGETARIAN=✓; VEGAN=✓; MILK=●"
+  },
+  {
+   "category": "MAIN MENU / DESSERTS",
+   "name": "Mango sorbet with tajin",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "6240 Mango sorbet with tajin | VEGETARIAN=✓; VEGAN=✓"
+  },
+  {
+   "category": "MAIN MENU / DESSERTS",
+   "name": "Lime & agave sorbet with GC blanco",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "6242 Lime & agave sorbet with GC blanco | VEGETARIAN=✓; VEGAN=✓"
+  },
+  {
+   "category": "MAIN MENU / DESSERTS",
+   "name": "Vanilla ice cream with Cazcabel coffee",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "6241 Vanilla ice cream with Cazcabel coffee | VEGETARIAN=✓; MILK=●"
+  },
+  {
+   "category": "MAIN MENU / DESSERTS",
+   "name": "Ice cream salted caramel",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "5339 Ice cream salted caramel | VEGETARIAN=✓; MILK=●"
+  },
+  {
+   "category": "MAIN MENU / DESSERTS",
+   "name": "Ice cream vanilla",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "5340 Ice cream vanilla | VEGETARIAN=✓; MILK=●"
+  },
+  {
+   "category": "MAIN MENU / DESSERTS",
+   "name": "Ice cream vegan chocolate",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "5745 Ice cream vegan chocolate | VEGETARIAN=✓; VEGAN=✓"
+  },
+  {
+   "category": "MAIN MENU / KIDS' MENU",
+   "name": "Veg rainbow bowl",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [
+    "soy",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "9695 * Veg rainbow bowl | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; MILK=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / KIDS' MENU",
+   "name": "Veg build your own taco",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "1091 * Veg build your own taco | VEGETARIAN=✓; VEGAN=✓; DEEPFRIED=✓; GLUTEN=w ●; MILK=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / KIDS' MENU",
+   "name": "Chicken rainbow bowl",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [
+    "soy",
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "9245 * Chicken rainbow bowl | DEEPFRIED=✓; MILK=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / KIDS' MENU",
+   "name": "Chicken build your own taco",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "1089 * Chicken build your own taco | DEEPFRIED=✓; GLUTEN=w ●; MILK=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / KIDS' MENU",
+   "name": "Fish rainbow bowl",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "9577 * Fish rainbow bowl | DEEPFRIED=✓; GLUTEN=w ●; FISH=●; MILK=●; GARLIC=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / KIDS' MENU",
+   "name": "Fish build your own taco",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "1088 * Fish build your own taco | DEEPFRIED=✓; GLUTEN=w ●; FISH=●; MILK=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / Cheesy toasted quesadilla sandwiches",
+   "name": "with gooey melted cheese",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "1092 * with gooey melted cheese | VEGETARIAN=✓; DEEPFRIED=✓; GLUTEN=w ●; MILK=●; ONION=●"
+  },
+  {
+   "category": "MAIN MENU / Cheesy toasted quesadilla sandwiches",
+   "name": "with grilled chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "1093 * with grilled chicken | DEEPFRIED=✓; GLUTEN=w ●; MILK=●; GARLIC=●; ONION=●"
+  }
+ ]
+}

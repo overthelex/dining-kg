@@ -1,0 +1,1896 @@
+{
+ "chain": "Zizzi",
+ "country": "UK",
+ "cuisine": "Italian",
+ "source_url": "https://cdn.sanity.io/files/ysupxjc9/production/835d1021ad4328bf269ad7302c407e4281c2e64d.pdf/ZIZZI-UK-ALLERGEN-GUIDE_AUTUMN_SEP2026-V3-Bomboloni-Update-XMAS.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "15.09.26 ZIZZI UK ALLERGEN GUIDE - AUTUMN 2026 - V3",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "celery",
+  "mustard",
+  "lupin",
+  "sulfite"
+ ],
+ "legend": "Zizzi UK Allergen Guide PDF linked from https://www.zizzi.co.uk/menus (allergen section). A cell reading 'Yes' (optionally with the species, e.g. 'Yes: Wheat, Barley', 'Yes: Almond') = the dish contains the allergen. As printed: '* a black asterisk means that the dish ‘may contain’ the specified allergen. (This is where an allergen is not in a recipe or intentionally in a dish, but where the manufacturer of an ingredient believes that cross-contact may still be a risk)'. Yes -> contains, * -> may_contain. Columns: Celery, Cereals Containing Gluten, Crustaceans, Egg, Fish, Lupin, Milk, Molluscs, Mustard, Peanuts, Sesame, Soya, Sulphites, Tree Nuts (+ Vegetarian, Vegan, Comments kept in raw only; Comments often says the fryer contains other allergens). Food pages only (starters to kids' menu); drinks and seasonal-special pages left out. Category = page title as printed.",
+ "items": [
+  {
+   "category": "APERITIVO",
+   "name": "Complimentary Pasta Crisps",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Complimentary Pasta Crisps | Vegetarian=Yes; Vegan=Yes; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "APERITIVO",
+   "name": "Complimentary Hot Chocolate",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Complimentary Hot Chocolate | Milk=Yes; Soya=Yes; Vegetarian=Yes"
+  },
+  {
+   "category": "APERITIVO",
+   "name": "Pasta Crisps",
+   "description": "",
+   "contains": [
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Pasta Crisps | Celery=Yes; Vegetarian=Yes; Vegan=Yes; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "APERITIVO",
+   "name": "Olive Bowl",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Olive Bowl | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "APERITIVO",
+   "name": "Dough Crusts",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Dough Crusts | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Mustard=Yes; Soya=*; Vegetarian=Yes"
+  },
+  {
+   "category": "APERITIVO",
+   "name": "Aperol Spritz",
+   "description": "",
+   "contains": [
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Aperol Spritz | Sulphites=Yes; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Garlic Bread",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Garlic Bread | Cereals Containing Gluten=Yes: Wheat; Soya=*; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Cheesy Chilli Garlic Bread",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Cheesy Chilli Garlic Bread | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Soya=*; Vegetarian=Yes"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Garlic & Mozzarella Bombe",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Garlic & Mozzarella Bombe | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=*; Vegetarian=Yes"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Chorizo & Mozzarella Bombe",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Chorizo & Mozzarella Bombe | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=*"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Pollo Fritti x 8",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Pollo Fritti x 8 | Cereals Containing Gluten=Yes: Wheat, Barley; Egg=Yes; Milk=Yes; Mustard=Yes; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "STARTERS",
+   "name": "Chilli Calamari - Small",
+   "description": "",
+   "contains": [
+    "egg",
+    "mollusc",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Chilli Calamari - Small | Egg=Yes; Molluscs=Yes; Mustard=Yes; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "STARTERS",
+   "name": "Chicken Spiedini with Garlic Aioli",
+   "description": "",
+   "contains": [
+    "egg",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Spiedini with Garlic Aioli | Egg=Yes; Mustard=Yes"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Chicken Spiedini with Calabrese Dip",
+   "description": "",
+   "contains": [
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Spiedini with Calabrese Dip | Celery=Yes"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Chicken Spiedini with Roquito Hot Honey",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Chicken Spiedini with Roquito Hot Honey | (no marks)"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Chicken Spiedini with Crispy Chilli Oil",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Chicken Spiedini with Crispy Chilli Oil | (no marks)"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Chicken Spiedini with Genovese Pesto",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Chicken Spiedini with Genovese Pesto | (no marks)"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Chicken Spiedini with Fiery La Bomba",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Chicken Spiedini with Fiery La Bomba | (no marks)"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Mozzarella Arancini",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Mozzarella Arancini | Celery=Yes; Egg=Yes; Milk=Yes; Vegetarian=Yes; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SHARERS",
+   "name": "Fonduta Board",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Fonduta Board | Celery=Yes; Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Mustard=*; Soya=*; Vegetarian=Yes; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SHARERS",
+   "name": "Grande Antipasto",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Grande Antipasto | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=*; Sulphites=Yes"
+  },
+  {
+   "category": "SHARERS",
+   "name": "Favourites Board",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mollusc",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Favourites Board | Celery=Yes; Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Molluscs=Yes; Mustard=Yes; Soya=*; Sulphites=Yes; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "Hot Honey Glazed Duck",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [
+    "soy",
+    "gluten",
+    "celery",
+    "mustard"
+   ],
+   "raw": "Hot Honey Glazed Duck | Celery=*; Cereals Containing Gluten=*; Egg=Yes; Milk=Yes; Mustard=*; Soya=*; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "Pollo Calabrese",
+   "description": "",
+   "contains": [
+    "milk",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Pollo Calabrese | Celery=Yes; Milk=Yes; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "Funghi Risotto",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Funghi Risotto | Egg=Yes; Milk=Yes; Vegetarian=Yes; Comments=Sage fried with other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "Butter Bean Stufato",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Butter Bean Stufato | Cereals Containing Gluten=Yes: Wheat; Soya=*; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "Mediterranean Sea Bass",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Mediterranean Sea Bass | Fish=Yes"
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "Pollo Milanese",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Pollo Milanese | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=Yes; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "Salmon & Pesto Risotto",
+   "description": "",
+   "contains": [
+    "milk",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Salmon & Pesto Risotto | Fish=Yes; Milk=Yes"
+  },
+  {
+   "category": "SALADS",
+   "name": "Salmon & Tomato Caesar Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Salmon & Tomato Caesar Salad | Egg=Yes; Fish=Yes; Milk=Yes"
+  },
+  {
+   "category": "SALADS",
+   "name": "Butter Bean Salad",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Butter Bean Salad | Cereals Containing Gluten=Yes: Wheat; Soya=*; Sulphites=Yes; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "SALADS",
+   "name": "Chicken Caesar Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Chicken Caesar Salad | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=*"
+  },
+  {
+   "category": "THE RUSTICA",
+   "name": "Venison Pepperoni",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Venison Pepperoni | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=*; Comments=Sage fried with other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "THE RUSTICA",
+   "name": "Pepperoni Premio",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Pepperoni Premio | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Soya=*"
+  },
+  {
+   "category": "THE RUSTICA",
+   "name": "Truffle Salami",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Truffle Salami | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=Yes; Comments=Sage fried with other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "THE RUSTICA",
+   "name": "Carne Sofia",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Carne Sofia | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Soya=*"
+  },
+  {
+   "category": "THE RUSTICA",
+   "name": "Pepperoni Campagna",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Pepperoni Campagna | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Soya=*"
+  },
+  {
+   "category": "THE RUSTICA",
+   "name": "Chicken & Fiery Roquito",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Chicken & Fiery Roquito | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=*"
+  },
+  {
+   "category": "THE RUSTICA",
+   "name": "Primavera",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Primavera | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Soya=*; Vegetarian=Yes"
+  },
+  {
+   "category": "THE RUSTICA",
+   "name": "Aubergine Parmigiana",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Aubergine Parmigiana | Cereals Containing Gluten=Yes: Wheat; Soya=*; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "THE RUSTICA",
+   "name": "Pinoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Pinoli | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=*; Vegetarian=Yes"
+  },
+  {
+   "category": "THE RUSTICA",
+   "name": "Margherita",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Margherita | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Soya=*; Vegetarian=Yes"
+  },
+  {
+   "category": "THE RUSTICA",
+   "name": "Take Away Only: Rustica Meat Feast",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Take Away Only: Rustica Meat Feast | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Soya=*"
+  },
+  {
+   "category": "THE RUSTICA",
+   "name": "Take Away Only: Hot Honey Pepperoni",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Take Away Only: Hot Honey Pepperoni | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Soya=*"
+  },
+  {
+   "category": "PIZZANINI",
+   "name": "Crispy Chicken Caesar Pizzanini",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Crispy Chicken Caesar Pizzanini | Cereals Containing Gluten=Yes: Wheat, Barley; Egg=Yes; Milk=Yes; Soya=*; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "PIZZANINI",
+   "name": "Prosciutto & Burrata Pizzanini",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Prosciutto & Burrata Pizzanini | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=*; Sulphites=Yes"
+  },
+  {
+   "category": "PIZZANINI",
+   "name": "Tomato, Pesto & Burrata Pizzanini",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Tomato, Pesto & Burrata Pizzanini | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=*; Vegetarian=Yes"
+  },
+  {
+   "category": "NON- GLUTEN",
+   "name": "Non-Gluten Venison Pepperoni",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Non-Gluten Venison Pepperoni | Egg=Yes; Milk=Yes; Comments=Sage fried with other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "NON- GLUTEN",
+   "name": "Non-Gluten Piccante",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Non-Gluten Piccante | Milk=Yes"
+  },
+  {
+   "category": "NON- GLUTEN",
+   "name": "Non-Gluten Margherita Pizza",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Non-Gluten Margherita Pizza | Milk=Yes; Vegetarian=Yes"
+  },
+  {
+   "category": "NON- GLUTEN",
+   "name": "Non-Gluten Pepperoni Campagna",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Non-Gluten Pepperoni Campagna | Milk=Yes"
+  },
+  {
+   "category": "NON- GLUTEN",
+   "name": "Take Away Only: Non-Gluten Meat Feast",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Take Away Only: Non-Gluten Meat Feast | Milk=Yes"
+  },
+  {
+   "category": "NON- GLUTEN",
+   "name": "Calzone Carne Piccante",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "soy",
+    "sesame"
+   ],
+   "raw": "Calzone Carne Piccante | Celery=Yes; Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Peanuts=*; Sesame=*; Soya=*; Tree Nuts=*"
+  },
+  {
+   "category": "CLASSICO PIZZA",
+   "name": "Classic Margherita",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Classic Margherita | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Soya=*; Vegetarian=Yes"
+  },
+  {
+   "category": "CLASSICO PIZZA",
+   "name": "Classic Vegan Margherita Pizza",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Classic Vegan Margherita Pizza | Cereals Containing Gluten=Yes: Wheat; Soya=*; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "CLASSICO PIZZA",
+   "name": "Classic Pinoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Classic Pinoli | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=*; Vegetarian=Yes"
+  },
+  {
+   "category": "CLASSICO PIZZA",
+   "name": "Classic Pepperoni Campagna",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Classic Pepperoni Campagna | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Soya=*"
+  },
+  {
+   "category": "CLASSICO PIZZA",
+   "name": "Pollo & Pesto",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Pollo & Pesto | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=*"
+  },
+  {
+   "category": "SIDE",
+   "name": "Garlic Bread with Mozzarella",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Garlic Bread with Mozzarella | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Soya=*; Vegetarian=Yes"
+  },
+  {
+   "category": "SIDE",
+   "name": "Garlic Bread with Mozzarella & Caramelised Onions",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Garlic Bread with Mozzarella & Caramelised Onions | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Soya=*; Vegetarian=Yes"
+  },
+  {
+   "category": "SIDE",
+   "name": "Cheesy Chilli Garlic Bread",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Cheesy Chilli Garlic Bread | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Soya=*; Vegetarian=Yes"
+  },
+  {
+   "category": "SIDE",
+   "name": "Take Away only: Chips",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Take Away only: Chips | Vegetarian=Yes; Vegan=Yes; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SIDE",
+   "name": "Courgette Fritti",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Courgette Fritti | Cereals Containing Gluten=Yes: Wheat; Mustard=*; Soya=*; Vegetarian=Yes; Vegan=Yes; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SIDE",
+   "name": "Take Away only: Courgetti Fritti",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Take Away only: Courgetti Fritti | Cereals Containing Gluten=Yes: Wheat; Mustard=*; Soya=*; Vegetarian=Yes; Vegan=Yes; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SIDE",
+   "name": "Sweet Potato Fries",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Sweet Potato Fries | Vegetarian=Yes; Vegan=Yes; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SIDE",
+   "name": "Take Away Only: Loaded Bolognese Chips",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "raw": "Take Away Only: Loaded Bolognese Chips | Milk=Yes; Peanuts=*; Sesame=*; Tree Nuts=*; Comments=Fryer contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SIDE",
+   "name": "Fresca Greens",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Fresca Greens | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "SUPERIORE",
+   "name": "Truffle Carbonara",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Truffle Carbonara | Celery=*; Cereals Containing Gluten=Yes: Wheat; Crustaceans=*; Egg=Yes; Fish=*; Milk=Yes; Molluscs=*; Mustard=*; Soya=*; Sulphites=*; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SUPERIORE",
+   "name": "Truffle Carbonara Sharepan",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Truffle Carbonara Sharepan | Celery=*; Cereals Containing Gluten=Yes: Wheat; Crustaceans=*; Egg=Yes; Fish=*; Milk=Yes; Molluscs=*; Mustard=*; Soya=*; Sulphites=*; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SUPERIORE",
+   "name": "Chianti Beef Ragu",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "celery",
+    "mustard"
+   ],
+   "raw": "Chianti Beef Ragu | Celery=*; Cereals Containing Gluten=Yes: Wheat; Crustaceans=*; Egg=Yes; Fish=*; Milk=*; Molluscs=*; Mustard=*; Soya=*; Sulphites=Yes; Comments=Boiler contains other allergens. For cross-contact info, see page 4. Sage fried with other allergens. For cross- contact info, see page 4."
+  },
+  {
+   "category": "SUPERIORE",
+   "name": "Chilli King Prawn",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish",
+    "crustacean",
+    "celery",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy",
+    "mollusc",
+    "mustard"
+   ],
+   "raw": "Chilli King Prawn | Celery=Yes; Cereals Containing Gluten=Yes: Wheat; Crustaceans=Yes; Egg=Yes; Fish=Yes; Milk=Yes; Molluscs=*; Mustard=*; Soya=*; Sulphites=Yes; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SUPERIORE",
+   "name": "Meatballs Alla Vodka",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Meatballs Alla Vodka | Celery=*; Cereals Containing Gluten=Yes: Wheat; Crustaceans=*; Egg=Yes; Fish=*; Milk=Yes; Molluscs=*; Mustard=*; Soya=*; Sulphites=*; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "SUPERIORE",
+   "name": "Seafood Vongole",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "crustacean",
+    "mollusc",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "celery",
+    "mustard"
+   ],
+   "raw": "Seafood Vongole | Celery=*; Cereals Containing Gluten=Yes: Wheat; Crustaceans=Yes; Egg=Yes; Fish=*; Milk=Yes; Molluscs=Yes; Mustard=*; Soya=*; Sulphites=Yes; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "CLASSICO PASTA",
+   "name": "Chorizo Carbonara",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Chorizo Carbonara | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Mustard=*; Soya=*; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "CLASSICO PASTA",
+   "name": "Pollo Piccante",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Pollo Piccante | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Mustard=*; Soya=*; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "CLASSICO PASTA",
+   "name": "Bolognese Classico",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "soy",
+    "sesame",
+    "celery",
+    "mustard"
+   ],
+   "raw": "Bolognese Classico | Celery=*; Cereals Containing Gluten=Yes: Wheat; Mustard=*; Peanuts=*; Sesame=*; Soya=*; Tree Nuts=*; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "CLASSICO PASTA",
+   "name": "Pesto Rosso",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Pesto Rosso | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Mustard=*; Soya=*; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "CLASSICO PASTA",
+   "name": "Pomodoro",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "celery",
+    "mustard"
+   ],
+   "raw": "Pomodoro | Celery=*; Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Mustard=*; Soya=*; Vegetarian=Yes; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "CLASSICO PASTA",
+   "name": "Vegan Pomodoro",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "celery",
+    "mustard"
+   ],
+   "raw": "Vegan Pomodoro | Celery=*; Cereals Containing Gluten=Yes: Wheat; Mustard=*; Soya=*; Vegetarian=Yes; Vegan=Yes; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "CLASSICO PASTA",
+   "name": "Vegan Lentil Ragu",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Vegan Lentil Ragu | Cereals Containing Gluten=Yes: Wheat; Mustard=*; Soya=*; Vegetarian=Yes; Vegan=Yes; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "CLASSICO PASTA",
+   "name": "Ravioli Di Capra",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "soy",
+    "fish",
+    "crustacean",
+    "celery",
+    "mustard"
+   ],
+   "raw": "Ravioli Di Capra | Celery=*; Cereals Containing Gluten=Yes: Wheat; Crustaceans=*; Egg=Yes; Fish=*; Milk=Yes; Mustard=*; Soya=*; Tree Nuts=*; Vegetarian=Yes; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "AL FORNO",
+   "name": "Pollo Della Casa",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Pollo Della Casa | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Mustard=*; Soya=*; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "AL FORNO",
+   "name": "Six Layer Lasagne",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "celery",
+    "mustard"
+   ],
+   "raw": "Six Layer Lasagne | Celery=*; Cereals Containing Gluten=Yes: Wheat; Crustaceans=*; Egg=Yes; Fish=*; Milk=Yes; Mustard=*; Soya=Yes; Tree Nuts=*"
+  },
+  {
+   "category": "AL FORNO",
+   "name": "Even better with more beef ragu, more mozzarella & more bechamel",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "sesame",
+    "celery",
+    "mustard"
+   ],
+   "raw": "Even better with more beef ragu, more mozzarella & more bechamel | Celery=*; Cereals Containing Gluten=Yes: Wheat; Crustaceans=*; Egg=Yes; Fish=*; Milk=Yes; Mustard=*; Peanuts=*; Sesame=*; Soya=Yes; Tree Nuts=*"
+  },
+  {
+   "category": "AL FORNO",
+   "name": "Vegan Rainbow Lasagne",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "fish",
+    "celery",
+    "mustard"
+   ],
+   "raw": "Vegan Rainbow Lasagne | Celery=*; Cereals Containing Gluten=Yes: Wheat; Egg=*; Fish=*; Milk=*; Mustard=*; Soya=*; Tree Nuts=*; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "NON- GLUTEN",
+   "name": "Non-Gluten Truffle Carbonara Sharepan",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Non-Gluten Truffle Carbonara Sharepan | Egg=Yes; Milk=Yes; Soya=*; Comments=Non-Gluten Containing fusilli pasta cooked separately to order."
+  },
+  {
+   "category": "NON- GLUTEN",
+   "name": "Non-Gluten Chilli King Prawn",
+   "description": "",
+   "contains": [
+    "milk",
+    "fish",
+    "crustacean",
+    "celery",
+    "sulfite"
+   ],
+   "may_contain": [
+    "egg",
+    "soy"
+   ],
+   "raw": "Non-Gluten Chilli King Prawn | Celery=Yes; Crustaceans=Yes; Egg=*; Fish=Yes; Milk=Yes; Soya=*; Sulphites=Yes; Comments=Non-Gluten Containing fusilli pasta cooked separately to order."
+  },
+  {
+   "category": "NON- GLUTEN",
+   "name": "Non-Gluten Pesto Rosso",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [
+    "egg",
+    "soy"
+   ],
+   "raw": "Non-Gluten Pesto Rosso | Egg=*; Milk=Yes; Soya=*; Comments=Non-Gluten Containing fusilli pasta cooked separately to order."
+  },
+  {
+   "category": "NON- GLUTEN",
+   "name": "Non-Gluten Bolognese Classico",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "sesame",
+    "celery"
+   ],
+   "raw": "Non-Gluten Bolognese Classico | Celery=*; Egg=*; Peanuts=*; Sesame=*; Soya=*; Tree Nuts=*; Comments=Non-Gluten Containing fusilli pasta cooked separately to order."
+  },
+  {
+   "category": "NON- GLUTEN",
+   "name": "Non-Gluten Vegan Pomodoro",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "egg",
+    "soy",
+    "celery"
+   ],
+   "raw": "Non-Gluten Vegan Pomodoro | Celery=*; Egg=*; Soya=*; Vegetarian=Yes; Vegan=Yes; Comments=Non-Gluten Containing fusilli pasta cooked separately to order."
+  },
+  {
+   "category": "NON- GLUTEN",
+   "name": "Non-Gluten Lentil Ragu",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "egg",
+    "soy"
+   ],
+   "raw": "Non-Gluten Lentil Ragu | Egg=*; Soya=*; Vegetarian=Yes; Vegan=Yes; Comments=Non-Gluten Containing fusilli pasta cooked separately to order."
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Salted Caramel Chocolate Brownie",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [
+    "tree_nut"
+   ],
+   "raw": "Salted Caramel Chocolate Brownie | Egg=Yes; Milk=Yes; Soya=Yes; Tree Nuts=*; Vegetarian=Yes"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Take Away Only: Salted Caramel Chocolate Brownie",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Take Away Only: Salted Caramel Chocolate Brownie | Egg=Yes; Milk=Yes; Soya=Yes; Vegetarian=Yes"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Take Away Only: Limoncello Basque",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [
+    "tree_nut"
+   ],
+   "raw": "Take Away Only: Limoncello Basque | Egg=Yes; Milk=Yes; Tree Nuts=*; Vegetarian=Yes"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Take Away Only: Raspberry Collins Cheesecake",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "egg",
+    "tree_nut"
+   ],
+   "raw": "Take Away Only: Raspberry Collins Cheesecake | Egg=*; Milk=*; Tree Nuts=*; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Tiramisu",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "tree_nut"
+   ],
+   "raw": "Tiramisu | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=Yes; Sulphites=Yes; Tree Nuts=*; Vegetarian=Yes"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Honeycomb Cheesecake",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "tree_nut",
+    "sulfite"
+   ],
+   "raw": "Honeycomb Cheesecake | Cereals Containing Gluten=Yes: Wheat; Egg=*; Milk=Yes; Soya=Yes; Sulphites=*; Tree Nuts=*; Vegetarian=Yes"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Take Away Only: Honeycomb Cheesecake",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "tree_nut",
+    "sulfite"
+   ],
+   "raw": "Take Away Only: Honeycomb Cheesecake | Cereals Containing Gluten=Yes: Wheat; Egg=*; Milk=Yes; Soya=Yes; Sulphites=*; Tree Nuts=*; Vegetarian=Yes"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Take Away Only: Gooey Chocolate Chip Cookie Dough",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Take Away Only: Gooey Chocolate Chip Cookie Dough | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=Yes; Vegetarian=Yes"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Chocolate Caramello Sundae",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "sulfite"
+   ],
+   "raw": "Chocolate Caramello Sundae | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=Yes; Sulphites=*; Tree Nuts=*; Vegetarian=Yes"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Take Away Only: Pistachio Doughnuts x3",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Take Away Only: Pistachio Doughnuts x3 | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=Yes; Tree Nuts=Yes: Pistachio Nuts; Vegetarian=Yes"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Take Away Only: Mixed Doughnuts x9",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "sesame"
+   ],
+   "raw": "Take Away Only: Mixed Doughnuts x9 | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Sesame=*; Soya=Yes; Tree Nuts=Yes: Pistachio Nuts; Vegetarian=Yes"
+  },
+  {
+   "category": "GELATOS",
+   "name": "Vanilla Gelato",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [
+    "tree_nut"
+   ],
+   "raw": "Vanilla Gelato | Milk=Yes; Tree Nuts=*; Vegetarian=Yes"
+  },
+  {
+   "category": "GELATOS",
+   "name": "Chocolate Gelato",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "soy"
+   ],
+   "raw": "Chocolate Gelato | Milk=Yes; Soya=*; Tree Nuts=*; Vegetarian=Yes"
+  },
+  {
+   "category": "GELATOS",
+   "name": "Vegan Salted Caramel Gelato",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Vegan Salted Caramel Gelato | Soya=Yes; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "GELATOS",
+   "name": "Strawberry Sorbet",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "tree_nut"
+   ],
+   "raw": "Strawberry Sorbet | Milk=*; Tree Nuts=*; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "GELATOS",
+   "name": "Dragon Fruit Sorbet",
+   "description": "",
+   "contains": [
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Dragon Fruit Sorbet | Sulphites=Yes; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "GELATOS",
+   "name": "Vegan Coconut & Lime Gelato",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "Vegan Coconut & Lime Gelato | Milk=*; Peanuts=*; Tree Nuts=*; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "GELATOS",
+   "name": "Wild Strawberry & Panna Cotta Gelato",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "Wild Strawberry & Panna Cotta Gelato | Milk=Yes; Peanuts=*; Tree Nuts=*; Vegetarian=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Crispy Chilli Oil",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Crispy Chilli Oil | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Customer use only: Salt",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Customer use only: Salt | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Genovese Pesto",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Genovese Pesto | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Ketchup",
+   "description": "",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Ketchup | Mustard=Yes; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Lime Cordial 50ml",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Lime Cordial 50ml | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Mozzarella",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Mozzarella | Milk=Yes; Vegetarian=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Mushrooms",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Mushrooms | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Olives",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Olives | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Parsley",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Parsley | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Pepperoni",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Pepperoni | (no marks)"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Pizza Sauce",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Pizza Sauce | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Pomodoro Sauce",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "celery"
+   ],
+   "raw": "Pomodoro Sauce | Celery=*; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Red & Orange Baby Plum Tomato",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Red & Orange Baby Plum Tomato | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Red Chillies",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Red Chillies | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Red Onion",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Red Onion | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Roquito Hot Honey",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Roquito Hot Honey | Vegetarian=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Spaghetti",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Spaghetti | Cereals Containing Gluten=Yes: Wheat; Mustard=*; Soya=*; Vegetarian=Yes; Vegan=Yes; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Truffle Paste",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Truffle Paste | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Add Goat`s Cheese",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Add Goat`s Cheese | Milk=Yes; Vegetarian=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Biscoff Bombolini - 3 each",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "sesame"
+   ],
+   "raw": "Biscoff Bombolini - 3 each | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Sesame=*; Soya=Yes; Tree Nuts=*; Vegetarian=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Pistachio Doughnuts - each",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Pistachio Doughnuts - each | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=Yes; Tree Nuts=Yes: Pistachio Nuts; Vegetarian=Yes"
+  },
+  {
+   "category": "EXTRAS",
+   "name": "Pistachio Doughnuts - 3 each",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Pistachio Doughnuts - 3 each | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Soya=Yes; Tree Nuts=Yes: Pistachio Nuts; Vegetarian=Yes"
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Pizza Margherita",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Kids Pizza Margherita | Cereals Containing Gluten=Yes: Wheat; Milk=Yes; Soya=*; Vegetarian=Yes"
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Non-Gluten Pizza Base Only",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Kids Non-Gluten Pizza Base Only | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Sun Blush Baby Tomato Topping",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Kids Sun Blush Baby Tomato Topping | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Olives Topping",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Kids Olives Topping | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Spinach Topping",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Kids Spinach Topping | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Mozzarella Topping",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Kids Mozzarella Topping | Milk=Yes; Vegetarian=Yes"
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Roasted Peppers Topping",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Kids Roasted Peppers Topping | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Spaghetti Pomodoro",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "celery",
+    "mustard"
+   ],
+   "raw": "Kids Spaghetti Pomodoro | Celery=*; Cereals Containing Gluten=Yes: Wheat; Mustard=*; Soya=*; Vegetarian=Yes; Vegan=Yes; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Non-Gluten Pomodoro Pasta",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "egg",
+    "soy",
+    "celery"
+   ],
+   "raw": "Kids Non-Gluten Pomodoro Pasta | Celery=*; Egg=*; Soya=*; Vegetarian=Yes; Vegan=Yes; Comments=Non-Gluten Containing fusilli pasta cooked separately to order."
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Casareccia Cheese Pasta",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Kids Casareccia Cheese Pasta | Cereals Containing Gluten=Yes: Wheat; Egg=Yes; Milk=Yes; Mustard=*; Soya=*; Vegetarian=Yes; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Casareccia Bolognese",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "soy",
+    "sesame",
+    "mustard"
+   ],
+   "raw": "Kids Casareccia Bolognese | Cereals Containing Gluten=Yes: Wheat; Mustard=*; Peanuts=*; Sesame=*; Soya=*; Tree Nuts=*; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Non-Gluten Bolognese Pasta",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "sesame"
+   ],
+   "raw": "Kids Non-Gluten Bolognese Pasta | Egg=*; Peanuts=*; Sesame=*; Soya=*; Tree Nuts=*; Comments=Non-Gluten Containing fusilli pasta cooked separately to order."
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Spaghetti Lentil Ragu",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Kids Spaghetti Lentil Ragu | Cereals Containing Gluten=Yes: Wheat; Mustard=*; Soya=*; Vegetarian=Yes; Vegan=Yes; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Casareccia Lentil Ragu",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Kids Casareccia Lentil Ragu | Cereals Containing Gluten=Yes: Wheat; Mustard=*; Soya=*; Vegetarian=Yes; Vegan=Yes; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Chilly Billy Ice Lolly",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk"
+   ],
+   "raw": "Chilly Billy Ice Lolly | Milk=*; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Tiny Spaghetti Pomodoro",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "celery",
+    "mustard"
+   ],
+   "raw": "Tiny Spaghetti Pomodoro | Celery=*; Cereals Containing Gluten=Yes: Wheat; Mustard=*; Soya=*; Vegetarian=Yes; Vegan=Yes; Comments=Boiler contains other allergens. For cross-contact info, see page 4."
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Orange Squash",
+   "description": "",
+   "contains": [
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Orange Squash | Sulphites=Yes; Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Apple Juice",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Kids Apple Juice | Vegetarian=Yes; Vegan=Yes"
+  },
+  {
+   "category": "BAMBINI",
+   "name": "Kids Orange Juice",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Kids Orange Juice | Vegetarian=Yes"
+  }
+ ]
+}

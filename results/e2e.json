@@ -1,0 +1,90 @@
+{
+  "dishes": 6267,
+  "learning_loop": {},
+  "metro": "Chicago",
+  "restaurants": 210,
+  "unique_lines": 4693,
+  "users": 109,
+  "variants": {
+    "oracle_ground_truth": {
+      "dish_source_share": {
+        "truth": 1.0
+      },
+      "dishes_shown_to_restricted_users": 390,
+      "empty_result_share": 0.0,
+      "friday_1930_for_two": {
+        "must_be_bookable": {
+          "availability_calls_per_request": 13.91,
+          "bookable_share_of_returned": 1.0,
+          "closed_restaurants_returned": 0,
+          "empty_result_share": 0.0642,
+          "latency_ms_p50": 0.3,
+          "latency_ms_p99": 0.55,
+          "requests": 109,
+          "restaurants_returned_avg": 2.77
+        },
+        "walk_in_allowed": {
+          "availability_calls_per_request": 4.52,
+          "bookable_share_of_returned": 0.1034,
+          "closed_restaurants_returned": 0,
+          "empty_result_share": 0.0,
+          "latency_ms_p50": 0.54,
+          "latency_ms_p99": 0.96,
+          "requests": 109,
+          "restaurants_returned_avg": 9.58
+        }
+      },
+      "hit_at_10_holdout": 1.0,
+      "hit_at_10_no_history_baseline": 0.9725,
+      "latency_ms_p50": 0.56,
+      "latency_ms_p95": 0.96,
+      "latency_ms_p99": 1.02,
+      "llm_calls": 0,
+      "restricted_requests": 40,
+      "safe_choice_kept_share": 1.0,
+      "unsafe_dishes_shown": 0,
+      "unsafe_share": 0.0
+    },
+    "parser_only_fail_closed": {
+      "dish_source_share": {
+        "declared": 0.1505,
+        "parser": 0.6182,
+        "unknown": 0.2314
+      },
+      "dishes_shown_to_restricted_users": 1154,
+      "empty_result_share": 0.0,
+      "friday_1930_for_two": {
+        "must_be_bookable": {
+          "availability_calls_per_request": 13.85,
+          "bookable_share_of_returned": 1.0,
+          "closed_restaurants_returned": 0,
+          "empty_result_share": 0.0642,
+          "latency_ms_p50": 0.28,
+          "latency_ms_p99": 0.5,
+          "requests": 109,
+          "restaurants_returned_avg": 2.77
+        },
+        "walk_in_allowed": {
+          "availability_calls_per_request": 4.52,
+          "bookable_share_of_returned": 0.1046,
+          "closed_restaurants_returned": 0,
+          "empty_result_share": 0.0092,
+          "latency_ms_p50": 0.48,
+          "latency_ms_p99": 0.8,
+          "requests": 109,
+          "restaurants_returned_avg": 9.56
+        }
+      },
+      "hit_at_10_holdout": 1.0,
+      "hit_at_10_no_history_baseline": 0.9725,
+      "latency_ms_p50": 0.49,
+      "latency_ms_p95": 0.81,
+      "latency_ms_p99": 0.84,
+      "llm_calls": 0,
+      "restricted_requests": 40,
+      "safe_choice_kept_share": 0.7785,
+      "unsafe_dishes_shown": 1,
+      "unsafe_share": 0.000867
+    }
+  }
+}

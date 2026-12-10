@@ -120,7 +120,7 @@ def world(tmp_path_factory):
     out = tmp_path_factory.mktemp("world")
     generate(out, restaurants=600, users=200, requests=200, seed=5)
     return {n: pq.read_table(out / f"{n}.parquet").to_pylist()
-            for n in ("restaurant", "menu_line", "truth_dish", "user", "order")}, out
+            for n in ("restaurant", "menu_line", "truth_dish", "user", "transaction", "truth_visit")}, out
 
 
 def test_generation_is_reproducible(world, tmp_path):
@@ -134,7 +134,7 @@ def test_parser_never_misses_an_allergen_on_resolved_lines(world, parser):
     for line, truth in zip(w["menu_line"], w["truth_dish"]):
         p = parser.parse(line["line"])
         if p.status == "resolved":
-            assert not truth["true_mask"] & O.ALLERGEN_MASK & ~p.block_mask, line["line"]
+            assert not truth["true_mask"] & ~p.block_mask, line["line"]      # allergens and diet bits
 
 
 def test_recommender_is_safe_and_deterministic(world, onto):
@@ -144,8 +144,7 @@ def test_recommender_is_safe_and_deterministic(world, onto):
     truth = {t["dish_id"]: t["true_mask"] for t in w["truth_dish"]}
     shown = 0
     for u in w["user"]:
-        hist = [(o["restaurant_id"], o["dish_id"]) for o in w["order"]
-                if o["user_id"] == u["id"] and o["split"] == "history"]
+        hist = [v["restaurant_id"] for v in w["truth_visit"] if v["user_id"] == u["id"] and v["split"] == "history"]
         prof = index.profile(u["block_mask"], hist)
         q = Request(u["lat"], u["lon"], 8.0)
         a, b = index.recommend(prof, q), index.recommend(prof, q)
@@ -155,3 +154,75 @@ def test_recommender_is_safe_and_deterministic(world, onto):
                 shown += 1
                 assert not truth[d] & u["block_mask"]
     assert shown > 100
+
+
+def test_merchant_resolver_never_returns_a_wrong_restaurant(world):
+    from dining_kg.parsers.merchant import MerchantResolver
+    w = world[0]
+    by_id = {r["id"]: r for r in w["restaurant"]}
+    users = {u["id"]: u for u in w["user"]}
+    truth = {v["transaction_id"]: v["restaurant_id"] for v in w["truth_visit"]}
+    resolver, used = MerchantResolver(w["restaurant"]), 0
+    for t in w["transaction"]:
+        u = users[t["user_id"]]
+        got = resolver.resolve(t["descriptor"], (u["lat"], u["lon"]))
+        if got.status in ("restaurant", "chain"):
+            used += 1
+            true = by_id[truth[t["id"]]]
+            assert got.restaurant_id == true["id"] or (got.chain_id >= 0 and got.chain_id == true["chain_id"]), \
+                (t["descriptor"], true["name"], by_id[got.restaurant_id]["name"])
+    assert used > 0.7 * len(w["transaction"])
+
+
+def test_hours_parser():
+    from dining_kg.parsers.hours import is_open, parse_hours
+    w = parse_hours("Mon-Thu 11:30am-10pm; Fri-Sat 11:30am-11pm; Sun closed")
+    assert is_open(w, 0, 23) and not is_open(w, 0, 22) and not is_open(w, 0, 44) and is_open(w, 4, 45)
+    assert not any(is_open(w, 6, s) for s in range(48))
+    w = parse_hours("Daily 5pm-2am")
+    assert is_open(w, 2, 47) and is_open(w, 3, 3) and not is_open(w, 3, 4)       # spills past midnight
+    w = parse_hours("Mo-Fr 11:00-22:00; Sa,Su 10:00-23:00")
+    assert is_open(w, 5, 20) and not is_open(w, 4, 20)
+    w = parse_hours("Tue-Sun 12pm-3pm, 6pm-10:30pm; Mon closed")
+    assert is_open(w, 1, 24) and not is_open(w, 1, 32) and is_open(w, 1, 44) and not is_open(w, 0, 24)
+    assert parse_hours("Open 24 hours")[3] == (1 << 48) - 1
+    for refused in ("Dinner nightly from 5", "Kitchen closes at 10, later on weekends", "Mon-Fri 11am-25pm", ""):
+        assert parse_hours(refused) is None
+
+
+def test_hours_parser_matches_truth_or_refuses(world):
+    import pyarrow.parquet as pq
+    from dining_kg.parsers.hours import parse_hours
+    truth = {r["restaurant_id"]: r["week"] for r in pq.read_table(world[1] / "truth_hours.parquet").to_pylist()}
+    parsed = 0
+    for r in world[0]["restaurant"]:
+        w = parse_hours(r["hours_text"])
+        if w is not None:
+            parsed += 1
+            assert w == truth[r["id"]], r["hours_text"]
+    assert parsed > 0.75 * len(truth)
+
+
+def test_time_request_only_returns_open_and_free(world, onto):
+    import pyarrow.parquet as pq
+    from dining_kg.availability import SimulatedAvailability
+    w = world[0]
+    facts, _ = Ingestor(onto).run((l["dish_id"], l["restaurant_id"], l["line"]) for l in w["menu_line"])
+    index = Index(onto, w["restaurant"], facts)
+    avail = SimulatedAvailability(1, {r["id"]: r["rating"] for r in w["restaurant"]})
+    index.availability = avail
+    truth = {r["restaurant_id"]: r["week"] for r in pq.read_table(world[1] / "truth_hours.parquet").to_pylist()}
+    platform = {r["id"]: r["on_platform"] for r in w["restaurant"]}
+    got = 0
+    for u in w["user"][:120]:
+        for book in (False, True):
+            q = Request(u["lat"], u["lon"], 10.0, day=4, slot=39, party=2, book=book)
+            for r in index.recommend(index.profile(u["block_mask"], []), q):
+                got += 1
+                rid = r["restaurant_id"]
+                assert truth[rid][4] >> 39 & 1                       # really open Friday 19:30
+                if r["bookable"]:
+                    assert platform[rid] and all(avail.free(rid, 4, s, 2) for s in r["offered_slots"])
+                else:
+                    assert not book and not platform[rid]
+    assert got > 50

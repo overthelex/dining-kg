@@ -1,0 +1,1856 @@
+{
+ "chain": "YO! Sushi",
+ "country": "UK",
+ "cuisine": "Japanese / sushi",
+ "source_url": "https://menus.tenkites.com/yosushi/allergenpageyosushi",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "document_date": "",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "celery",
+  "mustard",
+  "lupin",
+  "sulfite"
+ ],
+ "legend": "Interactive matrix ('Dine-in menu') linked from https://yosushi.com/allergen-information. A tick in a column = dish contains the allergen; as printed: 'We have included potential May Contain allergens that may be introduced through our supply chain or shared fryers. These allergens are clearly marked with an ‘M’'. 14 allergen columns: Celery, Crustaceans, Eggs, Fish, Lupin, Milk, Molluscs, Mustard, Sesame, Soyabeans, Sulphur Dioxide / Sulphites, Peanuts, Tree Nuts, Cereals with Gluten (plus Plant Based / Vegetarians, kept in raw only). raw = dish name | every non-empty cell (✓ = contains, M = may contain).",
+ "items": [
+  {
+   "category": "Curry",
+   "name": "chicken katsu curry large",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "chicken katsu curry large | Crustaceans=M; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Curry",
+   "name": "pumpkin katsu curry large",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "raw": "pumpkin katsu curry large | Eggs=M; Milk=M; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Curry",
+   "name": "chicken katsu curry regular",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "chicken katsu curry regular | Crustaceans=M; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Curry",
+   "name": "pumpkin katsu curry regular",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "sesame"
+   ],
+   "raw": "pumpkin katsu curry regular | Eggs=M; Milk=M; Sesame=M; Soyabeans=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Curry",
+   "name": "teriyaki beef curry",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "teriyaki beef curry | Crustaceans=M; Eggs=✓; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Rice",
+   "name": "beef teriyaki donburi",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "beef teriyaki donburi | Crustaceans=M; Eggs=✓; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Rice",
+   "name": "chicken teriyaki donburi",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "chicken teriyaki donburi | Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Rice",
+   "name": "pulled shiitake teriyaki donburi",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "pulled shiitake teriyaki donburi | Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Rice",
+   "name": "korean fried chicken donburi",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "korean fried chicken donburi | Crustaceans=M; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Rice",
+   "name": "chicken bulgogi fried rice",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "chicken bulgogi fried rice | Mustard=✓; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=✓; Peanuts=M; Tree Nuts=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Rice",
+   "name": "pulled shiitake teriyaki fried rice",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "pulled shiitake teriyaki fried rice | Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=✓; Peanuts=M; Tree Nuts=M; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Rice",
+   "name": "salmon teriyaki fried rice",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "salmon teriyaki fried rice | Fish=✓; Sesame=✓; Soyabeans=✓; Peanuts=M; Tree Nuts=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Ramen",
+   "name": "vegetable gyoza & shiitake ramen",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "mustard"
+   ],
+   "raw": "vegetable gyoza & shiitake ramen | Crustaceans=M; Eggs=✓; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=✓; Cereals with Gluten=✓; Vegetarians=yes"
+  },
+  {
+   "category": "Ramen",
+   "name": "spicy seafood tan tan",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "may_contain": [
+    "mustard"
+   ],
+   "raw": "spicy seafood tan tan | Crustaceans=✓; Eggs=✓; Fish=✓; Molluscs=✓; Mustard=M; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Ramen",
+   "name": "chicken dashi ramen",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "mustard"
+   ],
+   "raw": "chicken dashi ramen | Eggs=✓; Mustard=M; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Ramen",
+   "name": "chashu chicken ramen",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [
+    "mustard"
+   ],
+   "raw": "chashu chicken ramen | Eggs=✓; Fish=✓; Mustard=M; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Noodles",
+   "name": "chicken bulgogi noodles",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "chicken bulgogi noodles | Mustard=✓; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=✓; Peanuts=M; Tree Nuts=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Noodles",
+   "name": "pulled shiitake teriyaki noodles",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "pulled shiitake teriyaki noodles | Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=✓; Peanuts=M; Tree Nuts=M; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Noodles",
+   "name": "prawn noodles",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "prawn noodles | Crustaceans=✓; Sesame=✓; Soyabeans=✓; Peanuts=M; Tree Nuts=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "chicken katsu",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "chicken katsu | Celery=M; Crustaceans=M; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "pumpkin katsu",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "mollusc",
+    "sesame",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "pumpkin katsu | Celery=M; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "prawn katsu",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "mollusc",
+    "sesame",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "prawn katsu | Celery=M; Crustaceans=✓; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "beef teriyaki",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "beef teriyaki | Crustaceans=M; Eggs=✓; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "chicken teriyaki",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "chicken teriyaki | Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "pulled shiitake teriyaki",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "pulled shiitake teriyaki | Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "chicken gyoza",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "celery",
+    "mustard",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "chicken gyoza | Celery=M; Crustaceans=M; Eggs=M; Fish=M; Lupin=M; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Peanuts=M; Tree Nuts=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "vegetable gyoza",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "mollusc"
+   ],
+   "raw": "vegetable gyoza | Eggs=M; Milk=M; Molluscs=M; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "loaded chicken teriyaki gyoza",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "celery",
+    "mustard",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "loaded chicken teriyaki gyoza | Celery=M; Crustaceans=M; Eggs=✓; Fish=M; Lupin=M; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Peanuts=M; Tree Nuts=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "loaded vegetable korean gyoza",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "mollusc"
+   ],
+   "raw": "loaded vegetable korean gyoza | Eggs=M; Milk=M; Molluscs=M; Mustard=✓; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "korean fried chicken",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "korean fried chicken | Crustaceans=M; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "japanese fried chicken",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "japanese fried chicken | Crustaceans=M; Eggs=✓; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "chicken yakitori",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "chicken yakitori | Crustaceans=M; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "popcorn shrimp",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "mollusc",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "popcorn shrimp | Crustaceans=✓; Eggs=✓; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "spicy pepper squid",
+   "description": "",
+   "contains": [
+    "soy",
+    "fish",
+    "mollusc",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "gluten",
+    "crustacean",
+    "sulfite"
+   ],
+   "raw": "spicy pepper squid | Crustaceans=M; Eggs=M; Fish=✓; Milk=M; Molluscs=✓; Mustard=✓; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=M"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "yo fries",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "raw": "yo fries | Crustaceans=M; Eggs=M; Fish=M; Milk=M; Molluscs=M; Sesame=✓; Soyabeans=M; Cereals with Gluten=M; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "mighty duck fries",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "raw": "mighty duck fries | Crustaceans=M; Eggs=✓; Fish=M; Milk=M; Molluscs=M; Mustard=✓; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "pulled shiitake bao",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "pulled shiitake bao | Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "korean chicken bao",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "korean chicken bao | Fish=✓; Mustard=✓; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "prawn crackers",
+   "description": "",
+   "contains": [
+    "crustacean",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "mollusc",
+    "sesame",
+    "mustard"
+   ],
+   "raw": "prawn crackers | Crustaceans=✓; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=M; Sulphur Dioxide / Sulphites=✓; Cereals with Gluten=M"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "furi furi salt & pepper chicken",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "furi furi salt & pepper chicken | Crustaceans=M; Eggs=✓; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "pickled kimchi cucumber",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "pickled kimchi cucumber | Sesame=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "katsu egg",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "sesame",
+    "mustard"
+   ],
+   "raw": "katsu egg | Eggs=✓; Milk=M; Mustard=M; Sesame=M; Soyabeans=M; Cereals with Gluten=✓; Vegetarians=yes"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "miso corn ribs",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "raw": "miso corn ribs | Eggs=M; Milk=M; Sesame=✓; Soyabeans=✓; Cereals with Gluten=M; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "pak choi with chilli + ginger",
+   "description": "",
+   "contains": [
+    "soy",
+    "fish"
+   ],
+   "may_contain": [
+    "sesame"
+   ],
+   "raw": "pak choi with chilli + ginger | Fish=✓; Sesame=M; Soyabeans=✓"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "sesame tender stem broccoli",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "sesame tender stem broccoli | Eggs=✓; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓; Vegetarians=yes"
+  },
+  {
+   "category": "Street food and sharing",
+   "name": "vegetable kakiage",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "mustard"
+   ],
+   "raw": "vegetable kakiage | Crustaceans=M; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Fish",
+   "name": "salmon nigiri",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "salmon nigiri | Fish=✓"
+  },
+  {
+   "category": "Fish",
+   "name": "tuna nigiri",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "tuna nigiri | Fish=✓"
+  },
+  {
+   "category": "Fish",
+   "name": "salmon maki",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "salmon maki | Fish=✓"
+  },
+  {
+   "category": "Fish",
+   "name": "salmon sashimi",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "salmon sashimi | Fish=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Fish",
+   "name": "tuna sashimi",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "tuna sashimi | Fish=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Fish",
+   "name": "nigiri 'n' maki mix",
+   "description": "",
+   "contains": [
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "nigiri 'n' maki mix | Fish=✓; Sesame=✓"
+  },
+  {
+   "category": "Fish",
+   "name": "salmon top hits",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "salmon top hits | Eggs=✓; Fish=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Fish",
+   "name": "crunchy california roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "crunchy california roll | Crustaceans=✓; Eggs=✓; Fish=✓; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Fish",
+   "name": "yo roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "yo roll | Eggs=✓; Fish=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Fish",
+   "name": "popcorn prawn roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "mollusc",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "popcorn prawn roll | Crustaceans=✓; Eggs=✓; Fish=✓; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Fish",
+   "name": "dynamite roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "dynamite roll | Eggs=✓; Fish=✓; Sesame=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Fish",
+   "name": "monster maki",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "mollusc",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "monster maki | Crustaceans=✓; Eggs=✓; Fish=✓; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Fish",
+   "name": "salmon dragon roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "salmon dragon roll | Crustaceans=✓; Eggs=✓; Fish=✓; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Fish",
+   "name": "konbini tuna onigiri",
+   "description": "",
+   "contains": [
+    "egg",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [
+    "crustacean",
+    "mollusc"
+   ],
+   "raw": "konbini tuna onigiri | Crustaceans=M; Eggs=✓; Fish=✓; Molluscs=M; Sesame=✓"
+  },
+  {
+   "category": "Fish",
+   "name": "salmon + avocado handroll",
+   "description": "",
+   "contains": [
+    "egg",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "salmon + avocado handroll | Eggs=✓; Fish=✓; Sesame=✓"
+  },
+  {
+   "category": "Fish",
+   "name": "california handroll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "california handroll | Crustaceans=✓; Eggs=✓; Fish=✓; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Yasai",
+   "name": "classic edamame",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "classic edamame | Soyabeans=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Yasai",
+   "name": "kaiso seaweed",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [
+    "fish",
+    "crustacean"
+   ],
+   "raw": "kaiso seaweed | Crustaceans=M; Fish=M; Mustard=✓; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Yasai",
+   "name": "veggie inari taco",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "veggie inari taco | Soyabeans=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Yasai",
+   "name": "sesame cucumber maki",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "sesame cucumber maki | Sesame=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Yasai",
+   "name": "avocado maki",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "avocado maki | Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Yasai",
+   "name": "yasai roll",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "fish",
+    "crustacean"
+   ],
+   "raw": "yasai roll | Crustaceans=M; Fish=M; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Yasai",
+   "name": "veggie volcano roll",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "fish",
+    "crustacean"
+   ],
+   "raw": "veggie volcano roll | Crustaceans=M; Fish=M; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Yasai",
+   "name": "yasai handroll",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "yasai handroll | Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Meat",
+   "name": "chicken katsu sushi sando",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "chicken katsu sushi sando | Crustaceans=M; Eggs=✓; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Meat",
+   "name": "spicy chicken katsu roll",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "spicy chicken katsu roll | Celery=M; Crustaceans=M; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Meat",
+   "name": "hoisin duck roll",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "hoisin duck roll | Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Meat",
+   "name": "korean bbq chicken roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "korean bbq chicken roll | Eggs=✓; Fish=✓; Mustard=✓; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Meat",
+   "name": "beef nigiri",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame"
+   ],
+   "may_contain": [
+    "gluten",
+    "fish",
+    "mollusc",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "beef nigiri | Celery=M; Fish=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=M"
+  },
+  {
+   "category": "Meat",
+   "name": "beef tataki",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "beef tataki | Fish=✓; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "To share",
+   "name": "sushi for two",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "sushi for two | Eggs=✓; Fish=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Desserts",
+   "name": "chocolate little moons mochi",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "raw": "chocolate little moons mochi | Eggs=M; Milk=✓; Sesame=M; Soyabeans=✓; Peanuts=M; Tree Nuts=M; Vegetarians=yes"
+  },
+  {
+   "category": "Desserts",
+   "name": "dorayaki pancakes",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "soy",
+    "sesame",
+    "mustard"
+   ],
+   "raw": "dorayaki pancakes | Eggs=✓; Milk=✓; Mustard=M; Sesame=M; Soyabeans=M; Peanuts=M; Tree Nuts=M; Cereals with Gluten=✓; Vegetarians=yes"
+  },
+  {
+   "category": "Desserts",
+   "name": "apple pie gyoza",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "soy",
+    "crustacean",
+    "sesame",
+    "celery"
+   ],
+   "raw": "apple pie gyoza | Celery=M; Crustaceans=M; Eggs=M; Milk=✓; Sesame=M; Soyabeans=M; Cereals with Gluten=✓; Vegetarians=yes"
+  },
+  {
+   "category": "Desserts",
+   "name": "cotton candy cheesecake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "mustard"
+   ],
+   "raw": "cotton candy cheesecake | Eggs=✓; Milk=✓; Mustard=M; Soyabeans=✓; Cereals with Gluten=✓; Vegetarians=yes"
+  },
+  {
+   "category": "Desserts",
+   "name": "yuzu cheesecake mochi",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "raw": "yuzu cheesecake mochi | Eggs=M; Milk=✓; Sesame=M; Soyabeans=✓; Peanuts=M; Tree Nuts=M; Vegetarians=yes"
+  },
+  {
+   "category": "Desserts",
+   "name": "matcha latte strawberry mochi",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "matcha latte strawberry mochi | Milk=✓; Soyabeans=✓; Peanuts=M; Tree Nuts=M; Vegetarians=yes"
+  },
+  {
+   "category": "Desserts",
+   "name": "blueberry matcha cream puff",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "blueberry matcha cream puff | Eggs=✓; Milk=✓; Soyabeans=✓; Cereals with Gluten=✓; Vegetarians=yes"
+  },
+  {
+   "category": "Desserts",
+   "name": "mississippi mud cake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "mississippi mud cake | Eggs=✓; Milk=✓; Soyabeans=✓; Cereals with Gluten=✓; Vegetarians=yes"
+  },
+  {
+   "category": "Desserts",
+   "name": "miso-caramel chocolate brownie",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "miso-caramel chocolate brownie | Eggs=✓; Milk=✓; Soyabeans=✓; Cereals with Gluten=✓; Vegetarians=yes"
+  },
+  {
+   "category": "Selfridges & Heathrow",
+   "name": "tuna & avocado tartare",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "tuna & avocado tartare | Fish=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Selfridges & Heathrow",
+   "name": "tuna non-stop",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "tuna non-stop | Fish=✓; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Condiments",
+   "name": "Soy Sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Soy Sauce | Soyabeans=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Condiments",
+   "name": "Pickled Ginger",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Pickled Ginger | Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Condiments",
+   "name": "Wasabi",
+   "description": "",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Wasabi | Mustard=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Sides",
+   "name": "Miso Soup",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "fish",
+    "crustacean"
+   ],
+   "raw": "Miso Soup | Crustaceans=M; Fish=M; Soyabeans=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Sides",
+   "name": "steamed rice",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "steamed rice | Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Sides",
+   "name": "curry sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "curry sauce | Soyabeans=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Selfridges",
+   "name": "korean bbq chicken cripsy nigiri",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "raw": "korean bbq chicken cripsy nigiri | Crustaceans=M; Eggs=✓; Fish=M; Milk=M; Molluscs=M; Mustard=✓; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Selfridges",
+   "name": "pulled shiitake teriyaki fried rice",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "pulled shiitake teriyaki fried rice | Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=✓; Peanuts=M; Tree Nuts=M; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Selfridges",
+   "name": "spicy salmon cripsy nigiri",
+   "description": "",
+   "contains": [
+    "egg",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "mollusc",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "spicy salmon cripsy nigiri | Crustaceans=M; Eggs=✓; Fish=✓; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=M; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=M"
+  },
+  {
+   "category": "Selfridges",
+   "name": "soft shell crab tempura + mango temaki",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "mollusc",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "soft shell crab tempura + mango temaki | Crustaceans=✓; Eggs=✓; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Selfridges",
+   "name": "soft shell crab futomaki",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "mollusc",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "soft shell crab futomaki | Crustaceans=✓; Eggs=✓; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Selfridges",
+   "name": "soft shell crab tempura",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "mollusc",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "soft shell crab tempura | Crustaceans=✓; Eggs=✓; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Selfridges",
+   "name": "veggie sushi sharer",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "fish",
+    "crustacean"
+   ],
+   "raw": "veggie sushi sharer | Crustaceans=M; Fish=M; Sesame=✓; Soyabeans=✓; Cereals with Gluten=✓; Plant Based=yes; Vegetarians=yes"
+  },
+  {
+   "category": "Selfridges",
+   "name": "meat sushi sharer",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "crustacean",
+    "mollusc",
+    "celery"
+   ],
+   "raw": "meat sushi sharer | Celery=M; Crustaceans=M; Eggs=✓; Fish=✓; Milk=M; Molluscs=M; Mustard=✓; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=✓; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Selfridges",
+   "name": "sushi sharer",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "mollusc",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "sushi sharer | Celery=M; Crustaceans=✓; Eggs=✓; Fish=✓; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Selfridges",
+   "name": "beef katsu sando",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "fish",
+    "crustacean",
+    "mollusc",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "beef katsu sando | Celery=M; Crustaceans=M; Eggs=✓; Fish=M; Milk=✓; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Limited time",
+   "name": "cod bites",
+   "description": "",
+   "contains": [
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "cod bites | Crustaceans=M; Eggs=M; Fish=✓; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=M; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Heathrow",
+   "name": "fish & chips - HTW",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "crustacean",
+    "mollusc",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "fish & chips - HTW | Crustaceans=M; Eggs=M; Fish=✓; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Heathrow",
+   "name": "beef katsu curry",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "beef katsu curry | Crustaceans=M; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Christmas Menu",
+   "name": "blackout beef teriyaki rice bowl",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "blackout beef teriyaki rice bowl | Crustaceans=M; Eggs=✓; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Christmas Menu",
+   "name": "blackout chicken katsu curry",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "blackout chicken katsu curry | Crustaceans=M; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=M; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Christmas Menu",
+   "name": "blackout JFC",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "blackout JFC | Crustaceans=M; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Christmas Menu",
+   "name": "blackout karaage bites",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "blackout karaage bites | Crustaceans=M; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Christmas Menu",
+   "name": "chocolate & mandarin cream puff",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "chocolate & mandarin cream puff | Eggs=✓; Milk=✓; Soyabeans=✓; Peanuts=M; Tree Nuts=M; Cereals with Gluten=✓; Vegetarians=yes"
+  },
+  {
+   "category": "Christmas Menu",
+   "name": "JFC",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "JFC | Crustaceans=M; Eggs=M; Fish=M; Milk=M; Molluscs=M; Mustard=M; Sesame=✓; Soyabeans=✓; Sulphur Dioxide / Sulphites=M; Cereals with Gluten=✓"
+  },
+  {
+   "category": "Christmas Menu",
+   "name": "yuzu spicy margarita",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "yuzu spicy margarita | Plant Based=yes; Vegetarians=yes"
+  }
+ ]
+}

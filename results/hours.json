@@ -1,0 +1,16 @@
+{
+  "microseconds_per_restaurant": 18.9,
+  "on_platform_share": 0.3277,
+  "parsed_but_wrong": 0,
+  "parsed_share": 0.8777,
+  "refused_examples": [
+    "Open every day until late",
+    "Lunch & dinner most nights from 11",
+    "Kitchen closes at 11, later on weekends",
+    "Open six days a week until late",
+    "Dinner nightly from 5",
+    "Kitchen closes at 9, later on weekends"
+  ],
+  "refused_share": 0.1223,
+  "restaurants": 3000
+}

@@ -12,6 +12,7 @@ import h3
 import numpy as np
 
 from . import ontology as O
+from .parsers.hours import parse_hours
 
 H3_RES = 7
 CELL_KM = 2.4          # safe upper bound of the cell-to-cell step at res 7
@@ -21,10 +22,12 @@ MIN_SAFE_DISHES = 3
 
 @dataclass
 class Profile:
+    """What is known about a diner. Built by counting visits; there is no dish-level history:
+    a card transaction or a reservation says where someone ate, not what."""
     block_mask: int = 0
     cuisine_w: np.ndarray = field(default_factory=lambda: np.zeros(len(O.CUISINES)))
-    ing_w: np.ndarray | None = None
     tier: int = 0
+    visits: dict = field(default_factory=dict)      # restaurant id -> number of visits
 
 
 @dataclass
@@ -39,6 +42,10 @@ class Request:
     want: tuple = ()
     sort: str | None = None
     k: int = 10
+    day: int = -1            # days from today; -1 = no time given
+    slot: int = -1           # half-hour slot of the day (39 = 19:30)
+    party: int = 2
+    book: bool = False       # True = only restaurants with a free table to book
 
 
 class Index:
@@ -53,12 +60,21 @@ class Index:
         self.cuisine = np.zeros(n, np.int16)
         self.tier = np.zeros(n, np.int8)
         self.rating = np.zeros(n)
+        self.hours = np.zeros((n, 7), np.uint64)
+        self.hours_known = np.zeros(n, bool)
+        self.on_platform = np.zeros(n, bool)
+        self.availability = None      # object with .offers(rid, day, slot, party) -> [slots]; None = not checked
+        self.today_dow = 0            # weekday of day 0
         cells: dict[str, list[int]] = {}
         for r in restaurants:
             i = r["id"]
             self.lat[i], self.lon[i] = r["lat"], r["lon"]
             self.cuisine[i] = O.CUISINES.index(r["cuisine"])
             self.tier[i], self.rating[i] = r["price_tier"], r["rating"]
+            week = parse_hours(r["hours_text"]) if r.get("hours_text") else None
+            if week is not None:
+                self.hours[i], self.hours_known[i] = week, True
+            self.on_platform[i] = bool(r.get("on_platform"))
             cells.setdefault(h3.latlng_to_cell(r["lat"], r["lon"], H3_RES), []).append(i)
         self.cells = {c: np.array(sorted(v)) for c, v in cells.items()}
 
@@ -68,6 +84,8 @@ class Index:
         self.d_rest = np.fromiter((f.restaurant_id for f in facts), np.int64, m)
         self.d_block = np.fromiter((f.block_mask for f in facts), np.uint16, m)
         self.d_name = [O.normalize(f.name) for f in facts]
+        tier = {"declared": 0, "truth": 0, "parser": 1, "llm": 2, "unknown": 3}
+        self.d_tier = np.fromiter((tier.get(f.source, 3) for f in facts), np.int8, m)
         self.d_price = np.fromiter((f.price if f.price is not None else 0.0 for f in facts), float, m)
         self.d_ing = np.full((m, MAX_ING), self.pad, np.int16)
         df = np.zeros(n_ing + 1)
@@ -81,22 +99,18 @@ class Index:
         self.end = np.searchsorted(self.d_rest, np.arange(n), "right")
         self.dish_row = {int(d): j for j, d in enumerate(self.d_id)}
 
-    # ---- profile from order history (pure counting) -------------------------
-    def profile(self, block_mask: int, history: list[tuple[int, int]]) -> Profile:
-        """history: (restaurant_id, dish_id) pairs, oldest first."""
-        p = Profile(block_mask=block_mask, ing_w=np.zeros(self.pad + 1))
-        if not history:
+    # ---- profile from visit history (pure counting) -------------------------
+    def profile(self, block_mask: int, visits: list[int]) -> Profile:
+        """visits: restaurant ids the diner went to (resolved transactions and reservations)."""
+        p = Profile(block_mask=block_mask)
+        if not visits:
             return p
         tiers = []
-        for rid, did in history:
+        for rid in visits:
             p.cuisine_w[self.cuisine[rid]] += 1
             tiers.append(int(self.tier[rid]))
-            row = self.dish_row.get(did)
-            if row is not None:
-                p.ing_w[self.d_ing[row]] += 1
-        p.cuisine_w /= len(history)
-        p.ing_w = p.ing_w / len(history) * self.idf
-        p.ing_w[self.pad] = 0.0
+            p.visits[rid] = p.visits.get(rid, 0) + 1
+        p.cuisine_w /= len(visits)
         p.tier = max(sorted(set(tiers)), key=tiers.count)
         return p
 
@@ -114,11 +128,16 @@ class Index:
             keep &= np.isin(self.cuisine[cand], [O.CUISINES.index(c) for c in q.cuisines])
         if q.exclude_cuisines:
             keep &= ~np.isin(self.cuisine[cand], [O.CUISINES.index(c) for c in q.exclude_cuisines])
+        if q.slot >= 0:
+            # must be open at that weekday and half-hour; unknown hours are left out (fail closed)
+            dow = (self.today_dow + max(q.day, 0)) % 7
+            keep &= self.hours_known[cand] & ((self.hours[cand, dow] >> np.uint64(q.slot)) & np.uint64(1)).astype(bool)
+        if q.book:
+            keep &= self.on_platform[cand]
         cand, dist = cand[keep], dist[keep]
         if not len(cand):
             return []
         want_idx = [self.ing_idx[w] for w in q.want if w in self.ing_idx]
-        ing_w = profile.ing_w if profile.ing_w is not None else np.zeros(self.pad + 1)
         out = []
         for rid, d in zip(cand.tolist(), dist.tolist()):
             s, e = self.start[rid], self.end[rid]
@@ -128,34 +147,49 @@ class Index:
             n_safe = int(ok.sum())
             if want_idx:
                 ok &= np.isin(self.d_ing[s:e], want_idx).any(axis=1)
-            n_ok = int(ok.sum())
-            if n_safe < MIN_SAFE_DISHES or n_ok == 0:
+            if n_safe < MIN_SAFE_DISHES or not ok.any():
                 continue
             rows = np.nonzero(ok)[0] + s
-            scores = ing_w[self.d_ing[rows]].sum(axis=1)
-            order, seen = [], set()
-            for j in np.lexsort((self.d_id[rows], -scores)):      # best first, one line per dish name
+            # dishes to show: best-evidenced first (declared > parser > model), then stable id order
+            dishes, seen = [], set()
+            for j in np.lexsort((self.d_id[rows], self.d_tier[rows])):
                 name = self.d_name[rows[j]]
                 if name not in seen:
-                    seen.add(name); order.append(int(j))
-                    if len(order) == 3:
+                    seen.add(name); dishes.append(int(self.d_id[rows[j]]))
+                    if len(dishes) == 3:
                         break
-            dish_aff = float(scores[order].mean())
             score = (0.40 * float(profile.cuisine_w[self.cuisine[rid]])
-                     + 0.25 * math.tanh(dish_aff)
+                     + 0.20 * math.tanh(profile.visits.get(rid, 0) / 2)
                      + 0.15 * self.rating[rid] / 5.0
-                     + 0.10 * math.exp(-d / 2.5)
+                     + 0.15 * math.exp(-d / 2.5)
                      + 0.10 * (1.0 if profile.tier in (0, int(self.tier[rid])) else 0.4))
             out.append({"restaurant_id": rid, "score": round(score, 6), "distance_km": round(d, 3),
-                        "rating": float(self.rating[rid]), "safe_dishes": n_safe,
-                        "dishes": [int(x) for x in self.d_id[rows][order]]})
+                        "rating": float(self.rating[rid]), "safe_dishes": n_safe, "dishes": dishes})
         if q.sort == "distance":
             out.sort(key=lambda r: (r["distance_km"], r["restaurant_id"]))
         elif q.sort == "rating":
             out.sort(key=lambda r: (-r["rating"], -r["score"], r["restaurant_id"]))
         else:
             out.sort(key=lambda r: (-r["score"], r["restaurant_id"]))
-        return out[:q.k]
+        if q.slot < 0 or self.availability is None:
+            return out[:q.k]
+        # live availability: ask only for the best candidates, in rank order, until k are found
+        final = []
+        for r in out:
+            rid = r["restaurant_id"]
+            if self.on_platform[rid]:
+                offers = self.availability.offers(rid, max(q.day, 0), q.slot, q.party)
+                if not offers:
+                    continue                      # fully booked around that time
+                r = dict(r, bookable=True, offered_slots=offers)
+            elif q.book:
+                continue
+            else:
+                r = dict(r, bookable=False, offered_slots=[])   # open, walk-in only
+            final.append(r)
+            if len(final) == q.k:
+                break
+        return final
 
 
 def _km(lat1, lon1, lat2, lon2):

@@ -22,10 +22,16 @@ def demo(world: Path, metro: str, text: str = "") -> None:
     print(f"ingest: {stats.lines} lines, {stats.unique_lines} unique, sources {dict(stats.by_source)}")
     index = Index(onto, rest, facts)
     user = next(u for u in t("user") if u["metro"] == metro and u["allergens"])
-    hist = [(o["restaurant_id"], o["dish_id"]) for o in t("order")
-            if o["user_id"] == user["id"] and o["split"] == "history"]
+    from .parsers.merchant import MerchantResolver
+    resolver = MerchantResolver(rest)
+    tx = [x for x in t("transaction") if x["user_id"] == user["id"]]
+    got = [resolver.resolve(x["descriptor"], (user["lat"], user["lon"])) for x in tx]
+    hist = [g.restaurant_id for g in got if g.status in ("restaurant", "chain")]
     prof = index.profile(user["block_mask"], hist)
-    print(f"user {user['id']}: allergens {user['allergens']}, diet '{user['diet']}', {len(hist)} past orders")
+    print(f"user {user['id']}: allergens {user['allergens']}, diet '{user['diet']}', "
+          f"{len(tx)} statement lines, {len(hist)} resolved to a restaurant")
+    for x, g in list(zip(tx, got))[:4]:
+        print(f"    {x['descriptor']!r} -> {g.status}")
     if text:
         q = QueryParser(onto).parse(text)
         print(f"request text: {text!r}\n  rule parser: {q.status}, leftover {q.leftover}\n  intent: {json.dumps(q.intent)}")

@@ -1,0 +1,61 @@
+{
+  "examples": {
+    "ambiguous": [
+      [
+        "DD *DOORDASH CORNER MARKET CA",
+        "Corner Market Mezze"
+      ],
+      [
+        "COPPER OVEN LAS VEGAS NV",
+        "Copper Oven"
+      ],
+      [
+        "IN *RED ROOM NASHVILLE TN",
+        "Red Room"
+      ],
+      [
+        "DD *DOORDASH KENJIS SALT & LA",
+        "Kenji's Salt & Pantry Smokehouse"
+      ],
+      [
+        "OLD OVEN NEW YORK NY",
+        "Old Oven"
+      ]
+    ],
+    "unknown": [
+      [
+        "UBER EATS PENDING HELP.UBER.COM CA",
+        "Wild Kitchen Sushi"
+      ],
+      [
+        "UBER EATS PENDING HELP.UBER.COM CA",
+        "Theo's Lucky Kitchen Plant Kitchen"
+      ],
+      [
+        "UBER   *EATS HELP.UBER.COM CA",
+        "Corner Fork"
+      ],
+      [
+        "UBER   *EATS HELP.UBER.COM CA",
+        "Lucky Table Osteria"
+      ],
+      [
+        "UBER   *EATS HELP.UBER.COM CA",
+        "Blue Anchor"
+      ]
+    ],
+    "wrong": []
+  },
+  "microseconds_per_line": 32.6,
+  "status_share": {
+    "ambiguous": 0.0534,
+    "chain": 0.1993,
+    "restaurant": 0.7071,
+    "unknown": 0.0402
+  },
+  "transactions": 42516,
+  "used_exact_restaurant_share": 0.9613,
+  "used_right_chain_other_branch_share": 0.0387,
+  "used_share": 0.9064,
+  "used_wrong_share": 0.0
+}

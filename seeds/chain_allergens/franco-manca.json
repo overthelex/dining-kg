@@ -1,0 +1,1442 @@
+{
+ "chain": "Franco Manca",
+ "country": "UK",
+ "cuisine": "Italian / sourdough pizza",
+ "source_url": "https://www.francomanca.co.uk/wp-content/uploads/2026/11/FM-ALLERGEN-LIST-NOVEMBER-2026-v1.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "NOVEMBER 2026 V1",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "celery",
+  "mustard",
+  "lupin",
+  "sulfite"
+ ],
+ "legend": "Allergen List, linked from https://www.francomanca.co.uk/allergens/. As printed: a tick '= ALLERGEN PRESENT' ('Where an allergen ingredient is included as part of the recipe, this will be specified and indicated by a tick, however it is possible that dishes may contain traces of other allergens'). The tick is a symbol-font glyph, rendered here as ✓; a cell may add the source ingredient after it (e.g. '✓Wheat flour', '✓Cheese', '✓Anchovies'), kept in raw. Columns: NUTS, PEANUTS, GLUTEN, EGGS, CRUSTACEANS, MILK, FISH, CELERY, SESAME, LUPIN, MUSTARD, SOYA BEANS, SULPHITES, MOLLUSCS (+ ALLIUM, TOMATO, Veggie?, Vegan?, GF BASE? kept in raw only). No 'may contain' marks. Only dish sections are included; ingredient/topping and drinks sections of the PDF are left out.",
+ "items": [
+  {
+   "category": "1. Main Menu Pizzas",
+   "name": "1 - MARINARA",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "1 - MARINARA | GLUTEN=✓Wheat flour; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "1. Main Menu Pizzas",
+   "name": "2 - MARGHERITA",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "2 - MARGHERITA | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "1. Main Menu Pizzas",
+   "name": "2 - WITH BUFFALO MOZZARELLA",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "2 - WITH BUFFALO MOZZARELLA | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "1. Main Menu Pizzas",
+   "name": "2 - WITH VEGAN CHEESE",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "2 - WITH VEGAN CHEESE | GLUTEN=✓Wheat flour; SOYA BEANS=✓; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "1. Main Menu Pizzas",
+   "name": "3 - FRANCO'S O.G. MARGHERITA",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "3 - FRANCO'S O.G. MARGHERITA | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "1. Main Menu Pizzas",
+   "name": "4 - PROSCIUTTO FUNGHI",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "4 - PROSCIUTTO FUNGHI | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "1. Main Menu Pizzas",
+   "name": "5 - NAPOLI",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "fish",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "5 - NAPOLI | GLUTEN=✓Wheat flour; MILK=✓Cheese; FISH=✓Anchovies; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "1. Main Menu Pizzas",
+   "name": "6 - CHORIZO",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "6 - CHORIZO | GLUTEN=✓Wheat flour; MILK=✓Cheese; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "1. Main Menu Pizzas",
+   "name": "7 - LIGHTLY SMOKED SPICY SALAMI",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "7 - LIGHTLY SMOKED SPICY SALAMI | GLUTEN=✓Wheat flour; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "1. Main Menu Pizzas",
+   "name": "8 - MEZZALUNA",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "8 - MEZZALUNA | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "1. Main Menu Pizzas",
+   "name": "9 - TRE PORCELLINI",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "9 - TRE PORCELLINI | GLUTEN=✓Wheat flour; MILK=✓Cheese; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "1. Main Menu Pizzas",
+   "name": "10 - TRUFFLE BURRATA",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "10 - TRUFFLE BURRATA | GLUTEN=✓Wheat flour; MILK=✓Cheese; ALLIUM=✓Garlic; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "1. Main Menu Pizzas",
+   "name": "11 - POTATO & GORGONZOLA (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "11 - POTATO & GORGONZOLA (NEW) | GLUTEN=✓Wheat flour; MILK=✓Cheese; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "1. Main Menu Pizzas",
+   "name": "12 - RAGU GENOVESE (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "12 - RAGU GENOVESE (NEW) | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; CELERY=✓; ALLIUM=✓Onions; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 301",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 301 | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 302",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 302 | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 303",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 303 | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 304",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 304 | GLUTEN=✓Wheat flour; MILK=✓Cheese; ALLIUM=✓Onions & Garlic; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 305",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 305 | GLUTEN=✓Wheat flour; MILK=✓Cheese; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 306",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 306 | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 307",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 307 | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 308",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 308 | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 309",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 309 | GLUTEN=✓Wheat flour; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Onions; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 310",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 310 | GLUTEN=✓Wheat flour; MILK=✓Cheese; MUSTARD=✓Mustard; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 311",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 311 | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 312",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 312 | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 313",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 313 | GLUTEN=✓Wheat flour; MILK=✓Cheese; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 314",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 314 | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 315",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 315 | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 316",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 316 | GLUTEN=✓Wheat flour; MILK=✓Cheese; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 317",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 317 | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; ALLIUM=✓Onions & Garlic; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 318",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 318 | GLUTEN=✓Wheat flour; MILK=✓Cheese; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 319",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 319 | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 320",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 320 | GLUTEN=✓Wheat flour; MILK=✓Cheese; ALLIUM=✓Onions & Garlic; Veggie?=no; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 321",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 321 | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 322",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 322 | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 323",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 323 | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 324",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 324 | GLUTEN=✓Wheat flour; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 325",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 325 | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 326",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 326 | GLUTEN=✓Wheat flour; MILK=✓Cheese; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 327",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 327 | GLUTEN=✓Wheat flour; MILK=✓Cheese; MUSTARD=✓Mustard; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 328 (XMAS 2026)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 328 (XMAS 2026) | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; ALLIUM=✓Onions & Garlic; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "2. Meat Special Pizzas",
+   "name": "MEAT 329 (XMAS 2026)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "MEAT 329 (XMAS 2026) | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "3. Vegetarian Special Pizzas",
+   "name": "VEG 401",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEG 401 | GLUTEN=✓Wheat flour; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "3. Vegetarian Special Pizzas",
+   "name": "VEG 402",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEG 402 | GLUTEN=✓Wheat flour; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "3. Vegetarian Special Pizzas",
+   "name": "VEG 403",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEG 403 | GLUTEN=✓Wheat flour; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "3. Vegetarian Special Pizzas",
+   "name": "VEG 404",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEG 404 | GLUTEN=✓Wheat flour; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "3. Vegetarian Special Pizzas",
+   "name": "VEG 405",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "VEG 405 | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; SOYA BEANS=✓; ALLIUM=✓Onions; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "3. Vegetarian Special Pizzas",
+   "name": "VEG 406",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEG 406 | GLUTEN=✓Wheat flour; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "3. Vegetarian Special Pizzas",
+   "name": "VEG 407",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "VEG 407 | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "3. Vegetarian Special Pizzas",
+   "name": "VEG 408",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEG 408 | GLUTEN=✓Wheat flour; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Onions; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "3. Vegetarian Special Pizzas",
+   "name": "VEG 409",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "VEG 409 | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "3. Vegetarian Special Pizzas",
+   "name": "VEG 410",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEG 410 | GLUTEN=✓Wheat flour; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Onions; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "3. Vegetarian Special Pizzas",
+   "name": "VEG 411",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "VEG 411 | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "3. Vegetarian Special Pizzas",
+   "name": "VEG 412",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEG 412 | NUTS=✓Almonds; GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "3. Vegetarian Special Pizzas",
+   "name": "VEG 413",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEG 413 | NUTS=✓Almonds; GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "3. Vegetarian Special Pizzas",
+   "name": "VEG 414 (XMAS 2026)",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "VEG 414 (XMAS 2026) | NUTS=✓Walnuts; PEANUTS=✓; GLUTEN=✓Wheat flour; MILK=✓Cheese; ALLIUM=✓Garlic; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "4. Vegan Special Pizzas",
+   "name": "VEGAN 601",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEGAN 601 | GLUTEN=✓Wheat flour; SULPHITES=✓; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "4. Vegan Special Pizzas",
+   "name": "VEGAN 602",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEGAN 602 | GLUTEN=✓Wheat flour; SOYA BEANS=✓; SULPHITES=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "4. Vegan Special Pizzas",
+   "name": "VEGAN 603",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEGAN 603 | GLUTEN=✓Wheat flour; SOYA BEANS=✓; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "4. Vegan Special Pizzas",
+   "name": "VEGAN 604",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEGAN 604 | GLUTEN=✓Wheat flour; SOYA BEANS=✓; SULPHITES=✓; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "4. Vegan Special Pizzas",
+   "name": "VEGAN 605",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "VEGAN 605 | GLUTEN=✓Wheat flour; SOYA BEANS=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "4. Vegan Special Pizzas",
+   "name": "VEGAN 606",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "VEGAN 606 | GLUTEN=✓Wheat flour; SOYA BEANS=✓; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "4. Vegan Special Pizzas",
+   "name": "VEGAN 607",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEGAN 607 | GLUTEN=✓Wheat flour; SOYA BEANS=✓; SULPHITES=✓; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "4. Vegan Special Pizzas",
+   "name": "VEGAN 608",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEGAN 608 | GLUTEN=✓Wheat flour; SOYA BEANS=✓; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "4. Vegan Special Pizzas",
+   "name": "VEGAN 609",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEGAN 609 | GLUTEN=✓Wheat flour; SOYA BEANS=✓; SULPHITES=✓; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "4. Vegan Special Pizzas",
+   "name": "VEGAN 610",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "VEGAN 610 | GLUTEN=✓Wheat flour; SOYA BEANS=✓; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "4. Vegan Special Pizzas",
+   "name": "VEGAN 611",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VEGAN 611 | GLUTEN=✓Wheat flour; SOYA BEANS=✓; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "5. Fish Special Pizzas",
+   "name": "Fish Special 1 - TONNO",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "fish",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Fish Special 1 - TONNO | GLUTEN=✓Wheat flour; MILK=✓Cheese; FISH=✓Tuna & Anchovies; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "5. Fish Special Pizzas",
+   "name": "Fish Special 2 - TUNA & SPINACH",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "fish",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Fish Special 2 - TUNA & SPINACH | GLUTEN=✓Wheat flour; MILK=✓Yoghurt; FISH=✓Tuna & Anchovies; SESAME=✓; MUSTARD=✓Mustard; SULPHITES=✓; ALLIUM=✓Onions; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "6. Kid's Pizzas",
+   "name": "KIDS MARGHERITA",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "KIDS MARGHERITA | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "6. Kid's Pizzas",
+   "name": "KIDS HAM",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "KIDS HAM | GLUTEN=✓Wheat flour; MILK=✓Cheese; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "6. Kid's Pizzas",
+   "name": "KIDS CHORIZO (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "KIDS CHORIZO (NEW) | GLUTEN=✓Wheat flour; MILK=✓Cheese; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "6. Kid's Pizzas",
+   "name": "KIDS RAINBOW (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "KIDS RAINBOW (NEW) | GLUTEN=✓Wheat flour; MILK=✓Cheese; SULPHITES=✓; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "7. Cornicione Dips",
+   "name": "GARLIC DIP",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "GARLIC DIP | ALLIUM=✓Garlic; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "7. Cornicione Dips",
+   "name": "SCOTCH BONNET CHILLI DIP",
+   "description": "",
+   "contains": [
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "SCOTCH BONNET CHILLI DIP | SULPHITES=✓; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "7. Cornicione Dips",
+   "name": "HOT HONEY DIP",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "HOT HONEY DIP | Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "7. Cornicione Dips",
+   "name": "SEMI DRIED TOMATO PESTO DIP (NEW)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "SEMI DRIED TOMATO PESTO DIP (NEW) | ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "7. Cornicione Dips",
+   "name": "GRANA & TRUFFLE DIP (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "GRANA & TRUFFLE DIP (NEW) | GLUTEN=✓; EGGS=✓; MILK=✓Cheese; SOYA BEANS=✓; ALLIUM=✓Onions; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "8. Salads & Sides",
+   "name": "MEDITERRANEAN CHICKEN SALAD (NEW)",
+   "description": "",
+   "contains": [
+    "gluten",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "MEDITERRANEAN CHICKEN SALAD (NEW) | GLUTEN=✓Barley & Cereals; MUSTARD=✓Mustard; SULPHITES=✓; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "8. Salads & Sides",
+   "name": "MEDITERRANEAN ARTICHOKE SALAD (NEW)",
+   "description": "",
+   "contains": [
+    "gluten",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "MEDITERRANEAN ARTICHOKE SALAD (NEW) | GLUTEN=✓Barley & Cereals; MUSTARD=✓Mustard; SULPHITES=✓; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=no"
+  },
+  {
+   "category": "8. Salads & Sides",
+   "name": "TUNA SALAD (NEW)",
+   "description": "",
+   "contains": [
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "TUNA SALAD (NEW) | FISH=✓Tuna; MUSTARD=✓Mustard; SULPHITES=✓; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "8. Salads & Sides",
+   "name": "FRANCO'S SIDE SALAD (NEW)",
+   "description": "",
+   "contains": [
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "FRANCO'S SIDE SALAD (NEW) | MUSTARD=✓Mustard; SULPHITES=✓; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "8. Salads & Sides",
+   "name": "ROCKET SIDE SALAD",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "ROCKET SIDE SALAD | EGGS=✓; MILK=✓Cheese; SULPHITES=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "8. Salads & Sides",
+   "name": "BAKED POTATOES SIDE W/ GRANA & TRUFFLE OIL (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "BAKED POTATOES SIDE W/ GRANA & TRUFFLE OIL (NEW) | EGGS=✓; MILK=✓Cheese; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "9. Aperitivo & Sharing",
+   "name": "TRIO OF TARALLI, SMOKED ALMONDS, MIXED MARINATED OLIVES",
+   "description": "",
+   "contains": [
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "TRIO OF TARALLI, SMOKED ALMONDS, MIXED MARINATED OLIVES | NUTS=✓Almonds; PEANUTS=✓; GLUTEN=✓Wheat flour; SESAME=✓; MUSTARD=✓; SOYA BEANS=✓; ALLIUM=✓Onions & Garlic; Veggie?=yes; Vegan?=yes; GF BASE?=no"
+  },
+  {
+   "category": "9. Aperitivo & Sharing",
+   "name": "TARALLI",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "TARALLI | GLUTEN=✓Wheat flour; SESAME=✓; MUSTARD=✓; SOYA BEANS=✓; Veggie?=yes; Vegan?=yes; GF BASE?=no"
+  },
+  {
+   "category": "9. Aperitivo & Sharing",
+   "name": "SMOKED ALMONDS",
+   "description": "",
+   "contains": [
+    "peanut",
+    "tree_nut"
+   ],
+   "may_contain": [],
+   "raw": "SMOKED ALMONDS | NUTS=✓Almonds; PEANUTS=✓; ALLIUM=✓Onions & Garlic; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "9. Aperitivo & Sharing",
+   "name": "MIXED MARINATED OLIVES",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "MIXED MARINATED OLIVES | Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "9. Aperitivo & Sharing",
+   "name": "CHARCUTERIE PLATTER (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "CHARCUTERIE PLATTER (NEW) | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "9. Aperitivo & Sharing",
+   "name": "ANTIPASTI PLATTER (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "ANTIPASTI PLATTER (NEW) | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "9. Aperitivo & Sharing",
+   "name": "BURRATA CAPRESE (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "BURRATA CAPRESE (NEW) | GLUTEN=✓Wheat flour; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "10. Bread & Bites",
+   "name": "PIZZA BREAD SALT & ROSEMARY",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "PIZZA BREAD SALT & ROSEMARY | GLUTEN=✓Wheat flour; Veggie?=yes; Vegan?=yes; GF BASE?=no"
+  },
+  {
+   "category": "10. Bread & Bites",
+   "name": "GARLIC BREAD W/ TOMATO SAUCE",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "GARLIC BREAD W/ TOMATO SAUCE | GLUTEN=✓Wheat flour; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=no"
+  },
+  {
+   "category": "10. Bread & Bites",
+   "name": "GARLIC BREAD W/ TOMATO SAUCE & MOZZARELLA",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "GARLIC BREAD W/ TOMATO SAUCE & MOZZARELLA | GLUTEN=✓Wheat flour; MILK=✓Cheese; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "10. Bread & Bites",
+   "name": "GOAT'S CHEESE & CARAMELISED ONION PIZZA BREAD (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "GOAT'S CHEESE & CARAMELISED ONION PIZZA BREAD (NEW) | GLUTEN=✓Wheat flour; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Onions; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "10. Bread & Bites",
+   "name": "BURRATA AND 'NDUJA W/ CHERRY TOMATOES",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "BURRATA AND 'NDUJA W/ CHERRY TOMATOES | GLUTEN=✓Wheat flour; MILK=✓Cheese; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "10. Bread & Bites",
+   "name": "4 CHEESE FONDUTA (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "4 CHEESE FONDUTA (NEW) | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; SOYA BEANS=✓; ALLIUM=✓Onions; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "10. Bread & Bites",
+   "name": "BAKED SALSICCIA & FRIARIELLI BITE (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "BAKED SALSICCIA & FRIARIELLI BITE (NEW) | EGGS=✓; MILK=✓Cheese; ALLIUM=✓Onions & Garlic; Veggie?=no; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "10. Bread & Bites",
+   "name": "SPECK & GOAT'S CHEESE BRUSCHETTA (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "SPECK & GOAT'S CHEESE BRUSCHETTA (NEW) | GLUTEN=✓Wheat flour; MILK=✓Cheese; SOYA BEANS=✓; ALLIUM=✓Onions; Veggie?=no; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "10. Bread & Bites",
+   "name": "MARINARA BRUSCHETTA",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "MARINARA BRUSCHETTA | GLUTEN=✓Wheat flour; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=yes; GF BASE?=no"
+  },
+  {
+   "category": "11. Gelato & Sorbetto",
+   "name": "MADAGASCAN VANILLA GELATO",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "MADAGASCAN VANILLA GELATO | MILK=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "11. Gelato & Sorbetto",
+   "name": "CHOCOLATE GELATO",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "CHOCOLATE GELATO | MILK=✓; SOYA BEANS=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "11. Gelato & Sorbetto",
+   "name": "STRAWBERRY GELATO (NEW)",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "STRAWBERRY GELATO (NEW) | MILK=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "11. Gelato & Sorbetto",
+   "name": "RASPBERRY SORBET",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "RASPBERRY SORBET | Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "12. Desserts",
+   "name": "AFFOGATO - CHOCOLATE ICE CREAM",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "AFFOGATO - CHOCOLATE ICE CREAM | MILK=✓; SOYA BEANS=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "12. Desserts",
+   "name": "AFFOGATO - VANILLA ICE CREAM",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "AFFOGATO - VANILLA ICE CREAM | MILK=✓; Veggie?=yes; Vegan?=no; GF BASE?=yes"
+  },
+  {
+   "category": "12. Desserts",
+   "name": "TIRAMISU' (NO ALCOHOL)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "TIRAMISU' (NO ALCOHOL) | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓; SOYA BEANS=✓; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "12. Desserts",
+   "name": "BASQUE CHEESECAKE W/ AMARENA",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "BASQUE CHEESECAKE W/ AMARENA | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓; SULPHITES=✓; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "12. Desserts",
+   "name": "VANILLA CHEESECAKE W/ AMARENA",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "VANILLA CHEESECAKE W/ AMARENA | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓; SULPHITES=✓; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "12. Desserts",
+   "name": "AMARENA CHERRIES",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "AMARENA CHERRIES | GLUTEN=✓Wheat flour; SULPHITES=✓; Veggie?=yes; Vegan?=yes; GF BASE?=yes"
+  },
+  {
+   "category": "12. Desserts",
+   "name": "PANETTONE CLASSICO (XMAS 2026)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "PANETTONE CLASSICO (XMAS 2026) | GLUTEN=✓Wheat & Barley; EGGS=✓; MILK=✓; SULPHITES=✓; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "12. Desserts",
+   "name": "NUTELLA & BISCOFF PIZZETTA",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "NUTELLA & BISCOFF PIZZETTA | NUTS=✓Hazelnuts; GLUTEN=✓Wheat flour; MILK=✓; SOYA BEANS=✓; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "12. Desserts",
+   "name": "CHOCOLATE MOUSSE CAKE",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "CHOCOLATE MOUSSE CAKE | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓; SOYA BEANS=✓; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "12. Desserts",
+   "name": "CANNOLI SICILIANI",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "CANNOLI SICILIANI | NUTS=✓Pistachios; PEANUTS=✓; GLUTEN=✓Wheat flour & Cereals; MILK=✓Cheese; SOYA BEANS=✓; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "24. Panuozzo Trial (BAKER ST & STRATFORD)",
+   "name": "FRANCO'S MEAT PANUOZZO N.1",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "FRANCO'S MEAT PANUOZZO N.1 | GLUTEN=✓Wheat flour; MILK=✓Cheese; Veggie?=no; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "24. Panuozzo Trial (BAKER ST & STRATFORD)",
+   "name": "FRANCO'S MEAT PANUOZZO N.2",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "FRANCO'S MEAT PANUOZZO N.2 | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "24. Panuozzo Trial (BAKER ST & STRATFORD)",
+   "name": "FRANCO'S VEG PANUOZZO N.1",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "FRANCO'S VEG PANUOZZO N.1 | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "25. Padellino Trial (BAKER ST ONLY)",
+   "name": "FRANCO'S PAN PIZZA NAPOLETANA",
+   "description": "",
+   "contains": [
+    "gluten",
+    "fish",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "FRANCO'S PAN PIZZA NAPOLETANA | GLUTEN=✓Wheat flour; FISH=✓Anchovies; SULPHITES=✓; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "25. Padellino Trial (BAKER ST ONLY)",
+   "name": "FRANCO'S PAN PIZZA AMATRICIANA",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "FRANCO'S PAN PIZZA AMATRICIANA | GLUTEN=✓Wheat flour; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "25. Padellino Trial (BAKER ST ONLY)",
+   "name": "FRANCO'S PAN PIZZA SPICY BURRATA",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "FRANCO'S PAN PIZZA SPICY BURRATA | GLUTEN=✓Wheat flour; EGGS=✓; MILK=✓Cheese; ALLIUM=✓Garlic; TOMATO=✓; Veggie?=no; Vegan?=no; GF BASE?=no"
+  },
+  {
+   "category": "25. Padellino Trial (BAKER ST ONLY)",
+   "name": "FRANCO'S PAN PIZZA RICOTTA & SPINACH",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "FRANCO'S PAN PIZZA RICOTTA & SPINACH | GLUTEN=✓Wheat flour; MILK=✓Cheese; SULPHITES=✓; ALLIUM=✓Onions & Garlic; TOMATO=✓; Veggie?=yes; Vegan?=no; GF BASE?=no"
+  }
+ ]
+}

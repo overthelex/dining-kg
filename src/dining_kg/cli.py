@@ -19,8 +19,12 @@ def main(argv=None) -> None:
     g.add_argument("--users", type=int, default=20_000)
     g.add_argument("--requests", type=int, default=20_000)
     g.add_argument("--seed", type=int, default=7)
+    g.add_argument("--places", default="", help="parquet of real places (scripts/fetch_overture_places.py)")
     for name, hlp in (("bench-parser", "deterministic parser on the whole world"),
                       ("bench-delta", "incremental ingest of day-2 menu changes"),
+                      ("bench-merchant", "card-statement lines -> restaurants"),
+                      ("bench-hours", "opening-hours text -> weekly bitmap"),
+                      ("bench-gold", "real chain allergen tables"),
                       ("bench-menu", "models on escalated menu lines"),
                       ("bench-query", "rule parser and models on free-text requests"),
                       ("bench-e2e", "full pipeline on one metro"),
@@ -37,7 +41,7 @@ def main(argv=None) -> None:
 
     if a.cmd == "generate":
         from .synth.generate import generate
-        print(json.dumps(generate(a.out, a.restaurants, a.users, a.requests, a.seed), indent=2))
+        print(json.dumps(generate(a.out, a.restaurants, a.users, a.requests, a.seed, a.places or None), indent=2))
         return
     from . import bench
     world, models = Path(a.world), [m for m in a.models.split(",") if m]
@@ -45,6 +49,12 @@ def main(argv=None) -> None:
         print(json.dumps(bench.bench_parser(world), indent=2))
     elif a.cmd == "bench-delta":
         print(json.dumps(bench.bench_delta(world), indent=2))
+    elif a.cmd == "bench-hours":
+        print(json.dumps(bench.bench_hours(world), indent=2))
+    elif a.cmd == "bench-merchant":
+        print(json.dumps(bench.bench_merchant(world), indent=2))
+    elif a.cmd == "bench-gold":
+        bench.bench_gold(models)
     elif a.cmd == "bench-menu":
         bench.bench_menu(world, models, a.n)
     elif a.cmd == "bench-query":

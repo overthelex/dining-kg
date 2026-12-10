@@ -19,7 +19,7 @@ import json
 import re
 from dataclasses import dataclass
 
-from ..ontology import ALLERGEN_MASK, BIT, Ontology, normalize
+from ..ontology import ALLERGEN_MASK, ANIMAL_BIT, BIT, MEAT_BIT, Ontology, normalize
 
 PRICE_RE = re.compile(r"[\s.·…\-–—|]*\$?\s?(\d{1,3}(?:[.,]\d{1,2})?)\s*$")
 DECL_RE = re.compile(r"\(?\b(?:contains|allergens?)\s*:\s*([^.|;$()]+)\)?\.?", re.I)
@@ -241,6 +241,10 @@ class MenuParser:
         ings = tuple(dict.fromkeys(ings))
         contains = self.onto.mask(ings) | (declared or 0)
         may = self.onto.mask(dish.core) if dish else 0
+        if dish is None and declared is not None:
+            # an unknown dish with a declaration: allergens are settled by the restaurant,
+            # but the line may leave out meat or honey, so the diet bits stay blocked
+            may |= MEAT_BIT | ANIMAL_BIT
 
         if unresolved:
             status, reason = "escalate", "unknown_term"

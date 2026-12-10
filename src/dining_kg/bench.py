@@ -23,7 +23,10 @@ from .ingest import DishFact, Ingestor
 from .llm import (LLM, MODELS, cost_usd, menu_system_prompt, menu_user_prompt, query_system_prompt,
                   read_menu_answer, read_query_answer)
 from .parsers.menu import MenuParser
+from .parsers.merchant import MerchantResolver
 from .parsers.query import QueryParser
+from .availability import SimulatedAvailability
+from .parsers.hours import parse_hours
 from .recommend import Index, Profile, Request, request_from_intent
 
 RESULTS = Path("results")
@@ -58,7 +61,7 @@ def bench_parser(world: Path) -> dict:
     parsed = [parser.parse(r["line"]) for r in lines]
     dt = time.perf_counter() - t0
     status, by_tag = Counter(), {}
-    uniq, missed, over, tp, fn, resolved = {}, 0, 0, 0, 0, 0
+    uniq, missed, over, tp, fn, resolved, diet_missed = {}, 0, 0, 0, 0, 0, 0
     for p, t in zip(parsed, truth):
         key = p.status + (":" + p.reason if p.reason else "")
         status[key] += 1
@@ -70,6 +73,7 @@ def bench_parser(world: Path) -> dict:
             tm, bm = t["true_mask"] & AM, p.block_mask & AM
             tp += _bits(tm & bm); fn += _bits(tm & ~bm)
             missed += bool(tm & ~bm); over += bool(bm & ~tm)
+            diet_missed += bool(t["true_mask"] & ~p.block_mask & ~AM)
     n = len(lines)
     return _save("parser", {
         "lines": n, "unique_lines": len(uniq),
@@ -78,6 +82,7 @@ def bench_parser(world: Path) -> dict:
         "resolved_share": round(resolved / n, 4),
         "resolved_allergen_recall": round(tp / max(1, tp + fn), 6),
         "resolved_lines_with_missed_allergen": missed,
+        "resolved_lines_with_missed_diet_bit": diet_missed,
         "resolved_lines_overflagged_share": round(over / max(1, resolved), 4),
         "microseconds_per_line": round(dt / n * 1e6, 1),
         "resolved_share_by_tag": {k: round(v["resolved"] / sum(v.values()), 3) for k, v in sorted(by_tag.items())},
@@ -164,11 +169,13 @@ def _menu_metrics(model: str, items, outs) -> dict:
 
 def bench_menu(world: Path, models: list[str], n: int = 400, workers: int = 12) -> dict:
     onto, llm = O.load(), LLM()
-    items = _menu_sample(world, n)
-    Path("bench_sets").mkdir(exist_ok=True)
-    with open("bench_sets/menu_eval.jsonl", "w") as f:
-        for it in items:
-            f.write(json.dumps(it, ensure_ascii=False) + "\n")
+    path = Path("bench_sets/menu_eval.jsonl")
+    if path.exists():                      # the evaluation set is fixed once built
+        items = [json.loads(x) for x in path.read_text().splitlines()]
+    else:
+        items = _menu_sample(world, n)
+        path.parent.mkdir(exist_ok=True)
+        path.write_text("\n".join(json.dumps(it, ensure_ascii=False) for it in items) + "\n")
     res = {"sample": len(items), "sample_tags": dict(Counter(t for it in items for t in it["tags"])), "models": {}}
     for m in models:
         res["models"][m] = _menu_metrics(m, items, _run_menu(llm, onto, m, items, workers))
@@ -300,12 +307,30 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
     lines = [l for l in _table(world, "menu_line") if l["restaurant_id"] in rids]
     truth = {t["dish_id"]: t for t in _table(world, "truth_dish")}
     users = [u for u in _table(world, "user") if u["metro"] == metro]
-    uids = {u["id"] for u in users}
-    orders = [o for o in _table(world, "order") if o["user_id"] in uids]
-    hist, hold = {}, {}
-    for o in sorted(orders, key=lambda o: (o["user_id"], o["seq"])):
-        (hist if o["split"] == "history" else hold).setdefault(o["user_id"], []).append(
-            (o["restaurant_id"], o["dish_id"]))
+    uids = {u["id"]: u for u in users}
+    # history as the system really gets it: statement lines resolved to restaurants, plus reservations
+    resolver = MerchantResolver(rest_all)
+    hist, hold, seen_visit = {}, {}, set()
+    for r in _table(world, "reservation"):
+        if r["user_id"] in uids:
+            seen_visit.add((r["user_id"], r["day"], r["hour"]))
+    holdout_tx, holdout_rs = set(), set()
+    for v in _table(world, "truth_visit"):
+        if v["user_id"] in uids and v["split"] == "holdout":
+            hold.setdefault(v["user_id"], set()).add(v["restaurant_id"])
+            holdout_tx.add(v["transaction_id"]); holdout_rs.add(v["reservation_id"])
+    for r in _table(world, "reservation"):
+        if r["user_id"] in uids and r["id"] not in holdout_rs:
+            hist.setdefault(r["user_id"], []).append(r["restaurant_id"])
+    for t in _table(world, "transaction"):
+        u = uids.get(t["user_id"])
+        if u is None or t["id"] in holdout_tx or (t["user_id"], t["day"], t["hour"]) in seen_visit:
+            continue                                   # a reserved visit is already counted once
+        got = resolver.resolve(t["descriptor"], (u["lat"], u["lon"]))
+        if got.status in ("restaurant", "chain") and got.restaurant_id in rids:
+            hist.setdefault(t["user_id"], []).append(got.restaurant_id)
+    hours_truth = {r["restaurant_id"]: r["week"] for r in _table(world, "truth_hours") if r["restaurant_id"] in rids}
+    rating = {r["id"]: r["rating"] for r in rest}
     rows = [(l["dish_id"], l["restaurant_id"], l["line"]) for l in lines]
     res = {"metro": metro, "restaurants": len(rest), "dishes": len(rows), "users": len(users), "variants": {}}
 
@@ -331,7 +356,7 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
                         shown += 1
                         unsafe += bool(truth[d]["true_mask"] & block)
             if u["id"] in hold:
-                target = {r for r, _ in hold[u["id"]]}
+                target = hold[u["id"]]
                 n_hold += 1
                 hits += bool(target & {r["restaurant_id"] for r in recs})
                 base = index.recommend(Profile(block_mask=block), Request(u["lat"], u["lon"], 6.0, 0, k=10))
@@ -345,7 +370,31 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
                 if not truth[d]["true_mask"] & block:
                     possible += 1
                     kept += not fact_by[d].block_mask & block
+        # timed requests: Friday 19:30 for two (day 0 is a Monday), walk-in allowed vs must be bookable
+        timed = {}
+        for book in (False, True):
+            avail = SimulatedAvailability(7, rating)
+            index.availability = avail
+            closed = n_t = empty_t = returned = bookable = 0
+            tlat = []
+            for u in users:
+                prof = index.profile(u["block_mask"], hist.get(u["id"], []))
+                t0 = time.perf_counter()
+                recs = index.recommend(prof, Request(u["lat"], u["lon"], 6.0, day=4, slot=39, party=2, book=book))
+                tlat.append((time.perf_counter() - t0) * 1000)
+                n_t += 1; empty_t += not recs; returned += len(recs)
+                for r in recs:
+                    closed += not hours_truth[r["restaurant_id"]][4] >> 39 & 1
+                    bookable += r["bookable"]
+            timed["must_be_bookable" if book else "walk_in_allowed"] = {
+                "requests": n_t, "restaurants_returned_avg": round(returned / max(1, n_t), 2),
+                "bookable_share_of_returned": round(bookable / max(1, returned), 4),
+                "closed_restaurants_returned": closed, "empty_result_share": round(empty_t / max(1, n_t), 4),
+                "availability_calls_per_request": round(avail.calls / max(1, n_t), 2),
+                "latency_ms_p50": _pct(tlat, 0.5), "latency_ms_p99": _pct(tlat, 0.99)}
+        index.availability = None
         out = {
+            "friday_1930_for_two": timed,
             "restricted_requests": n_req, "dishes_shown_to_restricted_users": shown,
             "unsafe_dishes_shown": unsafe, "unsafe_share": round(unsafe / max(1, shown), 6),
             "empty_result_share": round(empty / max(1, n_req), 4),
@@ -401,6 +450,70 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
         print("learning", m, learn[m], flush=True)
     res["learning_loop"] = learn
     return _save("e2e", res)
+
+
+# ---------------------------------------------------------------------------
+def bench_hours(world: Path) -> dict:
+    rest = _table(world, "restaurant")
+    truth = {r["restaurant_id"]: r["week"] for r in _table(world, "truth_hours")}
+    parsed = wrong = 0
+    refused = []
+    t0 = time.perf_counter()
+    for r in rest:
+        w = parse_hours(r["hours_text"])
+        if w is None:
+            if len(refused) < 6 and r["hours_text"] not in refused:
+                refused.append(r["hours_text"])
+        else:
+            parsed += 1
+            wrong += w != truth[r["id"]]
+    dt = time.perf_counter() - t0
+    return _save("hours", {
+        "restaurants": len(rest), "parsed_share": round(parsed / len(rest), 4),
+        "parsed_but_wrong": wrong, "refused_share": round(1 - parsed / len(rest), 4),
+        "on_platform_share": round(sum(bool(r["on_platform"]) for r in rest) / len(rest), 4),
+        "microseconds_per_restaurant": round(dt / len(rest) * 1e6, 1), "refused_examples": refused})
+
+
+# ---------------------------------------------------------------------------
+def bench_merchant(world: Path) -> dict:
+    rest = _table(world, "restaurant")
+    by_id = {r["id"]: r for r in rest}
+    users = {u["id"]: u for u in _table(world, "user")}
+    truth = {v["transaction_id"]: v["restaurant_id"] for v in _table(world, "truth_visit") if v["transaction_id"] >= 0}
+    resolver = MerchantResolver(rest)
+    tx = _table(world, "transaction")
+    rng = random.Random(5)
+    sample = rng.sample(tx, min(len(tx), 100_000))
+    status, right, right_chain, wrong = Counter(), 0, 0, 0
+    examples = {"ambiguous": [], "unknown": [], "wrong": []}
+    t0 = time.perf_counter()
+    for t in sample:
+        u = users[t["user_id"]]
+        got = resolver.resolve(t["descriptor"], (u["lat"], u["lon"]))
+        status[got.status] += 1
+        true = by_id[truth[t["id"]]]
+        if got.status in ("restaurant", "chain"):
+            if got.restaurant_id == true["id"]:
+                right += 1
+            elif got.chain_id >= 0 and got.chain_id == true["chain_id"]:
+                right_chain += 1
+            else:
+                wrong += 1
+                if len(examples["wrong"]) < 5:
+                    examples["wrong"].append([t["descriptor"], true["name"], by_id[got.restaurant_id]["name"]])
+        elif len(examples[got.status]) < 5:
+            examples[got.status].append([t["descriptor"], true["name"]])
+    dt = time.perf_counter() - t0
+    n = len(sample)
+    used = right + right_chain + wrong
+    return _save("merchant", {
+        "transactions": n, "status_share": {k: round(v / n, 4) for k, v in sorted(status.items())},
+        "used_share": round(used / n, 4),
+        "used_exact_restaurant_share": round(right / max(1, used), 4),
+        "used_right_chain_other_branch_share": round(right_chain / max(1, used), 4),
+        "used_wrong_share": round(wrong / max(1, used), 6),
+        "microseconds_per_line": round(dt / n * 1e6, 1), "examples": examples})
 
 
 # ---------------------------------------------------------------------------
@@ -474,3 +587,67 @@ def bench_real(models: list[str], workers: int = 12) -> dict:
     for m in models:
         print(m, res["models"][m], flush=True)
     return _save("real_menus", res)
+
+
+# ---------------------------------------------------------------------------
+def bench_gold(models: list[str], workers: int = 12) -> dict:
+    """Real chain allergen tables (seeds/chain_allergens): the restaurant's own declaration is the truth.
+
+    Only allergens the chain's table has a column for are scored. A "may contain" mark is not
+    required from the system and is not counted as an error when flagged.
+    """
+    onto, llm = O.load(), LLM()
+    parser = MenuParser(onto)
+    items = []
+    for f in sorted(Path("seeds/chain_allergens").glob("*.json")):
+        j = json.loads(f.read_text())
+        covered = O.allergens_to_mask(j["covered"])
+        for it in j["items"]:
+            p = parser.parse_parts(it["name"], it.get("description") or "")
+            items.append({"chain": j["chain"], "country": j["country"], "name": it["name"],
+                          "description": it.get("description") or "", "unresolved": list(p.unresolved),
+                          "status": p.status, "parser_mask": p.block_mask & AM, "covered": covered,
+                          "true_mask": O.allergens_to_mask(it["contains"]) & covered,
+                          "may_mask": O.allergens_to_mask(it.get("may_contain") or []) & covered})
+
+    def score(pairs):
+        """pairs: (item, predicted mask or None)"""
+        tp = fn = fp = miss = n = 0
+        per = {a: [0, 0] for a in O.ALLERGENS}
+        for it, pm in pairs:
+            if pm is None:
+                continue
+            n += 1
+            pm &= it["covered"]
+            tm = it["true_mask"]
+            tp += _bits(tm & pm); fn += _bits(tm & ~pm); fp += _bits(pm & ~tm & ~it["may_mask"])
+            miss += bool(tm & ~pm)
+            for a in O.ALLERGENS:
+                if tm & O.BIT[a]:
+                    per[a][0] += 1
+                    per[a][1] += bool(pm & O.BIT[a])
+        return {"scored_items": n, "allergen_recall": round(tp / max(1, tp + fn), 4),
+                "allergen_precision": round(tp / max(1, tp + fp), 4),
+                "items_with_missed_allergen_share": round(miss / max(1, n), 4),
+                "recall_by_allergen": {a: round(h / t, 3) for a, (t, h) in per.items() if t >= 10}}
+
+    resolved = [it for it in items if it["status"] == "resolved"]
+    res = {"items": len(items), "chains": len({i["chain"] for i in items}),
+           "items_with_description": sum(bool(i["description"]) for i in items),
+           "parser_resolved_share": round(len(resolved) / len(items), 4),
+           "parser_on_resolved": score([(it, it["parser_mask"]) for it in resolved]), "models": {}}
+    for m in models:
+        outs = _run_menu(llm, onto, m, [dict(it, line=it["name"], tags=[]) for it in items], workers)
+        pairs = [(it, (it["parser_mask"] | a["mask"]) & AM if a and a["confident"] else None)
+                 for it, (_, a) in zip(items, outs)]
+        lat = [r["latency_ms"] for r, _ in outs if r["latency_ms"]]
+        pin = sum(r["prompt_tokens"] for r, _ in outs); pout = sum(r["completion_tokens"] for r, _ in outs)
+        cost = cost_usd(m, pin, pout)
+        res["models"][m] = dict(score(pairs),
+                                answered_share=round(sum(pm is not None for _, pm in pairs) / len(items), 4),
+                                with_description=score([p for p in pairs if p[0]["description"]]),
+                                name_only=score([p for p in pairs if not p[0]["description"]]),
+                                latency_ms_p50=_pct(lat, 0.5),
+                                usd_per_1000_lines=round(cost / len(items) * 1000, 4) if cost is not None else None)
+        print(m, {k: v for k, v in res["models"][m].items() if k not in ("recall_by_allergen", "with_description", "name_only")}, flush=True)
+    return _save("gold", res)

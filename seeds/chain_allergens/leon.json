@@ -1,0 +1,856 @@
+{
+ "chain": "LEON",
+ "country": "UK",
+ "cuisine": "Mediterranean-inspired fast food",
+ "source_url": "https://leon.co/menu/all-day (also /menu/breakfast, /menu/bits-in-between, /menu/kids)",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "document_date": "",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "celery",
+  "mustard",
+  "lupin",
+  "sulfite"
+ ],
+ "legend": "Per-dish allergen tags embedded in the menu pages' data (the 'Allergens' list shown on each dish card), e.g. 'Gluten (Wheat)', 'Nuts (Almonds)', 'Soya', 'Sulphur dioxide'. A tag = dish contains the allergen; the source has no separate 'may contain' marks. Tag vocabulary covers all 14 UK allergens. description = dish description + ' Ingredients: ' + the full ingredient statement printed for the dish (allergens are bold/upper-case in the source). raw = dish name | allergen tags as printed.",
+ "items": [
+  {
+   "category": "All Day - From 11am / LEON Boxes",
+   "name": "Christmas Party Curry",
+   "description": "This Christmas party just got aromatic. Roasted turkey in a gently spiced coconut curry with carrots and parsnips, served over brown rice and topped with coconut cream, crispy onions and fresh herbs. A little 70s British curry nostalgia, with a South East Asian influence. Ingredients: COOKED BROWN RICE (Long Grain Rice, Tamari (SOYA Beans, Water, Sea Salt, Koji), Lemon Juice, Olive Oil), TURKEY CURRY (Roasted Turkey (39.8%), Coconut Milk (Coconut Kernel Extract, Water), Roasted Vegetables (Carrots, Parsnips), Chicken Stock (Spring Water, Chicken Bones, Onions, Carrots, Garlic, Tomato Purée, Thyme, Black Peppercorns, Bay Leaves), Onion, FISH Sauce (Anchovy (FISH), Water, Salt, Sugar), Rapeseed Oil, Palm Sugar, Garlic Purée, Ginger Purée, Ground Cumin, Cornflour, Ground Coriander, Garam Masala (Coriander, Cumin, Cassia, Ginger, Black Pepper, Dill Seed, Clove), Chilli Powder, Ground Turmeric, Black Pepper, Ground Cinnamon, Bay Leaves, Ground Cloves), COCONUT CREAM, CRISPY ONIONS (Onion, Sunflower Oil, Corn Starch, Salt), CORIANDER, PARSLEY, MINT.",
+   "contains": [
+    "soy",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Christmas Party Curry | allergens: Fish, Soya"
+  },
+  {
+   "category": "All Day - From 11am / LEON Boxes",
+   "name": "Aji Verde Chicken",
+   "description": "Chargrilled chicken thigh on brown rice with a vibrant Aji Verde - a fresh, creamy and herby Peruvian-inspired sauce made with jalapeño, aji amarillo, coriander and lime for a zingy chilli lift. Served with crunchy slaw, gut-friendly seed mix, fresh herbs and a squeeze of lemon. Ingredients: COOKED BROWN RICE (Long Grain Rice, Tamari (SOYA Beans, Water, Sea Salt, Koji), Lemon Juice, Olive Oil), SLAW (Slaw Mix (Mixed Cabbage, Carrot, Butternut Squash, Spring Green), Peas, Preserved Lemon Dressing (Extra Virgin Olive Oil, Water, Lemon Juice, Ginger, Agave Syrup, Salt, Tapioca Starch, Pea Protein, Preserved Lemon (Lemon, Salt), Spirit Vinegar, Raw Cider Vinegar, Garlic, Citrus Fibre, Citric Acid, Turmeric, Black Pepper), Mint, Parsley, Spring Onion), CHARGRILLED CHICKEN (Chicken Thigh, Salt, Dextrose, Rapeseed Oil), AJI VERDE (Vegan Mayo (Rapeseed Oil, Water, MUSTARD Seeds, Spirit Vinegar, Sugar, Starch, Salt, Plant Fibre (Corn, Flaxseed), Lemon Juice Concentrate, Faba Bean Protein, Spice), Coriander, Jalapeño, Aji Amarillo Paste (Aji Amarillo Chilli, Water, Vinegar, Salt), Pomace Oil (Refined Pomace Oil, Virgin Olive Oil), Sea Salt, Hard Cheese (Pasteurised Cow's MILK, Salt, Microbial Rennet, Starter Culture), Lime Juice, Cider Vinegar (Cider Vinegar, Water), LEMON WEDGE, MIXED SEEDS (Sunflower Seeds, Pumpkin Seeds, Hulled Hemp Seeds, Chia Seeds, Rapeseed, Golden Linseed, Brown Linseed, Poppyseeds), PARSLEY, MINT.",
+   "contains": [
+    "milk",
+    "soy",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Aji Verde Chicken | allergens: Soya, Mustard, Milk"
+  },
+  {
+   "category": "All Day - From 11am / LEON Boxes",
+   "name": "Chantal's Romesco Chicken",
+   "description": "Chargrilled chicken thigh on brown rice, paired with a smoky pumpkin-seed romesco made with roasted red peppers, sherry vinegar and smoked paprika. Finished with fresh mint and parsley, seven seed mix, and a lemon wedge Ingredients: COOKED BROWN RICE (Long Grain Rice, Tamari (SOYA Beans, Water, Sea Salt, Koji), Lemon Juice, Olive Oil), SLAW (Slaw Mix (Mixed Cabbage, Carrot, Butternut Squash, Spring Green), Peas, Preserved Lemon Dressing (Extra Virgin Olive Oil, Water, Lemon Juice, Ginger, Agave Syrup, Salt, Tapioca Starch, Pea Protein, Preserved Lemon (Lemon, Salt), Spirit Vinegar, Raw Cider Vinegar, Garlic, Citrus Fibre, Citric Acid, Turmeric, Black Pepper), Mint, Parsley, Spring Onion), CHARGRILLED CHICKEN (Chicken Thigh, Salt, Dextrose, Rapeseed Oil), ROMESCO (Red Peppers (Roasted Red Pepper, Water, Salt, Acidity Regulator: Citric Acid), Pomace Oil, Acidified Garlic Granules (Garlic Granules, Sherry Vinegar (SULPHITES)), Pumpkin Seeds, Pomegranate Molasses, Agave Syrup, Sea Salt, Sweet Paprika, Orange Zest, Thyme), LEMON WEDGE, MIXED SEEDS (Sunflower Seeds, Pumpkin Seeds, Hulled Hemp Seeds, Chia Seeds, Rapeseed, Golden Linseed, Brown Linseed, Poppyseeds), PARSLEY, MINT.",
+   "contains": [
+    "soy",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Chantal's Romesco Chicken | allergens: Soya, Sulphur dioxide"
+  },
+  {
+   "category": "All Day - From 11am / LEON Boxes",
+   "name": "Cheeky Gyros Box",
+   "description": "On summer evenings in 1980s North London, John and his family would enjoy the homemade Cypriot food that their neighbours grilled and then passed over the garden fence. Inspired by this summertime neighbourly generosity, we’ve created our LEON take on the beloved Gyros.\n\nChargrilled chicken with LEON Chilli sauce, creamy tzatziki, LEON baked fries, feta cheese and a Greek salad of tomatoes, gherkins, Kalamata olives, and pickled red onion, served over crisp rocket, cos lettuce and spinach.\n\nTo say ‘love you’, we are giving you a Cooler when you get a Cheeky Gyros. And you can get it with the code YAMAS.\nYamas *for small print, check our T&C page Ingredients: LEON BAKED FRIES (Potatoes (77%), Coating (Maize Flour, Potato Starch, Rice Flour, OAT Flour (Gluten-Free), Salt, Spices (Chilli Pepper, Cayenne Pepper, Paprika, Cumin Seed, Black Pepper, Turmeric), Garlic Powder, Onion Powder, Yeast Extract, Spice Extract: Paprika, Natural Black Pepper Flavour), Vegetable Oil (Sunflower, Rapeseed in Varying Proportions)), CHARGRILLED CHICKEN (Chargrilled Chicken (Chicken Thigh, Salt, Dextrose, Rapeseed Oil)), TOMATO SALAD (Tomato, Gherkins (Gherkins, Water, Spirit Vinegar, Salt), Kalamata Olives (Kalamata Olives, Water, Salt, Sunflower Oil, Red Wine Vinegar, Acidity Regulator (Lactic Acid)), Pickled Onion (Red Onion, Cider Vinegar, Water, Sugar, Beetroot Juice, Salt, Allspice, Coriander Seeds, Black Pepper), Dill), TZATZIKI (Yoghurt (Live Yoghurt** (Cow's MILK), Gelling Agent: Pectin **Contains Cultures: S.thermophilus, L. acidophilus, Bifidobacterium, L. bulgaricus, L. casei), Cucumber Mix (Cucumber, Onion, Lemon Juice, Spirit Vinegar, Salt, Garlic, Sugar, Black Pepper), Mint), SALAD LEAF, FETA (Sheep’s MILK, Goat’s MILK, Salt, Microbial Rennet, Starter Culture), CHILLI SAUCE (Tomatoes, Red Chilli Purée, Tomato Paste, Onion, Spirit Vinegar, Water, Muscovado Sugar, Rapeseed Oil, CELERY Salt, Roast Vegetable Stock (Water, Leek, Onion, Carrot, Parsley, Bay Leaves, Whole Black Pepper), Smoked Paprika, Sea Salt, Chipotle Chilli, Chilli), EXTRA VIRGIN OLIVE OIL, PARSLEY, MINT.",
+   "contains": [
+    "milk",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Cheeky Gyros Box | allergens: Celery, Milk"
+  },
+  {
+   "category": "All Day - From 11am / LEON Boxes",
+   "name": "Satay Chicken",
+   "description": "Chargrilled chicken thigh in the punchiest, peanutiest satay sauce. Served with brown rice and fresh mint and parsley. Ingredients: COOKED BROWN RICE (Long Grain Rice, Tamari (SOYA Beans, Water, Sea Salt, Koji), Lemon Juice, Olive Oil), CHARGRILLED CHICKEN (Chicken Thigh, Salt, Dextrose, Rapeseed Oil), PEANUT SATAY SAUCE (Coconut Milk, Water, PEANUT Butter (PEANUT Butter, Salt), Palm Sugar, Rapeseed Oil, Vegan Chicken Flavour Stock (Yeast Extract, Dried Glucose Syrup, Salt, Rapeseed Oil, Carrot Extract, Onion Powder, Tomato Powder), FISH Sauce (ANCHOVY (FISH) Extract, Salt, Sugar), Lemongrass, Garlic Purée, Shallots, Galangal, Tamarind, Lime Leaves, Potato Starch, Coriander, Chilli Powder, Cumin, Cinnamon, Nutmeg, Turmeric, Cardamom), LEMON WEDGE, PARSLEY, MINT.",
+   "contains": [
+    "peanut",
+    "soy",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Satay Chicken | allergens: Soya, Peanuts, Fish"
+  },
+  {
+   "category": "All Day - From 11am / LEON Boxes",
+   "name": "Satay Chicken Big Box",
+   "description": "Chargrilled chicken thigh in the punchiest, peanutiest satay sauce. Served on brown rice with slaw, gut-friendly seed mix and a squeeze of lemon - layering in extra colour, crunch and plant-forward goodness. Ingredients: COOKED BROWN RICE (Long Grain Rice, Tamari (SOYA Beans, Water, Sea Salt, Koji), Lemon Juice, Olive Oil), SLAW (Slaw Mix (Mixed Cabbage, Carrot, Butternut Squash, Spring Green), Peas, Preserved Lemon Dressing (Extra Virgin Olive Oil, Water, Lemon Juice, Ginger, Agave Syrup, Salt, Tapioca Starch, Pea Protein, Preserved Lemon (Lemon, Salt), Spirit Vinegar, Raw Cider Vinegar, Garlic, Citrus Fibre, Citric Acid, Turmeric, Black Pepper), Mint, Parsley, Spring Onion), CHARGRILLED CHICKEN (Chicken Thigh, Salt, Dextrose, Rapeseed Oil), PEANUT SATAY SAUCE (Coconut Milk, Water, PEANUT Butter (PEANUT Butter, Salt), Palm Sugar, Rapeseed Oil, Vegan Chicken Flavour Stock (Yeast Extract, Dried Glucose Syrup, Salt, Rapeseed Oil, Carrot Extract, Onion Powder, Tomato Powder), FISH Sauce (ANCHOVY (FISH) Extract, Salt, Sugar), Lemongrass, Garlic Purée, Shallots, Galangal, Tamarind, Lime Leaves, Potato Starch, Coriander, Chilli Powder, Cumin, Cinnamon, Nutmeg, Turmeric, Cardamom), LEMON WEDGE, MIXED SEEDS (Sunflower Seeds, Pumpkin Seeds, Hulled Hemp Seeds, Chia Seeds, Rapeseed, Golden Linseed, Brown Linseed, Poppyseeds), PARSLEY, MINT.",
+   "contains": [
+    "peanut",
+    "soy",
+    "fish",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Satay Chicken Big Box | allergens: Soya, Peanuts, Fish, Celery"
+  },
+  {
+   "category": "All Day - From 11am / LEON Boxes",
+   "name": "Aioli Chicken",
+   "description": "Chargrilled chicken served on brown rice with LEON Aioli, mint and parsley, gut-friendly seed mix, and a lemon wedge. Ingredients: COOKED BROWN RICE (Long Grain Rice, Tamari (SOYA Beans, Water, Sea Salt, Koji), Lemon Juice, Olive Oil), CHARGRILLED CHICKEN (Chicken Thigh, Salt, Dextrose, Rapeseed Oil), DAIRY AIOLI (Natural Greek Style Yogurt (Cow's MILK), Rapeseed Oil, Water, Garlic Purée, Salted Free Range EGG Yolk (Free Range EGG Yolk, Salt), Free Range EGG, Lemon Juice, Spirit Vinegar, Cornflour, Sea Salt), LEMON WEDGE, MIXED SEEDS (Sunflower Seeds, Pumpkin Seeds, Hulled Hemp Seeds, Chia Seeds, Rapeseed, Golden Linseed, Brown Linseed, Poppyseeds), PARSLEY, MINT.",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Aioli Chicken | allergens: Soya, Milk, Egg"
+  },
+  {
+   "category": "All Day - From 11am / LEON Boxes",
+   "name": "Aioli Chicken Big Box",
+   "description": "Chargrilled chicken served with LEON Aioli on a bed of our signature brown rice. Paired with slaw, gut-friendly seed mix, mixed herbs and finished with a squeeze of lemon for added colour, crunch and plant-forward goodness. Ingredients: COOKED BROWN RICE (Long Grain Rice, Tamari (SOYA Beans, Water, Sea Salt, Koji), Lemon Juice, Olive Oil), SLAW (Slaw Mix (Mixed Cabbage, Carrot, Butternut Squash, Spring Green), Peas, Preserved Lemon Dressing (Extra Virgin Olive Oil, Water, Lemon Juice, Ginger, Agave Syrup, Salt, Tapioca Starch, Pea Protein, Preserved Lemon (Lemon, Salt), Spirit Vinegar, Raw Cider Vinegar, Garlic, Citrus Fibre, Citric Acid, Turmeric, Black Pepper), Mint, Parsley, Spring Onion), CHARGRILLED CHICKEN (Chicken Thigh, Salt, Dextrose, Rapeseed Oil), DAIRY AIOLI (Natural Greek Style Yogurt (Cow's MILK), Rapeseed Oil, Water, Garlic Purée, Salted Free Range EGG Yolk (Free Range EGG Yolk, Salt), Free Range EGG, Lemon Juice, Spirit Vinegar, Cornflour, Sea Salt), LEMON WEDGE, MIXED SEEDS (Sunflower Seeds, Pumpkin Seeds, Hulled Hemp Seeds, Chia Seeds, Rapeseed, Golden Linseed, Brown Linseed, Poppyseeds), PARSLEY, MINT.",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Aioli Chicken Big Box | allergens: Soya, Egg, Milk, Celery"
+  },
+  {
+   "category": "All Day - From 11am / LEON Boxes",
+   "name": "Brazilian Black Beans Small",
+   "description": "A vegan take on the traditional Brazilian feijoada. Slowly simmered black beans, carrots and onions, with sweet and smoked paprika, and oregano. Served on brown rice. Ingredients: COOKED BROWN RICE (Long Grain Rice, Tamari (SOYA Beans, Water, Sea Salt, Koji), Lemon Juice, Olive Oil), BLACK BEAN STEW (Water, Black Beans, Onion, Carrot, Leeks, Rapeseed Oil, CELERY, Tamari (Water, SOYA Beans, Salt, Spirit Vinegar), Garlic Purée, Sweet Paprika, Tomato Purée, Red Wine Vinegar, Vegan Chicken Flavour Stock (Yeast Extract, Dried Glucose Syrup, Salt, Rapeseed Oil, Carrot Extract, Onion Powder, Tomato Powder), Smoked Paprika, Chipotle Powder, Oregano, Bay Leaves), PARSLEY, MINT.",
+   "contains": [
+    "soy",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Brazilian Black Beans Small | allergens: Celery, Soya"
+  },
+  {
+   "category": "All Day - From 11am / Wraps",
+   "name": "The Christmas Wrap",
+   "description": "Spiced turkey kofte with fennel & cabbage slaw, cranberry, chillli & orange relish and touch of LEON Aioli, all wrapped up in a soft khobez bread. Your Christmas wrapped. Ingredients: $14",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "The Christmas Wrap | allergens: Egg, Gluten (Wheat), Milk"
+  },
+  {
+   "category": "All Day - From 11am / Wraps",
+   "name": "Chicken Aioli Wrap",
+   "description": "Chargrilled chicken wrapped up with LEON Aioli, fresh tomato, gherkins, peppery rocket and fragrant mint. A LEON Classic. Ingredients: MARINATED CHARGILLED CHICKEN (Chargrilled Chicken (Chicken Thigh, Salt, Dextrose), Garlic Marinade (Extra Virgin Olive Oil, Garlic Purée, Maple Syrup, Lemon Juice, Sea Salt, Parsley)), KHOBEZ (WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Thiamin, Folic Acid), Water, Sugar, Yeast, Salt), DAIRY AIOLI (Natural Greek Style Yogurt (Cow's MILK), Rapeseed Oil, Water, Garlic Purée, Salted Free Range EGG Yolk (Free Range EGG Yolk, Salt), Free Range EGG, Lemon Juice, Spirit Vinegar, Cornflour, Sea Salt), TOMATO, SALAD LEAF, GHERKINS (Gherkins, Water, Spirit Vinegar, Salt), MINT.",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Aioli Wrap | allergens: Gluten (Wheat), Egg, Milk"
+  },
+  {
+   "category": "All Day - From 11am / Wraps",
+   "name": "Grilled Halloumi Wrap",
+   "description": "Hallou, it’s Mi. Grilled Cypriot halloumi wrapped up with LEON Aioli, LEON Ketchup, fresh herbs, tangy pickles, and juicy beef tomato. Ingredients: KHOBEZ (WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Thiamin, Niacin), Water, Sugar, Yeast, Salt), HALLOUMI (Cow's MILK, Sheep's MILK, Goats' MILK, Salt, Vegetarian Rennet, Mint), TOMATOES, SALAD LEAF, DAIRY AIOLI (Natural Greek Style Yogurt (Cow's MILK), Rapeseed Oil, Water, Garlic Puree, Salted Free Range EGG Yolk (Free Range EGG Yolk, Salt), Free Range EGG, Lemon Juice, Spirit Vinegar, Cornflour, Sea Salt), LEON KETCHUP (Tomatoes, Mango Chutney (Sugar, Mango, Sugarcane Vinegar, Salt, Chilli, Ginger, Garlic), Water, Onion, Sun Dried Tomato Puree (Water, Sun Dried Tomatoes (Sun Dried Tomatoes, Salt), Sunflower Oil, White Wine Vinegar), Tomato Paste, Cornflour, Rapeseed Oil, Red Chilli Puree, Roast Vegetable Stock (Water, Leeks, Onions, Carrots, Parsley, Bay Leaf, Black Pepper), Spirit Vinegar, Black Onion Seeds, Ground Cumin, Garlic Puree, Fenugreek, Salt, Chipotle Chilli, CELERY Salt, Black Pepper, Smoked Paprika, Ground Ginger, Cardamom, Chilli), GHERKINS (Gherkins, Water, Spirit Vinegar, Salt), PARSLEY, MINT.",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Halloumi Wrap | allergens: Celery, Gluten (Wheat), Milk, Egg"
+  },
+  {
+   "category": "All Day - From 11am / Wraps",
+   "name": "Fish Finger Wrap",
+   "description": "Sustainably sourced pollock fish finger with rocket and our greatest ever tartare sauce, made with gherkins, capers & fresh herbs. Ingredients: FISH FINGER (Pollock (FISH) (60%), Wheat Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin), Rapeseed Oil, Water, WHEAT Starch, Durum WHEAT Semolina, Maize Starch, WHEAT Gluten, Rice Flour, Salt, WHEAT Flour, Yeast, Yeast Extract, Onion Powder, Paprika Extract, Raising Agent: Ammonium Carbonate), KHOBEZ (WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Thiamin, Niacin), Water, Sugar, Yeast, Salt)), FENNEL SLAW (Fennel Slaw (White Cabbage, Fennel), Preserved Lemon Dressing (Extra Virgin Olive Oil, Water, Lemon Juice, Ginger, Agave Syrup, Salt, Tapioca Starch, Pea Protein, Preserved Lemon (Lemon, Salt), Spirit Vinegar, Raw Cider Vinegar, Garlic, Citrus Fibre, Citric Acid, Turmeric, Black Pepper), Dill), TARTARE SAUCE (Vegan Mayonnaise (Rapeseed Oil, Water, MUSTARD Seeds, Spirit Vinegar, Sugar, Starch, Salt, Plant Fibre (Corn, Flaxseed), Lemon Juice From Concentrate, Faba Bean Protein, Spice), Gherkins (Gherkins, Water, Spirit Vinegar, Sugar, Salt), Capers (Water, Salt, Acidity Regulator: Acetic Acid), Chopped Herbs (Dill, Flat Parsley, Tarragon), Wholegrain MUSTARD (Water, MUSTARD Seeds, Vinegar (SULPHITES), Salt), Garlic Purée, Maple Syrup, Lemon Zest), PICKLED ONION (Red Onion, Cider Vinegar, Water, Sugar, Beetroot Juice, Salt, Allspice, Coriander Seeds, Black Pepper). Although every care has been taken to remove bones some may remain.",
+   "contains": [
+    "gluten",
+    "fish",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Fish Finger Wrap | allergens: Fish, Gluten (Wheat), Mustard, Sulphur dioxide"
+  },
+  {
+   "category": "All Day - From 11am / Wraps",
+   "name": "Crunchy Korean Chicken Wrap",
+   "description": "Our very own crispy chicken nuggets with spicy & crunchy kimchi slaw, and a kick of LEON Korean Mayo. Wrap it up, crunch it down. Ingredients: CHICKEN NUGGETS (Chicken Thigh 62%, Rice Flour, Maize Flour, Sunflower Oil, Gram Flour, Starches (Maize, Potato), Salt, Amaranth Flour, Teff Flour, Dried Glucose Syrup (Derived From Maize), Dextrose (Derived From Maize), Spices (Sage, Pepper)), KIMCHI SLAW (Slaw Mix (Mixed Cabbage, Carrot, Butternut Squash, Spring Green, Chives), Kimchi (White Cabbage, Carrot, Daikon, Spring Onion, Apple, Salt, Red Chilli, SOYA Sauce (SOYA Beans, Water, Salt), Chilli Powder, Ginger, Garlic, Live Cultures), Parsley, Mint), KHOBEZ (WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Thiamin, Niacin), Water, Sugar, Yeast, Salt), KOREAN STYLE MAYO (Natural Greek Style Yoghurt (Cow’s MILK), Rapeseed Oil, Gochujang Style Paste (Glucose Syrup, Fructose, White Wine Vinegar, Salted Black Beans (SOYA Beans, Salt), Red Pepper Juice Concentrate, Sugar, Water, Rapeseed Oil, SOYA Sauce (Water, SOYA Beans, Salt, Spirit Vinegar), Onion Juice Concentrate, Salt, Onion Powder, Cayenne Pepper, Colour: Paprika Extract; Tomato Powder, Rice Flour), Water, Garlic Purée, Cornflour, Salted Free Range EGG Yolk (Free Range EGG Yolk, Salt), Lemon Juice, Free Range EGG, Spirit Vinegar, Sea Salt).​",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Crunchy Korean Chicken Wrap | allergens: Gluten (Wheat), Soya, Milk, Egg"
+  },
+  {
+   "category": "All Day - From 11am / Superfood Salads",
+   "name": "Levantine Squash Salad",
+   "description": "Butternut squash glazed with white miso, agave, chilli and nigella seeds, served with spiced Puy lentils, quinoa and fresh rocket. Finished with pomegranate seeds and zesty preserved lemon dressing. Ingredients: MISO SQUASH AND GRAINS (Miso Squash (Butternut Squash, Agave Syrup, Rice Wine Vinegar (Water, Rice, Salt), Nigella Seeds, Spring Onions, Miso Paste (Water, SOY beans, Rice, Salt), Sea Salt, Garlic Powder, Crushed Chillies), Spiced Puy Lentils & Quinoa (Puy Lentils (Water, Puy Lentils, Extra Virgin Olive Oil, Smoked Paprika, Curry Powder (Coriander, Paprika, Turmeric, Cinnamon, Kashmiri Chilli, Ginger, Cumin, Black Pepper, Yellow MUSTARD, Cardamom, Nutmeg, Cloves, Salt, Sugar, Garlic, Onion), Salt), Cooked White Quinoa (Water, White Quinoa, Smoked Paprika, Curry Powder (Coriander, Paprika, Turmeric, Cinnamon, Kashmiri Chilli, Ginger, Cumin, Black Pepper, Yellow MUSTARD, Cardamom, Nutmeg, Cloves, Salt, Sugar, Garlic, Onion), Salt, Thyme), Mixed Seeds (Sunflower Seeds, Pumpkin Seeds, Hulled Hemp Seeds, Chia Seeds, Rapeseed, Golden Linseed, Brown Linseed, Poppyseeds), Dill, Parsley, Mint), SALAD LEAF, PRESERVED LEMON DRESSING (Extra Virgin Olive Oil, Water, Lemon Juice, Ginger, Agave Syrup, Salt, Tapioca Starch, Pea Protein, Preserved Lemon (Lemon, Salt), Spirit Vinegar, Raw Cider Vinegar, Garlic, Citrus Fibre, Citric Acid, Turmeric, Black Pepper), POMEGRANATE SEEDS.",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Levantine Squash Salad | allergens: "
+  },
+  {
+   "category": "All Day - From 11am / Superfood Salads",
+   "name": "The Original Superfood Salad",
+   "description": "Back to what’s been at the heart of LEON since 2004. Broccoli, feta and avocado on a bed of quinoa, cucumber, peas and fresh mint, lifted with preserved lemon, turmeric, and extra virgin olive oil dressing. A much-loved dish, brought back and refreshed for today. Ingredients: QUINOA MIX (Cooked White Quinoa (Water, White Quinoa), Mint, Parsley), PEAS, BROCCOLI, CUCUMBER, AVOCADO, FETA (Sheep’s MILK, Goat’s MILK, Salt, Microbial Rennet, Starter Culture), PRESERVED LEMON DRESSING (Extra Virgin Olive Oil, Water, Lemon Juice, Ginger, Agave Syrup, Salt, Tapioca Starch, Pea Protein, Preserved Lemon (Lemon, Salt), Spirit Vinegar, Raw Cider Vinegar, Garlic, Citrus Fibre, Acidity Regulator: Citric Acid; Turmeric, Black Pepper), MIXED SEEDS (Sunflower Seeds, Pumpkin Seeds, Hulled Hemp Seeds, Chia Seeds, Rapeseed, Golden Linseed, Brown Linseed, Poppyseeds), PARSLEY, MINT.",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "The Original Superfood Salad | allergens: Milk"
+  },
+  {
+   "category": "All Day - From 11am / Superfood Salads",
+   "name": "Chicken & Avocado Superfood Salad",
+   "description": "Chargrilled chicken on a base of quinoa and leafy greens - spinach, rocket and cos - tossed with avocado, parsley, dill, mint and spring onions. Finished with LEON Aioli, pickled onions and a wedge of lemon. A sun-drenched salad designed to transport you straight to the Mediterranean. Ingredients: CHARGRILLED CHICKEN (Chicken Thigh, Salt, Dextrose, Rapeseed Oil), SALAD LEAF, QUINOA MIX (Cooked White Quinoa (Water, White Quinoa), Mint, Parsley), CUCUMBER, AVOCADO, PEAS, DAIRY AIOLI (Natural Greek Style Yogurt (Cow's MILK), Rapeseed Oil, Water, Garlic Purée, Salted Free Range EGG Yolk (Free Range EGG Yolk, Salt), Free Range EGG, Lemon Juice, Spirit Vinegar, Cornflour, Sea Salt), PICKLED ONION (Red Onion, Cider Vinegar, Water, Sugar, Beetroot Juice, Salt, Allspice, Coriander Seeds, Black Pepper), LEMON WEDGE, SPRING ONION, MIXED SEEDS (Sunflower Seeds, Pumpkin Seeds, Hulled Hemp Seeds, Chia Seeds, Rapeseed, Golden Linseed, Brown Linseed, Poppyseeds), PARSLEY, MINT, DILL.",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Chicken & Avocado Superfood Salad | allergens: Milk, Egg"
+  },
+  {
+   "category": "All Day - From 11am / Burgers",
+   "name": "Aji Verde Crispy Chicken Burger",
+   "description": "Crispy chicken thigh with vibrant Aji Verde - a fresh, creamy and herby Peruvian-inspired sauce made with jalapeño, aji amarillo, coriander and lime for a zingy chilli lift. Topped with crunchy fennel and cabbage slaw and tangy gherkins in a golden sourdough bun. Ingredients: CRISPY CHICKEN THIGH PATTY (Chicken Thigh (61%), Rice Flour, Maize Flour, Sunflower Oil, Gram Flour, Starches (Maize, Potato), Salt, Amaranth Flour, Teff Flour, Dried Glucose Syrup (Derived From Maize), Dextrose (Derived From Maize), Spices (Sage, Pepper)), SOURDOUGH BURGER BUN (White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Shortening (Emulsifier: Mono- And Diglycerides Of Fatty Acids; Rapeseed Oil), Sugar, White Sourdough (White WHEAT Flour, Water), Yeast, Salt, Enzymes, Bread Improver (WHEAT Flour, Flour Treatment Agent: Ascorbic Acid), Glaze (Pea Protein, Dextrose)), FENNEL SLAW (Fennel Slaw (White Cabbage, Fennel), Preserved Lemon Dressing (Extra Virgin Olive Oil, Water, Lemon Juice, Ginger, Agave Syrup, Salt, Tapioca Starch, Pea Protein, Preserved Lemon (Lemon, Salt), Spirit Vinegar, Raw Cider Vinegar, Garlic, Citrus Fibre, Citric Acid, Turmeric, Black Pepper), Dill), AJI VERDE (Vegan Mayo (Rapeseed Oil, Water, MUSTARD Seeds, Spirit Vinegar, Sugar, Starch, Salt, Plant Fibre (Corn, Flaxseed), Lemon Juice Concentrate, Faba Bean Protein, Spice), Coriander, Jalapeño, Aji Amarillo Paste (Aji Amarillo Chilli, Water, Vinegar, Salt), Pomace Oil (Refined Pomace Oil, Virgin Olive Oil), Sea Salt, Hard Cheese (Pasteurised Cow's MILK, Salt, Microbial Rennet, Starter Culture), Lime Juice, Cider Vinegar (Cider Vinegar, Water), GHERKINS (Gherkins, Water, Spirit Vinegar, Salt).",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Aji Verde Crispy Chicken Burger | allergens: Gluten (Wheat), Milk, Mustard"
+  },
+  {
+   "category": "All Day - From 11am / Burgers",
+   "name": "Chargrilled Chicken Burger",
+   "description": "Chargrilled chicken thigh, creamy tarragon mayo, fresh tomato, crisp salad leaves, and pickled gherkins unite in a golden sourdough bun. Ingredients: SOURDOUGH BURGER BUN (White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin), Water, Shortening (Emulsifier: Mono- And Diglycerides Of Fatty Acids; Rapeseed Oil), Sugar, White Sourdough (White WHEAT Flour, Water), Yeast, Salt, Enzymes, Bread Improver (WHEAT Flour, Flour Treatment Agent: Ascorbic Acid), Glaze (Pea Protein, Dextrose)), CHARGRILLED CHICKEN (Chicken Thigh, Salt, Dextrose), TOMATO, TARRAGON MAYONNAISE (Rapeseed Oil, Water, Spirit Vinegar, Salted Free Range EGG Yolk (Free Range EGG Yolk, Salt), Horseradish, Cornflour, Free Range EGG, Tarragon, Salt, Dijon MUSTARD (Water, MUSTARD Seed, Spirit Vinegar, Salt), Lemon Juice), GHERKINS (Gherkins, Water, Spirit Vinegar, Salt), SALAD LEAF.",
+   "contains": [
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Chargrilled Chicken Burger | allergens: Gluten (Wheat), Egg, Mustard"
+  },
+  {
+   "category": "All Day - From 11am / Burgers",
+   "name": "LOVe Burger",
+   "description": "Our seriously succulent plant patty is topped with our LOVe Burger sauce, fresh tomato, salad leaves, tangy pickles, and a slice of mature cheddar flavour vegan cheeze. It's love at first bite. Ingredients: SOURDOUGH BURGER BUN (White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin), Water, Shortening (Emulsifier: Mono- And Diglycerides Of Fatty Acids; Rapeseed Oil), Sugar, White Sourdough (White WHEAT Flour, Water), Yeast, Salt, Enzymes, Bread Improver (WHEAT Flour, Flour Treatment Agent: Ascorbic Acid), Glaze (Pea Protein, Dextrose)), VEGAN PATTY (Shiitake Mushroom (Naturally Occurring SULPHITES), Water, Coconut Oil, Isolated SOY Protein, Glutinous Rice Flour, Onion, Tapioca Flour, Tomato Paste, Yeast Extract (Yeast Extract, Salt), Gluten Free SOY Sauce (Water, SOYbeans, Salt, Sugar, Corn Starch), Garlic Powder, Salt, Mushroom Powder), TOMATO, VEGAN CHEDDAR-STYLE SLICE (Water, Modified Starch, Coconut Oil, Sea Salt, Natural Flavourings, Rowanberry Extract, Acidity Regulator: Citric Acid, Olive Extract, Colour: B-Carotene, Vitamin B12), VEGAN BURGER SAUCE (Rapeseed Oil, Water, Garlic Purée, Agave Syrup, Spirit Vinegar, Tomato Paste, American Style MUSTARD (Water, Spirit Vinegar, MUSTARD Flour, MUSTARD Husk, Sea Salt, Turmeric, Paprika, Garlic Powder), Lemon Juice, Dill, Cornflour, Tapioca Starch, Salt, Red Chilli Purée, Yeast Protein, Flavouring: Lactic Acid; Cayenne Pepper, Red Chilli Purée), VEGAN MUSTARD MAYO (Rapeseed Oil, Water, American Style MUSTARD (Water, Spirit Vinegar, MUSTARD Flour, MUSTARD Husk, Sea Salt, Turmeric, Paprika, Garlic Powder), Agave Syrup, Cider Vinegar, English MUSTARD (Water, MUSTARD Flour, Sea Salt, Pimento, Turmeric), Salt, Worcester Sauce (Water, Black Treacle, Spirit Vinegar, Tamarind Concentrate, Salt, Onion Powder, Garlic Powder, White Pepper, Pimento, Ginger, Paprika, Clove), Citrus Fibre, Yeast Protein, Cayenne Pepper), GHERKINS (Gherkins, Water, Spirit Vinegar, Salt), SALAD LEAF.",
+   "contains": [
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "LOVe Burger | allergens: Gluten (Wheat), Mustard, Soya"
+  },
+  {
+   "category": "All Day - From 11am / Sides",
+   "name": "Aji Verde Chicken Mezze",
+   "description": "Chargrilled chicken topped with fresh, creamy and herby Peruvian-inspired Aji Verde sauce, made with jalapeño, aji amarillo, coriander and lime for a zingy chilli lift. Finished with a sprinkling of fresh mint and parsley. Ingredients: CHARGRILLED CHICKEN (Chicken Thigh, Salt, Dextrose, Rapeseed Oil), AJI VERDE (Vegan Mayo (Rapeseed Oil, Water, MUSTARD Seeds, Spirit Vinegar, Sugar, Starch, Salt, Plant Fibre (Corn, Flaxseed), Lemon Juice Concentrate, Faba Bean Protein, Spice), Coriander, Jalapeño, Aji Amarillo Paste (Aji Amarillo Chilli, Water, Vinegar, Salt), Pomace Oil (Refined Pomance Oil, Virgin Olive Oil), Sea Salt, Hard Cheese (Pasteurised Cow's MILK, Salt, Microbial Rennet, Starter Culture), Lime Juice, Cider Vinegar (Cider Vinegar, Water), PARSLEY, MINT.",
+   "contains": [
+    "milk",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Aji Verde Chicken Mezze | allergens: Milk, Mustard"
+  },
+  {
+   "category": "All Day - From 11am / Sides",
+   "name": "Charred Broccoli with Preserved Lemon",
+   "description": "Charred broccoli marinated with garlic, parsley and extra-virgin olive oil, topped with preserved lemon dressing and a toasted seven-seed mix. Ingredients: ROASTED MARINATED BROCCOLI (Broccoli, Garlic Marinade (Extra Virgin Olive Oil, Garlic Purée, Maple Syrup, Lemon Juice, Sea Salt, Parsley)), PRESERVED LEMON DRESSING (Extra Virgin Olive Oil, Water, Lemon Juice, Ginger, Agave Syrup, Salt, Tapioca Starch, Pea Protein, Preserved Lemon (Lemon, Salt), Spirit Vinegar, Raw Cider Vinegar, Garlic, Citrus Fibre, Acidity Regulator: Citric Acid; Turmeric, Black Pepper), SEVEN SEED MIX (Sunflower Seeds, Pumpkin Seeds, Hulled Hemp, Chia Seeds, Rapeseed, Golden Linseed, Brown Linseed)",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Charred Broccoli with Preserved Lemon | allergens: "
+  },
+  {
+   "category": "All Day - From 11am / Fries",
+   "name": "Baked Fries",
+   "description": "Baked. Crispy. Criss-cut. We won’t waffle on. Ingredients: Potatoes (77%), Coating (Maize Flour, Potato Starch, Rice Flour, OAT Flour (Gluten- Free), Salt, Spices (Chilli Pepper, Cayenne Pepper, Paprika, Cumin Seed, Black Pepper, Turmeric), Garlic Powder, Onion Powder, Yeast Extract, Spice Extract: Paprika, Natural Black Pepper Flavour), Vegetable Oil (Sunflower, Rapeseed in Varying Proportions).",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Baked Fries | allergens: "
+  },
+  {
+   "category": "All Day - From 11am / Sides",
+   "name": "GFC - Crispy Chicken Nuggets",
+   "description": "Crispy gluten-free chicken thigh nuggets. Ingredients: GLUTEN FREE CHICKEN NUGGETS (Chicken Thigh 62%, Rice Flour, Maize Flour, Sunflower Oil, Gram Flour, Starches (Maize, Potato), Salt, Amaranth Flour, Teff Flour, Dried Glucose Syrup (Derived From Maize), Dextrose (Derived From Maize), Spices (Sage, Pepper)).​",
+   "contains": [],
+   "may_contain": [],
+   "raw": "GFC - Crispy Chicken Nuggets | allergens: "
+  },
+  {
+   "category": "All Day - From 11am / Sides",
+   "name": "Cheddar & Black Pepper Mac Bites",
+   "description": "Crispy, cheesy vintage cheddar bites, seasoned with cracked black pepper. Easy breezy, mac 'n' cheesy. Ingredients: CHEDDAR & BLACK PEPPER MAC BITES (Gluten-Free Macaroni Pasta (19%) (Rice Flour, Water, Chickpea Flour, Emulsifier: Mono- And Diglycerides Of Fatty Acids), Vintage Cheddar (11%) (Cow's MILK), Rice Flour, Gram Flour, Water, Rapeseed Oil, Mozzarella Cheese (6%) (Cow's MILK), Sweet Potato (5%), Maize Starch, Waxy Maize Starch, Maize Flour, Potato Starch, Skimmed MILK Powder, Faba Bean Protein, Butter (Cow's MILK), Salt, Black Pepper, Dextrose, Raising Agents: Disodium Diphosphate, Sodium Bicarbonate; Yeast Extract). ​",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Cheddar & Black Pepper Mac Bites | allergens: Milk"
+  },
+  {
+   "category": "All Day - From 11am / Sides",
+   "name": "LEON Slaw",
+   "description": "Shredded cabbage and carrot, with peas, butternut squash, spring greens and herbs tossed in a preserved lemon dressing. Garnished with gut-friendly seed mix. Ingredients: SLAW (Slaw Mix (Mixed Cabbage, Carrot, Butternut Squash, Spring Green), Peas, Preserved Lemon Dressing (Extra Virgin Olive Oil, Water, Lemon Juice, Ginger, Agave Syrup, Salt, Tapioca Starch, Pea Protein, Preserved Lemon (Lemon, Salt), Spirit Vinegar, Raw Cider Vinegar, Garlic, Citrus Fibre, Citric Acid, Turmeric, Black Pepper), Mint, Parsley, Spring Onion), SEVEN SEED MIX (Sunflower Seeds, Pumpkin Seeds, Hulled Hemp, Chia Seeds, Rapeseed, Golden Linseed, Brown Linseed).",
+   "contains": [],
+   "may_contain": [],
+   "raw": "LEON Slaw | allergens: "
+  },
+  {
+   "category": "All Day - From 11am / Sauces",
+   "name": "Korean Mayo",
+   "description": "Our Korean-style mayo, made with gochujang. Ingredients: INGREDIENTS: Natural Greek Style Yoghurt (Cow's MILK), Rapeseed Oil (26.3%), Gochujang Style Paste (Glucose Syrup, Fructose, White Wine Vinegar, Salted Black Beans (SOYA Beans, Salt), Red Pepper Juice Concentrate, Sugar, Water, Rapeseed Oil, SOY Sauce (Water, SOYA Beans, Salt, Spirit Vinegar), Onion Juice Concentrate, Salt, Onion Powder, Cayenne Pepper, Colour: Paprika Extract, Tomato Powder, Rice Flour), Water, Garlic Purée, Salted EGG Yolk (EGG Yolk (1.8%), Salt), Lemon Juice, EGG (1.5%), Spirit Vinegar, Cornflour, Sea Salt.",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Korean Mayo | allergens: Egg, Milk, Soya"
+  },
+  {
+   "category": "All Day - From 11am / Sauces",
+   "name": "Vegan Garlic Aioli",
+   "description": "Our vegan aioli made with faba bean instead of egg. And lots of garlic. Ingredients: Water, Rapeseed Oil, Dairy Free Vegan Alternative to Soft Cheese (Water, Coconut Oil, SOYA Protein Concentrate, Salt, Sugar, Calcium, Acidity Regulator: Lactic Acid, Thickener: Carrageenan, Natural Flavourings), Garlic Puree, Cornflour, Lemon Juice, Faba Bean Protein, Spirit Vinegar, Tapioca Starch, Salt, Flavouring: Lactic Acid.",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Vegan Garlic Aioli | allergens: Soya"
+  },
+  {
+   "category": "All Day - From 11am / Sauces",
+   "name": "Chilli Sauce",
+   "description": "This smoky chilli sauce has been on our restaurant menu since we started in 2004. Ingredients: CHILLI SAUCE - (Tomatoes, Red Chilli Puree, Tomato Paste, Onion, Spirit Vinegar, Water, Muscovado Sugar, Rapeseed Oil, Celery Salt, Roast Vegetable Stock (Water, Leek, Onion, Carrot, Parsley, Bay Leaves, Whole Black Pepper), Smoked Paprika, Sea Salt, Chipotle Chilli, Chilli).",
+   "contains": [
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Chilli Sauce | allergens: Celery"
+  },
+  {
+   "category": "All Day - From 11am / Sauces",
+   "name": "Tomato Ketchup",
+   "description": "The classic. Ingredients: LEON KETCHUP (Tomatoes, Mango Chutney (Sugar, Mango, Sugarcane Vinegar, Salt, Chilli, Ginger, Garlic),Water, Onion, Sun Dried Tomato Puree (Water, Sundried Tomatoes (Sundried Tomatoes, Salt), Sunflower Oil,White Wine Vinegar),Tomato Paste, Cornflour, Rapeseed Oil, Red Chilli Puree, Roast Vegetable Stock (Water, Leeks, Onions, Carrots, Parsley, Bay Leaf, Black Pepper), Spirit Vinegar, Black Onion Seeds, Ground Cumin, Garlic Puree, Fenugreek, Salt, Chipotle Chilli, Celery Salt, Black Pepper, Smoked Paprika, Ground Ginger, Cardamom, Chilli).",
+   "contains": [
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Tomato Ketchup | allergens: Celery"
+  },
+  {
+   "category": "Kids'",
+   "name": "GFC – Crispy Chicken Nuggets & Baked Fries",
+   "description": "Crispy chicken thigh nuggets served with LEON Baked Fries, cherry tomatoes and fresh peas. Kid-approved and wonderfully crispy. Ingredients: GLUTEN FREE CHICKEN (Chicken Thigh 62%, Rice Flour, Maize Flour, Sunflower Oil, Gram Flour, Starches (Maize, Potato), Salt, Amaranth Flour, Teff Flour, Dried Glucose Syrup (Derived From Maize), Dextrose (Derived From Maize), Spices (Sage, Pepper)), LEON BAKED FRIES (Potatoes (77%), Coating (Maize Flour, Potato Starch, Rice Flour, OAT Flour (Gluten Free), Salt, Spices (Chilli Pepper, Cayenne Pepper, Paprika, Cumin Seed, Black Pepper, Turmeric), Garlic Powder, Onion Powder, Yeast Extract, Spice Extract (Paprika), Natural Black Pepper Flavour) , Vegetable Oil (Sunflower , Rapeseed In Varying Proportions)), CHERRY TOMATOES, PEAS, HEINZ TOMATO KETCHUP (Tomatoes, Spirit Vinegar, Sugar, Salt, Spice and Herb Extracts (CELERY), Spice). Although every care has been taken to remove bones some may remain",
+   "contains": [
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "GFC – Crispy Chicken Nuggets & Baked Fries | allergens: Celery"
+  },
+  {
+   "category": "Kids' / Kids' All Day",
+   "name": "Falafel Rice Box",
+   "description": "A plant-packed veggie treat for little ones. Falafel served with sliced tomato, peas, brown rice, and ketchup. Ingredients: COOKED BROWN RICE (Long Grain Rice, Tamari (SOYA Beans, Water, Sea Salt, Koji), Lemon Juice, Vegetable Oil (Olive Oil, Sunflower Oil In Varying Proportions)), CHERRY TOMATOES, FALAFEL (Chickpeas, Broad Beans, Red Onions, Edamame (SOYA) Beans, Broccoli, Spinach, Chickpea Flour, Parsley, Spring Onions, Salt, Nigella Seeds, Ground Cumin, Garlic Powder, Ground Coriander, Gluten Free Baking Powder (Rice Flour, Raising Agents: Sodium Dihydrogen Diphosphate, Sodium Bicarbonate)), PEAS, HEINZ TOMATO KETCHUP (Tomatoes, Spirit Vinegar, Sugar, Salt, Spice and Herb Extracts (CELERY), Spice).​",
+   "contains": [
+    "soy",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Falafel Rice Box | allergens: Soya, Celery"
+  },
+  {
+   "category": "Kids' / Kids' All Day",
+   "name": "Chargrilled Chicken Rice Box",
+   "description": "Chargrilled chicken thigh pieces on LEON brown rice, served with peas, sliced tomato, and a pot of ketchup. A balanced meal to keep those little ones fuelled. Ingredients: COOKED BROWN RICE (Long Grain Rice, Tamari (SOYA Beans, Water, Sea Salt, Koji), Lemon Juice, Vegetable Oil (Olive Oil, Sunflower Oil In Varying Proportions)), TOMATOES, MARINATED CHARGILLED CHICKEN (Chargrilled Chicken (Chicken Thigh, Salt, Dextrose), Garlic Marinade (Extra Virgin Olive Oil, Garlic Purée, Maple Syrup, Lemon Juice, Sea Salt, Parsley)), PEAS, HEINZ TOMATO KETCHUP (Tomatoes, Spirit Vinegar, Sugar, Salt, Spice and Herb Extracts (CELERY), Spice).",
+   "contains": [
+    "soy",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Chargrilled Chicken Rice Box | allergens: Celery, Soya"
+  },
+  {
+   "category": "Bits in Between / Cakes",
+   "name": "Better Brownie",
+   "description": "Proof that you can have your cake and eat it. A gluten-free treat made with dark chocolate (70% cocoa), coffee, almonds and orange zest. Ingredients: Dark Chocolate (Cocoa Mass, Sugar, Cocoa Butter, Emulsifier (Soya Lecithin), Natural Vanilla Flavouring), Chocolate Chips (Sugar, Cocoa Mass, Cocoa Butter, Emulsifier (Soya Lecithin), Natural Vanilla Flavouring), Salted Butter (Butter (Cow's Milk), Salt), Dark Chocolate (Cocoa Mass, Sugar, Emulsifier (Soya Lecithin), Natural Vanilla Flavouring), Free Range Egg, Ground Almonds, Dark Brown Sugar, Nibbed Almonds, Honey, Orange Peel, Orange Oil, Ground Arabica and Robusta Coffee, Salt.",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Better Brownie | allergens: Egg, Milk, Nuts (Almonds), Soya"
+  },
+  {
+   "category": "Bits in Between / Cakes",
+   "name": "Lemon Ginger Crunch",
+   "description": "This isn't a lemon drizzle. It's a lemon storm. Ground almonds with lemon juice and zest on a ginger base. Ingredients: Salted Butter (Milk), Ground Almonds, Caster Sugar, Gluten Free Maize Flour, Light Brown Sugar, Free Range Egg, Lemon Curd Filling - (Cane Sugar, Lemon Juice, Free Range Egg, Free Range Egg Yolk, Salted Butter (Milk), Gelling Agent, Citrus Pectin, Acidity Regulator: Citric Acid, Lemon Zest, Lemon Oil), Milled Golden Flaxseed, Nibbed Almonds, Rice Flour, Lemon Peel, Crystallised Ginger (Ginger, Sugar), Demerara Sugar, Ground Ginger, Lemon Oil, Salt",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut"
+   ],
+   "may_contain": [],
+   "raw": "Lemon Ginger Crunch | allergens: Egg, Milk, Nuts (Almonds)"
+  },
+  {
+   "category": "Bits in Between / Cakes",
+   "name": "LEON Chocolate Chip Cookie",
+   "description": "Freshly baked chocolate chip cookie. Accept our cookies. Ingredients: Gluten Free Flour Blend (Rice, Potato, Tapioca, Maize, Buckwheat), Butter (Cow's MILK), Chocolate Chips (Cocoa Mass, Sugar, Cocoa Butter, Fat Reduced Cocoa Powder, Emulsifier: SOYA Lecithin), Golden Caster Sugar, Free Range EGGS, Light Brown Sugar, Dark Brown Sugar, Raising Agent: Baking Soda; Salt, Vanilla Extract (Water, Alcohol, Sugar, Vanilla Bean Extractives), Stabiliser: Xanthan Gum.",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "LEON Chocolate Chip Cookie | allergens: Egg, Milk, Soya"
+  },
+  {
+   "category": "Breakfast - Until 11am / Bigger Breakfasts ",
+   "name": "Sando Claus ",
+   "description": "British Cumberland sausage, bacon, festive cranberry, chilli and orange relish and a rich truffle Gruyère sauce. All in a lightly toasted sourdough bun. This one is definitely on his NICE list. Ingredients: $14",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Sando Claus  | allergens: Gluten (Wheat), Milk"
+  },
+  {
+   "category": "Breakfast - Until 11am / Bigger Breakfasts ",
+   "name": "Halloumi, Egg & Avo Sando",
+   "description": "Grilled Cypriot halloumi, freshly smashed avocado, a jammy egg, spinach leaves, LEON Ketchup & Chilli Sauce, stacked in a toasted sourdough bun. Ingredients: HALLOUMI (Cow's MILK, Sheep's MILK, Goat's MILK, Salt, Vegetarian Rennet, Mint), SOURDOUGH BURGER BUN (White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Shortening (Emulsifier: Mono- And Diglycerides Of Fatty Acids; Rapeseed Oil), Sugar, White Sourdough (White WHEAT Flour, Water), Yeast, Salt, Enzymes, Bread Improver (WHEAT Flour, Flour Treatment Agent: Ascorbic Acid), Glaze (Pea Protein, Dextrose)), FREE RANGE EGG, SMASHED AVOCADO (Avocado, Lemon Juice), LEON KETCHUP (Tomatoes, Mango Chutney (Sugar, Mango, Sugarcane Vinegar, Salt, Chilli, Ginger, Garlic), Water, Onion, Sundried Tomato Purée (Water, Sundried Tomatoes (Sundried Tomatoes, Salt), Sunflower Oil, White Wine Vinegar), Tomato Paste, Cornflour, Rapeseed Oil, Red Chilli Purée, Roast Vegetable Stock (Water, Leeks, Onions, Carrots, Parsley, Bay Leaf, Black Pepper), Spirit Vinegar, Black Onion Seeds, Ground Cumin, Garlic Purée, Fenugreek, Salt, Chipotle Chilli, CELERY Salt, Black Pepper, Smoked Paprika, Ground Ginger, Cardamom, Chilli), CHILLI SAUCE (Tomatoes, Red Chilli Purée, Tomato Paste, Onion, Spirit Vinegar, Water, Muscovado Sugar, Rapeseed Oil, CELERY Salt, Roast Vegetable Stock (Water, L",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Halloumi, Egg & Avo Sando | allergens: Gluten (Wheat), Egg, Milk, Celery"
+  },
+  {
+   "category": "Breakfast - Until 11am / Bigger Breakfasts ",
+   "name": "Korean Chicken & Egg Sando",
+   "description": "Crispy chicken, a jammy egg and our signature kimchi slaw, paired with Gochujang-style Mayo in a toasted sourdough bun. Ingredients: CRISPY CHICKEN THIGH PATTY (Chicken Thigh 61%, Rice Flour, Maize Flour, Sunflower Oil, Gram Flour, Starches (Maize, Potato), Salt, Amaranth Flour, Teff Flour, Dried Glucose Syrup (Derived From Maize), Dextrose (Derived From Maize), Spices (Sage, Pepper)), SOURDOUGH BURGER BUN (White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Shortening (Emulsifier: Mono- And Diglycerides Of Fatty Acids; Rapeseed Oil), Sugar, White Sourdough (White WHEAT Flour, Water), Yeast, Salt, Enzymes, Bread Improver (WHEAT Flour, Flour Treatment Agent: Ascorbic Acid), Glaze (Pea Protein, Dextrose)), FREE RANGE EGG, KIMCHI SLAW (Slaw Mix (Mixed Cabbage, Carrot, Butternut Squash, Spring Green, Chives), Kimchi (White Cabbage, Carrot, Daikon, Spring Onion, Apple, Salt, Red Chilli, SOYA Sauce (SOYA Beans, Water, Salt), Chilli Powder, Ginger, Garlic, Live Cultures), Parsley, Mint), KOREAN STYLE MAYO (Natural Greek Style Yoghurt (Cow’s MILK), Rapeseed Oil, Gochujang Style Paste (Glucose Syrup, Fructose, White Wine Vinegar, Salted Black Beans (SOYA Beans, Salt), Red Pepper Juice Concentrate, Sugar, Water, Rapeseed Oil, SOYA Sauce (Water, SOYA Beans, Salt, Spirit Vinegar), Onion Juice Concentrate, Salt, Onion Powder, Cayenne Pepper, Colour: Paprika Extract; Tomato Powder, Rice Flour), Water, Garlic Purée, Cornflour, Salted Free Range EGG Yolk (Free Range EGG Yolk, Salt), Lemon Juice, Free Range EGG, Spirit Vinegar, Sea Salt), SALAD LEAF",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Korean Chicken & Egg Sando | allergens: Gluten (Wheat), Egg, Milk, Soya"
+  },
+  {
+   "category": "Breakfast - Until 11am / Breakfast Boxes",
+   "name": "The Big Breakfast Box",
+   "description": "A breakfast feast. Bacon, gluten-free Cumberland sausage, two free-range poached eggs, grilled halloumi, saucy beans and roasted beef tomato. Ingredients: FREE RANGE EGGS, BAKED BEANS (Tomatoes, Haricot Beans, Onion, Rapeseed Oil, Tomato Paste, Water, Granulated Sugar, Salt), CUMBERLAND SAUSAGE (Pork (93%), Potato Starch, Salt, Rapeseed Oil, Honey, Natural Hog Casing, Spices (White Pepper, Black Pepper, Paprika), Parsley, Spice and Herb Extracts), ROASTED TOMATOES (Tomato, Vegetable Oil (Olive Oil, Sunflower Oil In Varying Proportions)), HALLOUMI (Cow's MILK, Sheep's MILK, Goat's MILK, Salt, Vegetarian Rennet, Mint), BACON (Pork (98%), Salt, Brown Sugar, Antioxidant: Ascorbic Acid; Preservative: Sodium Nitrite).",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "The Big Breakfast Box | allergens: Egg, Milk"
+  },
+  {
+   "category": "Breakfast - Until 11am / Breakfast Boxes",
+   "name": "The Halloumi Breakfast Box",
+   "description": "Hallou, is it breakfast you’re looking for? \n\nThis box is packed with grilled halloumi, two freshly poached eggs, supergreens shakshuka, roasted beef tomato, and saucy beans. \n\nThe breakfast of champions. Ingredients: FREE RANGE EGGS, BAKED BEANS (Tomatoes, Haricot Beans, Onion, Rapeseed Oil, Tomato Paste, Water, Granulated Sugar, Salt), HALLOUMI (Cow's MILK, Sheep's MILK, Goat's MILK, Salt, Vegetarian Rennet, Mint), GREEN SHAKSHUKA (Spinach, Green Pepper, Leek, Onion, Extra Virgin Olive Oil, Garlic Purée, Ginger Purée, Coriander, Ground Cumin, Lime Juice, Sea Salt, Cumin Seeds, Black Pepper, Coriander Seeds, Caraway Seeds, Thyme), ROASTED TOMATOES (Tomato, Olive Oil).",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "The Halloumi Breakfast Box | allergens: Egg, Milk"
+  },
+  {
+   "category": "Breakfast - Until 11am / Egg Pots",
+   "name": "Truffle Gruyère & Ham Hock ",
+   "description": "It’s back. A freshly poached free-range egg topped with creamy truffle and Gruyère cheese sauce, tender ham hock and cracked black pepper. Ingredients: FREE RANGE EGG, TRUFFLE CHEESE SAUCE (Water, Double Cream (Cow’s MILK), Gruyère Cheese (10.7%) (Unpasteurised Cow’s MILK, Salt, Cultures, Animal Rennet, Potato Starch), Cornflour, Cheddar Cheese (Cow’s MILK, Salt, Potato Starch, Microbial Rennet, Starter Culture), Black Truffle Oil (2%) (Olive Oil, Black Truffle Flavouring), Sea Salt, Emulsifier: Trisodium Citrate), HAM HOCK (Ham Hock (44.9%) (Pork, Water, Salt, Antioxidants: Sodium Ascorbate, Sodium Nitrate), Carrots, CELERY, Garlic, Bay Leaves), BLACK PEPPER.",
+   "contains": [
+    "milk",
+    "egg",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Truffle Gruyère & Ham Hock  | allergens: Egg, Celery, Milk"
+  },
+  {
+   "category": "Breakfast - Until 11am / Egg Pots",
+   "name": "Smoked Salmon & Avocado Egg Pot",
+   "description": "PGI-status oak-smoked salmon, smashed avocado, two poached eggs and a squeeze of lemon. Ingredients: FREE RANGE EGG, SMOKED SALMON (Salmon (Salmo Salar) (FISH) (97%), Salt), SMASHED AVOCADO (Avocado, Lemon Juice), LEMON. Although every care has been taken to remove bones, some may remain.",
+   "contains": [
+    "egg",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Smoked Salmon & Avocado Egg Pot | allergens: Fish, Egg"
+  },
+  {
+   "category": "Breakfast - Until 11am / Egg Pots",
+   "name": "Green Shakshuka & Halloumi",
+   "description": "Poached free-range egg topped with cumin-spiced green shakshuka, grilled halloumi cheese, LEON Aioli, and fresh herbs. Ingredients: FREE RANGE EGGS, GREEN SHAKSHUKA (Spinach, Green Pepper, Leek, Onion, Extra Virgin Olive Oil, Garlic Purée, Ginger Purée, Coriander, Ground Cumin, Lime Juice, Sea Salt, Cumin Seeds, Black Pepper, Coriander Seeds, Caraway Seeds, Thyme), HALLOUMI (Cow's MILK, Sheep's MILK, Goat's MILK, Salt, Vegetarian Rennet, Mint), DAIRY AIOLI (Natural Greek Style Yogurt (Cow's MILK), Rapeseed Oil, Water, Garlic Purée, Salted Free Range EGG Yolk (Free Range EGG Yolk, Salt), Free Range EGG, Lemon Juice, Spirit Vinegar, Cornflour, Sea Salt), PARSLEY.",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Green Shakshuka & Halloumi | allergens: Egg, Milk"
+  },
+  {
+   "category": "Breakfast - Until 11am / Egg Pots",
+   "name": "Full English Pot",
+   "description": "A freshly poached free-range egg topped with gluten-free Cumberland sausage, bacon and saucy baked beans. Ingredients: BAKED BEANS (Tomatoes, Haricot Beans, Onion, Rapeseed Oil, Tomato Paste, Water, Granulated Sugar, Salt), FREE RANGE EGG, CUMBERLAND SAUSAGE (Pork (93%), Potato Starch, Salt, Rapeseed Oil, Honey, Natural Hog Casing, Spices (White Pepper, Black Pepper, Paprika), Parsley, Spice and Herb Extracts),BACON (Pork (98%), Salt, Brown Sugar, Antioxidant: Ascorbic Acid; Preservative: Sodium Nitrite).",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Full English Pot | allergens: Egg"
+  },
+  {
+   "category": "Breakfast - Until 11am / Egg Pots",
+   "name": "Red Shakshuka",
+   "description": "Our take on the Middle Eastern classic. Freshly poached free-range egg in a rich tomato, red pepper and onion shakshuka, gently spiced with smoked paprika, cumin and cayenne, topped with crumbled feta and fresh parsley. Ingredients: FREE RANGE EGG, SHAKSHUKA (Tomato (Tomatoes, Tomato Juice, Acidity Regulator: Citric Acid), Red Pepper, Red Onion, Rapeseed Oil, Coriander Leaves, Dark Brown Sugar (Sugar, Molasses), Smoked Paprika, Cumin, Sea Salt, Coriander, Black Pepper, Caraway, Thyme, Cayenne Pepper), FETA (Sheep’s MILK, Goat’s MILK, Salt, Microbial Rennet, Starter Culture), PARSLEY.",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Red Shakshuka | allergens: Egg, Milk"
+  },
+  {
+   "category": "Breakfast - Until 11am / Egg Pots",
+   "name": "Saucy Beans Pot",
+   "description": "Poached egg topped with saucy beans. Ingredients: BAKED BEANS (Tomatoes, Haricot Beans, Onion, Rapeseed Oil, Tomato Paste, Water, Granulated Sugar, Salt), FREE RANGE EGG.",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Saucy Beans Pot | allergens: Egg"
+  },
+  {
+   "category": "Breakfast - Until 11am / Muffins",
+   "name": "Smoked Salmon & Pickle Dill Cream Muffin",
+   "description": "PGI-status oak-smoked salmon with pickled onions and spinach layered on a dill, pickle and caper cream. Finished with fresh spinach in a toasted sourdough muffin. Ingredients: SOURDOUGH MUFFIN (White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin), Water, Sugar, Rapeseed Oil, RYE Sourdough (RYE Flour, Water), Yeast, Salt, Crumb Softener (Enzymes, WHEAT Flour), Bread Improver (WHEAT Flour, Flour Treatment Agent: Ascorbic Acid)), PICKLE & DILL CREAM (Cream Cheese (Full Fat Soft Cheese (Cow's MILK), Salt, Stabiliser: Guar Gum; Acid: Citric Acid)), TARTARE SAUCE (Vegan Mayonnaise (Rapeseed Oil, Water, MUSTARD Seeds, Spirit Vinegar, Sugar, Starch, Salt, Plant Fibre (Corn, Flaxseed), Lemon Juice From Concentrate, Faba Bean Protein, Spice), Gherkins (Gherkins, Water, Spirit Vinegar, Sugar, Salt), Capers (Water, Salt, Acidity Regulator: Acetic Acid), Chopped Herbs (Dill, Flat Parsley, Tarragon), Wholegrain MUSTARD (Water, MUSTARD Seeds, Vinegar (SULPHITES), Salt), Garlic Purée, Maple Syrup, Lemon Zest)), SMOKED SALMON (Salmon (Salmo Salar) (FISH) (97%), Salt), PICKLED ONION (Red Onion, Cider Vinegar, Water, Sugar, Beetroot Juice, Salt, Allspice, Coriander Seeds, Black Pepper), SALAD LEAF. Although every care has been taken to remove bones, some may remain.",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Smoked Salmon & Pickle Dill Cream Muffin | allergens: Gluten (Rye), Gluten (Wheat), Milk, Egg, Fish"
+  },
+  {
+   "category": "Breakfast - Until 11am / Muffins",
+   "name": "Sausage Muffin",
+   "description": "British Cumberland sausage and LEON Ketchup in a lightly toasted sourdough muffin. Ingredients: SOURDOUGH MUFFIN (White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Sugar, Rapeseed Oil, RYE Sourdough (RYE Flour, Water), Yeast, Salt, Crumb Softener (Enzymes, WHEAT Flour), Bread Improver (WHEAT Flour, Flour Treatment Agent: Ascorbic Acid)), CUMBERLAND SAUSAGES (Pork, Potato Starch, Salt, Rapeseed Oil, Honey, Natural Hog Casing, Spices (Black Pepper, Paprika, White Pepper), Parsley, Spice and Herb Extracts), LEON KETCHUP (Tomatoes, Mango Chutney (Sugar, Mango, Sugarcane Vinegar, Salt, Chilli, Ginger, Garlic), Water, Onion, Sundried Tomato Purée (Water, Sundried Tomatoes (Sundried Tomatoes, Salt), Sunflower Oil, White Wine Vinegar), Tomato Paste, Cornflour, Rapeseed Oil, Red Chilli Purée, Roast Vegetable Stock (Water, Leeks, Onions, Carrots, Parsley, Bay Leaf, Black Pepper), Spirit Vinegar, Black Onion Seeds, Ground Cumin, Garlic Purée, Fenugreek, Salt, Chipotle Chilli, CELERY Salt, Black Pepper, Smoked Paprika, Ground Ginger, Cardamom, Chilli).​",
+   "contains": [
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Sausage Muffin | allergens: Gluten (Rye), Gluten (Wheat), Celery"
+  },
+  {
+   "category": "Breakfast - Until 11am / Muffins",
+   "name": "Smashed Avocado & Halloumi Muffin",
+   "description": "Freshly smashed avocado and grilled halloumi, served with a touch of LEON Chilli Sauce in a lightly toasted sourdough muffin. Smashing. Ingredients: SOURDOUGH MUFFIN (White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Thiamin),Water, Sugar, Rapeseed Oil, RYE Sourdough (RYE Flour, Water), Yeast, Salt, Crumb Softener (Enzymes, WHEAT Flour), Bread Improver (WHEAT Flour, Flour Treatment Agent: Ascorbic Acid)), HALLOUMI (Cow's MILK, Sheep's MILK, Goat's MILK, Salt, Vegetarian Rennet, Mint), SMASHED AVOCADO (Avocado, Lemon Juice), CHILLI SAUCE (Tomatoes, Red Chilli Purée, Tomato Paste, Onion, Spirit Vinegar, Water, Muscovado Sugar, Rapeseed Oil, CELERY Salt, Roast Vegetable Stock (Water, Leek,Onion, Carrot, Parsley, Bay Leaves, Whole Black Pepper), Smoked Paprika, Sea Salt, Chipotle Chilli, Chilli). ​",
+   "contains": [
+    "milk",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Smashed Avocado & Halloumi Muffin | allergens: Celery, Gluten (Wheat), Gluten (Rye), Milk"
+  },
+  {
+   "category": "Breakfast - Until 11am / Muffins",
+   "name": "Sausage & Egg Muffin",
+   "description": "British Cumberland sausage, egg, and LEON Ketchup in a lightly toasted sourdough muffin. Ingredients: SOURDOUGH MUFFIN (White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Sugar, Rapeseed Oil, RYE Sourdough (RYE Flour, Water), Yeast, Salt, Crumb Softener (Enzymes, WHEAT Flour), Bread Improver (WHEAT Flour, Flour Treatment Agent: Ascorbic Acid)), CUMBERLAND SAUSAGES (Pork, Potato Starch, Salt, Rapeseed Oil, Honey, Natural Hog Casing, Spices (Black Pepper, Paprika, White Pepper), Parsley, Spice and Herb Extracts), FREE RANGE EGG, LEON KETCHUP (Tomatoes, Mango Chutney (Sugar, Mango, Sugarcane Vinegar, Salt, Chilli, Ginger, Garlic), Water, Onion, Sundried Tomato Purée (Water, Sundried Tomatoes (Sundried Tomatoes, Salt), Sunflower Oil, White Wine Vinegar), Tomato Paste, Cornflour, Rapeseed Oil, Red Chilli Purée, Roast Vegetable Stock (Water, Leeks, Onions, Carrots, Parsley, Bay Leaf, Black Pepper), Spirit Vinegar, Black Onion Seeds, Ground Cumin, Garlic Purée, Fenugreek, Salt, Chipotle Chilli, CELERY Salt, Black Pepper, Smoked Paprika, Ground Ginger, Cardamom, Chilli).​",
+   "contains": [
+    "egg",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Sausage & Egg Muffin | allergens: Celery, Gluten (Wheat), Gluten (Rye), Egg"
+  },
+  {
+   "category": "Breakfast - Until 11am / Muffins",
+   "name": "Vegan Sausage Muffin",
+   "description": "There’s muffin meaty about our plant-based sausage patty. Paired with LEON Ketchup and fresh spinach in a lightly toasted sourdough muffin. Sorry not Saus-y. Ingredients: SOURDOUGH MUFFIN (White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Sugar, Rapeseed Oil, RYE Sourdough (RYE Flour, Water), Yeast, Salt, Crumb Softener (Enzymes, WHEAT Flour), Bread Improver (WHEAT Flour, Flour Treatment Agent: Ascorbic Acid)), VEGAN SAUSAGE PATTY (Water, Mushroom, Vegetable Oil (Coconut, Sunflower), Vegetable Proteins (SOY Protein Concentrate, SOY Protein Isolate, Pea Protein Isolate), Natural Flavouring, Gluten (WHEAT), Starch (WHEAT), Thickener: Methyl Cellulose; Dietary Fibre (OAT), BARLEY Malt Extract, Beetroot Juice Concentrate, Dextrose, Vinegar, Lemon Juice, Preservative: Lactic Acid; Salt, Vitamin B12), LEON KETCHUP (Tomatoes, Mango Chutney (Sugar, Mango, Sugarcane Vinegar, Salt, Chilli, Ginger, Garlic), Water, Onion, Sundried Tomato Purée (Water, Sundried Tomatoes (Sundried Tomatoes, Salt), Sunflower Oil, White Wine Vinegar), Tomato Paste, Cornflour, Rapeseed Oil, Red Chilli Purée, Roast Vegetable Stock (Water, Leeks, Onions, Carrots, Parsley, Bay Leaf, Black Pepper), Spirit Vinegar, Black Onion Seeds, Ground Cumin, Garlic Purée, Fenugreek, Salt, Chipotle Chilli, CELERY Salt, Black Pepper, Smoked Paprika, Ground Ginger, Cardamom, Chilli), SPINACH.​",
+   "contains": [
+    "soy",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Vegan Sausage Muffin | allergens: Gluten (Oats), Gluten (Rye), Gluten (Barley), Gluten (Wheat), Soya, Celery"
+  },
+  {
+   "category": "Breakfast - Until 11am / Muffins",
+   "name": "Bacon & Egg Muffin",
+   "description": "Bacon, egg, spinach & LEON Ketchup on a lightly toasted, soft sourdough muffin. Ingredients: SOURDOUGH MUFFIN (White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin), Water, Sugar, Rapeseed Oil, RYE Sourdough (RYE Flour, Water), Yeast, Salt, Crumb Softener (Enzymes, WHEAT Flour), Bread Improver (WHEAT Flour, Flour Treatment Agent: Ascorbic Acid)), FREE RANGE EGG, BACON (Pork (98%), Salt, Brown Sugar, Antioxidant: Ascorbic Acid; Preservative: Sodium Nitrite), LEON KETCHUP (Tomatoes, Mango Chutney (Sugar, Mango, Sugarcane Vinegar, Salt, Chilli, Ginger, Garlic), Water, Onion, Sundried Tomato Purée (Water, Sundried Tomatoes (Sundried Tomatoes, Salt), Sunflower Oil, White Wine Vinegar), Tomato Paste, Cornflour, Rapeseed Oil, Red Chilli Purée, Roast Vegetable Stock (Water, Leeks, Onions, Carrots, Parsley, Bay Leaf, Black Pepper), Spirit Vinegar, Black Onion Seeds, Ground Cumin, Garlic Purée, Fenugreek, Salt, Chipotle Chilli, CELERY Salt, Black Pepper, Smoked Paprika, Ground Ginger, Cardamom, Chilli), SPINACH.",
+   "contains": [
+    "egg",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Bacon & Egg Muffin | allergens: Celery, Gluten (Wheat), Gluten (Rye), Egg"
+  },
+  {
+   "category": "Breakfast - Until 11am / Muffins",
+   "name": "Bacon Muffin",
+   "description": "No ifs and buts about it, the best bacon butty we’ve tried. Rashers of bacon with LEON’s fruit ketchup in a toasted sourdough muffin. Ingredients: SOURDOUGH MUFFIN (White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin), Water, Sugar, Rapeseed Oil, RYE Sourdough (RYE Flour, Water), Yeast, Salt, Crumb Softener (Enzymes, WHEAT Flour), Bread Improver (WHEAT Flour, Flour Treatment Agent: Ascorbic Acid)), BACON (Pork (98%), Salt, Brown Sugar, Antioxidant: Ascorbic Acid; Preservative: Sodium Nitrite), LEON KETCHUP (Tomatoes, Mango Chutney (Sugar, Mango, Sugarcane Vinegar, Salt, Chilli, Ginger, Garlic), Water, Onion, Sundried Tomato Purée (Water, Sundried Tomatoes (Sundried Tomatoes, Salt), Sunflower Oil, White Wine Vinegar), Tomato Paste, Cornflour, Rapeseed Oil, Red Chilli Purée, Roast Vegetable Stock (Water, Leeks, Onions, Carrots, Parsley, Bay Leaf, Black Pepper), Spirit Vinegar, Black Onion Seeds, Ground Cumin, Garlic Purée, Fenugreek, Salt, Chipotle Chilli, CELERY Salt, Black Pepper, Smoked Paprika, Ground Ginger, Cardamom, Chilli).",
+   "contains": [
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Bacon Muffin | allergens: Celery, Gluten (Rye), Gluten (Wheat)"
+  },
+  {
+   "category": "Breakfast - Until 11am / Breakfast Sides",
+   "name": "Hash Browns ",
+   "description": "Crispy, golden julienned potato and onion, freshly baked and seasoned with salt and black pepper. Ingredients: Potatoes, Sunflower Oil, Onion, Potato Flakes, Salt, White Pepper, Dextrose, Turmeric.",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Hash Browns  | allergens: "
+  },
+  {
+   "category": "Breakfast - Until 11am / Breakfast Sides",
+   "name": "Sourdough Toast",
+   "description": "LEON sourdough toast with a pat of French butter. Ingredients: WHOLEMEAL BREAD (Wholemeal Wheat Flour, Water, White Sourdough (Wheat Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Salt, Yeast, Flour Treatment Agent: Ascorbic Acid), BUTTER (Butter (Cow’s Milk), Single Cream (Cow’s Milk), Salt, Cultures).​",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Sourdough Toast | allergens: Gluten (Wheat), Milk"
+  },
+  {
+   "category": "Breakfast - Until 11am / Porridge",
+   "name": "Blueberry, Honey & Toasted Seeds Porridge",
+   "description": "Ready for a blueberry boost? Creamy organic oats topped with turmeric honey, fresh blueberries, and a gut-friendly seed mix. Seedsational. Ingredients: COOKED PORRIDGE (OATS, Whole Cow’s MILK, Water), BLUEBERRIES, TURMERIC HONEY (Golden Honey, Turmeric), MIXED SEEDS (Sunflower Seeds, Pumpkin Seeds, Hulled Hemp Seeds, Chia Seeds, Rapeseed, Golden Linseed, Brown Linseed, Poppyseeds).",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Blueberry, Honey & Toasted Seeds Porridge | allergens: Gluten (Oats), Milk"
+  },
+  {
+   "category": "Breakfast - Until 11am / Porridge",
+   "name": "Ruby Red Porridge",
+   "description": "A good-for-your-gut start to the day. Organic dairy milk porridge topped with coconut-almond butter and a boost of fibre from our ruby red compote. Ingredients: COOKED PORRIDGE (OATS, Whole Cow’s MILK, Water), BERRY COMPOTE (Strawberry, Inulin, Blackcurrant, Demerara Sugar, Water, Blackberry, Raspberry, Redcurrants, Maize Starch), COCONUT AND ALMOND BUTTER (Roasted ALMONDS, Coconut, Agave Syrup, Sea Salt).",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Ruby Red Porridge | allergens: Gluten (Oats), Milk, Nuts (Almonds)"
+  },
+  {
+   "category": "Breakfast - Until 11am / Porridge",
+   "name": "Banana and Cinnamon Porridge",
+   "description": "Organic porridge made with wholegrain oats and organic milk, served with our date butter, slices of banana and a sprinkle of cinnamon. Ingredients: COOKED PORRIDGE (OATS, Whole Cow's MILK, Water), BANANA, DATE PUREE (Chopped Dates (Dates, Rice Flour), Water), CINNAMON.",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Banana and Cinnamon Porridge | allergens: Gluten (Oats), Milk"
+  },
+  {
+   "category": "Breakfast - Until 11am / Yoghurts",
+   "name": "Very Berry Granola​",
+   "description": "Fresh blueberries, red berry compote, and nutty granola with probiotic yoghurt. Paired with dark chocolate shavings and a gut-friendly seed mix. Get your fibre fix. Ingredients: YOGHURT (Live Yoghurt** (Cow's MILK), Gelling Agent: Pectin **Contains Cultures: S.thermophilus, L. acidophilus, Bifidobacterium, L. bulgaricus, L. casei), GRANOLA (Gluten Free Oats, Mixed NUTS (CASHEW, ALMOND, HAZELNUT), Rice Syrup, Date Syrup, Coconut Sugar, Rapeseed Oil, Sunflower Seeds, Pumpkin Seeds, Salt), BERRY COMPOTE (Strawberry, Inulin, Blackcurrant, Demerara Sugar, Water, Blackberry, Raspberry, Redcurrants, Maize Starch), BLUEBERRIES, CHOCOLATE FLAKES (Sugar, Cocoa Mass, Cocoa Butter, Emulsifier: SOYA Lecithin, Natural Vanilla Flavouring), MIXED SEEDS (Sunflower Seeds, Pumpkin Seeds, Hulled Hemp Seeds, Chia Seeds, Rapeseed, Golden Linseed, Brown Linseed, Poppyseeds), MINT.",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Very Berry Granola​ | allergens: Milk, Nuts (Almonds), Nuts (Cashew), Nuts (Hazelnut), Soya"
+  },
+  {
+   "category": "Breakfast - Until 11am / Yoghurts",
+   "name": "Banana & Turmeric Honey Granola",
+   "description": "The anti-inflammatory pot. Turmeric honey, sliced banana, and nutty granola with probiotic yoghurt. Topped with bee pollen. Ingredients: YOGHURT (Live Yoghurt** (Cow's MILK), Gelling Agent: Pectin **Contains Cultures: S.thermophilus, L. acidophilus, Bifidobacterium, L. bulgaricus, L. casei), BANANA, GRANOLA (Gluten Free Oats, Mixed NUTS (CASHEW, ALMOND, HAZELNUT), Rice Syrup, Date Syrup, Coconut Sugar, Rapeseed Oil, Sunflower Seeds, Pumpkin Seeds, Salt), TURMERIC HONEY (Golden Honey, Turmeric), BEE POLLEN, MINT. Unsuitable for infants under 12 months of age.",
+   "contains": [
+    "milk",
+    "tree_nut"
+   ],
+   "may_contain": [],
+   "raw": "Banana & Turmeric Honey Granola | allergens: Milk, Nuts (Almonds), Nuts (Cashew), Nuts (Hazelnut)"
+  },
+  {
+   "category": "Breakfast - Until 11am / Kids' Breakfast",
+   "name": "Banana and Chocolate Porridge",
+   "description": "Organic porridge oats with dairy milk with slices of fresh banana and a sprinkle of chocolate. Ingredients: COOKED PORRIDGE - (Oats, Organic Whole Cow's Milk, Water), BANANAS, CHOCOLATE FLAKES - (Sugar, Cocoa Mass, Cocoa Butter, Emulsifier: Soya Lecithin, Natural Vanilla Flavouring)",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Banana and Chocolate Porridge | allergens: Gluten (Oats), Milk, Soya"
+  },
+  {
+   "category": "Breakfast - Until 11am / Kids' Breakfast",
+   "name": "Kids Egg and Beans Pot",
+   "description": "A free-range poached egg with our baked beans. Ingredients: BAKED BEANS (Tomatoes, Haricot Beans, Onion, Rapeseed Oil,Tomato Paste,Water, Granulated Sugar, Salt), FREE RANGE Egg.",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Kids Egg and Beans Pot | allergens: Egg"
+  },
+  {
+   "category": "Kids'",
+   "name": "Kids' Egg Muffin",
+   "description": "A free-range egg in a lightly toasted and buttered sourdough muffin. And a few spinach leaves, for growing Popeyes. Ingredients: SOURDOUGH MUFFIN (White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Water, Sugar, Rapeseed Oil, RYE Sourdough (RYE Flour, Water), Yeast, Salt, Crumb Softener (Enzymes, WHEAT Flour), Bread Improver (WHEAT Flour, Flour Treatment Agent: Ascorbic Acid)), FREE RANGE EGG, BUTTER (Butter (Cow’s MILK), Single Cream (Cow’s MILK), Salt, Cultures), SPINACH.​",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Kids' Egg Muffin | allergens: Gluten (Rye), Gluten (Wheat), Egg, Milk"
+  },
+  {
+   "category": "Breakfast - Until 11am / Pastries",
+   "name": "Pain au Chocolat",
+   "description": "An all-butter flaky pastry with a hidden dark chocolate centre. Ingredients: Wheat Flour, Butter (Cow's Milk) 22%, Water, Chocolate 9% (Cane Sugar, Cocoa Mass, Cocoa Butter), Cane Sugar, Yeast, Eggs, Salt, Wheat gluten, Flour Treatment Agent: Ascorbic Acid.",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Pain au Chocolat | allergens: Milk, Egg, Gluten (Wheat)"
+  },
+  {
+   "category": "Breakfast - Until 11am / Pastries",
+   "name": "Organic Butter Croissant",
+   "description": "All-butter croissant. All flake. Ingredients: WHEAT Flour, Butter (Cow's MILK), Water, Cane Sugar, Yeast, EGGS, Salt, WHEAT Gluten, Flour Treatment Agent : Ascorbic Acid.",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Organic Butter Croissant | allergens: Gluten (Wheat), Milk, Egg"
+  },
+  {
+   "category": "Bits in Between / Cakes",
+   "name": "Triple Choc-a-lot Cookie",
+   "description": "A rich vegan chocolate cookie made with dairy free, dark, white and m*lk chocolate chunks. Choc and roll, baby. Ingredients: Gluten Free Flour Blend (Rice, Potato, Tapioca, Maize, Buckwheat), Raising Agents: Mono-Calcium Phosphate, Sodium Bicarbonate; Thickener: Xanthan Gum; Vegan Margarine (Shea Butter, Coconut Oil, Rapeseed Oil, Salt, Carrot Juice, Emulsifier: Lecithin; Lemon Juice, Natural Flavour), Light Brown Sugar, Gluten Free OAT Flour, Golden Syrup, Dark Chocolate Buttons (Cocoa Mass, Sugar, Cocoa Butter, SOYA Lecithin, Natural Vanilla Flavouring, Vegan White Chocolate Buttons (Sugar, Cocoa Butter, Rice Syrup Powder, Chickpea Protein Concentrate, Emulsifier: Lecithin; Natural Vanilla Flavouring), Sugar, Cocoa Powder (Acidity Regulator: Potassium Carbonate), Fat Reduced Cocoa Powder, Acidity Regulator: Sodium Hydroxide; Acidity Regulator: Potassium Carbonate), Bicarbonate Of Soda, Sea Salt.",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Triple Choc-a-lot Cookie | allergens: Soya"
+  },
+  {
+   "category": "Bits in Between / Cakes",
+   "name": "Blueberry, Lemon & Poppy Seed Muffin",
+   "description": "A fluffy blueberry, lemon and poppy seed muffin, topped with a sweet ’n’ crunchy brown sugar crumble. Simply blue-tiful. Ingredients: Sugar, WHEAT Flour, Free Range EGG, Rapeseed Oil, Blueberry, Water, Starch, Poppy Seeds, Butter (Cow's MILK), Raising Agents: Potassium Tartarate, Sodium Bicarbonate, Whey (Cow's MILK) Powder, Natural Lemon Flavour, Salt, WHEAT GLUTEN.",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Blueberry, Lemon & Poppy Seed Muffin | allergens: Gluten (Wheat), Milk, Egg"
+  },
+  {
+   "category": "Bits in Between / Cakes",
+   "name": "Blueberry & Yuzu Blondie",
+   "description": "A gluten-free white chocolate blondie flecked with blueberries and a zesty kick of yuzu juice. We think it’s the berry best. Ingredients: Gluten Free Flour (Rice, Potato, Tapioca, Maize, Buckwheat), Salted Butter (Butter (Cow's MILK), Salt), Sugar, White Chocolate (Sugar, Cocoa Butter, Whole MILK Powder, Skimmed MILK Powder, Emulsifier: SOYA Lecithin; Natural Vanilla Flavouring), Pasteurised Free Range EGG, Cornflour, Blueberries, White Chocolate Chunks (Sugar, Whole MILK Powder, Cocoa Butter, Skimmed MILK Powder, Emulsifier: SOYA Lecithin; Natural Vanilla Flavouring), Yuzu Juice, Natural Flavouring (Yuzu). ​",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Blueberry & Yuzu Blondie | allergens: Milk, Soya, Egg"
+  },
+  {
+   "category": "Bits in Between / Cakes",
+   "name": "Nutty Lime & Ginger Fabjack​",
+   "description": "Gluten-free oats, nibbed hazelnuts and nibbed almonds blended with golden syrup, lime juice, lime zest and crystallised ginger. Not your ordinary flapjack. Ingredients: Gluten Free OATS, Vegan Spread (Shea Butter, Water, Coconut Oil, Rapeseed Oil, Salt, Carrot Juice, Emulsifier: Sunflower Lecithin; Lemon Juice, Natural Flavouring), Golden Syrup (Invert Sugar Syrup), Demerara Sugar, Nibbed ALMONDS, Crystallised Ginger (Ginger, Sugar), Nibbed HAZELNUTS, Lime Juice, Rapeseed Oil, Ground Ginger, Lime Zest, Salt.",
+   "contains": [
+    "tree_nut"
+   ],
+   "may_contain": [],
+   "raw": "Nutty Lime & Ginger Fabjack​ | allergens: Nuts (Almonds), Nuts (Hazelnut)"
+  },
+  {
+   "category": "Bits in Between / Cakes",
+   "name": "Choconutty Banana Bread",
+   "description": "You’ll never want to bake your own again: the ultimate banana bread with chopped walnuts, pecans & dark chocolate chunks gives this loaf the perfect crunch. You’ll go bananas for it. Ingredients: Fortified WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Thiamin), Banana Purée, Soft Dark Brown Sugar, Rapeseed Oil, Pasteurised Free Range EGG, Dark Chocolate (Sugar, Cocoa Mass, Cocoa Butter, Emulsifier: SOYA Lecithin; Natural Flavouring), Banana Chips (Banana, Coconut Oil, Sugar, Natural Flavouring), Butter (Cow's MILK), Nibbed WALNUTS, Raising Agents: Sodium Bicarbonate, Calcium Phosphate; Nibbed PECANS, Water, Sugar, Vanilla Extract, Cinnamon, Glucose Syrup, Lemon Concentrate, Gelling Agent: Pectin. Although every care has been taken to remove nutshell some may remain",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Choconutty Banana Bread | allergens: Gluten (Wheat), Egg, Soya, Milk, Nuts (Walnut), Nuts (Pecans)"
+  },
+  {
+   "category": "Bits in Between / Cakes",
+   "name": "Chocolate & Almond Butter Tiffin",
+   "description": "An oaty nutty biscuit base, bound together with golden syrup. Topped with a layer of nutty almond butter and finished with marbled dark & white chocolate. Ingredients: Gluten Free OAT Biscuit (Gluten Free Flour (Rice, Potato, Tapioca, Maize, Buckwheat), Vegan Spread (Shea Butter, Water, Coconut Oil, Rapeseed Oil, Salt, Carrot Juice, Emulsifier: Sunflower Lecithin; Lemon Juice, Natural Flavouring), Light Brown Sugar, Gluten Free OATS, Raising Agent: Sodium Bicarbonate; Thickener: Guar Gum; Salt), Dark Chocolate (Cocoa Mass, Sugar, Emulsifier: SOYA Lecithin; Natural Vanilla Flavouring), Vegan Spread (Shea Butter, Water, Coconut Oil, Rapeseed Oil, Salt, Carrot Juice, Emulsifier: Sunflower Lecithin; Lemon Juice, Natural Flavouring), Dark Chocolate (Cocoa Mass, Sugar, Cocoa Butter, Emulsifier: SOYA Lecithin; Natural Vanilla Flavouring), ALMOND Butter, Icing Sugar, Golden Syrup (Invert Sugar Syrup), Nibbed ALMONDS, White Chocolate (Sugar, Cocoa Butter, Whole MILK Powder, Emulsifier: SOYA Lecithin; Natural Vanilla Flavouring), Nibbed HAZELNUTS, Salt.",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Chocolate & Almond Butter Tiffin | allergens: Soya, Nuts (Almonds), Nuts (Hazelnut), Milk"
+  },
+  {
+   "category": "Bits in Between / Cakes",
+   "name": "Oat & Cranberry Cookie ",
+   "description": "Like a posh hobnob. A poshnob, if you will. This vegan bake is packed with oats, cranberries, agave and pumpkin seeds. Good for dunking. Ingredients: Coconut Sugar, Gluten Free Flour Mix (Rice, Potato, Tapioca, Maize, Buckwheat), Gluten Free OATS, Vegan Butter (Shea Butter, Water, Coconut Oil, Rapeseed Oil, Salt, Carrot Juice, Emulsifier: Sunflower Lecithin; Lemon Juice, Natural Flavour), Agave Syrup, Desiccated Coconut, Cranberries (Cranberries, Sugar, Sunflower Oil), Pumpkin Seeds, Emulsifier: Glycerol; Water, Ground Cinnamon, Salt, Raising Agent: Sodium Bicarbonate.",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Oat & Cranberry Cookie  | allergens: "
+  },
+  {
+   "category": "Kids'",
+   "name": "Brazilian Black Beans with Rice",
+   "description": "A plant-packed veggie treat for little ones. Slowly simmered black beans, carrots and onions, served with brown rice, cherry tomatoes, and fresh peas. Hearty and nourishing. Ingredients: BLACK BEAN STEW (Water, Black Beans, Onion, Carrot, Leeks, Rapeseed Oil, CELERY, Tamari (Water, SOYA Beans, Salt, Spirit Vinegar), Garlic Purée, Sweet Paprika, Tomato Purée, Red Wine Vinegar, Vegan Chicken Flavour Stock (Yeast Extract, Dried Glucose Syrup, Salt, Rapeseed Oil, Carrot Extract, Onion Powder, Tomato Powder), Smoked Paprika, Chipotle Powder, Oregano, Bay Leaves), COOKED BROWN RICE (Long Grain Rice, Tamari (SOYA Beans, Water, Sea Salt, Koji), Lemon Juice, Olive Oil), TOMATO, PEAS.",
+   "contains": [
+    "soy",
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Brazilian Black Beans with Rice | allergens: Celery, Soya"
+  }
+ ]
+}

@@ -77,7 +77,9 @@ flowchart LR
     RP -- escalate --> LQ[LLM intent parser]
     LQ --> G[geo cells → mask filter → rank]
     I --> G
-    HP[(order history → profile)] --> G
+    TX[card statement lines] --> MR[merchant resolver] --> HP
+    RV[reservations] --> HP
+    HP[(visit history → profile)] --> G
     G --> A[top-k restaurants + safe dishes]
   end
   S1 & S2 & S3 --> F
@@ -90,6 +92,9 @@ Code map:
 | ontology, closure, bitmasks | `src/dining_kg/ontology/` (`ingredients.txt`, `dishes.txt`) |
 | menu parser | `src/dining_kg/parsers/menu.py` |
 | request parser | `src/dining_kg/parsers/query.py` |
+| card-statement line → restaurant | `src/dining_kg/parsers/merchant.py` |
+| opening-hours text → weekly bitmap | `src/dining_kg/parsers/hours.py` |
+| live table availability (simulated service) | `src/dining_kg/availability.py` |
 | the two model functions, cache, validation | `src/dining_kg/llm.py` |
 | ingest stages, fail-closed policy, learning loop | `src/dining_kg/ingest.py` |
 | serving index, profile, ranking | `src/dining_kg/recommend.py` |
@@ -108,7 +113,7 @@ flowchart TD
   S -- made_of --> PA[parmesan] -- is_a --> CH[cheese] -- is_a --> DA
   D -- served by --> R[Restaurant] -- located in --> H[H3 cell]
   U[Diner] -- must avoid --> AL
-  U -- ordered --> D
+  U -- visited: card transaction or reservation --> R
 ```
 
 Two layers with very different sizes and lifecycles:
@@ -141,7 +146,9 @@ line_fact(line_key bytea primary key,            -- one row per unique line text
           ingredients smallint[], block_mask int, source text, unknown bool,
           ontology_version int, parser_version int, model text, prompt_hash bytea)
 llm_call(request_hash bytea primary key, model, response jsonb, tokens_in, tokens_out, created)
-diner(id, block_mask int, ...), diner_order(diner_id, restaurant_id, line_key, ts)
+diner(id, block_mask int, ...)
+card_transaction(id, diner_id, descriptor text, amount, ts, resolved_restaurant_id, resolution text)
+reservation(id, diner_id, restaurant_id, ts, party_size)
 ```
 
 `line_fact` is keyed by content, not by restaurant: chains and popular dishes
@@ -191,6 +198,7 @@ sequenceDiagram
   participant Rules as Rule parser
   participant LLM as LLM intent parser
   participant Idx as Serving index
+  participant Avail as Reservation platform (live)
   App->>API: lat, lon, diner id, filters or free text
   alt structured filters (chips in the app)
     API->>Idx: request
@@ -204,13 +212,44 @@ sequenceDiagram
     end
     API->>Idx: request
   end
-  Note over Idx: 1. H3 disk around the point → candidate restaurants<br/>2. exact distance, cuisine, price filters<br/>3. dish_mask & (diner_mask | request_mask) == 0<br/>4. score = cuisine affinity + ingredient affinity + rating + distance + price fit
-  Idx->>App: top-k restaurants, each with its best safe dishes
+  Note over Idx: 1. H3 disk around the point → candidate restaurants<br/>2. exact distance, cuisine, price, open-at-that-time filters<br/>3. dish_mask & (diner_mask | request_mask) == 0<br/>4. score = cuisine affinity + repeat visits + rating + distance + price fit
+  loop best-ranked first, until k are found
+    Idx->>Avail: free table near that time for this party?
+    Avail->>Idx: offered slots, or none
+  end
+  Idx->>App: top-k restaurants, each with its best safe dishes and bookable times
 ```
 
-- **Profile** is counting, not learning: cuisine frequencies, ingredient
-  frequencies weighted by rarity (idf), most common price tier. It is rebuilt
-  from the order log and can be explained to the diner line by line.
+- **History is visits, not dishes.** A card issuer sees a statement line
+  (merchant descriptor, amount, time) and, through its reservation platform, a
+  booking. Neither says what was eaten. So the profile is built at restaurant
+  level, and dish-level taste is not modelled.
+- **Merchant resolution** turns `TST* GOLDEN TABLE TRATTO NEW YORK NY` into a
+  restaurant id with code: strip the processor prefix, store number, city and
+  state; match the (possibly truncated, possibly vowel-squeezed) name as a
+  prefix among restaurants of that city. One hit ⇒ that restaurant. Several
+  hits of one chain ⇒ the chain (cuisine and price tier are the same; the
+  nearest branch is taken). Several unrelated hits, or an aggregator line that
+  names no merchant ⇒ the line is not used. It never guesses.
+- **Profile** is counting, not learning: cuisine frequencies, most common price
+  tier, and how often each restaurant was visited. It can be explained to the
+  diner line by line.
+- **Dishes shown** for a restaurant are its safe dishes ordered by evidence
+  (declared, then parser, then model) — not by taste, which is unknown.
+- **Opening hours** are a fact in the graph. The printed text ("Mon-Thu
+  11:30am-10pm; Sun closed", OpenStreetMap style, split service, past
+  midnight) is parsed by code into 7 × 48 bits, one per half-hour of the week;
+  "open on Friday at 19:30" is a single bit test. Text the parser does not
+  fully understand ("Dinner nightly from 5") gives *unknown hours*: the
+  restaurant stays visible for requests with no time and is left out of
+  requests that name one.
+- **Table availability is not a fact in the graph.** It changes with every
+  booking, so it is a live lookup against the reservation platform. To keep
+  that cheap it is asked only after ranking, for the best candidates in order,
+  until k restaurants with a free table within ±1 hour are found. A restaurant
+  that is not on the platform is returned as "open, walk-in" unless the diner
+  asked for bookable places only. Date, time and party size arrive as
+  structured fields from pickers in the app, never from free text.
 - **A restaurant qualifies** only if it has at least three dishes that pass
   the mask, so a diner is never sent somewhere with a single safe side dish.
 - **The diner's stored restrictions always apply**; a request can add
@@ -246,10 +285,12 @@ and let the model do what it is reliable at — mapping wording to ontology ids.
 | request text → filters | single LLM call, closed vocabulary, cached | only free-text requests the rules cannot explain | yes |
 | new menu source → extractor config | offline agent, output reviewed | once per source | design only |
 | ontology curator (promote terms and dishes) | offline, proposes diffs | batch | mechanical version built (`Ingestor.promote`) |
+| card-statement line → restaurant | **no model** | every transaction | yes |
+| opening hours, table availability | **no model** | every timed request | yes |
 | ranking, filtering, geo, profile | **no model** | every request | yes |
 
-No embedding search is used: preferences are expressed over ontology ids, so
-similarity is exact arithmetic over shared vocabulary rather than nearest
+No embedding search is used: preferences are counts over cuisines, price tiers
+and visited restaurants, so scoring is exact arithmetic rather than nearest
 neighbours in a learned space. Embeddings would be a reasonable later addition
 for cold-start "more like this", outside the safety path.
 
@@ -290,7 +331,18 @@ for cold-start "more like this", outside the safety path.
   gazetteer recipe equals the ground truth by construction. Real kitchens
   vary; that is why real menus are measured separately and why tiers exist.
 - Per-source extraction (HTML/PDF → lines) is not built.
-- Cross-contamination ("may contain traces"), portion-level substitutions and
-  kitchen practices are out of scope.
+- Availability is a simulated service (a pure function of restaurant, day,
+  slot and party size). The real one is the reservation platform's API, with
+  its own latency and rate limits; the rank-then-check loop is what bounds
+  the number of calls. Holiday and seasonal hours are not modelled.
+- Statement descriptors are simulated from documented patterns (processor
+  prefixes, 22-character truncation, store numbers, aggregators); real ones
+  are messier and need a merchant-id join where the network provides one.
+- One language (English) and one country's conventions. A worldwide base needs
+  per-language lexicons and both allergen regimes (EU-14, US-9).
+- Cross-contamination ("may contain traces"), substitutions and kitchen
+  practices are out of scope.
+- Commercial rules (partner offers, programme priority, popularity caps) are
+  not modelled; they are extra terms in the score.
 - The serving index is in-process NumPy; the Postgres schema above is the
   intended production form and is not exercised here.

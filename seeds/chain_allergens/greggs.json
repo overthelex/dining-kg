@@ -1,0 +1,2242 @@
+{
+ "chain": "Greggs",
+ "country": "UK",
+ "cuisine": "Bakery / food-on-the-go",
+ "source_url": "https://a.storyblok.com/f/94904/x/c38f77c7c1/allergen-guide.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "Version 15 27.10.26",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "celery",
+  "mustard",
+  "lupin",
+  "sulfite"
+ ],
+ "legend": "Allergen Guide PDF linked from https://www.greggs.com/nutrition. As printed in the 'Contents Key': '✓ (Product contains)', a bullet symbol '(May Contain)' (a private-use font glyph in the PDF, shown here as •), 'GF (Gluten Free)'. Columns: Cereals Containing Gluten split into Wheat, Rye, Barley, Oats, Spelt (Wheat), Kamut (Wheat); then Soya, Nuts, Peanut, Sesame, Milk, Eggs, Fish, Crustaceans, Celery, Sulphites, Mustard, Molluscs, Lupin, Gluten Free (GF). Our 'gluten' is in contains when any of the six cereal columns has ✓, and in may_contain when a cereal column has only the may-contain bullet. raw = product name | non-empty cells. Drinks sections are left out.",
+ "items": [
+  {
+   "category": "Vegan Friendly Products / Bread & Rolls",
+   "name": "Baguettes",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Baguettes | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•"
+  },
+  {
+   "category": "Vegan Friendly Products / Bread & Rolls",
+   "name": "Corn Topped Rolls",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "Corn Topped Rolls | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Sulphites=•"
+  },
+  {
+   "category": "Vegan Friendly Products / Bread & Rolls",
+   "name": "Malted Brown Loaf",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "Malted Brown Loaf | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Sulphites=•"
+  },
+  {
+   "category": "Vegan Friendly Products / Bread & Rolls",
+   "name": "Oval Bites",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "Oval Bites | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Sulphites=•"
+  },
+  {
+   "category": "Vegan Friendly Products / Bread & Rolls",
+   "name": "Stotties",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Stotties | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=✓"
+  },
+  {
+   "category": "Vegan Friendly Products / Bread & Rolls",
+   "name": "White Bread made with Sourdough",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "White Bread made with Sourdough | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓"
+  },
+  {
+   "category": "Vegan Friendly Products / Bread & Rolls",
+   "name": "White & Wholemeal Loaf",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "White & Wholemeal Loaf | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓"
+  },
+  {
+   "category": "Vegan Friendly Products / Breakfast",
+   "name": "Heinz Tomato Ketchup",
+   "description": "",
+   "contains": [
+    "celery"
+   ],
+   "may_contain": [],
+   "raw": "Heinz Tomato Ketchup | Celery=✓"
+  },
+  {
+   "category": "Vegan Friendly Products / Breakfast",
+   "name": "HP Brown Sauce",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "HP Brown Sauce | Rye=✓; Barley=✓"
+  },
+  {
+   "category": "Vegan Friendly Products / Breakfast",
+   "name": "Spread",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Spread"
+  },
+  {
+   "category": "Vegan Friendly Products / Hot Food",
+   "name": "Hash Browns",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Hash Browns"
+  },
+  {
+   "category": "Vegan Friendly Products / Hot Food",
+   "name": "Southern Fried Potato Wedges",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Southern Fried Potato Wedges | Wheat=✓"
+  },
+  {
+   "category": "Vegan Friendly Products / Savouries & Bakes",
+   "name": "** Vegan Roll Pork-Free with Quorn ™",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "** Vegan Roll Pork-Free with Quorn ™ | Wheat=✓; Barley=✓; Soya=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Vegan Friendly Products / Sweet Treats",
+   "name": "Glazed Ring Doughnut",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "Glazed Ring Doughnut | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Sulphites=•"
+  },
+  {
+   "category": "Vegan Friendly Products / Sweet Treats",
+   "name": "Sweet Mince Pies",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "sulfite"
+   ],
+   "raw": "Sweet Mince Pies | Wheat=✓; Barley=•; Nuts=•; Sulphites=•"
+  },
+  {
+   "category": "Vegan Friendly Products / Dip Pots",
+   "name": "Garlic & Herb Dip",
+   "description": "",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Garlic & Herb Dip | Mustard=✓"
+  },
+  {
+   "category": "Vegan Friendly Products / Dip Pots",
+   "name": "Hot Sauce",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Hot Sauce"
+  },
+  {
+   "category": "Vegan Friendly Products / Dip Pots",
+   "name": "Smoky BBQ Dip",
+   "description": "",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Smoky BBQ Dip | Mustard=✓"
+  },
+  {
+   "category": "Breakfast / Breakfast Baguettes with Spread",
+   "name": "Bacon & Omelette with cheese Breakfast Baguette",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "sulfite"
+   ],
+   "raw": "Bacon & Omelette with cheese Breakfast Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=✓; Eggs=✓; Sulphites=•"
+  },
+  {
+   "category": "Breakfast / Breakfast Baguettes with Spread",
+   "name": "Bacon & Sausage Breakfast Baguette",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Bacon & Sausage Breakfast Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Sulphites=✓"
+  },
+  {
+   "category": "Breakfast / Breakfast Baguettes with Spread",
+   "name": "Bacon Breakfast Baguette",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "sulfite"
+   ],
+   "raw": "Bacon Breakfast Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Sulphites=•"
+  },
+  {
+   "category": "Breakfast / Breakfast Baguettes with Spread",
+   "name": "Lorne & Omelette with cheese Breakfast Baguette",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Lorne & Omelette with cheese Breakfast Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=✓; Eggs=✓; Sulphites=✓"
+  },
+  {
+   "category": "Breakfast / Breakfast Baguettes with Spread",
+   "name": "Lorne Breakfast Baguette",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Lorne Breakfast Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Sulphites=✓"
+  },
+  {
+   "category": "Breakfast / Breakfast Baguettes with Spread",
+   "name": "Omelette with cheese Breakfast Baguette",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "sulfite"
+   ],
+   "raw": "Omelette with cheese Breakfast Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=✓; Eggs=✓; Sulphites=•"
+  },
+  {
+   "category": "Breakfast / Breakfast Baguettes with Spread",
+   "name": "Sausage & Omelette with cheese Breakfast Baguette",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Sausage & Omelette with cheese Breakfast Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=✓; Eggs=✓; Sulphites=✓"
+  },
+  {
+   "category": "Breakfast / Breakfast Baguettes with Spread",
+   "name": "Sausage Breakfast Baguette",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Sausage Breakfast Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Sulphites=✓"
+  },
+  {
+   "category": "Breakfast / Breakfast Rolls with Spread",
+   "name": "Bacon & Lorne Breakfast Roll",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Bacon & Lorne Breakfast Roll | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Sulphites=✓"
+  },
+  {
+   "category": "Breakfast / Breakfast Rolls with Spread",
+   "name": "Bacon & Omelette with cheese Breakfast Roll",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "Bacon & Omelette with cheese Breakfast Roll | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=✓; Eggs=✓; Sulphites=•"
+  },
+  {
+   "category": "Breakfast / Breakfast Rolls with Spread",
+   "name": "Bacon & Sausage Breakfast Roll",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Bacon & Sausage Breakfast Roll | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Sulphites=✓"
+  },
+  {
+   "category": "Breakfast / Breakfast Rolls with Spread",
+   "name": "Bacon Breakfast Roll",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "Bacon Breakfast Roll | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Sulphites=•"
+  },
+  {
+   "category": "Breakfast / Breakfast Rolls with Spread",
+   "name": "Lorne & Omelette with cheese Breakfast Roll",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Lorne & Omelette with cheese Breakfast Roll | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=✓; Eggs=✓; Sulphites=✓"
+  },
+  {
+   "category": "Breakfast / Breakfast Rolls with Spread",
+   "name": "Lorne Breakfast Roll",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Lorne Breakfast Roll | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Sulphites=✓"
+  },
+  {
+   "category": "Breakfast / Breakfast Rolls with Spread",
+   "name": "Omelette with cheese Breakfast Roll",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "Omelette with cheese Breakfast Roll | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=✓; Eggs=✓; Sulphites=•"
+  },
+  {
+   "category": "Breakfast / Breakfast Rolls with Spread",
+   "name": "Sausage Breakfast Roll",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Sausage Breakfast Roll | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Sulphites=✓"
+  },
+  {
+   "category": "Breakfast / Breakfast Box",
+   "name": "Breakfast Box",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Breakfast Box | Wheat=✓; Milk=✓; Eggs=✓; Sulphites=✓"
+  },
+  {
+   "category": "Breakfast & Fruit / Extras",
+   "name": "Extra Bacon",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Extra Bacon"
+  },
+  {
+   "category": "Breakfast & Fruit / Extras",
+   "name": "Extra Breakfast Sausage",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Extra Breakfast Sausage | Wheat=✓; Sulphites=✓"
+  },
+  {
+   "category": "Breakfast & Fruit / Extras",
+   "name": "Extra Lorne Sausage",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Extra Lorne Sausage | Wheat=✓; Sulphites=✓"
+  },
+  {
+   "category": "Breakfast & Fruit / Extras",
+   "name": "Extra Omelette with cheese",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Extra Omelette with cheese | Milk=✓; Eggs=✓"
+  },
+  {
+   "category": "Breakfast & Fruit / Pastries",
+   "name": "All Butter Croissant",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "soy"
+   ],
+   "raw": "All Butter Croissant | Wheat=✓; Soya=•; Nuts=•; Milk=✓; Eggs=✓"
+  },
+  {
+   "category": "Breakfast & Fruit / Pastries",
+   "name": "Pain au Chocolat",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "soy"
+   ],
+   "raw": "Pain au Chocolat | Wheat=✓; Soya=•; Nuts=•; Milk=✓; Eggs=✓"
+  },
+  {
+   "category": "Breakfast & Fruit / Yoghurt",
+   "name": "Fat Free Greek Style Yoghurt with Strawberry Compote",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Fat Free Greek Style Yoghurt with Strawberry Compote | Milk=✓"
+  },
+  {
+   "category": "Breakfast & Fruit / Greggs Fruit Pots",
+   "name": "Apple and Strawberry",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Apple and Strawberry"
+  },
+  {
+   "category": "Breakfast & Fruit / Greggs Fruit Pots",
+   "name": "Pineapple",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Pineapple"
+  },
+  {
+   "category": "Sandwiches / Baguettes",
+   "name": "Free Range Egg Mayonnaise Baguette",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Free Range Egg Mayonnaise Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Baguettes",
+   "name": "Free Range Egg Mayonnaise Half Baguette",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Free Range Egg Mayonnaise Half Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Baguettes",
+   "name": "Ham & Cheese Baguette",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "soy",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Ham & Cheese Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=✓; Eggs=•; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sandwiches / Baguettes",
+   "name": "Festive Feast Baguette (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "soy",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Festive Feast Baguette (NEW) | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=✓; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Baguettes",
+   "name": "Mature Cheddar Cheese Salad Baguette",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "soy",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Mature Cheddar Cheese Salad Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=✓; Eggs=•; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sandwiches / Baguettes",
+   "name": "Roast Chicken & Bacon Club Baguette",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Roast Chicken & Bacon Club Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Baguettes",
+   "name": "Roast Chicken & Bacon Club Half Baguette",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Roast Chicken & Bacon Club Half Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Baguettes",
+   "name": "Roast Chicken Mayonnaise Baguette",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Roast Chicken Mayonnaise Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Baguettes",
+   "name": "Tandoori Chicken Baguette",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Tandoori Chicken Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Baguettes",
+   "name": "Tandoori Chicken Half Baguette",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Tandoori Chicken Half Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Baguettes",
+   "name": "Tuna Crunch Baguette",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Tuna Crunch Baguette | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=•; Eggs=✓; Fish=✓; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Bread Packs",
+   "name": "BLT",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "BLT | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Bread Packs",
+   "name": "Cheese",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Cheese | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sandwiches / Bread Packs",
+   "name": "Cheese & Pickle",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Cheese & Pickle | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sandwiches / Bread Packs",
+   "name": "Cheese & Tomato",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Cheese & Tomato | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sandwiches / Bread Packs",
+   "name": "Egg Mayonnaise (HS)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Egg Mayonnaise (HS) | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Bread Packs",
+   "name": "Free Range Egg Mayonnaise",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Free Range Egg Mayonnaise | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Bread Packs",
+   "name": "Free Range Egg Salad (HS)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Free Range Egg Salad (HS) | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Bread Packs",
+   "name": "Ham",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Ham | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=•; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sandwiches / Bread Packs",
+   "name": "Honey Roast Ham (HS)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Honey Roast Ham (HS) | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=•; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sandwiches / Bread Packs continued",
+   "name": "Honey Roast Ham & Egg Salad",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Honey Roast Ham & Egg Salad | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Bread Packs continued",
+   "name": "Mexican Chicken Sandwich",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Mexican Chicken Sandwich | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sandwiches / Bread Packs continued",
+   "name": "Roast Chicken Salad",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Roast Chicken Salad | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Bread Packs continued",
+   "name": "Tandoori Chicken",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Tandoori Chicken | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Bread Packs continued",
+   "name": "Tuna Crunch (HS)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Tuna Crunch (HS) | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=✓; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Bread Packs continued",
+   "name": "Tuna Mayonnaise & Cucumber",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Tuna Mayonnaise & Cucumber | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=✓; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Flatbreads",
+   "name": "Festive Flatbread (NEW / NEW RECIPE)",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Festive Flatbread (NEW / NEW RECIPE) | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Flatbreads",
+   "name": "Mexican Chicken Flatbread",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Mexican Chicken Flatbread | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=•; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sandwiches / Oval Bites",
+   "name": "Mature Cheddar Cheese Ploughman’s Oval Bite",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Mature Cheddar Cheese Ploughman’s Oval Bite | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sandwiches / Oval Bites",
+   "name": "Mexican Chicken Oval Bite",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Mexican Chicken Oval Bite | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sandwiches / Stotties",
+   "name": "Cheese & Onion Stottie",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Cheese & Onion Stottie | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=✓; Milk=✓; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Stotties",
+   "name": "Tuna Mayonnaise Stottie",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Tuna Mayonnaise Stottie | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=✓; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Rolls",
+   "name": "Egg & Tomato Roll (HS)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Egg & Tomato Roll (HS) | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Rolls",
+   "name": "Honey Roast Ham and Egg Salad Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Honey Roast Ham and Egg Salad Roll | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Rolls",
+   "name": "Roast Chicken Salad Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Roast Chicken Salad Roll | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Rolls",
+   "name": "Tandoori Chicken Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Tandoori Chicken Roll | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Rolls",
+   "name": "Tuna Crunch Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Tuna Crunch Roll | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=•; Eggs=✓; Fish=✓; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Pasta / Salads / Snacking Pot / Toasties",
+   "name": "Cheese & Caramelised Onion Toastie",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Cheese & Caramelised Onion Toastie | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sandwiches / Pasta / Salads / Snacking Pot / Toasties",
+   "name": "Ham & Cheese Toastie",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Ham & Cheese Toastie | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sandwiches / Pasta / Salads / Snacking Pot / Toasties",
+   "name": "Pigs Under Blankets Toastie (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "celery",
+    "mustard"
+   ],
+   "raw": "Pigs Under Blankets Toastie (NEW) | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Fish=•; Celery=•; Sulphites=✓; Mustard=•"
+  },
+  {
+   "category": "Sandwiches / Pasta / Salads / Snacking Pot / Pasta",
+   "name": "BBQ Chicken & Bacon Pasta",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "BBQ Chicken & Bacon Pasta | Wheat=✓; Barley=✓; Soya=✓; Milk=✓; Eggs=✓; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Pasta / Salads / Snacking Pot / Pasta",
+   "name": "Prawn Layered Pasta Salad",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "crustacean",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Prawn Layered Pasta Salad | Wheat=✓; Eggs=✓; Crustaceans=✓; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Pasta / Salads / Snacking Pot / Pasta",
+   "name": "Tomato & Mozzarella Pasta",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Tomato & Mozzarella Pasta | Wheat=✓; Milk=✓; Eggs=✓; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Pasta / Salads / Snacking Pot / Salads",
+   "name": "Chicken and Egg Salad (NEW)",
+   "description": "",
+   "contains": [
+    "egg",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Chicken and Egg Salad (NEW) | Wheat=•; Barley=•; Soya=•; Milk=•; Eggs=✓; Fish=•; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Pasta / Salads / Snacking Pot / Salads",
+   "name": "Chicken Caesar Salad with Egg",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Caesar Salad with Egg | Wheat=✓; Milk=✓; Eggs=✓; Fish=✓"
+  },
+  {
+   "category": "Sandwiches / Pasta / Salads / Snacking Pot / Salads",
+   "name": "Tuna Crunch Salad (NEW)",
+   "description": "",
+   "contains": [
+    "egg",
+    "fish",
+    "mustard"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "gluten",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Tuna Crunch Salad (NEW) | Wheat=•; Barley=•; Soya=•; Milk=•; Eggs=✓; Fish=✓; Celery=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sandwiches / Pasta / Salads / Snacking Pot / Salads",
+   "name": "Side Salad",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Side Salad | Wheat=•; Barley=•; Soya=•; Milk=•; Eggs=•; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sandwiches / Pasta / Salads / Snacking Pot / Snacking Pot",
+   "name": "Free Range Egg Pot",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Free Range Egg Pot | Eggs=✓"
+  },
+  {
+   "category": "Savouries, Bakes & Pizzas / Savouries & Bakes",
+   "name": "Cheese & Onion Bake",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "egg",
+    "soy",
+    "sulfite"
+   ],
+   "raw": "Cheese & Onion Bake | Wheat=✓; Barley=•; Soya=•; Milk=✓; Eggs=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Savouries, Bakes & Pizzas / Savouries & Bakes",
+   "name": "Chicken Bake",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "soy",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Chicken Bake | Wheat=✓; Barley=•; Soya=•; Milk=✓; Eggs=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Savouries, Bakes & Pizzas / Savouries & Bakes",
+   "name": "Salt & Chilli Chicken Roll (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "soy",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Salt & Chilli Chicken Roll (NEW) | Wheat=✓; Barley=•; Soya=•; Milk=✓; Eggs=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Savouries, Bakes & Pizzas / Savouries & Bakes",
+   "name": "Sausage Roll",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "egg",
+    "soy",
+    "mustard"
+   ],
+   "raw": "Sausage Roll | Wheat=✓; Rye=•; Barley=✓; Oats=•; Soya=•; Milk=✓; Eggs=•; Sulphites=✓; Mustard=•"
+  },
+  {
+   "category": "Savouries, Bakes & Pizzas / Savouries & Bakes",
+   "name": "Savoury Mince Pie",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "soy",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Savoury Mince Pie | Wheat=✓; Barley=✓; Soya=•; Milk=✓; Eggs=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Savouries, Bakes & Pizzas / Savouries & Bakes",
+   "name": "Scotch Pie",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy",
+    "mustard"
+   ],
+   "raw": "Scotch Pie | Wheat=✓; Rye=•; Barley=•; Oats=✓; Spelt(Wheat)=•; Soya=•; Milk=•; Eggs=•; Mustard=•"
+  },
+  {
+   "category": "Savouries, Bakes & Pizzas / Savouries & Bakes",
+   "name": "Steak & Stilton® Bake",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "soy",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Steak & Stilton® Bake | Wheat=✓; Barley=✓; Soya=•; Milk=✓; Eggs=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Savouries, Bakes & Pizzas / Savouries & Bakes",
+   "name": "Steak Bake",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "soy",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Steak Bake | Wheat=✓; Barley=✓; Soya=•; Milk=✓; Eggs=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Savouries, Bakes & Pizzas / Savouries & Bakes",
+   "name": "Vegetable Bake",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "egg",
+    "soy",
+    "sulfite"
+   ],
+   "raw": "Vegetable Bake | Wheat=✓; Barley=•; Soya=•; Milk=✓; Eggs=•; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Savouries, Bakes & Pizzas / Pizzas",
+   "name": "Margherita Pizza",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Margherita Pizza | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Savouries, Bakes & Pizzas / Pizzas",
+   "name": "Pepperoni Pizza",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Pepperoni Pizza | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Savouries, Bakes & Pizzas / Pizzas",
+   "name": "Pepperoni Pizza with Hot Honey (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Pepperoni Pizza with Hot Honey (NEW) | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Savouries, Bakes & Pizzas / Pizzas",
+   "name": "Spicy Chicken Pizza",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "celery",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Spicy Chicken Pizza | Wheat=✓; Rye=•; Barley=✓; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Fish=•; Celery=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Savouries, Bakes & Pizzas / Dip Pots",
+   "name": "Buffalo Sauce",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Buffalo Sauce | Milk=✓"
+  },
+  {
+   "category": "Savouries, Bakes & Pizzas / Dip Pots",
+   "name": "Hot Honey",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Hot Honey"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Bavarian Slice",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "raw": "Bavarian Slice | Wheat=✓; Barley=•; Soya=•; Nuts=•; Sesame=•; Milk=✓; Eggs=✓; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "BBC Children in Need Novelty Bun (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "BBC Children in Need Novelty Bun (NEW) | Wheat=✓; Rye=•; Barley=•; Oats=✓; Milk=✓; Eggs=✓; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Belgian Bun",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "mustard"
+   ],
+   "raw": "Belgian Bun | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=✓; Milk=•; Eggs=•; Sulphites=✓; Mustard=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Caramel Custard Doughnut (NEW RECIPE)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "sulfite"
+   ],
+   "raw": "Caramel Custard Doughnut (NEW RECIPE) | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Cheese Scones",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "soy",
+    "sulfite"
+   ],
+   "raw": "Cheese Scones | Wheat=✓; Soya=•; Milk=✓; Eggs=✓; Sulphites=•; Mustard=✓"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Christmas Buns (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "Christmas Buns (NEW) | Wheat=✓; Rye=•; Barley=•; Oats=✓; Milk=✓; Eggs=✓; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Fruit Scones",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Fruit Scones | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=✓; Milk=✓; Eggs=✓; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Fruity Flapjack",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut"
+   ],
+   "raw": "Fruity Flapjack | Wheat=•; Barley=•; Oats=✓; Nuts=•; Milk=✓"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Gingerbread Man",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "soy",
+    "mustard",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "Gingerbread Man | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=•; Nuts=•; Milk=✓; Eggs=✓; Sulphites=•; Mustard=•; Lupin=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Jam Doughnut",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "sulfite"
+   ],
+   "raw": "Jam Doughnut | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=✓; Milk=•; Eggs=•; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Jammy Heart Biscuit",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "tree_nut",
+    "soy",
+    "sulfite"
+   ],
+   "raw": "Jammy Heart Biscuit | Wheat=✓; Oats=•; Soya=•; Nuts=•; Milk=✓; Eggs=•; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Mango & Passion Fruit Doughnut",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "sulfite"
+   ],
+   "raw": "Mango & Passion Fruit Doughnut | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Millionaire’s Doughnut (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "sulfite"
+   ],
+   "raw": "Millionaire’s Doughnut (NEW) | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Novelty Buns",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "Novelty Buns | Wheat=✓; Rye=•; Barley=•; Oats=✓; Milk=✓; Eggs=✓; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Peach Melba",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "soy",
+    "sulfite"
+   ],
+   "raw": "Peach Melba | Wheat=✓; Soya=•; Milk=✓; Eggs=•; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Pink Jammie",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "sulfite"
+   ],
+   "raw": "Pink Jammie | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Pudsey Jammy Biscuit (NEW)",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "tree_nut",
+    "soy",
+    "mustard",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "Pudsey Jammy Biscuit (NEW) | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=•; Nuts=•; Milk=•; Eggs=✓; Sulphites=•; Mustard=•; Lupin=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Pumpkin Biscuit (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "mustard",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "Pumpkin Biscuit (NEW) | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Nuts=•; Milk=✓; Eggs=✓; Sulphites=•; Mustard=•; Lupin=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Spooky Buns (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "sulfite"
+   ],
+   "raw": "Spooky Buns (NEW) | Wheat=✓; Rye=•; Barley=•; Oats=✓; Milk=✓; Eggs=✓; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Strawberries & Cream Muffin",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "sulfite"
+   ],
+   "raw": "Strawberries & Cream Muffin | Wheat=✓; Rye=•; Barley=•; Oats=•; Soya=•; Milk=✓; Eggs=✓; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Sugar Strand Doughnut",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "sulfite"
+   ],
+   "raw": "Sugar Strand Doughnut | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=✓; Milk=•; Eggs=•; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Sweet Mince Pie Roll (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "tree_nut",
+    "soy",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Sweet Mince Pie Roll (NEW) | Wheat=✓; Barley=•; Soya=•; Nuts=•; Milk=✓; Eggs=•; Sulphites=•; Mustard=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Triple Chocolate Cookie",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "mustard",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "Triple Chocolate Cookie | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Nuts=•; Milk=✓; Eggs=✓; Sulphites=•; Mustard=•; Lupin=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Triple Chocolate Doughnut",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "sulfite"
+   ],
+   "raw": "Triple Chocolate Doughnut | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Triple Chocolate Muffin",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Triple Chocolate Muffin | Wheat=✓; Rye=•; Barley=•; Oats=•; Soya=✓; Milk=✓; Eggs=✓"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Vanilla Custard Cream Doughnut",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "sulfite"
+   ],
+   "raw": "Vanilla Custard Cream Doughnut | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=✓; Milk=✓; Eggs=•; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "White Chocolate Cookie",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "mustard",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "White Chocolate Cookie | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Nuts=•; Milk=✓; Eggs=✓; Sulphites=•; Mustard=•; Lupin=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "White Chocolate Gingerbread Cookie (NEW)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "soy",
+    "sulfite"
+   ],
+   "raw": "White Chocolate Gingerbread Cookie (NEW) | Wheat=✓; Soya=•; Nuts=•; Milk=✓; Eggs=✓; Sulphites=•"
+  },
+  {
+   "category": "Sweet Treats",
+   "name": "Yum Yum",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "raw": "Yum Yum | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=✓; Milk=•; Eggs=✓"
+  },
+  {
+   "category": "Sweet Treats / Hot Sweet",
+   "name": "Hot Chocolate Brownies",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut"
+   ],
+   "raw": "Hot Chocolate Brownies | Wheat=✓; Barley=•; Oats=•; Soya=✓; Nuts=•; Milk=✓; Eggs=✓"
+  },
+  {
+   "category": "Sweet Treats / Hot Sweet",
+   "name": "Hot Milk Chocolate Cookies",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "mustard",
+    "lupin",
+    "sulfite"
+   ],
+   "raw": "Hot Milk Chocolate Cookies | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Kamut(Wheat)=•; Soya=✓; Nuts=•; Milk=✓; Eggs=✓; Sulphites=•; Mustard=•; Lupin=•"
+  },
+  {
+   "category": "Sweet Treats / Hot Sweet",
+   "name": "Hot Yum Yums",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "raw": "Hot Yum Yums | Wheat=✓; Rye=•; Barley=•; Oats=•; Spelt(Wheat)=•; Soya=✓; Milk=•; Eggs=✓"
+  },
+  {
+   "category": "Sweet Treats / Dipping Sauces – selected shops only",
+   "name": "Milk Chocolate Dipping Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Milk Chocolate Dipping Sauce | Soya=✓; Milk=✓"
+  },
+  {
+   "category": "Sweet Treats / Dipping Sauces – selected shops only",
+   "name": "Salted Caramel Dipping Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Salted Caramel Dipping Sauce | Soya=✓; Milk=✓"
+  },
+  {
+   "category": "Hot Food / Hot",
+   "name": "BBQ Bites Meal Box",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "celery",
+    "mustard"
+   ],
+   "raw": "BBQ Bites Meal Box | Wheat=✓; Celery=•; Mustard=•"
+  },
+  {
+   "category": "Hot Food / Hot",
+   "name": "Pigs in Blankets (NEW)",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy",
+    "mustard"
+   ],
+   "raw": "Pigs in Blankets (NEW) | Wheat=✓; Barley=•; Soya=•; Milk=•; Eggs=•; Sulphites=✓; Mustard=•"
+  },
+  {
+   "category": "Hot Food / Hot",
+   "name": "Spicy BBQ Chicken Bites",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "celery",
+    "mustard"
+   ],
+   "raw": "Spicy BBQ Chicken Bites | Wheat=✓; Celery=•; Mustard=•"
+  },
+  {
+   "category": "Hot Food / Hot",
+   "name": "Southern Fried Chicken Goujons",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Southern Fried Chicken Goujons | Wheat=✓"
+  },
+  {
+   "category": "Hot Food / Hot",
+   "name": "Mozzarella & Cheddar Bites (NEW RECIPE/ ALLERGEN UPDATE)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Mozzarella & Cheddar Bites (NEW RECIPE/ ALLERGEN UPDATE) | Wheat=✓; Barley=•; Soya=•; Milk=✓"
+  },
+  {
+   "category": "Hot Food / Hot Pasta Boxes - selected shops only",
+   "name": "Mac & Cheese",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Mac & Cheese | Wheat=✓; Milk=✓; Mustard=✓"
+  },
+  {
+   "category": " / Greggs Own Label Crisps",
+   "name": "Mature Cheddar & Onion Hand Cooked Crisps",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Mature Cheddar & Onion Hand Cooked Crisps | Milk=✓"
+  },
+  {
+   "category": " / Greggs Own Label Crisps",
+   "name": "Sea Salt & Cider Vinegar Hand Cooked Crisps",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Sea Salt & Cider Vinegar Hand Cooked Crisps"
+  },
+  {
+   "category": " / Greggs Own Label Crisps",
+   "name": "Thai Sweet Chilli Hand Cooked Crisps",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Thai Sweet Chilli Hand Cooked Crisps"
+  }
+ ]
+}

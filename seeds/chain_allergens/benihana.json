@@ -1,0 +1,1292 @@
+{
+ "chain": "Benihana",
+ "country": "US",
+ "cuisine": "Japanese teppanyaki / sushi",
+ "source_url": "https://www.benihana.com/wp-content/uploads/2026/06/Benihana-Allergy-Guide.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame"
+ ],
+ "legend": "Benihana Allergy Guide PDF linked from https://www.benihana.com/benihana-nutritional-information/. As printed: 'X=Contains O=Removable CC=Cross Contamination'. X -> contains. 'O - <component>' (allergen sits in a removable component, e.g. 'O - Ginger Dressing') -> contains, because the dish as normally served includes it; the component text is kept in raw. CC -> may_contain. Columns: FRYER CROSS CONTAMINATION (dairy, egg, gluten, soy, fish, allium), DAIRY, EGG, GLUTEN, FISH, SHELLFISH, MOLLUSK, TREE NUTS, PEANUTS, SOY, SESAME, PORK, ALLIUM (Garlic/Onion). An X in the fryer column is recorded as may_contain for milk, egg, gluten, soy, fish (the allergens the column header names). SHELLFISH -> crustacean (MOLLUSK is its own column). PORK and ALLIUM are kept in raw only. raw = item name | non-empty cells.",
+ "items": [
+  {
+   "category": "SOUPS & SALADS",
+   "name": "Seaweed Salad",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Seaweed Salad | SOY=X; SESAME=X"
+  },
+  {
+   "category": "SOUPS & SALADS",
+   "name": "Benihana Salad",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Benihana Salad | SOY=O - Ginger Dressing; ALLIUM=O - Ginger Dressing"
+  },
+  {
+   "category": "SOUPS & SALADS",
+   "name": "Benihana Onion Soup",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Benihana Onion Soup | SOY=X; ALLIUM=X"
+  },
+  {
+   "category": "SOUPS & SALADS",
+   "name": "Miso Soup",
+   "description": "",
+   "contains": [
+    "soy",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Miso Soup | FISH=X; SOY=X; ALLIUM=X"
+  },
+  {
+   "category": "SMALL PLATES",
+   "name": "Cheese Burger & Fries",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "raw": "Cheese Burger & Fries | FRYER CROSS CONTAMINATION=X"
+  },
+  {
+   "category": "SMALL PLATES",
+   "name": "Tokyo Wings - Spicy",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish"
+   ],
+   "raw": "Tokyo Wings - Spicy | FRYER CROSS CONTAMINATION=X; GLUTEN=X; SOY=X; SESAME=X; ALLIUM=O - Spicy Fried Rice Sauce"
+  },
+  {
+   "category": "SMALL PLATES",
+   "name": "Tokyo Wings - Sesame Garlic",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "egg",
+    "fish"
+   ],
+   "raw": "Tokyo Wings - Sesame Garlic | FRYER CROSS CONTAMINATION=X; DAIRY=X; GLUTEN=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "SMALL PLATES",
+   "name": "Tokyo Wings - Black Pepper Teriyaki",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish"
+   ],
+   "raw": "Tokyo Wings - Black Pepper Teriyaki | FRYER CROSS CONTAMINATION=X; GLUTEN=X; SOY=X; SESAME=X; ALLIUM=O - Black Pepper Soy Sauce"
+  },
+  {
+   "category": "SMALL PLATES",
+   "name": "Sushi Sampler",
+   "description": "",
+   "contains": [
+    "soy",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Sushi Sampler | FISH=X; SOY=O - Soy Sauce"
+  },
+  {
+   "category": "SMALL PLATES",
+   "name": "Sashimi Sampler",
+   "description": "",
+   "contains": [
+    "soy",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Sashimi Sampler | FISH=X; SOY=O - Soy Sauce"
+  },
+  {
+   "category": "SMALL PLATES",
+   "name": "Chili Ponzu Yellowtail",
+   "description": "",
+   "contains": [
+    "soy",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Chili Ponzu Yellowtail | FISH=X; SOY=O - Chili Ponzu Sauce; ALLIUM=O - Chili Ponzu Sauce"
+  },
+  {
+   "category": "SMALL PLATES",
+   "name": "Salmon Carpaccio",
+   "description": "",
+   "contains": [
+    "egg",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Salmon Carpaccio | EGG=O - Ceviche Mayo; FISH=X; SESAME=X; ALLIUM=O - Ceviche Mayo & Ceviche Dressing"
+  },
+  {
+   "category": "SPECIALTY SUSHI",
+   "name": "Shrimp Crunchy Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "raw": "Shrimp Crunchy Roll | FRYER CROSS CONTAMINATION=X; EGG=X; GLUTEN=X; FISH=X; SHELLFISH=X; SOY=X; SESAME=X"
+  },
+  {
+   "category": "SPECIALTY SUSHI",
+   "name": "Chili Shrimp Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "raw": "Chili Shrimp Roll | FRYER CROSS CONTAMINATION=X; EGG=X; GLUTEN=X; FISH=X; SHELLFISH=X; SOY=O - Eel; SESAME=X; ALLIUM=O - Sriracha"
+  },
+  {
+   "category": "SPECIALTY SUSHI",
+   "name": "Lobster Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Lobster Roll | EGG=X; GLUTEN=X; FISH=X; SHELLFISH=X; SOY=X; SESAME=X; ALLIUM=O - Sriracha & Spicy Mayo"
+  },
+  {
+   "category": "SPECIALTY SUSHI",
+   "name": "Chili Ponzu Yellowtail Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Chili Ponzu Yellowtail Roll | EGG=X; GLUTEN=X; FISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "SPECIALTY SUSHI",
+   "name": "Spicy Crispy Rice",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Spicy Crispy Rice | GLUTEN=X; FISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "SPECIALTY SUSHI",
+   "name": "Sumo Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "raw": "Sumo Roll | FRYER CROSS CONTAMINATION=X; EGG=X; GLUTEN=X; FISH=X; SHELLFISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "SPECIALTY SUSHI",
+   "name": "Shrimp Lover's Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "raw": "Shrimp Lover's Roll | FRYER CROSS CONTAMINATION=X; EGG=X; GLUTEN=X; FISH=X; SHELLFISH=X; SOY=X; SESAME=X; ALLIUM=O - Sriracha & Spicy Mayo"
+  },
+  {
+   "category": "SPECIALTY SUSHI",
+   "name": "Las Vegas Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "raw": "Las Vegas Roll | FRYER CROSS CONTAMINATION=X; EGG=O - Spicy Mayo; GLUTEN=X; FISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "SUSHI ENTRÉE",
+   "name": "Nigiri Assortment",
+   "description": "",
+   "contains": [
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Nigiri Assortment | EGG=O - Egg Tamago; GLUTEN=O - Egg Tamago; FISH=X; SHELLFISH=O - Shrimp & Octopus Nigiri; TREE NUTS=O - Egg Tamago; SOY=O - Egg Tamago; ALLIUM=O - Snapper Nigiri"
+  },
+  {
+   "category": "SUSHI ENTRÉE",
+   "name": "Sushi & Sashimi Combination",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Sushi & Sashimi Combination | EGG=O - California Roll; GLUTEN=O - California Roll; FISH=X; SHELLFISH=O - Shrimp Nigiri; SOY=O - California Roll"
+  },
+  {
+   "category": "SUSHI ENTRÉE",
+   "name": "Sashimi Assortment",
+   "description": "",
+   "contains": [
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Sashimi Assortment | FISH=X; SHELLFISH=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Tuna Sashimi",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Tuna Sashimi | FISH=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Tuna Nigiri",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Tuna Nigiri | FISH=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Yellowtail Sashimi",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Yellowtail Sashimi | FISH=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Yellowtail Nigiri",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Yellowtail Nigiri | FISH=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Salmon Sashimi",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Salmon Sashimi | FISH=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Salmon Nigiri",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Salmon Nigiri | FISH=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Snapper Sashimi",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Snapper Sashimi | FISH=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Snapper Nigiri",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Snapper Nigiri | FISH=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Smoked Salmon Sashimi",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Smoked Salmon Sashimi | FISH=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Smoked Salmon Nigiri",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Smoked Salmon Nigiri | FISH=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Shrimp Sashimi",
+   "description": "",
+   "contains": [
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Shrimp Sashimi | SHELLFISH=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Shrimp Nigiri",
+   "description": "",
+   "contains": [
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Shrimp Nigiri | SHELLFISH=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Eel Sashimi",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Eel Sashimi | GLUTEN=X; FISH=X; SOY=X; SESAME=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Eel Nigiri",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Eel Nigiri | GLUTEN=X; FISH=X; SOY=X; SESAME=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Octopus Sashimi",
+   "description": "",
+   "contains": [
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Octopus Sashimi | SHELLFISH=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Octopus Nigiri",
+   "description": "",
+   "contains": [
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Octopus Nigiri | SHELLFISH=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Kani Krabstick Sashimi",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Kani Krabstick Sashimi | EGG=X; GLUTEN=X; FISH=X; SHELLFISH=X; SOY=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Kani Krabstick Nigiri",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Kani Krabstick Nigiri | EGG=X; GLUTEN=X; FISH=X; SHELLFISH=X; SOY=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Egg Tamago Sashimi",
+   "description": "",
+   "contains": [
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Egg Tamago Sashimi | EGG=X; GLUTEN=X; FISH=X; TREE NUTS=X; SOY=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Egg Tamago Nigiri",
+   "description": "",
+   "contains": [
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Egg Tamago Nigiri | EGG=X; GLUTEN=X; FISH=X; TREE NUTS=X; SOY=X"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Tuna Nigiri - Aburi",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Tuna Nigiri - Aburi | GLUTEN=O - Yuzu Ninben Sauce; FISH=X; SOY=O - Yuzu Ninben Sauce"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Salmon Nigiri - Aburi",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Salmon Nigiri - Aburi | GLUTEN=O - Yuzu Ninben Sauce; FISH=X; SOY=O - Yuzu Ninben Sauce"
+  },
+  {
+   "category": "SASHIMI & NIGIRI",
+   "name": "Yellowtail Nigiri - Aburi",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Yellowtail Nigiri - Aburi | GLUTEN=O - Yuzu Ninben Sauce; FISH=X; SOY=O - Yuzu Ninben Sauce"
+  },
+  {
+   "category": "ROLL",
+   "name": "Dragon Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Dragon Roll | EGG=X; GLUTEN=X; FISH=X; SHELLFISH=X; SOY=X; SESAME=X"
+  },
+  {
+   "category": "ROLL",
+   "name": "Rainbow Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Rainbow Roll | EGG=X; GLUTEN=X; FISH=X; SHELLFISH=X; SOY=X; SESAME=X"
+  },
+  {
+   "category": "ROLL",
+   "name": "Alaskan Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Alaskan Roll | EGG=X; GLUTEN=X; FISH=X; SHELLFISH=X; SOY=X; SESAME=X"
+  },
+  {
+   "category": "ROLL",
+   "name": "Spicy Tuna Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Spicy Tuna Roll | EGG=X; GLUTEN=X; FISH=X; SHELLFISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "ROLL",
+   "name": "Spicy Salmon Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Spicy Salmon Roll | EGG=X; GLUTEN=X; FISH=X; SHELLFISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "ROLL",
+   "name": "Philadelpha Roll",
+   "description": "",
+   "contains": [
+    "milk",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Philadelpha Roll | DAIRY=X; FISH=X; SESAME=X"
+  },
+  {
+   "category": "ROLL",
+   "name": "Salmon Avocado Roll",
+   "description": "",
+   "contains": [
+    "milk",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Salmon Avocado Roll | DAIRY=X; SESAME=X"
+  },
+  {
+   "category": "ROLL",
+   "name": "Vegetable Roll",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Vegetable Roll | SESAME=X"
+  },
+  {
+   "category": "ROLL",
+   "name": "Avocado Cucumber Roll",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Avocado Cucumber Roll | SESAME=X"
+  },
+  {
+   "category": "ROLL",
+   "name": "California Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "California Roll | EGG=X; FISH=X; SHELLFISH=X; SESAME=X"
+  },
+  {
+   "category": "ROLL",
+   "name": "Eel Roll",
+   "description": "",
+   "contains": [
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Eel Roll | FISH=X; SESAME=X"
+  },
+  {
+   "category": "ROLL",
+   "name": "Shrimp Tempura Roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Shrimp Tempura Roll | EGG=X; GLUTEN=X; FISH=X; SHELLFISH=X; SOY=X; SESAME=X; ALLIUM=O - Sriracha & Spicy Mayo"
+  },
+  {
+   "category": "DESSERT",
+   "name": "Ice Cream - Chocolate",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Ice Cream - Chocolate | DAIRY=X"
+  },
+  {
+   "category": "DESSERT",
+   "name": "Ice Cream - Vanilla",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Ice Cream - Vanilla | DAIRY=X"
+  },
+  {
+   "category": "DESSERT",
+   "name": "Ice Cream - Green Tea",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Ice Cream - Green Tea | DAIRY=X"
+  },
+  {
+   "category": "DESSERT",
+   "name": "Rainbow Sherbet",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Rainbow Sherbet | DAIRY=X"
+  },
+  {
+   "category": "DESSERT",
+   "name": "Strawberry Mochi",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Strawberry Mochi | DAIRY=X"
+  },
+  {
+   "category": "OFF MENU",
+   "name": "Hibachi Burrito - Steak",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Hibachi Burrito - Steak | DAIRY=X; EGG=X; GLUTEN=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "OFF MENU",
+   "name": "Hibachi Burrito - Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Hibachi Burrito - Chicken | DAIRY=X; EGG=X; GLUTEN=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "OFF MENU",
+   "name": "Hibachi Burrito - Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Hibachi Burrito - Shrimp | DAIRY=X; EGG=X; GLUTEN=X; FISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "OFF MENU",
+   "name": "Steak Frites",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Steak Frites | (no marks)"
+  },
+  {
+   "category": "APPITIZERS",
+   "name": "Edamame",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Edamame | SOY=X"
+  },
+  {
+   "category": "APPITIZERS",
+   "name": "Spicy Edamame",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Spicy Edamame | DAIRY=X; GLUTEN=O - Spicy Tsuyu No Moto Sauce; FISH=O - Spicy Tsuyu No Moto Sauce; SOY=X; ALLIUM=X"
+  },
+  {
+   "category": "APPITIZERS",
+   "name": "Shrimp Tempura",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish"
+   ],
+   "raw": "Shrimp Tempura | FRYER CROSS CONTAMINATION=X; GLUTEN=X; SHELLFISH=X; SOY=O - Tempura Sauce; SESAME=O - Tempura Sauce"
+  },
+  {
+   "category": "APPITIZERS",
+   "name": "Crispy Calamari",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "mollusc",
+    "sesame"
+   ],
+   "may_contain": [
+    "fish"
+   ],
+   "raw": "Crispy Calamari | FRYER CROSS CONTAMINATION=X; DAIRY=X; EGG=O - Spicy Crispy Sauce; GLUTEN=X; MOLLUSK=X; SOY=O - Spicy Crispy Sauce; SESAME=O - Spicy Crispy Sauce; ALLIUM=X"
+  },
+  {
+   "category": "APPITIZERS",
+   "name": "Pan Fried Gyoza Dumplings - Pork",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Pan Fried Gyoza Dumplings - Pork | GLUTEN=X; SOY=X; SESAME=X; PORK=X; ALLIUM=X"
+  },
+  {
+   "category": "APPITIZERS",
+   "name": "Pan Fried Gyoza Dumplings - Chicken",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Pan Fried Gyoza Dumplings - Chicken | GLUTEN=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "APPITIZERS",
+   "name": "Tuna Tartare",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "raw": "Tuna Tartare | FRYER CROSS CONTAMINATION=X; EGG=O - Ceviche Mayo; GLUTEN=X; FISH=O - Ceviche Mayo; SOY=O - Tartare Sauce; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "SPECIALTIES",
+   "name": "Benihana Trio",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Benihana Trio | DAIRY=X; GLUTEN=O - Hibachi Vegetables; SHELLFISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "SPECIALTIES",
+   "name": "Emperor's Feast",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Emperor's Feast | DAIRY=X; GLUTEN=O - Hibachi Vegetables; SHELLFISH=O - Shrimp app; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "SPECIALTIES",
+   "name": "Rocky's Choice",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Rocky's Choice | DAIRY=X; GLUTEN=O - Hibachi Vegetables; SHELLFISH=O - Shrimp app; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "SPECIALTIES",
+   "name": "Benihana Delight",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Benihana Delight | DAIRY=X; GLUTEN=O - Hibachi Vegetables; SHELLFISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "SPECIALTIES",
+   "name": "Splash N' Meadow",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Splash N' Meadow | DAIRY=X; GLUTEN=O - Hibachi Vegetables; SHELLFISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "SPECIALTIES",
+   "name": "Deluxe Treat",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Deluxe Treat | DAIRY=X; GLUTEN=O - Hibachi Vegetables; SHELLFISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "SPECIALTIES",
+   "name": "Land N' Sea",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Land N' Sea | DAIRY=X; GLUTEN=O - Hibachi Vegetables; SHELLFISH=O - Shrimp app; MOLLUSK=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "SPECIALTIES",
+   "name": "Samurai Treat",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Samurai Treat | DAIRY=X; GLUTEN=O - Hibachi Vegetables; SHELLFISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "SPECIALTIES",
+   "name": "Hibachi Surpreme",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Hibachi Surpreme | DAIRY=X; GLUTEN=O - Hibachi Vegetables; SHELLFISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "NOODLE & TOFU",
+   "name": "Spicy Tofu Steak",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Spicy Tofu Steak | DAIRY=O - Hibachi Vegetables; GLUTEN=X; SHELLFISH=O - Shrimp app; SOY=X; SESAME=O - Hibachi Vegetables; ALLIUM=X"
+  },
+  {
+   "category": "NOODLE & TOFU",
+   "name": "Yakisoba - Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Yakisoba - Chicken | DAIRY=X; GLUTEN=X; SHELLFISH=O - Shrimp app; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "NOODLE & TOFU",
+   "name": "Yakisoba - Steak",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Yakisoba - Steak | DAIRY=X; GLUTEN=X; SHELLFISH=O - Shrimp app; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "NOODLE & TOFU",
+   "name": "Yakisoba - Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Yakisoba - Shrimp | DAIRY=X; GLUTEN=X; SHELLFISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "NOODLE & TOFU",
+   "name": "Yakisoba - Trio",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Yakisoba - Trio | DAIRY=X; GLUTEN=X; SHELLFISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "NOODLE & TOFU",
+   "name": "Seafood Diablo",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Seafood Diablo | DAIRY=X; EGG=O - Diablo Sauce; GLUTEN=X; SHELLFISH=X; MOLLUSK=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "FRIED RICE",
+   "name": "Vegetable Fried Rice",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Vegetable Fried Rice | DAIRY=X; EGG=X; GLUTEN=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "FRIED RICE",
+   "name": "Hibachi Chicken Fried Rice",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Hibachi Chicken Fried Rice | DAIRY=X; EGG=X; GLUTEN=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "FRIED RICE",
+   "name": "Steak Fried Rice",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Steak Fried Rice | DAIRY=X; EGG=X; GLUTEN=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "FRIED RICE",
+   "name": "Hibachi Shrimp Fried Rice",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Hibachi Shrimp Fried Rice | DAIRY=X; EGG=X; GLUTEN=X; SHELLFISH=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "FRIED RICE",
+   "name": "Spicy Hibachi Chicken Fried Rice",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Spicy Hibachi Chicken Fried Rice | DAIRY=X; EGG=X; GLUTEN=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "FRIED RICE",
+   "name": "WagyuSteak Fried Rice",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "WagyuSteak Fried Rice | DAIRY=X; EGG=X; GLUTEN=X; SOY=X; SESAME=X; ALLIUM=X"
+  },
+  {
+   "category": "WAGYU OF THE WORLD",
+   "name": "A5 Japanese Tokyo Broil",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "A5 Japanese Tokyo Broil | DAIRY=X; GLUTEN=X; SHELLFISH=O - Shrimp app; SOY=X; SESAME=O - Hibachi Vegetables; ALLIUM=X"
+  },
+  {
+   "category": "WAGYU OF THE WORLD",
+   "name": "Australian New York Strip",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Australian New York Strip | DAIRY=X; GLUTEN=X; SHELLFISH=O - Shrimp app; SOY=X; SESAME=O - Hibachi Vegetables; ALLIUM=X"
+  },
+  {
+   "category": "WAGYU OF THE WORLD",
+   "name": "American Masami Ribeye",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "American Masami Ribeye | DAIRY=X; GLUTEN=X; SHELLFISH=O - Shrimp app; SOY=X; SESAME=O - Hibachi Vegetables; ALLIUM=X"
+  }
+ ]
+}

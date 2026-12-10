@@ -1,0 +1,954 @@
+{
+ "chain": "Seasons 52",
+ "country": "US",
+ "cuisine": "American grill",
+ "source_url": "https://media.seasons52.com/images/site/ext/nutrition/Seasons52_Allergen_Guide.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "Valid: December 8, 2026",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame"
+ ],
+ "legend": "Allergen guide linked from https://www.seasons52.com/nutrition. As printed: 'X Menu Item contains the specific allergen (Includes all cooking sauces, condiments and fixed accompaniments)'. Columns: Peanuts, Tree Nuts, Soy, Eggs, Dairy, Wheat, Fish, Molluscan Shellfish, Crustacean Shellfish, Gluten, Sesame Seeds. The table has BOTH Wheat and Gluten columns: our 'gluten' is set when either is marked. No 'may contain' marks. raw = item name | column labels marked ('(no marks)' = row printed with no marks).",
+ "items": [
+  {
+   "category": "FLATBREADS",
+   "name": "Pesto Chicken and Fresh Mozzarella",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Pesto Chicken and Fresh Mozzarella | Eggs, Dairy, Wheat, Fish, Gluten"
+  },
+  {
+   "category": "FLATBREADS",
+   "name": "Roasted Mushroom",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Roasted Mushroom | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "FLATBREADS",
+   "name": "Roasted Tomato",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Roasted Tomato | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "FLATBREADS",
+   "name": "Philly Cheesesteak",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Philly Cheesesteak | Soy, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "FLATBREADS",
+   "name": "All-Natural Pepperoni",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "All-Natural Pepperoni | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "FLATBREADS",
+   "name": "Lobster and Avocado",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Lobster and Avocado | Eggs, Dairy, Wheat, Fish, Crustacean Shellfish, Gluten"
+  },
+  {
+   "category": "FLATBREADS",
+   "name": "Gluten Sensitive Flatbread Crust",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Gluten Sensitive Flatbread Crust | (no marks)"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Charcuterie Board",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Charcuterie Board | Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Lump Crab Cake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Lump Crab Cake | Eggs, Dairy, Wheat, Crustacean Shellfish, Gluten"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Roasted Meatballs with Polenta",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Roasted Meatballs with Polenta | Eggs, Dairy"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Grilled Artichokes with Preserved Lemon Hummus",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Artichokes with Preserved Lemon Hummus | Wheat, Gluten, Sesame Seeds"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Avocado Stack",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Avocado Stack | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Lump Crab and Shrimp-Stuffed Mushrooms",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Lump Crab and Shrimp-Stuffed Mushrooms | Soy, Dairy, Wheat, Crustacean Shellfish, Gluten"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Ahi Tuna Tartare",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Ahi Tuna Tartare | Eggs, Wheat, Fish, Gluten, Sesame Seeds"
+  },
+  {
+   "category": "SOUPS",
+   "name": "Farmhouse Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Farmhouse Chicken | Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "SOUPS",
+   "name": "Porcini Mushroom Bisque",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Porcini Mushroom Bisque | Soy, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "SOUPS",
+   "name": "Lobster Bisque",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Lobster Bisque | Dairy, Wheat, Fish, Crustacean Shellfish, Gluten"
+  },
+  {
+   "category": "SMALL SALADS",
+   "name": "Golden Beet",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Golden Beet | Dairy"
+  },
+  {
+   "category": "SMALL SALADS",
+   "name": "Romaine Caesar",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Romaine Caesar | Eggs, Dairy, Wheat, Fish, Gluten"
+  },
+  {
+   "category": "SMALL SALADS",
+   "name": "Field Greens",
+   "description": "",
+   "contains": [
+    "tree_nut"
+   ],
+   "may_contain": [],
+   "raw": "Field Greens | Tree Nuts"
+  },
+  {
+   "category": "ENTRÉE SALADS",
+   "name": "Mediterranean Wood-Grilled Chicken",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Mediterranean Wood-Grilled Chicken | Dairy"
+  },
+  {
+   "category": "ENTRÉE SALADS",
+   "name": "Wood-Grilled Tenderloin",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Wood-Grilled Tenderloin | Soy, Dairy"
+  },
+  {
+   "category": "ENTRÉE SALADS",
+   "name": "Sesame-Grilled Salmon",
+   "description": "",
+   "contains": [
+    "egg",
+    "tree_nut",
+    "soy",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Sesame-Grilled Salmon | Tree Nuts, Soy, Eggs, Fish, Sesame Seeds"
+  },
+  {
+   "category": "ENTRÉE SALADS",
+   "name": "Maui Tuna Crunch",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Maui Tuna Crunch | Tree Nuts, Soy, Wheat, Fish, Gluten, Sesame Seeds"
+  },
+  {
+   "category": "LUNCH FEATURES",
+   "name": "Mahi Mahi Tacos with Southwest Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Mahi Mahi Tacos with Southwest Salad | Soy, Dairy, Wheat, Fish, Gluten"
+  },
+  {
+   "category": "LUNCH FEATURES",
+   "name": "Wood-Grilled Steak Tacos with Southwest Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Wood-Grilled Steak Tacos with Southwest Salad | Soy, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "LUNCH FEATURES",
+   "name": "Naked Cheeseburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Naked Cheeseburger | Soy, Dairy"
+  },
+  {
+   "category": "LUNCH FEATURES",
+   "name": "Grilled Chicken Caprese Sandwich",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Chicken Caprese Sandwich | Eggs, Dairy, Wheat, Fish, Gluten"
+  },
+  {
+   "category": "LUNCH FEATURES",
+   "name": "Lump Crab Cake Sandwich",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Lump Crab Cake Sandwich | Eggs, Dairy, Wheat, Crustacean Shellfish, Gluten"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Vineyard Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Vineyard Chicken | Soy, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Wood-Grilled Dry-Rubbed Pork Chop",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Wood-Grilled Dry-Rubbed Pork Chop | Dairy"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Rotisserie Half Chicken",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Rotisserie Half Chicken | Sesame Seeds"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Wood-Grilled Shrimp and Grits",
+   "description": "",
+   "contains": [
+    "milk",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Wood-Grilled Shrimp and Grits | Dairy, Crustacean Shellfish"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Seasonal Brick-Oven Gnocchi",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Seasonal Brick-Oven Gnocchi | Soy, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Wood-Grilled Filet Mignon",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Wood-Grilled Filet Mignon | Dairy"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Black Lentil Bolognese",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Black Lentil Bolognese | Dairy"
+  },
+  {
+   "category": "ENTRÉES",
+   "name": "Wood-Grilled Rainbow Trout",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Wood-Grilled Rainbow Trout | Eggs, Dairy, Fish"
+  },
+  {
+   "category": "MAY WE SUGGEST",
+   "name": "Wild Alaska \"Butterfish\"",
+   "description": "",
+   "contains": [
+    "soy",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Wild Alaska \"Butterfish\" | Soy, Fish"
+  },
+  {
+   "category": "MAY WE SUGGEST",
+   "name": "Brick Oven-Roasted Chilean Sea Bass",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Brick Oven-Roasted Chilean Sea Bass | Soy, Wheat, Fish, Gluten, Sesame Seeds"
+  },
+  {
+   "category": "MAY WE SUGGEST",
+   "name": "Caramelized Grilled Sea Scallops Entrée",
+   "description": "",
+   "contains": [
+    "milk",
+    "mollusc"
+   ],
+   "may_contain": [],
+   "raw": "Caramelized Grilled Sea Scallops Entrée | Dairy, Molluscan Shellfish"
+  },
+  {
+   "category": "MAY WE SUGGEST",
+   "name": "Cedar Plank-Roasted Salmon",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Cedar Plank-Roasted Salmon | Eggs, Dairy, Fish"
+  },
+  {
+   "category": "MAY WE SUGGEST",
+   "name": "Wood-Grilled Kona-Crusted Lamb Loin",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Wood-Grilled Kona-Crusted Lamb Loin | Soy, Dairy"
+  },
+  {
+   "category": "MAY WE SUGGEST",
+   "name": "Filet Mignon and Lobster Tail",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Filet Mignon and Lobster Tail | Soy, Dairy, Crustacean Shellfish"
+  },
+  {
+   "category": "ENTRÉE & SALAD ACCOMPANIMENTS",
+   "name": "Lemon-Grilled Shrimp Skewer",
+   "description": "",
+   "contains": [
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Lemon-Grilled Shrimp Skewer | Crustacean Shellfish"
+  },
+  {
+   "category": "ENTRÉE & SALAD ACCOMPANIMENTS",
+   "name": "Wood-Grilled Lobster Tail",
+   "description": "",
+   "contains": [
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Wood-Grilled Lobster Tail | Crustacean Shellfish"
+  },
+  {
+   "category": "ENTRÉE & SALAD ACCOMPANIMENTS",
+   "name": "Caramelized Grilled Sea Scallops",
+   "description": "",
+   "contains": [
+    "mollusc"
+   ],
+   "may_contain": [],
+   "raw": "Caramelized Grilled Sea Scallops | Molluscan Shellfish"
+  },
+  {
+   "category": "ENTRÉE & SALAD ACCOMPANIMENTS",
+   "name": "Wood-Grilled Chicken Breast",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Wood-Grilled Chicken Breast | Dairy"
+  },
+  {
+   "category": "FOR THE TABLE",
+   "name": "Mac 'N' Cheese",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Mac 'N' Cheese | Soy, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "FOR THE TABLE",
+   "name": "Roasted Cauliflower Au Gratin",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Roasted Cauliflower Au Gratin | Soy, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "FOR THE TABLE",
+   "name": "Caramelized Brussels Sprouts",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Caramelized Brussels Sprouts | Dairy"
+  },
+  {
+   "category": "FOR THE TABLE",
+   "name": "Loaded Potato Skillet",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Loaded Potato Skillet | Soy, Dairy"
+  },
+  {
+   "category": "FOR THE TABLE",
+   "name": "Sweet Potato Skillet",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Sweet Potato Skillet | Tree Nuts, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "FOR THE TABLE",
+   "name": "Truffled Risotto",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Truffled Risotto | Dairy"
+  },
+  {
+   "category": "KIDS",
+   "name": "Mac 'N' Cheese",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Mac 'N' Cheese | Soy, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "KIDS",
+   "name": "Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Burger | Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "KIDS",
+   "name": "Grilled Chicken Breast",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Chicken Breast | Dairy"
+  },
+  {
+   "category": "KIDS",
+   "name": "Filet Mignon",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Filet Mignon | Dairy"
+  },
+  {
+   "category": "KIDS",
+   "name": "Cheese Flatbread",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Cheese Flatbread | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "KIDS",
+   "name": "Pasta with Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Pasta with Sauce | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "KIDS",
+   "name": "Pasta with Chicken Breast",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Pasta with Chicken Breast | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "KIDS",
+   "name": "Pasta with Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Pasta with Shrimp | Dairy, Wheat, Crustacean Shellfish, Gluten"
+  },
+  {
+   "category": "KIDS",
+   "name": "Pasta with Filet",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Pasta with Filet | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "MINI INDULGENCES",
+   "name": "Pecan Pie",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Pecan Pie | Tree Nuts, Soy, Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "MINI INDULGENCES",
+   "name": "Tiramisu",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Tiramisu | Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "MINI INDULGENCES",
+   "name": "Key Lime Pie",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Key Lime Pie | Soy, Eggs, Dairy"
+  },
+  {
+   "category": "MINI INDULGENCES",
+   "name": "Raspberry Chocolate Chip Cannoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Raspberry Chocolate Chip Cannoli | Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "MINI INDULGENCES",
+   "name": "Belgian Chocolate S'mores",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Belgian Chocolate S'mores | Soy, Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "MINI INDULGENCES",
+   "name": "Peanut Butter Torte",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Peanut Butter Torte | Peanuts, Soy, Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "MINI INDULGENCES",
+   "name": "Turtle Cheesecake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Turtle Cheesecake | Tree Nuts, Soy, Eggs, Dairy"
+  },
+  {
+   "category": "MINI INDULGENCES",
+   "name": "Cookies and Cream",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Cookies and Cream | Soy, Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "HAPPY HOUR SMALL PLATES",
+   "name": "Wood-Grilled Kona-Crusted Lamb",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Wood-Grilled Kona-Crusted Lamb | (no marks)"
+  },
+  {
+   "category": "HAPPY HOUR SMALL PLATES",
+   "name": "Seared Handline Caught Ahi Tuna",
+   "description": "",
+   "contains": [
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Seared Handline Caught Ahi Tuna | Fish, Sesame Seeds"
+  },
+  {
+   "category": "HAPPY HOUR SMALL PLATES",
+   "name": "Wood-Grilled Steak Lettuce Wraps",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Wood-Grilled Steak Lettuce Wraps | Soy, Sesame Seeds"
+  },
+  {
+   "category": "HAPPY HOUR SMALL PLATES",
+   "name": "Warm Parmesan and Goat Cheese Spread",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Warm Parmesan and Goat Cheese Spread | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "RECEPTION MENU HORS D'OEUVRES",
+   "name": "Ahi Tuna Tartare",
+   "description": "",
+   "contains": [
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Ahi Tuna Tartare | Fish, Sesame Seeds"
+  },
+  {
+   "category": "RECEPTION MENU HORS D'OEUVRES",
+   "name": "Ginger-Sesame Chicken Skewers",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Ginger-Sesame Chicken Skewers | Soy, Wheat, Gluten, Sesame Seeds"
+  },
+  {
+   "category": "RECEPTION MENU HORS D'OEUVRES",
+   "name": "Avocado-Lime Crema & Cheddar Crisps",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Avocado-Lime Crema & Cheddar Crisps | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "RECEPTION MENU HORS D'OEUVRES",
+   "name": "Maryland-Style Crab Cakes",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Maryland-Style Crab Cakes | Eggs, Dairy, Wheat, Crustacean Shellfish, Gluten"
+  },
+  {
+   "category": "RECEPTION MENU HORS D'OEUVRES",
+   "name": "Prosciutto-Wrapped Sea Scallops",
+   "description": "",
+   "contains": [
+    "mollusc"
+   ],
+   "may_contain": [],
+   "raw": "Prosciutto-Wrapped Sea Scallops | Molluscan Shellfish"
+  },
+  {
+   "category": "RECEPTION MENU HORS D'OEUVRES",
+   "name": "Spinach-Stuffed Cremini Mushroom Caps",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Spinach-Stuffed Cremini Mushroom Caps | Soy, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "RECEPTION MENU HORS D'OEUVRES",
+   "name": "Kona-Crusted Lamb",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Kona-Crusted Lamb | (no marks)"
+  }
+ ]
+}

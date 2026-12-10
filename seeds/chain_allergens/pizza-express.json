@@ -1,0 +1,2024 @@
+{
+ "chain": "PizzaExpress",
+ "country": "UK",
+ "cuisine": "Italian / pizza",
+ "source_url": "https://content-cdn.pizzaexpress.com/files/lj3txstz/production/13fc56df1fc780f7aa0a4d6bfc65c855bf8377e5.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "November 2026 V1",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "celery",
+  "mustard",
+  "lupin",
+  "sulfite"
+ ],
+ "legend": "Allergen Information (England, Scotland, Wales and Jersey), linked from https://www.pizzaexpress.com/allergens-and-nutritionals. As printed: 'If a dish contains an allergen in its ingredients, a ‘✓’ will appear in the corresponding allergen column. A ‘*’ indicates that an ingredient is produced in a factory where the allergen is present and where we believe there is a significant risk of cross-contamination.' ✓ -> contains, * -> may_contain. Cells may carry a qualifier after the mark (e.g. '✓ Wheat', '✓ In Dressing'); kept in raw. Columns: Milk/Dairy, Fish, Crustaceans, Molluscs, Gluten/Cereals containing gluten, Sulphur dioxide/Sulphites, Eggs, Sesame Seeds, Mustard, Soybeans, Lupin, Celery, Peanuts, Tree Nuts (+ Vegetarian, Vegan, Coeliacs suitability and a 'Please note' column, kept in raw only). description (where present) is the dish's component-by-component ingredient statement from the chain's separate 'INGREDIENTS LIST' PDF (November 2026 V2, description_source_url), joined by exact dish name; the ingredients list itself says it does not include 'may contain' statements.",
+ "items": [
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "BBQ Chicken Wings [Dine-Out Exclusive]",
+   "description": "",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "BBQ Chicken Wings [Dine-Out Exclusive] | Mustard=✓; Coeliacs=✓"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Buttermilk Chicken Goujons",
+   "description": "Ingredients — Buttermilk Chicken Goujons: Chicken, WHEAT Flour, WHEAT Starch, WHEAT GLUTEN, Yellow Corn Flour, Tapioca Starch, Modified Tapioca Starch (E1442), Rice Flour, Pea Starch, Palm Oil, Rice Bran Oil, Rapeseed Oil, Sunflower Oil, Water, Salt, Sugar, Dextrose, Natural Flavouring, Herbs (Rosemary, Thyme), Black Pepper, Spice & Spice Extract (Black Pepper), Paprika, Paprika Extract, Garlic, Garlic Powder, Onion, Buttermilk (MILK) Powder, MILK Powder, Yeast, Yeast Extract, Pea Fibre, Raising Agents (E450i, E500ii, Disodium Diphosphate, Sodium Hydrogen Carbonate), Stabilisers (E451, E450), Antioxidant (E392), Acidity Regulator (E330); Pizzanaise® (except airport pizzerias): Rapeseed Oil, Water, Garlic Purée, Tomato Paste, White Wine Vinegar, Red Wine Vinegar, Herbs (Basil, Oregano, Parsley), Sugar, Salt, Protein blend (Chickpea Protein, Pea Protein, Sunflower Protein), Maize Starch, Dijon MUSTARD (Water, Brown MUSTARD Seeds, Spirit Vinegar, Salt), Preservative: Potassium Sorbate, Acidity Regulator: Citric Acid, Colour: Paprika Extract, Concentrated Lemon Juice, Cracked Black Pepper, Stabiliser: Xanthan Gum; Italian Tomato Dip (airport pizzerias only): Passata (Mashed Tomatoes, Salt, Pepper, Basil), Garlic Paste (Garlic, Sunflower Oil, Extra Virgin Olive Oil), Basil; Lemon: Lemon; Parsley: Parsley",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Buttermilk Chicken Goujons | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Mustard=✓"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Cajun Prawns",
+   "description": "Ingredients — Dough Balls: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver S500 (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent (E300), Alpha Amylase), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Roasted Peppers: Red Pepper, Yellow Pepper; King Prawns: King Prawns (CRUSTACEANS), Salt; Sweet Red Peppers: Cherry Peppers, Sugar, Water, Acetic Acid, Spirit Vinegar, Salt, Antioxidants (Citrus Acid & Ascorbic Acid), Firming Agent (Calcium Chloride); Garlic Butter: Salted Butter (Butter (MILK), Salt), Garlic, Sunflower Oil, Extra Virgin Olive Oil, Parsley; Parsley: Parsley; Cajun Spice: Salt, Paprika, Black Pepper, Thyme, Garlic, Tumeric, Onion, Oregano, Chilli, Red Peppers, Fennel, Ginger, Pimento",
+   "contains": [
+    "milk",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "soy",
+    "sulfite"
+   ],
+   "raw": "Cajun Prawns | Milk/Dairy=✓; Crustaceans=✓; Gluten/Cereals containing gluten=✓ Wheat; Sulphur dioxide/Sulphites=*; Soybeans=* | note: Suitable for coeliacs if served with gluten-free Dough Balls * May contain"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Calamari",
+   "description": "Ingredients — Breaded Calamari: Squid (MOLLUSCS), Breadcrumb (WHEAT Flour, Canola Oil, Sugar, Salt), Batter (WHEAT Flour, Water, Thickeners (E1404: Oxidised Starch, E1420: Acetylated Starch, Xanthan gum, Guar Gum), Sugar, Raising Agents (E450: Diphosphates, E500: Sodium Carbonates), Salt, Modified Tapioca Starch, Cornflour, Sea Salt, Dextrose, Yeast, Canola Oil; Parsley: Parsley; Lemon Wedge: Lemon; Caesar Dressing: White Wine Vinegar, Rapeseed Oil, Water, Sugar, Parmigiano Reggiano Cheese (MILK), Free Range EGG Yolk, Salt and Sea salt, Concentrated Lemon Juice, Olive Oil, MUSTARD Flour, Garlic Purée, Anchovy Paste (FISH), Black Pepper, Thickener (Xanthan Gum)",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish",
+    "mollusc",
+    "mustard"
+   ],
+   "may_contain": [
+    "soy",
+    "crustacean"
+   ],
+   "raw": "Calamari | Milk/Dairy=✓ In Dressing; Fish=✓ In Dressing; Crustaceans=*; Molluscs=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓ In Dressing; Mustard=✓ In Dressing; Soybeans=*"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Caprese Salad",
+   "description": "Ingredients — Baby Plum Tomatoes: Baby Plum Tomatoes; Cow's Milk Mozzarella: MILK, Salt, Vegetarian Rennet, Starter Culture, Acidity Regulator : Citric Acid; Basil & Pine Kernels Pesto: Basil Paste (Basil, Sunflower Oil, Salt, Antioxidant: Ascorbic Acid), Vegetable Oils (Sunflower and Rapeseed Oil), Medium Fat Hard Cheese (MILK), Water, Potato Flakes, Pine Kernels, Garlic Puree, Salt, Acidity Regulator: Citric Acid; Basil: Basil; Black Pepper: Black Pepper; Extra Virgin Olive Oil: Extra Virgin Olive Oil; Oregano: Dried Oregano",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Caprese Salad | Milk/Dairy=✓; Vegetarian=✓; Coeliacs=✓"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Caviar Dough Balls- NEW [Limited Restaurants]",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Caviar Dough Balls- NEW [Limited Restaurants] | Milk/Dairy=✓; Fish=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=* | note: Suitable for coeliacs if served with gluten-free Dough Balls * May Contain"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Dough Balls in Blankets- NEW",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Dough Balls in Blankets- NEW | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Dough Balls ‘PizzaExpress’",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver S500 (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent (E300), Alpha Amylase), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Garlic Butter: Salted Butter (Butter (MILK), Salt), Garlic, Sunflower Oil, Extra Virgin Olive Oil; Parsley: Parsley",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Dough Balls ‘PizzaExpress’ | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓ | note: * May contain"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Dough Balls Sharer",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver S500 (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent (E300), Alpha Amylase), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Garlic Butter: Salted Butter (Butter (MILK), Salt), Garlic, Sunflower Oil, Extra Virgin Olive Oil; Basil & Pine Kernel Pesto: Basil Paste (Basil, Sunflower Oil, Salt, Antioxidant: Ascorbic Acid), Vegetable Oils (Sunflower and Rapeseed Oil), Medium Fat Hard Cheese (MILK), Water, Potato Flakes, Pine Kernels, Garlic Puree, Salt, Acidity Regulator: Citric Acid; Smoky Tomato Harissa: Vegetable Oil (Sunflower and Rapeseed), Rehydrated Sundried and Semidried Tomatoes, Rose Harissa (Rehydrated Red Peppers, Sunflower Oil, Garlic, Salt, Spices, Rose Petals), Extra Virgin Olive Oil, Vinegar, Garlic Puree, Herbs & Spices, Salt, Sugar; Parsley: Parsley",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Dough Balls Sharer | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Dynamite Dough Balls",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver S500 (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent (E300), Alpha Amylase), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Calabrian Chilli Sauce: Chilli Pepper, Extra Virgin Olive Oil, Sunflower Oil, Vinegar, Sea Salt, Basil, Dried Oregano, White Grape Vinegar, Barrel Aged Jalapeno, Tomato Puree, Rapeseed Oil, Garlic, Tamari (Water, SOYBEANS, Salt, Spirit Vinegar), Coconut Oil, Citrus Fibre.; Ranch Dressing: Rapeseed Oil, Spirit Vinegar, Onion, Water, Sugar, Garlic Purée, Free Range EGG Yolk, Herbs, BUTTERMILK powder, Salt and Sea Salt, Modified Maize Starch, Acid (Citric Acid), Thickener (Xanthan Gum), Preservative (Potassium Sorbate), Spices, Natural Flavouring, Antioxidant (E385); Hot Honey: Honey, Roquito Chilli Extract; Parsley: Parsley",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "Dynamite Dough Balls | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=✓; Peanuts=*; Tree Nuts=*; Vegetarian=✓"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Firecracker Chicken Wings",
+   "description": "Ingredients — Chicken Wings: Chicken Wings, Onion Puree, Garlic, Rapeseed Oil, Water, Lemon Zest, Lemon Juice, Salt, Sugar, Fennel Seed, Parsley, Rosemary, Black Pepper, Oregano, Thickener (Xanthan Gum), Thyme, Turmeric, Paprika, Caramel Powder (E150a); Firecracker Sauce: Spirit Vinegar, Tomato Puree, Water, Sugar, Chipotle Paste (Tomato Puree, Chipotles, Water, Onions, Spirit Vinegar, Sugar, Salt, Bell Pepper, Garlic, Smoked Dried Chilli, Spices, Chilli Extract, Herb, Rapeseed Oil), Modified Starch, Date Syrup, Date Paste, Salt, Cayenne Powder, Smoke Flavouring, Spice, Garlic Powder, Onion Powder, Spice Extract; Red Chillies: Fresh Red Chillies; Ranch Dressing: Rapeseed Oil, Spirit Vinegar, Onion, Water, Sugar, Garlic Purée, Free Range EGG Yolk, Herbs, BUTTERMILK powder, Salt and Sea Salt, Modified Maize Starch, Acid (Citric Acid), Thickener (Xanthan Gum), Preservative (Potassium Sorbate), Spices, Natural Flavouring, Antioxidant (E385)",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Firecracker Chicken Wings | Milk/Dairy=✓ In Dressing; Eggs=✓ In Dressing; Coeliacs=✓"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Garlic Bread with Mozzarella",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Garlic Bread with Mozzarella | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓ | note: * May contain"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Garlic Bread with Vegan Mozzarella Alternative",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Garlic Bread with Vegan Mozzarella Alternative | Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓; Vegan=✓"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Garlic Bread with Vegan Mozzarella Alternative Sharer [Dine-out Exclusive]",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Garlic Bread with Vegan Mozzarella Alternative Sharer [Dine-out Exclusive] | Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓; Vegan=✓ | note: * May Contain"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Gluten-Free Dough Balls",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Gluten-Free Dough Balls | Milk/Dairy=✓; Vegetarian=✓; Coeliacs=✓"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Lemon & Herb Chicken Wings (with House Dressing)",
+   "description": "",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Lemon & Herb Chicken Wings (with House Dressing) | Mustard=✓ In Dressing; Coeliacs=✓"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Loaded Pesto Dough Balls",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver S500 (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent (E300), Alpha Amylase), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Basil & Pine Kernel Pesto: Basil Paste (Basil, Sunflower Oil, Salt, Antioxidant: Ascorbic Acid), Vegetable Oils (Sunflower and Rapeseed Oil), Medium Fat Hard Cheese (MILK), Water, Potato Flakes, Pine Kernels, Garlic Puree, Salt, Acidity Regulator: Citric Acid; Gran Milano Cheese: MILK, Salt, Cultures, Vegetarian Rennet; Italian Tomato Dip: Passata (Mashed Tomatoes, Salt, Pepper, Basil), Garlic Paste (Garlic, Sunflower Oil, Extra Virgin Olive Oil), Basil",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Loaded Pesto Dough Balls | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓ | note: Suitable for coeliacs if served with gluten-free Dough Balls * May contain"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Marinated Green Olives",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Marinated Green Olives | Vegetarian=✓; Vegan=✓; Coeliacs=✓"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Meatballs Al Forno",
+   "description": "Ingredients — Pork Meatballs: Pork, Pea Protein, Sun Dried Tomatoes (Water, Sun Dried Tomatoes (Sun Dried Tomatoes, Salt), Sunflower Oil, White Wine Vinegar, Salt), EGG, Garlic Puree, Basil, Salt, Fennel Seeds, Colour: Plain Caramel, Cracked Black Pepper.; Italian Tomato Dip: Passata (Mashed Tomatoes, Salt, Pepper, Basil), Garlic Paste (Garlic, Sunflower Oil, Extra Virgin Olive Oil), Basil; Gran Milano: MILK, Salt, Cultures, Vegetarian Rennet; Oregano: Oregano; Black Papper: Black Pepper; Garlic Oil: Garlic, Sunflower Oil, Extra Virgin Olive Oil; Parsley: Parsley; Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Meatballs Al Forno | Milk/Dairy=✓; Eggs=✓; Coeliacs=✓"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Pepperoni Bites – NEW",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Pepperoni Bites – NEW | Coeliacs=✓"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Sharing Trio",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver S500 (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent (E300), Alpha Amylase), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Buttermilk Chicken Goujons: Chicken, WHEAT Flour, WHEAT Starch, WHEAT GLUTEN, Yellow Corn Flour, Tapioca Starch, Modified Tapioca Starch (E1442), Rice Flour, Pea Starch, Palm Oil, Rice Bran Oil, Rapeseed Oil, Sunflower Oil, Water, Salt, Sugar, Dextrose, Natural Flavouring, Herbs (Rosemary, Thyme), Black Pepper, Spice & Spice Extract (Black Pepper), Paprika, Paprika Extract, Garlic, Garlic Powder, Onion, Buttermilk (MILK) Powder, MILK Powder, Yeast, Yeast Extract, Pea Fibre, Raising Agents (E450i, E500ii, Disodium Diphosphate, Sodium Hydrogen Carbonate), Stabilisers (E451, E450), Antioxidant (E392), Acidity Regulator (E330); Mozzarella Sticks: Mozzarella Cheese Stick (Mozzarella Cheese (MILK), Water, Gelling Agent: Methyl Cellulose (E461)), Water, Breadcrumb (Rice Flour, Gram Flour (Chickpeas), Maize Starch, Salt, Dextrose), Vegetable Oils (Sunflower, Rapeseed), Fortified WHEAT Flour (WHEAT Flour, Calcium Carbonate, Niacin, Iron, Folic Acid, Thiamin), Durum WHEAT Semolina, Potato Starch, WHEAT Gluten, White Pepper; Basil & Pine Kernel Pesto: Basil Paste (Basil, Sunflower Oil, Salt, Antioxidant: Ascorbic Acid), Vegetable Oils (Sunflower and Rapeseed Oil), Medium Fat Hard Cheese (MILK), Water, Potato Flakes, Pine Kernels, Garlic Puree, Salt, Acidity Regulator: Citric Acid; Pizzanaise®: Rapeseed Oil, Water, Garlic Purée, Tomato Paste, White Wine Vinegar, Red Wine Vinegar, Herbs (Basil, Oregano, Parsley), Sugar, Salt, Protein blend (Chickpea Protein, Pea Protein, Sunflower Protein), Maize Starch, Dijon MUSTARD (Water, Brown MUSTARD Seeds, Spirit Vinegar, Salt), Preservative: Potassium Sorbate, Acidity Regulator: Citric Acid, Colour: Paprika Extract, Concentrated Lemon Juice, Cracked Black Pepper, Stabiliser: Xanthan Gum; Garlic Butter: Salted Butter (Butter (MILK), Salt), Garlic, Sunflower Oil, Extra Virgin Olive Oil, Parsley",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Sharing Trio | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Mustard=✓; Soybeans=* | note: * May Contain"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Three Cheese Fondue Wreath- NEW",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Three Cheese Fondue Wreath- NEW | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓ | note: * May Contain"
+  },
+  {
+   "category": "APPETISERS, DOUGH BALLS & STARTERS",
+   "name": "Vegan Dough Balls ‘PizzaExpress’",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver S500 (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent (E300), Alpha Amylase), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Vegan Garlic & Parsley Dip: Plant-Based Spread (Plant Oils (Sunflower, Rapeseed in varying proportions), Coconut Oil, Water, Faba Bean Prepartion, Emulsifier: Lecithin, Natural Flavourings, Colourings: Carotene, Preservative: Potassium Sorbate, Glucose), Rapeseed Oil, Extra Virgin Olive Oil, Garlic Puree, Parsley, Salt.",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Vegan Dough Balls ‘PizzaExpress’ | Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓; Vegan=✓"
+  },
+  {
+   "category": "SIDES",
+   "name": "Dough Sticks",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Dough Sticks | Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓; Vegan=✓ | note: * May contain"
+  },
+  {
+   "category": "SIDES",
+   "name": "Halloumi Bites",
+   "description": "Ingredients — Halloumi Bites: Halloumi Cheese (Whole Cows' MILK, Goats' MILK, Sheeps' MILK, Salt, Mint, Vegetarian Rennet), Water, Rice Flour, Maize Starch, Gram Flour (Chickpeas), Maize Flour, Rapeseed Oil, Thickener: Methyl Cellulose, Xanthan Gum: Sunflower Oil, Salt, Dextrose.; Italian Tomato Dip: Passata (Mashed Tomatoes, Salt, Pepper, Basil), Garlic Paste (Garlic, Sunflower Oil, Extra Virgin Olive Oil), Basil; Parsley: Parsley",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Halloumi Bites | Milk/Dairy=✓; Vegetarian=✓; Coeliacs=✓"
+  },
+  {
+   "category": "SIDES",
+   "name": "Halloumi Bites Sharer [Dine-Out Exclusive]",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Halloumi Bites Sharer [Dine-Out Exclusive] | Milk/Dairy=✓; Vegetarian=✓; Coeliacs=✓"
+  },
+  {
+   "category": "SIDES",
+   "name": "Large Mixed Salad [Deliveroo Exclusive]",
+   "description": "Ingredients — Baby Gem Lettuce: Baby Gem Lettuce; House Dressing: White Wine Vinegar, Rapeseed Oil, Water, Sugar, Spirit Vinegar, Herbs (Parsley, Dried Oregano), Salt, Modified Potato Starch, MUSTARD Flour, Thickener: Xanthan Gum, Black Pepper, Molasses, Onion Powder, Garlic Powder, Ginger Puree, Tamarind Powder; Cucumber: Cucumber; Baby Plum Tomatoes: Baby Plum Tomatoes; Extra Virgin Olive Oil: Extra Virgin Olive Oil; Black Pepper: Black Pepper",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Large Mixed Salad [Deliveroo Exclusive] | Mustard=✓ In Dressing; Vegetarian=✓; Vegan=✓; Coeliacs=✓"
+  },
+  {
+   "category": "SIDES",
+   "name": "Mac & Cheese with ‘Nduja",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Mac & Cheese with ‘Nduja | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Mustard=*; Soybeans=*"
+  },
+  {
+   "category": "SIDES",
+   "name": "Mixed Salad",
+   "description": "Ingredients — Rocket: Rocket; Baby Spinach: Baby Spinach; House Dressing: White Wine Vinegar, Rapeseed Oil, Water, Sugar, Spirit Vinegar, Herbs (Parsley, Dried Oregano), Salt, Modified Potato Starch, MUSTARD Flour, Thickener: Xanthan Gum, Black Pepper, Molasses, Onion Powder, Garlic Powder, Ginger Puree, Tamarind Powder; Cucumber: Cucumber; Baby Plum Tomatoes: Baby Plum Tomatoes; Extra Virgin Olive Oil: Extra Virgin Olive Oil; Black Pepper: Black Pepper; Polenta Chips: ; Breaded Polenta Chips: Water, Maize Flour, Breadcrumbs (WHEAT Flour, Brewer’s Yeast, Salt, Maize Flour, Rosemary), WHEAT Flour, Sunflower Oil, Acidity Regulator (Tartaric Acid); Gran Milano Cheese: MILK, Salt, Cultures, Vegetarian Rennet; Honey & Mustard Dressing: Rapeseed Oil, Honey, White Wine Vinegar, Water, MUSTARD (Water, MUSTARD Seeds, Spirit Vinegar, Salt, Spices, Flavouring), Concentrated Lemon Juice, Sugar, Salt and Sea Salt, MUSTARD Seeds, Dijon Mustard (Water, MUSTARD Seeds, Spirit Vinegar, Salt), Garlic Purée, Thickener (Xanthan Gum), Black Pepper",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "raw": "Mixed Salad | Mustard=✓ In Dressing; Vegetarian=✓; Vegan=✓; Coeliacs=✓"
+  },
+  {
+   "category": "SIDES",
+   "name": "Polenta Chips",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "raw": "Polenta Chips | Milk/Dairy=✓ Gran Milano; Fish=*; Crustaceans=*; Molluscs=*; Gluten/Cereals containing gluten=✓ Wheat; Eggs=*; Mustard=✓ In Dressing; Vegetarian=✓ | note: * May contain"
+  },
+  {
+   "category": "SIDES",
+   "name": "Sprout & Pancetta Slaw- NEW",
+   "description": "",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [
+    "gluten",
+    "celery",
+    "sulfite"
+   ],
+   "raw": "Sprout & Pancetta Slaw- NEW | Gluten/Cereals containing gluten=*; Sulphur dioxide/Sulphites=*; Mustard=✓; Celery=*"
+  },
+  {
+   "category": "SALADS",
+   "name": "Goat’s Cheese & Beetroot Buddha Bowl (with Dough Sticks)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Goat’s Cheese & Beetroot Buddha Bowl (with Dough Sticks) | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Barley, Spelt & Wheat; Sulphur dioxide/Sulphites=✓; Mustard=✓ In Dressing; Soybeans=*; Vegetarian=✓ | note: * May contain"
+  },
+  {
+   "category": "SALADS",
+   "name": "Grand Chicken Caesar (with Dough Sticks)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Grand Chicken Caesar (with Dough Sticks) | Milk/Dairy=✓; Fish=✓ Anchovy in dish and in Dressing; Gluten/Cereals containing gluten=✓ Wheat in Dough Sticks & Croutons; Eggs=✓ Fresh in dish and in Dressing; Mustard=✓; Soybeans=*"
+  },
+  {
+   "category": "SALADS",
+   "name": "Niçoise (with Dough Sticks)",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Niçoise (with Dough Sticks) | Fish=✓ Tuna & Anchovy; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Mustard=✓ In Dressing; Soybeans=* | note: Suitable for coeliacs if served with gluten-free Dough Balls * May contain"
+  },
+  {
+   "category": "SALADS",
+   "name": "Vegan Buddha Bowl (with Dough Sticks)",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sesame",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Vegan Buddha Bowl (with Dough Sticks) | Gluten/Cereals containing gluten=✓ Barley, Spelt & Wheat; Sulphur dioxide/Sulphites=✓; Sesame Seeds=✓ In Houmous; Soybeans=*; Vegetarian=✓; Vegan=✓ | note: * May contain"
+  },
+  {
+   "category": "SALADS",
+   "name": "Warm Roasted Veg & Chicken Bowl",
+   "description": "Ingredients — Roasted Peppers: Red Pepper, Yellow Pepper; Aubergine: Aubergines, Sunflower Oil; Chicken: Chicken Breast, Salt, Corn Starch, Dextrose, Sunflower Oil, Sugar; Honey & Mustard Dressing: Rapeseed Oil, Honey, White Wine Vinegar, Water, MUSTARD (Water, MUSTARD Seeds, Spirit Vinegar, Salt, Spices, Flavouring), Concentrated Lemon Juice, Sugar, Salt and Sea Salt, MUSTARD Seeds, Dijon Mustard (Water, MUSTARD Seeds, Spirit Vinegar, Salt), Garlic Purée, Thickener (Xanthan Gum), Black Pepper; Rocket: Rocket; Baby Spinach: Baby Spinach; Balsamic Dressing: Balsamic Vinegar (Wine Vinegar (SULPHITES), Cooked Grape Must), Extra Virgin Olive Oil; Light Mozzarella: MILK, Sea Salt, Vegetarian Rennet, Acidity Regulator: Citric Acid; Slow-Roasted Tomatoes: Semi-Dried Tomatoes, Rapeseed Oil, Salt, Garlic, Oregano; Spiced Toasted Seeds: Sunflower Seeds, Pumpkin Seeds, Rapeseed Oil, White Sugar, Salt, Paprika, Garlic Powder, Chilli Flakes, Oregano; Parsley: Parsley",
+   "contains": [
+    "milk",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "gluten"
+   ],
+   "raw": "Warm Roasted Veg & Chicken Bowl | Milk/Dairy=✓; Gluten/Cereals containing gluten=*; Sulphur dioxide/Sulphites=✓; Mustard=✓"
+  },
+  {
+   "category": "AL FORNO",
+   "name": "Chicken, Pesto & Mushroom Pasta Bake [Deliveroo Exclusive]",
+   "description": "Ingredients — Penne Pasta (option): Durum WHEAT Semolina, Water; Gluten-Free Fusilli Pasta (option): Corn Flour, Rice Flour, Emulsifier; Béchamel: Reconstituted Skimmed MILK, Reconstituted Vegetable Stock [Water, Salt, Yeast Extract, Maltodextrin, Sugar, Dried Onion, Dried Carrot, Sunflower Oil, Lovage], Vegetable Oil (Palm), Butter (MILK), Modified Starch, Salt, Emulsifier (SOYA Lecithin); Basil & Pine Kernel Pesto: Basil Paste (Basil, Sunflower Oil, Salt, Antioxidant: Ascorbic Acid), Vegetable Oils (Sunflower and Rapeseed Oil), Medium Fat Hard Cheese (MILK), Water, Potato Flakes, Pine Kernels, Garlic Puree, Salt, Acidity Regulator: Citric Acid; Mushrooms: Chestnut Mushrooms; Chicken: Chicken Breast, Salt, Corn Starch, Dextrose, Sunflower Oil, Sugar; Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride; Gran Milano: MILK, Salt, Cultures, Vegetarian Rennet; Basil: Basil",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "mustard"
+   ],
+   "raw": "Chicken, Pesto & Mushroom Pasta Bake [Deliveroo Exclusive] | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Mustard=*; Soybeans=✓ | note: Suitable for coeliacs if served with gluten-free Fusilli pasta * May contain"
+  },
+  {
+   "category": "AL FORNO",
+   "name": "Large Lasagne [Deliveroo Exclusive]",
+   "description": "Ingredients — Passata: Mashed Tomatoes, Salt, Pepper, Basil; Lasagna: Rehydrated Skimmed MILK, Precooked Pasta (Durum WHEAT, Semolina, Water, EGG), Beef, Tomato Puree, Water, Cream (MILK), Emmental Cheese (MILK), Onion, Modified Maize Starch, Butter (MILK), Carrot, Fried Onion (Onion, Sunflower Oil), Mushrooms, Tomato Paste, WHEAT Flour, Cheddar Orange Cheese (MILK, Salt, Starter Culture, Rennet, Colours; Beta Carotene, Annato), Sunflower Oil, Salt, Yeast Extract, Garlic, Sugar, Herbs (Rosemary, Coriander, Parsley, Basil, Oregano, Bay Leaves, Sage, Marjoram, Thyme, CELERY, Mint), Spices ( Pepper, Garlic, Juniper, Nutmeg, Cumin, Cinnamon, Mace), Natural Flavourings (Dextrose); Oregano: Oregano; Black Pepper: Black Pepper; Blended Oil: Sunflower Oil, Extra Virgin Olive Oil; Gran Milano: MILK, Salt, Cultures, Vegetarian Rennet; Basil: Basil",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Large Lasagne [Deliveroo Exclusive] | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Mustard=*; Soybeans=*; Celery=✓ | note: * May contain"
+  },
+  {
+   "category": "AL FORNO",
+   "name": "Lasagna Classica",
+   "description": "Ingredients — Passata: Mashed Tomatoes, Salt, Pepper, Basil; Lasagna: Rehydrated Skimmed MILK, Precooked Pasta (Durum WHEAT, Semolina, Water, EGG), Beef, Tomato Puree, Water, Cream (MILK), Emmental Cheese (MILK), Onion, Modified Maize Starch, Butter (MILK), Carrot, Fried Onion (Onion, Sunflower Oil), Mushrooms, Tomato Paste, WHEAT Flour, Cheddar Orange Cheese (MILK, Salt, Starter Culture, Rennet, Colours; Beta Carotene, Annato), Sunflower Oil, Salt, Yeast Extract, Garlic, Sugar, Herbs (Rosemary, Coriander, Parsley, Basil, Oregano, Bay Leaves, Sage, Marjoram, Thyme, CELERY, Mint), Spices ( Pepper, Garlic, Juniper, Nutmeg, Cumin, Cinnamon, Mace), Natural Flavourings (Dextrose); Oregano: Oregano; Black Pepper: Black Pepper; Blended Oil: Sunflower Oil, Extra Virgin Olive Oil; Gran Milano: MILK, Salt, Cultures, Vegetarian Rennet; Basil: Basil",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Lasagna Classica | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Mustard=*; Soybeans=*; Celery=✓"
+  },
+  {
+   "category": "AL FORNO",
+   "name": "Mozzarella & Tomato Pasta Bake [Deliveroo Exclusive]",
+   "description": "Ingredients — Penne Pasta (option): Durum WHEAT Semolina, Water; Gluten-Free Fusilli Pasta (option): Corn Flour, Rice Flour, Emulsifier; Italian Tomato Dip: Passata (Mashed Tomatoes, Salt, Pepper, Basil), Garlic Paste (Garlic, Sunflower Oil, Extra Virgin Olive Oil), Basil; Garlic Oil: Garlic, Sunflower Oil, Extra Virgin Olive Oil; Basil: Basil; Tomatoes: Baby Plum Tomato; Oregano: Oregano; Black Pepper: Black Pepper; Gran Milano: MILK, Salt, Cultures, Vegetarian Rennet; Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Mozzarella & Tomato Pasta Bake [Deliveroo Exclusive] | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Mustard=*; Soybeans=*; Vegetarian=✓ | note: Suitable for coeliacs if served with gluten-free Fusilli pasta * May contain"
+  },
+  {
+   "category": "AL FORNO",
+   "name": "Mushroom & Truffle Pappardelle - NEW",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "mustard"
+   ],
+   "raw": "Mushroom & Truffle Pappardelle - NEW | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=*; Mustard=*; Soybeans=✓; Vegetarian=✓ | note: Sulphites <10mg/kg * May contain"
+  },
+  {
+   "category": "AL FORNO",
+   "name": "Peperonata",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Peperonata | Gluten/Cereals containing gluten=✓ Wheat; Mustard=*; Soybeans=*; Vegetarian=✓; Vegan=✓ | note: Suitable for coeliacs if served with gluten-free Fusilli pasta * May contain"
+  },
+  {
+   "category": "AL FORNO",
+   "name": "Pollo Pesto",
+   "description": "Ingredients — Penne Pasta: Durum WHEAT Semolina, Water; Béchamel: Reconstituted Skimmed MILK, Reconstituted Vegetable Stock [Water, Salt, Yeast Extract, Maltodextrin, Sugar, Dried Onion, Dried Carrot, Sunflower Oil, Lovage], Vegetable Oil (Palm), Butter (MILK), Modified Starch, Salt, Emulsifier (SOYA Lecithin); Basil & Pine Kernel Pesto: Basil Paste (Basil, Sunflower Oil, Salt, Antioxidant: Ascorbic Acid), Vegetable Oils (Sunflower and Rapeseed Oil), Medium Fat Hard Cheese (MILK), Water, Potato Flakes, Pine Kernels, Garlic Puree, Salt, Acidity Regulator: Citric Acid; Mushrooms: Chestnut Mushrooms; Red Onions: Red Onions; Chicken: Chicken Breast, Salt, Corn Starch, Dextrose, Sunflower Oil, Sugar; Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride; Gran Milano: MILK, Salt, Cultures, Vegetarian Rennet; Basil: Basil",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "mustard"
+   ],
+   "raw": "Pollo Pesto | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Mustard=*; Soybeans=✓"
+  },
+  {
+   "category": "AL FORNO",
+   "name": "Vegan Tomato & Basil Pasta Bake [Deliveroo Exclusive]",
+   "description": "Ingredients — Penne Pasta (option): Durum WHEAT Semolina, Water; Gluten-Free Fusilli Pasta (option): Corn Flour, Rice Flour, Emulsifier; Italian Tomato Dip: Passata (Mashed Tomatoes, Salt, Pepper, Basil), Garlic Paste (Garlic, Sunflower Oil, Extra Virgin Olive Oil), Basil; Garlic Oil: Garlic, Sunflower Oil, Extra Virgin Olive Oil; Basil: Basil; Tomatoes: Baby Plum Tomato; Oregano: Oregano; Black Pepper: Black Pepper; Vegan Mozzarella Alternative: Bio Surice (Water, Germinated Whole Rice, Apple Vinegar, Salt), Water, Cold Pressed Coconut Oil, Sunflower Oil with Infusion of Oregano, Lemon Juice. Thickening Agents: Gum Arabic, Xanthan Gum, Carob Flour",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Vegan Tomato & Basil Pasta Bake [Deliveroo Exclusive] | Gluten/Cereals containing gluten=✓ Wheat; Mustard=*; Soybeans=*; Vegetarian=✓; Vegan=✓"
+  },
+  {
+   "category": "PIZZA [Classic, Romana & Large Classic]",
+   "name": "American",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Pepperoni Sausage: Pork, Salt, Paprika (Sweet Paprika, Hot Paprika), Spices (Black Pepper, Garlic, Caraway Seeds, Coriander), Starter Culture, Antioxidant (E-301), Dextrose, Preservative (E250); Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride; Oregano: Dried Oregano; Black Pepper: Black Pepper; Blended Oil: Sunflower Oil, Extra Virgin Olive Oil",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "American | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=* | note: Suitable for coeliacs on a gluten - free base * May contain"
+  },
+  {
+   "category": "PIZZA [Classic, Romana & Large Classic]",
+   "name": "American Hot",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Pepperoni Sausage: Pork, Salt, Paprika (Sweet Paprika, Hot Paprika), Spices (Black Pepper, Garlic, Caraway Seeds, Coriander), Starter Culture, Antioxidant (E-301), Dextrose, Preservative (E250); Hot Green Peppers (option): Greek Golden Peppers, Water, Distilled Vinegar, Salt, Citric Acid, Sodium Bi-SULPHITE, Riboflavin; Jalapeño Peppers (option): Jalapeño Peppers, Water, Salt, Acetic Acid, Distilled Vinegar, Calcium Chloride, Potassium Sorbate; Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride; Oregano: Dried Oregano; Black Pepper: Black Pepper; Blended Oil: Sunflower Oil, Extra Virgin Olive Oil",
+   "contains": [
+    "milk",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "American Hot | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Sulphur dioxide/Sulphites=✓ In Hot Green Peppers; Soybeans=*"
+  },
+  {
+   "category": "PIZZA [Classic, Romana & Large Classic]",
+   "name": "Christmas Crackler- NEW",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Christmas Crackler- NEW | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=✓"
+  },
+  {
+   "category": "PIZZA [Classic, Romana & Large Classic]",
+   "name": "Double American Cheese [Dine-Out Exclusive]",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Double American Cheese [Dine-Out Exclusive] | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=* | note: Suitable for coeliacs on a gluten - free base * May contain"
+  },
+  {
+   "category": "PIZZA [Classic, Romana & Large Classic]",
+   "name": "Double Margherita [Dine-Out Exclusive]",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Double Margherita [Dine-Out Exclusive] | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "PIZZA [Classic, Romana & Large Classic]",
+   "name": "Festive Five Cheese- NEW",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Festive Five Cheese- NEW | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓ | note: Suitable for coeliacs on a gluten - free base * May contain"
+  },
+  {
+   "category": "PIZZA [Classic, Romana & Large Classic]",
+   "name": "Fiorentina",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Olives: Black Olives, Water, Salt, Stabiliser (Ferrous Gluconate); Spinach: Spinach; Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride; Oregano: Dried Oregano; Black Pepper: Black Pepper; Garlic Oil: Garlic, Sunflower Oil, Extra Virgin Olive Oil; Egg: EGG; Gran Milano cheese: MILK, Salt, Cultures, Vegetarian Rennet",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Fiorentina | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "PIZZA [Classic, Romana & Large Classic]",
+   "name": "Giardiniera",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Red Onions: Red Onions; Mushrooms: Chestnut Mushrooms; Artichokes: Artichokes, Water, Sunflower Seed Oil, Olive Oil, Parsley, Salt, Garlic, Pepper, Acidity Regulator: Citric Acid, Antioxidant: L-Ascorbic Acid; Black Olives: Black Olives, Water, Salt, Stabiliser (Ferrous Gluconate); Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride; Oregano: Dried Oregano; Black Pepper: Black Pepper; Garlic Oil: Garlic, Sunflower Oil, Extra Virgin Olive Oil; Tomatoes: Baby Plum Tomato; Parsley: Parsley",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Giardiniera | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "PIZZA [Classic, Romana & Large Classic]",
+   "name": "La Reine",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Olives: Black Olives, Water, Salt, Stabiliser (Ferrous Gluconate); Ham: Pork, Water, Salt, Waxy Maize Starch, Pea Starch, Dried Glucose Syrup, Dextrose, Tapioca Starch, Stabilisers (E451, E450), Yeast Extract, Potato Fibre, Antioxidant (E301), Preservative (E250); Mushrooms: Chestnut Mushrooms; Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride; Oregano: Dried Oregano; Black Pepper: Black Pepper; Blended Oil: Sunflower Oil, Extra Virgin Olive Oil",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "La Reine | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=* | note: Suitable for coeliacs on a gluten - free base * May contain"
+  },
+  {
+   "category": "PIZZA [Classic, Romana & Large Classic]",
+   "name": "Margherita",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride; Oregano: Dried Oregano; Black Pepper: Black Pepper; Blended Oil: Sunflower Oil, Extra Virgin Olive Oil; Basil: Basil",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Margherita | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "PIZZA [Classic, Romana & Large Classic]",
+   "name": "Padana",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride; Goats Cheese: Pasteurised Goat´s MILK, Salt, Vegetarian Rennet, Sequestrant (Calcium Chloride, Lactic Acid Culture), Penicilium; Caramelised Onions: Re-hydrated Red Onions, Sugar, Re-hydrated Onions, Red Grape Vinegar, Colouring (Plain Caramel), Thickening Agent (Modified Maize Starch), Sea Salt, Ginger, Cinnamon, Nutmeg; Spinach: Spinach; Red Onions: Red Onion; Black Pepper: Black Pepper; Oregano: Dried Oregano; Garlic Oil: Garlic, Sunflower Oil, Extra Virgin Olive Oil",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Padana | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "PIZZA [Classic, Romana & Large Classic]",
+   "name": "Sloppy Giuseppe",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride; Green Peppers: Green Peppers; Red Onions: Red Onion; Ground Beef: Cooked Beef (Beef, Water, Tapioca Starch, Salt, Stabiliser: E451(i)), Seasoning (Salt, Paprika, Cayenne Pepper, Black Pepper, Nutmeg, Garlic Powder, Cumin, Coriander, Dextrose, Onion Powder, Chilli Powder, Basil, Marjoram, Oregano, Sage, Thyme), Pea Protein, Natural Roast Flavour (Yeast Extract, Salt), Beef Stock (Salt, Sugar, Yeast Extract, Maltodextrin, Natural Flavouring, Onion Powder, Maize Starch, Beef Extract, Rapeseed Oil), Yeast Extract (Yeast Extract, Salt), Cayenne Pepper, Colour: E160c.; Oregano: Dried Oregano; Black Pepper: Black Pepper; Parsley: Parsley",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Sloppy Giuseppe | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*"
+  },
+  {
+   "category": "PIZZA [Classic, Romana & Large Classic]",
+   "name": "Smoky BBQ Chicken",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Thiamin, Flour Treatment Agent E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver S500 (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent (E300)), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Sweet & Smoky BBQ Sauce: Tomato Paste, Water, Spirit Vinegar, Sugar, Molasses, Honey, Modified Maize Starch, MUSTARD (Water, MUSTARD Seeds, Spirit Vinegar, Spices), Salt, Lemon Juice, Onion Extract, Spices (MUSTARD), Colour (Caramel), Garlic Powder, Smoke Flavouring; Red Onions: Red Onions; Roasted Peppers: Red Pepper, Yellow Pepper; BBQ Chicken: Chicken (Chicken Breast, Salt, Corn Starch, Dextrose, Sunflower Oil, Sugar), BBQ Sauce (Tomato Paste, Water, Spirit Vinegar, Sugar, Molasses, Honey, Modified Maize Starch, MUSTARD (Water, MUSTARD Seeds, Spirit Vinegar, Spices), Salt, Lemon Juice, Onion Extract, Spices (MUSTARD), Colour (Caramel), Garlic Powder, Smoke Flavouring); Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride; Oregano: Dried Oregano; Black Pepper: Black Pepper; Parsley: Parsley",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Smoky BBQ Chicken | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Mustard=✓; Soybeans=*"
+  },
+  {
+   "category": "VEGAN PIZZA [Classic, Romana & Large Classic]",
+   "name": "Vegan Funghi di Bosco",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Italian Tomato Dip: Passata (Mashed Tomatoes, Salt, Pepper, Basil), Garlic Paste (Garlic, Sunflower Oil, Extra Virgin Olive Oil), Basil; Chestnut Mushrooms: Chestnut Mushrooms; Vegan Mozzarella Alternative: Bio Surice (Water, Germinated Whole Rice, Apple Vinegar, Salt), Water, Cold Pressed Coconut Oil, Sunflower Oil with Infusion of Oregano, Lemon Juice. Thickening Agents: Gum Arabic, Xanthan Gum, Carob Flour; Rosemary: Rosemary; Black Pepper: Black Pepper; Garlic Oil: Garlic, Sunflower Oil, Extra Virgin Olive Oil; Tomato: Baby Plum Tomato; Parsley: Parsley",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Vegan Funghi di Bosco | Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓; Vegan=✓ | note: Suitable for coeliacs on a gluten-free base * May contain"
+  },
+  {
+   "category": "VEGAN PIZZA [Classic, Romana & Large Classic]",
+   "name": "Vegan Giardiniera",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Red Onions: Red Onions; Mushrooms: Chestnut Mushrooms; Artichokes: Artichokes, Water, Sunflower Seed Oil, Olive Oil, Parsley, Salt, Garlic, Pepper, Acidity Regulator: Citric Acid, Antioxidant: L-Ascorbic Acid; Black Olives: Black Olives, Water, Salt, Stabiliser (Ferrous Gluconate); Vegan Mozzarella Alternative: Bio Surice (Water, Germinated Whole Rice, Apple Vinegar, Salt), Water, Cold Pressed Coconut Oil, Sunflower Oil with Infusion of Oregano, Lemon Juice. Thickening Agents: Gum Arabic, Xanthan Gum, Carob Flour; Oregano: Dried Oregano; Black Pepper: Black Pepper; Garlic Oil: Garlic, Sunflower Oil, Extra Virgin Olive Oil; Tomatoes: Baby Plum Tomato; Parsley: Parsley",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Vegan Giardiniera | Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓; Vegan=✓"
+  },
+  {
+   "category": "VEGAN PIZZA [Classic, Romana & Large Classic]",
+   "name": "Vegan Harissa Melanzane",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Italian Tomato Dip: Passata (Mashed Tomatoes, Salt, Pepper, Basil), Garlic Paste (Garlic, Sunflower Oil, Extra Virgin Olive Oil), Basil; Aubergine: Aubergines, Sunflower Oil; Vegan Mozzarella Alternative: Bio Surice (Water, Germinated Whole Rice, Apple Vinegar, Salt), Water, Cold Pressed Coconut Oil, Sunflower Oil with Infusion of Oregano, Lemon Juice. Thickening Agents: Gum Arabic, Xanthan Gum, Carob Flour; Rosemary: Rosemary; Black Pepper: Black Pepper; Smoky Tomato Harissa: Vegetable Oil (Sunflower and Rapeseed), Rehydrated Sundried and Semidried Tomatoes, Rose Harissa (Rehydrated Red Peppers, Sunflower Oil, Garlic, Salt, Spices, Rose Petals), Extra Virgin Olive Oil, Vinegar, Garlic Puree, Herbs & Spices, Salt, Sugar; Breadcrumbs: Rapeseed Oil, Extra Virgin Olive Oil, Garlic Puree, Garlic, Lemon Zest, Sage, Salt, Thyme, Stabiliser (E464), Maize Starch, Psyllium Fibre, Potato Starch, Tapioca Starch, Vegetable Oil (Sunflower), Dextrose, Yeast, Sugar, Rice Flour, Rosemary, Red Chilli Puree.; Parsley: Parsley",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Vegan Harissa Melanzane | Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓; Vegan=✓"
+  },
+  {
+   "category": "VEGAN PIZZA [Classic, Romana & Large Classic]",
+   "name": "Vegan Margherita",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Vegan Mozzarella Alternative: Bio Surice (Water, Germinated Whole Rice, Apple Vinegar, Salt), Water, Cold Pressed Coconut Oil, Sunflower Oil with Infusion of Oregano, Lemon Juice. Thickening Agents: Gum Arabic, Xanthan Gum, Carob Flour; Oregano: Dried Oregano; Black Pepper: Black Pepper; Blended Oil: Sunflower Oil, Extra Virgin Olive Oil; Tomato: Baby Plum Tomato; Basil: Basil",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Vegan Margherita | Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓; Vegan=✓"
+  },
+  {
+   "category": "VEGAN PIZZA [Classic, Romana & Large Classic]",
+   "name": "Vegan Padana",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Caramelised Onions: Re-hydrated Red Onions, Sugar, Re-hydrated Onions, Red Grape Vinegar, Colouring (Plain Caramel), Thickening Agent (Modified Maize Starch), Sea Salt, Ginger, Cinnamon, Nutmeg; Spinach: Spinach; Red Onion: Red Onion; Vegan Mozzarella Alternative: Bio Surice (Water, Germinated Whole Rice, Apple Vinegar, Salt), Water, Cold Pressed Coconut Oil, Sunflower Oil with Infusion of Oregano, Lemon Juice. Thickening Agents: Gum Arabic, Xanthan Gum, Carob Flour; Oregano: Dried Oregano; Black Pepper: Black Pepper; Garlic Oil: Garlic, Sunflower Oil, Extra Virgin Olive Oil; Tomato: Baby Plum Tomato",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Vegan Padana | Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓; Vegan=✓"
+  },
+  {
+   "category": "VEGAN PIZZA [ Leggera]",
+   "name": "Leggera Vegan Giardiniera",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Red Onions: Red Onions; Roasted Mixed Peppers: Red Pepper, Yellow Pepper; Mushrooms: Chestnut Mushrooms; Artichoke: Artichokes, Water, Sunflower Seed Oil, Olive Oil, Parsley, Salt, Garlic, Pepper, Acidity Regulator: Citric Acid, Antioxidant: L-Ascorbic Acid; Black Olives: Black Olives, Water, Salt, Stabiliser (Ferrous Gluconate); Vegan Mozzarella Alternative: Bio Surice (Water, Germinated Whole Rice, Apple Vinegar, Salt), Water, Cold Pressed Coconut Oil, Sunflower Oil with Infusion of Oregano, Lemon Juice. Thickening Agents: Gum Arabic, Xanthan Gum, Carob Flour; Oregano: Dried Oregano; Black Pepper: Black Pepper; Parsley: Parsley; Rocket: Rocket; Baby Spinach: Baby Spinach; Baby Plum Tomatoes: Baby Plum Tomatoes; House Dressing: White Wine Vinegar, Rapeseed Oil, Water, Sugar, Spirit Vinegar, Herbs (Parsley, Dried Oregano), Salt, Modified Potato Starch, MUSTARD Flour, Thickener: Xanthan Gum, Black Pepper, Molasses, Onion Powder, Garlic Powder, Ginger Puree, Tamarind Powder",
+   "contains": [
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Leggera Vegan Giardiniera | Gluten/Cereals containing gluten=✓ Wheat; Mustard=✓ In Dressing; Soybeans=*; Vegetarian=✓; Vegan=✓ | note: * May contain"
+  },
+  {
+   "category": "LEGGERA PIZZA",
+   "name": "Leggera American Hot",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Pepperoni: Pork, Salt, Paprika (Sweet Paprika, Hot Paprika), Spices (Black Pepper, Garlic, Caraway Seeds, Coriander), Starter Culture, Antioxidant (E-301), Dextrose, Preservative (E250); Hot Green Peppers (option): Greek Golden Peppers, Water, Distilled Vinegar, Salt, Citric Acid, Sodium Bi-SULPHITE, Riboflavin; Jalapeño Peppers (option): Jalapeño Peppers, Water, Salt, Acetic Acid, Distilled Vinegar, Calcium Chloride, Potassium Sorbate; Light Mozzarella: MILK, Sea Salt , Vegetarian Rennet, Acidity Regulator: Citric Acid; Roasted Mixed Peppers: Red Pepper, Yellow Pepper; Oregano: Dried Oregano; Black Pepper: Black Pepper; Blended Oil: Sunflower Oil, Extra Virgin Olive Oil; Rocket: Rocket; Baby Plum Tomatoes: Baby Plum Tomatoes; Baby Spinach: Baby Spinach; House Dressing: White Wine Vinegar, Rapeseed Oil, Water, Sugar, Spirit Vinegar, Herbs (Parsley, Dried Oregano), Salt, Modified Potato Starch, MUSTARD Flour, Thickener: Xanthan Gum, Black Pepper, Molasses, Onion Powder, Garlic Powder, Ginger Puree, Tamarind Powder",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Leggera American Hot | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Sulphur dioxide/Sulphites=✓ In Hot Green Peppers; Mustard=✓ In Dressing; Soybeans=* | note: * May contain"
+  },
+  {
+   "category": "LEGGERA PIZZA",
+   "name": "Leggera Giardiniera",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Red Onions: Red Onions; Mushrooms: Chestnut Mushrooms; Artichokes: Artichokes, Water, Sunflower Seed Oil, Olive Oil, Parsley, Salt, Garlic, Pepper, Acidity Regulator: Citric Acid, Antioxidant: L-Ascorbic Acid; Roasted Mixed Peppers: Red Pepper, Yellow Pepper; Black Olives: Black Olives, Water, Salt, Stabiliser (Ferrous Gluconate); Light Mozzarella: MILK, Sea Salt, Vegetarian Rennet, Acidity Regulator: Citric Acid; Oregano: Dried Oregano; Black Pepper: Black Pepper; Baby Plum Tomatoes: Baby Plum Tomatoes; Parsley: Parsley; Rocket: Rocket; Baby Spinach: Baby Spinach; House Dressing: White Wine Vinegar, Rapeseed Oil, Water, Sugar, Spirit Vinegar, Herbs (Parsley, Dried Oregano), Salt, Modified Potato Starch, MUSTARD Flour, Thickener: Xanthan Gum, Black Pepper, Molasses, Onion Powder, Garlic Powder, Ginger Puree, Tamarind Powder",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Leggera Giardiniera | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Mustard=✓ In Dressing; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "LEGGERA PIZZA",
+   "name": "Leggera Padana",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Caramelised Onion: Re-hydrated Red Onions, Sugar, Re-hydrated Onions, Red Grape Vinegar, Colouring (Plain Caramel), Thickening Agent (Modified Maize Starch), Sea Salt, Ginger, Cinnamon, Nutmeg; Spinach: Spinach; Red Onion: Red Onion; Goat's Cheese: Pasteurised Goat´s MILK, Salt, Vegetarian Rennet, Stabiliser (Calcium Chloride), Cheese Cultures, Penicilium; Roasted Mixed Peppers: Red Pepper, Yellow Pepper; Oregano: Dried Oregano; Black Pepper: Black Pepper; Rocket: Rocket; Baby Plum Tomatoes: Baby Plum Tomatoes; Baby Spinach: Baby Spinach; House Dressing: White Wine Vinegar, Rapeseed Oil, Water, Sugar, Spirit Vinegar, Herbs (Parsley, Dried Oregano), Salt, Modified Potato Starch, MUSTARD Flour, Thickener: Xanthan Gum, Black Pepper, Molasses, Onion Powder, Garlic Powder, Ginger Puree, Tamarind Powder",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Leggera Padana | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Mustard=✓ In Dressing; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "LEGGERA PIZZA",
+   "name": "Leggera Pollo ad Astra",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Sweet Red Peppers: Cherry Peppers, Sugar, Water, Acetic Acid, Spirit Vinegar, Salt, Antioxidants (Citrus Acid & Ascorbic Acid), Firming Agent (Calcium Chloride); Chicken: Chicken Breast, Salt, Corn Starch, Dextrose, Sunflower Oil, Sugar; Red Onion: Red Onion; Light Mozzarella: MILK, Sea Salt , Vegetarian Rennet, Acidity Regulator: Citric Acid; Cajun Spice: Salt, Paprika, Black Pepper, Thyme, Garlic, Tumeric, Onion, Oregano, Chilli, Red Peppers, Fennel, Ginger, Pimento; Roasted Mixed Peppers: Red Pepper, Yellow Pepper; Oregano: Dried Oregano; Black Pepper: Black Pepper; Garlic Oil: Garlic, Sunflower Oil, Extra Virgin Olive Oil; Rocket: Rocket; Baby Plum Tomatoes: Baby Plum Tomatoes; Baby Spinach: Baby Spinach; House Dressing: White Wine Vinegar, Rapeseed Oil, Water, Sugar, Spirit Vinegar, Herbs (Parsley, Dried Oregano), Salt, Modified Potato Starch, MUSTARD Flour, Thickener: Xanthan Gum, Black Pepper, Molasses, Onion Powder, Garlic Powder, Ginger Puree, Tamarind Powder",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "soy",
+    "sulfite"
+   ],
+   "raw": "Leggera Pollo ad Astra | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Sulphur dioxide/Sulphites=*; Mustard=✓ In Dressing; Soybeans=*"
+  },
+  {
+   "category": "LEGGERA PIZZA",
+   "name": "Leggera Pomodoro",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Basil: Basil; Baby Plum Tomatoes: Baby Plum Tomatoes; Light Mozzarella: MILK, Sea Salt , Vegetarian Rennet, Acidity Regulator: Citric Acid; Oregano: Dried Oregano; Roasted Mixed Peppers: Red Pepper, Yellow Pepper; Black Pepper: Black Pepper; Rocket: Rocket; Baby Spinach: Baby Spinach; House Dressing: White Wine Vinegar, Rapeseed Oil, Water, Sugar, Spirit Vinegar, Herbs (Parsley, Dried Oregano), Salt, Modified Potato Starch, MUSTARD Flour, Thickener: Xanthan Gum, Black Pepper, Molasses, Onion Powder, Garlic Powder, Ginger Puree, Tamarind Powder",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Leggera Pomodoro | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Mustard=✓ In Dressing; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "HERITAGE PIZZA",
+   "name": "Calabrese",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Calabrese | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=* | note: Suitable for coeliacs on a gluten-free base * May contain"
+  },
+  {
+   "category": "HERITAGE PIZZA",
+   "name": "Caprina",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Caprina | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "HERITAGE PIZZA",
+   "name": "Chicken & Pancetta",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Chicken & Pancetta | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*"
+  },
+  {
+   "category": "HERITAGE PIZZA",
+   "name": "Formaggi",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Formaggi | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "HERITAGE PIZZA",
+   "name": "Napoletana",
+   "description": "Ingredients — Macaroni Pasta: Durum WHEAT Semolina, Water, Salt; Passata: Mashed Tomatoes, Salt, Pepper, Basil; Béchamel: Reconstituted Skimmed MILK, Reconstituted Vegetable Stock [Water, Salt, Yeast Extract, Maltodextrin, Sugar, Dried Onion, Dried Carrot, Sunflower Oil, Lovage], Vegetable Oil (Palm), Butter (MILK), Modified Starch, Salt, Emulsifier (SOYA Lecithin); Basil: Basil; Oregano: Dried Oregano",
+   "contains": [
+    "milk",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Napoletana | Milk/Dairy=✓; Fish=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*"
+  },
+  {
+   "category": "HERITAGE PIZZA",
+   "name": "Neptune",
+   "description": "",
+   "contains": [
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Neptune | Fish=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*"
+  },
+  {
+   "category": "HERITAGE PIZZA",
+   "name": "Niçoise",
+   "description": "Ingredients — House Dressing: White Wine Vinegar, Rapeseed Oil, Water, Sugar, Spirit Vinegar, Herbs (Parsley, Dried Oregano), Salt, Modified Potato Starch, MUSTARD Flour, Thickener: Xanthan Gum, Black Pepper, Molasses, Onion Powder, Garlic Powder, Ginger Puree, Tamarind Powder; Rocket: Rocket; Baby Gem Lettuce: Baby Gem Lettuce; New Potatoes: Baby Potato, Parsley, Olive Oil, Salt, Black Pepper; Cucumber: Cucumber; Baby Plum Tomatoes: Baby Plum Tomatoes; Black Olives: Black Olives, Water, Salt, Stabiliser (Ferrous Gluconate); Tuna: Yellowfin Tuna (FISH), Sunflower Oil, Salt; Brown Anchovies: Anchovies (FISH), Salt, Extra Virgin Olive Oil, Sunflower Oil; Capers: Capers, Salt, Water, Grape Vinegar; Egg: EGG; Extra Virgin Olive Oil: Extra Virgin Olive Oil; Parsley: Parsley; Lemon: Lemon; Dough Sticks: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b))",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Niçoise | Milk/Dairy=✓; Fish=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=*"
+  },
+  {
+   "category": "HERITAGE PIZZA",
+   "name": "Pollo con Funghi",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Pollo con Funghi | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=✓"
+  },
+  {
+   "category": "HERITAGE PIZZA",
+   "name": "Pomodoro Pesto",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Pomodoro Pesto | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "HERITAGE PIZZA",
+   "name": "Rustichella",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Rustichella | Milk/Dairy=✓; Fish=✓ In Dressing; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓ In Dressing; Mustard=✓ In Dressing; Soybeans=*"
+  },
+  {
+   "category": "HERITAGE PIZZA",
+   "name": "Soho",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Soho | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Baked Vanilla Cheesecake (with Vanilla Gelato)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "soy",
+    "sesame",
+    "sulfite"
+   ],
+   "raw": "Baked Vanilla Cheesecake (with Vanilla Gelato) | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat * Oats; Sulphur dioxide/Sulphites=*; Eggs=✓; Sesame Seeds=*; Soybeans=*; Peanuts=*; Tree Nuts=*; Vegetarian=✓ | note: * May Contain"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Biscoff® Billionaire’s Sundae",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "Biscoff® Billionaire’s Sundae | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=✓; Peanuts=*; Tree Nuts=*; Vegetarian=✓"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Biscoff® Cheesecake [Dine-Out Exclusive]",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "tree_nut",
+    "sulfite"
+   ],
+   "raw": "Biscoff® Cheesecake [Dine-Out Exclusive] | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Sulphur dioxide/Sulphites=*; Eggs=*; Soybeans=✓; Tree Nuts=*; Vegetarian=✓"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Cracking Christmas Brownie (with Vanilla Gelato) - NEW",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "Cracking Christmas Brownie (with Vanilla Gelato) - NEW | Milk/Dairy=✓; Eggs=✓; Soybeans=✓; Peanuts=*; Tree Nuts=*; Vegetarian=✓; Coeliacs=✓"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Gelato - Salted Caramel",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "Gelato - Salted Caramel | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat in Wafer; Soybeans=✓; Peanuts=*; Tree Nuts=*; Vegetarian=✓ | note: Suitable for coeliacs without the Wafer * May Contain"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Gelato - Stracciatella",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "Gelato - Stracciatella | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat in Wafer; Soybeans=✓; Peanuts=*; Tree Nuts=*; Vegetarian=✓"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Gelato - Vanilla",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "Gelato - Vanilla | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat in Wafer; Soybeans=✓; Peanuts=*; Tree Nuts=*; Vegetarian=✓"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Honeycomb & Caramel Cream Slice (with Vanilla Gelato)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "Honeycomb & Caramel Cream Slice (with Vanilla Gelato) | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=*; Soybeans=✓; Peanuts=*; Tree Nuts=*; Vegetarian=✓ | note: * May Contain"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Loaded Snowball Dough Balls- NEW",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "Loaded Snowball Dough Balls- NEW | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=*; Soybeans=✓; Peanuts=*; Tree Nuts=*; Vegetarian=✓ | note: Suitable for coeliacs if served with gluten-free Dough Balls * May Contain"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Sicilian Lemon Delight",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "Sicilian Lemon Delight | Peanuts=*; Tree Nuts=*; Vegetarian=✓; Vegan=✓; Coeliacs=✓"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Snowball Dough Ball Sharer- NEW",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "Snowball Dough Ball Sharer- NEW | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=*; Soybeans=✓; Peanuts=*; Tree Nuts=*; Vegetarian=✓ | note: Suitable for coeliacs if served with gluten-free Dough Balls * May contain"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Soft Serve – Classic [selected pizzerias only]",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Soft Serve – Classic [selected pizzerias only] | Milk/Dairy=✓; Vegetarian=✓; Coeliacs=✓"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Soft Serve – Chocolate [selected pizzerias only]",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Soft Serve – Chocolate [selected pizzerias only] | Milk/Dairy=✓; Soybeans=✓; Vegetarian=✓; Coeliacs=✓"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Sorbet – Raspberry",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "Sorbet – Raspberry | Milk/Dairy=*; Peanuts=*; Tree Nuts=*; Vegetarian=✓; Vegan=✓; Coeliacs=✓"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Tiramisu",
+   "description": "Ingredients — Tiramisu: Water, Ladyfingers (WHEAT flour, sugar, EGGS (free range), raising agents: sodium bicarbonate, ammonium bicarbonate); sugar, Mascarpone Cheese (Cream (MILK), acidifier: citric acid), coconut oil, Cream (MILK) , MILK proteins, maltodextrins, Marsala wine, skimmed MILK, soluble coffee, alcohol, cocoa powder, modified starch, Emulsifier: mono- and diacetyl tartaric acid esters of mono and diglycerides of fatty acids, mono- and diglycerides of fatty acids; dextrose, Thickeners: xanthan gum, gellan gum, guar gum, sodium alginate; EGG yolk (free range), WHEAT starch, cocoa butter, natural flavor, vegetable fiber (Potato- Psyllium- Bamboo).; Chocolate Powder: Sugar, Cocoa Powder; Mint: Fresh Mint",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "soy"
+   ],
+   "raw": "Tiramisu | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=*; Tree Nuts=*; Vegetarian=✓"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "Vegan Loaded Snowball Dough Balls- NEW",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "raw": "Vegan Loaded Snowball Dough Balls- NEW | Gluten/Cereals containing gluten=✓ Wheat; Eggs=*; Soybeans=✓; Vegetarian=✓; Vegan=✓ | note: Suitable for coeliacs if served with gluten-free Dough Balls * May contain"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "White Chocolate Blondie",
+   "description": "Ingredients — White Chocolate Blondie: Plain Flour (Fortified WHEAT Flour (Calcium Carbonate, Iron, Folic Acid, Niacin, Thiamine), Caster Sugar, Unsalted Butter (MILK), White Chocolate Chunks (Sugar, Whole MILK Powder, Cocoa Butter, Skimmed MILK Powder, Emulsifier (SOYA Lecithin), Natural Vanilla Flavouring), Free Range EGG Liquid, Muscovado Sugar (Sugar, Cane Molasses), Free Range EGG Yolk, Creme Patissiere (Sugar, Modified Starch, Skimmed MILK Powder, Lactose and MILK Proteins, Coconut Oil, Gelling Agents (Sodium Phosphates, Diphosphates, Sodium Alginate, Calcium Sulphate), Firming Agent (Calcium Sulphate), Flavouring (contains MILK), Colour (Carotenes)), Salt.; Vanilla Gelato: Partially Reconstituted Skimmed MILK, Sugar, Glucose Syrup, Coconut Oil, Fructose, Dextrose, Emulsifiers: E471, E473; Stabilisers: E410, E466; Vanilla Powder, Natural Flavourings, Colour: Annatto; Salted Caramel Sauce: Double Cream (MILK), Golden Syrup, Sugar, Sea Salt; Crushed Pretzels: WHEAT Flour, Salt, Sunflower Oil, Malted WHEAT Flour, Yeast, Sodium Hydroxide",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "White Chocolate Blondie | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=✓; Peanuts=*; Tree Nuts=*; Vegetarian=✓"
+  },
+  {
+   "category": "DESSERTS, GELATO & SORBET",
+   "name": "White Chocolate Blondie Bites [Dine-Out Exclusive]",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "White Chocolate Blondie Bites [Dine-Out Exclusive] | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=✓; Vegetarian=✓"
+  },
+  {
+   "category": "DOLCETTI (not including Drinks)",
+   "name": "Biscoff® Cheesecake",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "tree_nut",
+    "sulfite"
+   ],
+   "raw": "Biscoff® Cheesecake | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Sulphur dioxide/Sulphites=*; Eggs=*; Soybeans=✓; Tree Nuts=*; Vegetarian=✓ | note: * May Contain"
+  },
+  {
+   "category": "DOLCETTI (not including Drinks)",
+   "name": "Caffè Reale",
+   "description": "",
+   "contains": [
+    "milk",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Caffè Reale | Milk/Dairy=✓; Sulphur dioxide/Sulphites=✓; Vegetarian=✓; Coeliacs=✓"
+  },
+  {
+   "category": "DOLCETTI (not including Drinks)",
+   "name": "Choc Ice Bites",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "raw": "Choc Ice Bites | Milk/Dairy=✓; Gluten/Cereals containing gluten=* Wheat; Eggs=*; Soybeans=*; Peanuts=*; Tree Nuts=*; Vegetarian=✓ | note: * May contain"
+  },
+  {
+   "category": "DOLCETTI (not including Drinks)",
+   "name": "Stem Ginger Cake",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "egg",
+    "tree_nut"
+   ],
+   "raw": "Stem Ginger Cake | Milk/Dairy=*; Eggs=*; Tree Nuts=*; Vegetarian=✓; Vegan=✓; Coeliacs=✓"
+  },
+  {
+   "category": "PICCOLO STARTERS",
+   "name": "Baked Dough Balls with Garlic Butter",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Baked Dough Balls with Garlic Butter | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓ | note: * May Contain"
+  },
+  {
+   "category": "PICCOLO STARTERS",
+   "name": "Baked Dough Balls with Houmous",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Baked Dough Balls with Houmous | Gluten/Cereals containing gluten=✓ Wheat; Sesame Seeds=✓; Soybeans=*; Vegetarian=✓; Vegan=✓"
+  },
+  {
+   "category": "PICCOLO STARTERS",
+   "name": "GF Baked Dough Balls with Garlic Butter",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "GF Baked Dough Balls with Garlic Butter | Milk/Dairy=✓; Vegetarian=✓; Coeliacs=✓"
+  },
+  {
+   "category": "PICCOLO STARTERS",
+   "name": "GF Baked Dough Balls with Houmous",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "GF Baked Dough Balls with Houmous | Sesame Seeds=✓; Vegetarian=✓; Vegan=✓; Coeliacs=✓ | note: * May Contain"
+  },
+  {
+   "category": "PICCOLO STARTERS",
+   "name": "Piccolo Salad",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Piccolo Salad | Vegetarian=✓; Vegan=✓; Coeliacs=✓"
+  },
+  {
+   "category": "PICCOLO PIZZA",
+   "name": "American",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Pepperoni Sausage: Pork, Salt, Paprika (Sweet Paprika, Hot Paprika), Spices (Black Pepper, Garlic, Caraway Seeds, Coriander), Starter Culture, Antioxidant (E-301), Dextrose, Preservative (E250); Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride; Oregano: Dried Oregano; Black Pepper: Black Pepper; Blended Oil: Sunflower Oil, Extra Virgin Olive Oil",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "American | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=* | note: Suitable for coeliacs on a gluten -free base * May contain"
+  },
+  {
+   "category": "PICCOLO PIZZA",
+   "name": "Ham & Mushroom",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Mushrooms: Chestnut Mushrooms; Ham: Pork, Water, Salt, Waxy Maize Starch, Pea Starch, Dried Glucose Syrup, Dextrose, Tapioca Starch, Stabilisers (E451, E450), Yeast Extract, Potato Fibre, Antioxidant (E301), Preservative (E250); Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride; Blended Oil: Sunflower Oil, Extra Virgin Olive Oil",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Ham & Mushroom | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*"
+  },
+  {
+   "category": "PICCOLO PIZZA",
+   "name": "Margherita / Margherita with Light Mozzarella",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Margherita / Margherita with Light Mozzarella | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "PICCOLO PIZZA",
+   "name": "Pollo",
+   "description": "Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Passata: Mashed Tomatoes, Salt, Pepper, Basil; Chicken: Chicken Breast, Salt, Corn Starch, Dextrose, Sunflower Oil, Sugar; Mozzarella: MILK, Salt, Vegetarian Rennet, Lactic Acid Culture, Starter Cultures, Salt, Acetic Acid, Calcium Chloride; Blended Oil: Sunflower Oil, Extra Virgin Olive Oil",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Pollo | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*"
+  },
+  {
+   "category": "PICCOLO SALAD",
+   "name": "Buttermilk Chicken Goujons",
+   "description": "Ingredients — Buttermilk Chicken Goujons: Chicken, WHEAT Flour, WHEAT Starch, WHEAT GLUTEN, Yellow Corn Flour, Tapioca Starch, Modified Tapioca Starch (E1442), Rice Flour, Pea Starch, Palm Oil, Rice Bran Oil, Rapeseed Oil, Sunflower Oil, Water, Salt, Sugar, Dextrose, Natural Flavouring, Herbs (Rosemary, Thyme), Black Pepper, Spice & Spice Extract (Black Pepper), Paprika, Paprika Extract, Garlic, Garlic Powder, Onion, Buttermilk (MILK) Powder, MILK Powder, Yeast, Yeast Extract, Pea Fibre, Raising Agents (E450i, E500ii, Disodium Diphosphate, Sodium Hydrogen Carbonate), Stabilisers (E451, E450), Antioxidant (E392), Acidity Regulator (E330); Pizzanaise® (except airport pizzerias): Rapeseed Oil, Water, Garlic Purée, Tomato Paste, White Wine Vinegar, Red Wine Vinegar, Herbs (Basil, Oregano, Parsley), Sugar, Salt, Protein blend (Chickpea Protein, Pea Protein, Sunflower Protein), Maize Starch, Dijon MUSTARD (Water, Brown MUSTARD Seeds, Spirit Vinegar, Salt), Preservative: Potassium Sorbate, Acidity Regulator: Citric Acid, Colour: Paprika Extract, Concentrated Lemon Juice, Cracked Black Pepper, Stabiliser: Xanthan Gum; Italian Tomato Dip (airport pizzerias only): Passata (Mashed Tomatoes, Salt, Pepper, Basil), Garlic Paste (Garlic, Sunflower Oil, Extra Virgin Olive Oil), Basil; Lemon: Lemon; Parsley: Parsley",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "mustard"
+   ],
+   "raw": "Buttermilk Chicken Goujons | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Mustard=* | note: * May Contain"
+  },
+  {
+   "category": "PICCOLO PASTA",
+   "name": "Bolognese",
+   "description": "Ingredients — Macaroni Pasta: Durum WHEAT Semolina, Water, Salt; Bolognese Mix: Beef, Tomato Passata, Water, Chopped Tomatoes, Onions, Mushrooms, Carrots, Tomato Paste, CELERY, Garlic Pure, Olive Oil, Beef Stock (Salt, Sugar, Yeast Extract, Maltodextrin, Natural Flavouring, Onion Powder, Maize Starch, Beef Extract, Rapeseed Oil), Modiefied Tapioca Starch, Salt, Sugar, Mushroom Powder, Organo, Basil, Ground Black Pepper, Plain Caramel (E150a)",
+   "contains": [
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [
+    "soy",
+    "mustard"
+   ],
+   "raw": "Bolognese | Gluten/Cereals containing gluten=✓ Wheat; Mustard=*; Soybeans=*; Celery=✓ | note: Suitable for coeliacs if served with gluten-free Fusilli pasta * May contain"
+  },
+  {
+   "category": "PICCOLO PASTA",
+   "name": "Creamy Pesto",
+   "description": "Ingredients — Macaroni Pasta: Durum WHEAT Semolina, Water, Salt; Béchamel: Reconstituted Skimmed MILK, Reconstituted Vegetable Stock [Water, Salt, Yeast Extract, Maltodextrin, Sugar, Dried Onion, Dried Carrot, Sunflower Oil, Lovage], Vegetable Oil (Palm), Butter (MILK), Modified Starch, Salt, Emulsifier (SOYA Lecithin); Basil & Pine Kernel Pesto: Basil Paste (Basil, Sunflower Oil, Salt, Antioxidant: Ascorbic Acid), Vegetable Oils (Sunflower and Rapeseed Oil), Medium Fat Hard Cheese (MILK), Water, Potato Flakes, Pine Kernels, Garlic Puree, Salt, Acidity Regulator: Citric Acid; Basil: Basil",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "mustard"
+   ],
+   "raw": "Creamy Pesto | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Mustard=*; Soybeans=✓; Vegetarian=✓"
+  },
+  {
+   "category": "PICCOLO PASTA",
+   "name": "Napoletana",
+   "description": "Ingredients — Macaroni Pasta: Durum WHEAT Semolina, Water, Salt; Passata: Mashed Tomatoes, Salt, Pepper, Basil; Béchamel: Reconstituted Skimmed MILK, Reconstituted Vegetable Stock [Water, Salt, Yeast Extract, Maltodextrin, Sugar, Dried Onion, Dried Carrot, Sunflower Oil, Lovage], Vegetable Oil (Palm), Butter (MILK), Modified Starch, Salt, Emulsifier (SOYA Lecithin); Basil: Basil; Oregano: Dried Oregano",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "mustard"
+   ],
+   "raw": "Napoletana | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Mustard=*; Soybeans=✓; Vegetarian=✓"
+  },
+  {
+   "category": "PICCOLO DESSERTS",
+   "name": "Chocolate Brownie",
+   "description": "Ingredients — Double Belgian Chocolate Brownie: Sugar, Pasteurised Free Range EGG, Vegetable Margarine [Palm Oil, Rapeseed Oil, Water, Emulsifier (E471)], Dark Chocolate [Cocoa Mass, Sugar, Cocoa Butter, Emulsifier (Lecithins (SOYA)), Natural Vanilla Flavouring], Milk Chocolate [Sugar, Cocoa Butter, Whole MILK Powder, Cocoa Mass, Emulsifier (Lecithins (SOYA)), Natural Vanilla Flavouring], Gluten Free Flour (Rice, Potato, Tapioca, Maize, Buckwheat), Fat Reduced Cocoa Powder, Dark Chocolate Chunks [Sugar, Cocoa Mass, Cocoa Butter, Emulsifier (Lecithins (SOYA)), Natural Vanilla Flavouring], Milk Chocolate Chunks [Sugar, Whole MILK Powder, Cocoa Butter, Cocoa Mass, Emulsifier (Lecithins (SOYA)), Natural Vanilla Flavouring.; Strawberry: Strawberry; Icing Sugar: Icing Sugar, Maize Starch, Anti-Caking Agent: Tricalcium Phosphate (E341(iii))",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [
+    "tree_nut"
+   ],
+   "raw": "Chocolate Brownie | Milk/Dairy=✓; Eggs=✓; Soybeans=✓; Tree Nuts=*; Vegetarian=✓; Coeliacs=✓ | note: * May Contain"
+  },
+  {
+   "category": "PICCOLO DESSERTS",
+   "name": "Piccolo Sundae with Vanilla Gelato and Baby Cone",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "mustard"
+   ],
+   "raw": "Piccolo Sundae with Vanilla Gelato and Baby Cone | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat in Baby Cone; Mustard=* In Baby Cone; Soybeans=✓; Peanuts=*; Tree Nuts=*; Vegetarian=✓ | note: Suitable for coeliacs without the Baby Cone * May Contain"
+  },
+  {
+   "category": "PICCOLO DESSERTS",
+   "name": "Piccolo Sundae with Raspberry Sorbet and Baby Cone",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "peanut",
+    "tree_nut",
+    "mustard"
+   ],
+   "raw": "Piccolo Sundae with Raspberry Sorbet and Baby Cone | Milk/Dairy=*; Gluten/Cereals containing gluten=✓ Wheat in Baby Cone; Mustard=* In Baby Cone; Soybeans=✓ In Baby Cone; Peanuts=*; Tree Nuts=*; Vegetarian=✓; Vegan=✓"
+  },
+  {
+   "category": "PICCOLO DESSERTS",
+   "name": "Pip Organic Fruity/ Rainbow Ice Lolly",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Pip Organic Fruity/ Rainbow Ice Lolly | Vegetarian=✓; Vegan=✓; Coeliacs=✓"
+  },
+  {
+   "category": "PICCOLO DESSERTS",
+   "name": "Snowball Dough Balls- NEW",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut"
+   ],
+   "raw": "Snowball Dough Balls- NEW | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=*; Soybeans=✓; Peanuts=*; Tree Nuts=*; Vegetarian=✓ | note: Suitable for coeliacs if served with gluten-free Dough Balls * May contain"
+  },
+  {
+   "category": "PICCOLO DESSERTS",
+   "name": "Strawberries & Cream",
+   "description": "Ingredients — Strawberry: Strawberry; Whipped Cream: Cream (MILK), Sugar, Emulsifier (Lactic Acid Esters of Mono-and Diglicerydes of Fatty Acids), Stabiliser (Carrageenan), Natural Vanilla Flavour, Propellant Gas (Nitrous Oxide); Snowball Dough Balls- NEW: ; Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver S500 (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent (E300), Alpha Amylase), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); White Chocolate Sauce: Glucose-Fructose Syrup, Saccharose, Water, Fat-Reduced Cocoa Powder, Dark Chocolate (Cocoa Mass), Saccharose, Cocoa Butter, Emulsifier (SOY Lecithins E322), Vanilla Extract), Thickeners (Modified Corn Starch E1422, Sodium Alginate E401), Salt, Flavour, Preservative (Potassium Sorbate E202); White Chocolate Gingerbread Person: Sugar, Cocoa Butter, Whole MILK Powder, Natural Vanilla Flavouring, Emulsifier: Soya Lecithin, Fat-Reduced Cocoa Powder, Vegetable Fat (Palm), Vegetable Fat (Palm, Shea), Colour: E172, Emulsifier: Sunflower Lecithin, Glucose Syrup; Icing Sugar: Icing Sugar, Maize Starch, Anti-Caking Agent: Tricalcium Phosphate (E341(iii)); Vegan Snowball Dough Balls- NEW: ; Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver S500 (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent (E300), Alpha Amylase), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Chocolate Sauce: Glucose-Fructose Syrup, Saccharose, Water, Fat-reduced Cocoa Powder, Dark Chocolate (cocoa mass), saccharose, cocoa butter, emulsifier (SOY lecithins E322), vanilla extract), Thickeners (modified corn starch E1422, sodium alginate E401), Salt, Flavour, Preservative (potassium sorbate E202); Icing Sugar: Icing Sugar, Maize Starch, Anti-Caking Agent: Tricalcium Phosphate (E341(iii))",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Strawberries & Cream | Milk/Dairy=✓; Vegetarian=✓; Coeliacs=✓"
+  },
+  {
+   "category": "PICCOLO DESSERTS",
+   "name": "Vegan Snowball Dough Balls- NEW",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "raw": "Vegan Snowball Dough Balls- NEW | Gluten/Cereals containing gluten=✓ Wheat; Eggs=*; Soybeans=✓; Vegetarian=✓; Vegan=✓ | note: Suitable for coeliacs if served with gluten-free Dough Balls * May contain"
+  },
+  {
+   "category": "BREAKFAST EGGS",
+   "name": "Eggs Benedict",
+   "description": "Ingredients — Bruschetta​ bread: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Butter​: Butter (MILK); Pancetta: Pork, Salt, Spices, Aromatic Herbs, Dextrose, Antioxidant: Sodium Ascorbate, Preservative: Sodium Nitrite, Potassium Nitrate. Beechwood Smoke.; Eggs ​- Poached or Fried (option): EGG; Scrambled Egg (option): EGG, Butter (MILK); Hollandaise: Reduced Vegetable Stock (Water, Onion, White Wine Vinegar, Parsley, Tarragon, Thyme, White Pepper, Bay Leaf), Rapeseed Oil, Clarified Butter (from MILK), EGG Yolk Powder, Water, Modified Tapioca Starch, Lemon Puree, Salt, White Wine, Thickener (Xanthan Gum), Colour (Betacarotene).; Black Pepper ​: Black Pepper; Parsley​: Parsley",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Eggs Benedict | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=* | note: * May Contain"
+  },
+  {
+   "category": "BREAKFAST EGGS",
+   "name": "Eggs Florentine",
+   "description": "Ingredients — Bruschetta​ bread: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Butter​: Butter (MILK); Spinach: Spinach; Eggs ​- Poached or Fried (option): EGG; Scrambled Egg (option): EGG, Butter (MILK); Hollandaise: Reduced Vegetable Stock (Water, Onion, White Wine Vinegar, Parsley, Tarragon, Thyme, White Pepper, Bay Leaf), Rapeseed Oil, Clarified Butter (from MILK), EGG Yolk Powder, Water, Modified Tapioca Starch, Lemon Puree, Salt, White Wine, Thickener (Xanthan Gum), Colour (Betacarotene).; Black Pepper ​: Black Pepper; Parsley​: Parsley",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Eggs Florentine | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "BREAKFAST EGGS",
+   "name": "Eggs on Bruschetta – Fried OR Poached egg",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Eggs on Bruschetta – Fried OR Poached egg | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "BREAKFAST EGGS",
+   "name": "Eggs on Bruschetta - Scrambled Egg",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Eggs on Bruschetta - Scrambled Egg | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "BREAKFAST EGGS",
+   "name": "Eggs Royale",
+   "description": "Ingredients — Bruschetta​ bread: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Butter​: Butter (MILK); Smoked Salmon​: Salmon (Salmo Salar), Salt, Smoke; Eggs ​- Poached or Fried (option): EGG; Scrambled Egg (option): EGG, Butter (MILK); Hollandaise: Reduced Vegetable Stock (Water, Onion, White Wine Vinegar, Parsley, Tarragon, Thyme, White Pepper, Bay Leaf), Rapeseed Oil, Clarified Butter (from MILK), EGG Yolk Powder, Water, Modified Tapioca Starch, Lemon Puree, Salt, White Wine, Thickener (Xanthan Gum), Colour (Betacarotene).; Black Pepper ​: Black Pepper; Parsley​: Parsley",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Eggs Royale | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=*"
+  },
+  {
+   "category": "BREAKFAST EGGS",
+   "name": "Smashed Avocado and Poached eggs",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Smashed Avocado and Poached eggs | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Sulphur dioxide/Sulphites=✓; Eggs=✓; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "BREAKFAST EGGS",
+   "name": "Smashed Avocado and Scrambled eggs",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Smashed Avocado and Scrambled eggs | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Sulphur dioxide/Sulphites=✓; Eggs=✓; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "COOKED BREAKFAST",
+   "name": "Dough Sticks",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Dough Sticks | Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓; Vegan=✓ | note: * May Contain"
+  },
+  {
+   "category": "COOKED BREAKFAST",
+   "name": "Shakshuka Baked Eggs",
+   "description": "Ingredients — Italian Tomato Passata​: Passata (Mashed Tomato Salt, Basil, Pepper), Basil, Garlic, Sunflower Oil, Extra Virgin Olive Oil; Smoky Chilli Powder ​: Chilli Powder (Chilli Powder, Salt, Cumin, Garlic, Oregano) Salt, Onion Powder, Dried Garlic, Seasoning (Yeast, Salt, Potato Starch, Dried Onion, Sage), Smoked Salt, Flavouring (Flavouring, Yeast Extract), Smoked Paprika, Black Pepper, Cumin, Oregano, Dried Bell Pepper.; Bruschetta Mix​: Onion, Tomato, Black Pepper; Mixed Peppers​: Peppers; Eggs ​: EGG; Fresh Parsley​: Parsley; Dough Sticks: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b))",
+   "contains": [
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Shakshuka Baked Eggs | Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=*; Vegetarian=✓ | note: Suitable for coeliacs if served with gluten-free toast * May Contain"
+  },
+  {
+   "category": "COOKED BREAKFAST",
+   "name": "The Full Veggie",
+   "description": "Ingredients — Baked Beans ​: Haricot beans, Tomatoes, Water, Sugar, Modified Maize Starch, Glucose, Glucose-Fructose Syrup, Salt, Onion Powder, Paprika, Yeast Extract, Flavourings, Clove Extract; Mushrooms​: Mushrooms, Black pepper, Rosemary, Garlic Oil, Extra Virgin Olive Oil, Balsamic Vinegar (SULPHITES).; Baked Vine Tomato: Tomato, Extra Virgin Olive Oil, Oregano; Vegetarian Sausage: Water, Rehydrated Textured Pea Protein, Rapeseed Oil, Thickeners (Methylcellulose, Konjac, Carrageenan, Xanthan Gum), Pea Protein Isolate, Natural Flavouring, Pea Starch, Dried Onion, Olive Oil, Dextrin, Salt, Sage, Black Pepper, White Pepper, Colour (Beetroot Red), Dextrose, Ground Mace.; Smashed Avocado: Avocado, Water, Salt, Antioxidant (Ascorbic Acid), Acidity regulator(Citric acid); Butter​: Butter (MILK); Eggs - Poached or Fried (option): EGG; Scrambled Egg (option): EGG, Butter (MILK); Dough sticks ​: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b))",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "The Full Veggie | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Sulphur dioxide/Sulphites=✓; Eggs=✓; Soybeans=✓; Vegetarian=✓"
+  },
+  {
+   "category": "COOKED BREAKFAST",
+   "name": "The Light Works",
+   "description": "Ingredients — Sausage ​: Pork, Water, Gluten free rusk (Rice flour, Water, Dextrose monohydrate, Vegetable fibre, (Bamboo), Salt, Caremalised sugar syrup, Paprika Extract), Pea fibre, Seasoning (Salt, Rextrose, Herbs (Sage, Parsley), Emulsifier: TriSodium Diphosphate (E450), White pepper, Preservative: Sodium SULPHITE (E221), Antioxidant: Sodium Ascorbate (E301) Spice extract, Herb Extract), Peas Starch; Smoked Back Bacon​: Pork, Water, Salt, Preservatives: Sodium Nitrite (E250), Potassium Nitrate (E252) , Antioxidant: Sodium Ascorbate (E301); Butter​: Butter (MILK); Eggs - Poached or Fried (option): EGG; Scrambled Egg (option): EGG, Butter (MILK); Dough Sticks: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b))",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "The Light Works | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Sulphur dioxide/Sulphites=✓; Eggs=✓; Soybeans=* | note: * May Contain"
+  },
+  {
+   "category": "COOKED BREAKFAST",
+   "name": "The Light Veggie",
+   "description": "Ingredients — Vegetarian Sausage: Water, Rehydrated Textured Pea Protein, Rapeseed Oil, Thickeners (Methylcellulose, Konjac, Carrageenan, Xanthan Gum), Pea Protein Isolate, Natural Flavouring, Pea Starch, Dried Onion, Olive Oil, Dextrin, Salt, Sage, Black Pepper, White Pepper, Colour (Beetroot Red), Dextrose, Ground Mace.; Smashed Avocado: Avocado, Water, Salt, Antioxidant (Ascorbic Acid), Acidity regulator(Citric acid); Butter​: Butter (MILK); Eggs - Poached or Fried (option): EGG; Scrambled Egg (option): EGG, Butter (MILK); Dough Sticks: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b))",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "The Light Veggie | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Sulphur dioxide/Sulphites=✓; Eggs=✓; Soybeans=✓; Vegetarian=✓"
+  },
+  {
+   "category": "COOKED BREAKFAST",
+   "name": "Toast – Gluten Free",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Toast – Gluten Free | Milk/Dairy=✓; Eggs=✓; Vegetarian=✓; Coeliacs=✓"
+  },
+  {
+   "category": "COOKED BREAKFAST",
+   "name": "Toast – Sourdough",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "raw": "Toast – Sourdough | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat & Rye; Sulphur dioxide/Sulphites=*; Eggs=*; Sesame Seeds=*; Mustard=*; Peanuts=*; Tree Nuts=*; Vegetarian=✓ | note: * May Contain"
+  },
+  {
+   "category": "PANCAKES & PASTRIES",
+   "name": "All-butter Croissant",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "soy"
+   ],
+   "raw": "All-butter Croissant | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=*; Tree Nuts=*; Vegetarian=✓ | note: * May contain"
+  },
+  {
+   "category": "PANCAKES & PASTRIES",
+   "name": "Blueberry & Mascarpone Pancakes",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "raw": "Blueberry & Mascarpone Pancakes | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=*; Vegetarian=✓"
+  },
+  {
+   "category": "PANCAKES & PASTRIES",
+   "name": "Breakfast Dough Balls & Jam",
+   "description": "Ingredients — Dough Balls: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver S500 (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent (E300), Alpha Amylase), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b)); Butter: Butter (MILK); Raspberry Jam (option): Raspberries, Sugar, Glucose / Fructose, Syrup, Gelling Agent (Pectin), Acidity Regulator (Citric Acid, Sodium Citrate); Strawberry Jam (option): Strawberries, Sugar, Glucose / Fructose, Gelling Agent (Pectin), Acidity Regulator (Citric Acid), Elderberry Juice Concentrate; Marmalade (option): Oranges, sugar, Glucose / Fructose, Syrup, Gelling Agent (Pectin), Acidity Regulator (Citric Acid); Honey (option): Honey",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Breakfast Dough Balls & Jam | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Soybeans=*; Vegetarian=✓ | note: Suitable for coeliacs if served with gluten-free Dough Balls * May contain"
+  },
+  {
+   "category": "PANCAKES & PASTRIES",
+   "name": "Fresh Fruit & Yoghurt Bowl",
+   "description": "Ingredients — Orange ​: Orange; Strawberry ​: Strawberry; Blueberry ​: Blueberry; Orange Juice: Orange Juice; Yoghurt ​: Pasteurised Cow’s MILK, Whipping Cream (Milk), Skimmed Milk Powder, Live cultures.; Pumpkin Seeds ​: Pumpkin Seeds ​; Honey: Honey",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Fresh Fruit & Yoghurt Bowl | Milk/Dairy=✓; Vegetarian=✓; Coeliacs=✓"
+  },
+  {
+   "category": "PANCAKES & PASTRIES",
+   "name": "Pain au Chocolat",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "soy"
+   ],
+   "raw": "Pain au Chocolat | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=*; Tree Nuts=*; Vegetarian=✓ | note: * May contain"
+  },
+  {
+   "category": "PANCAKES & PASTRIES",
+   "name": "Pancetta and Maple Syrup Pancakes",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "raw": "Pancetta and Maple Syrup Pancakes | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=*"
+  },
+  {
+   "category": "PIZZAS – For pizzas listed on the main menu, refer to the pizza section in the main document",
+   "name": "Avo, Crushed Baby Potatoes & Egg",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Avo, Crushed Baby Potatoes & Egg | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=*; Vegetarian=✓ | note: Suitable for coeliacs on a gluten - free base * May contain"
+  },
+  {
+   "category": "PIZZAS – For pizzas listed on the main menu, refer to the pizza section in the main document",
+   "name": "Sausage, Bacon & Egg",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Sausage, Bacon & Egg | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Sulphur dioxide/Sulphites=✓; Eggs=✓; Soybeans=*"
+  },
+  {
+   "category": "PIZZAS – For pizzas listed on the main menu, refer to the pizza section in the main document",
+   "name": "Italian Bacon & Egg (Piccolo)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Italian Bacon & Egg (Piccolo) | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=*"
+  },
+  {
+   "category": "PICCOLO MENU",
+   "name": "Blueberry & Mascarpone Pancakes",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "raw": "Blueberry & Mascarpone Pancakes | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=*; Vegetarian=✓ | note: * May contain"
+  },
+  {
+   "category": "PICCOLO MENU",
+   "name": "Eggs and Soldiers",
+   "description": "Ingredients — Eggs - Fried or Poached (option): EGG; Scrambled Egg (option): EGG, Butter (MILK); Dough Sticks: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b))",
+   "contains": [
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Eggs and Soldiers | Gluten/Cereals containing gluten=✓ Wheat; Eggs=✓; Soybeans=*; Vegetarian=✓"
+  },
+  {
+   "category": "PICCOLO MENU",
+   "name": "Fresh Fruit & Yoghurt Bowl",
+   "description": "Ingredients — Orange ​: Orange; Strawberry ​: Strawberry; Blueberry ​: Blueberry; Orange Juice: Orange Juice; Yoghurt ​: Pasteurised Cow’s MILK, Whipping Cream (Milk), Skimmed Milk Powder, Live cultures.; Pumpkin Seeds ​: Pumpkin Seeds ​; Honey: Honey",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Fresh Fruit & Yoghurt Bowl | Milk/Dairy=✓; Vegetarian=✓; Coeliacs=✓"
+  },
+  {
+   "category": "PICCOLO MENU",
+   "name": "Pancetta & Maple Syrup Pancakes",
+   "description": "Ingredients — Pancakes: Water, Fortified WHEAT Flour (Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin), Sugar, Vegetable Oil (Rapeseed), Cornflour, Raising Agents (Disodium Diphosphate, Sodium Carbonate), WHEAT Starch, Sea Salt, Flavouring.; Crispy Pancetta ​: Pork, Salt, Spices, Aromatic Herbs, Dextrose, Antioxidant: Sodium Ascorbate, Preservative: Sodium Nitrite, Potassium Nitrate. Beechwood Smoke.; Butter​: Butter (MILK); Maple syrup ​: Pure Maple Syrup",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "raw": "Pancetta & Maple Syrup Pancakes | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Eggs=* | note: * May contain"
+  },
+  {
+   "category": "PICCOLO MENU",
+   "name": "Piccolo Works",
+   "description": "Ingredients — Sausage ​: Pork, Water, Gluten-Free Rusk (Rice flour, Water, Dextrose Monohydrate, Vegetable Fibre (Bamboo), Salt, Caremalised Sugar Syrup, Paprika Extract), Pea Fibre, Seasoning (Salt, Dextrose, Herbs (Sage, Parsley), Emulsifier: TriSodium Diphosphate (E450), White Pepper, Preservative: Sodium SULPHITE (E221), Antioxidant: Sodium Ascorbate (E301) Spice Extract, Herb Extract), Pea Starch; Smoked Bacon​: Pork, Water, Salt, Preservatives: Sodium Nitrite (E250), Potassium Nitrate (E252) , Antioxidant: Sodium Ascorbate (E301); Butter​: Butter (MILK); Eggs - Poached or Fried (option): EGG; Scrambled Egg (option): EGG, Butter (MILK); Dough sticks ​: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b))",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "raw": "Piccolo Works | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Sulphur dioxide/Sulphites=✓; Eggs=✓; Soybeans=*"
+  },
+  {
+   "category": "PICCOLO MENU",
+   "name": "Piccolo Veggie",
+   "description": "Ingredients — Baked Beans ​: Haricot beans, Tomatoes, Water, Sugar, Modified Maize Starch, Glucose, Glucose-Fructose Syrup, Salt, Onion Powder, Paprika, Yeast Extract, Flavourings, Clove Extract; Vegetarian Sausage: Water, Rehydrated Textured Pea Protein, Rapeseed Oil, Thickeners (Methylcellulose, Konjac, Carrageenan, Xanthan Gum), Pea Protein Isolate, Natural Flavouring, Pea Starch, Dried Onion, Olive Oil, Dextrin, Salt, Sage, Black Pepper, White Pepper, Colour (Beetroot Red), Dextrose, Ground Mace.; Butter​: Butter (MILK); Eggs - Poached or Fried (option): EGG; Scrambled Egg (option): EGG, Butter (MILK); Dough sticks ​: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Agent: E300), Water, Salt, Yeast, Rapeseed Oil, Sugar, Improver (WHEAT Flour, Dextrose, Emulsifier (E472e), Rapeseed Oil, Flour Treatment Agent: E300), White Rice Flour, Carlo (Water, Rapeseed Oil, Emulsifier (E479b))",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "raw": "Piccolo Veggie | Milk/Dairy=✓; Gluten/Cereals containing gluten=✓ Wheat; Sulphur dioxide/Sulphites=✓; Eggs=✓; Soybeans=✓; Vegetarian=✓"
+  }
+ ],
+ "description_source_url": "https://content-cdn.pizzaexpress.com/files/lj3txstz/production/d888da849dc764ed6bfda08e2d95ee16b69f5bef.pdf"
+}

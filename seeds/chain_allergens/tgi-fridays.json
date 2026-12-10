@@ -1,0 +1,1916 @@
+{
+ "chain": "TGI Fridays",
+ "country": "US",
+ "cuisine": "American casual dining",
+ "source_url": "https://tgifridays.com/wp-content/uploads/2026/02/TGI-Fridays-SYSTEM-ANI-Document-Q1-2026-Rollout-post-02.17.2027v1.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "NUTRITION AND ALLERGEN INFORMATION as of 02.17.2026v1",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "sesame"
+ ],
+ "legend": "Combined nutrition + allergen PDF linked from the chain's nutrition pages (https://tgifridays.com/nutritional-appetizers-wings/). As printed: '√ CONTAINS ALLERGEN'. Allergen columns: Egg, Fish, Milk, Peanut, Sesame, Shellfish, Soy, Tree Nut, Wheat. Wheat -> gluten. The single combined 'Shellfish' column is mapped to crustacean only (mollusc is unknown). No 'may contain' marks. Many fried items carry the same broad set (Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat) — recorded as printed. raw = item name | column labels marked ('(no marks)' = row printed with nutrition values and no allergen marks). Nutrition columns are not kept. Drinks sections are left out.",
+ "items": [
+  {
+   "category": "STARTERS",
+   "name": "Mozzarella Sticks (4) with Frank's RedHot Buffalo",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Mozzarella Sticks (4) with Frank's RedHot Buffalo | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Mozzarella Sticks (4) with Garlic Parmesan",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Mozzarella Sticks (4) with Garlic Parmesan | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Mozzarella Sticks (4) with Original Marinara",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Mozzarella Sticks (4) with Original Marinara | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Pan-Seared Pot Stickers (5) with Szechwan Sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Pan-Seared Pot Stickers (5) with Szechwan Sauce | Fish, Sesame, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Pretzel Bites (8) with Poblano Queso",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Pretzel Bites (8) with Poblano Queso | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS",
+   "name": "Wings Only - Boneless 8 PC",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Wings Only - Boneless 8 PC | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS / Wing Sauce for Classic Fridays™ Combo",
+   "name": "Al Pastor and Garnish",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Al Pastor and Garnish | Soy"
+  },
+  {
+   "category": "STARTERS / Wing Sauce for Classic Fridays™ Combo",
+   "name": "Apple Butter BBQ",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Apple Butter BBQ | Soy"
+  },
+  {
+   "category": "STARTERS / Wing Sauce for Classic Fridays™ Combo",
+   "name": "Garlic Parmesan",
+   "description": "",
+   "contains": [
+    "milk",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Garlic Parmesan | Milk, Sesame"
+  },
+  {
+   "category": "STARTERS / Wing Sauce for Classic Fridays™ Combo",
+   "name": "Nashville Hot",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Nashville Hot | (no marks)"
+  },
+  {
+   "category": "STARTERS / Wing Sauce for Classic Fridays™ Combo",
+   "name": "Whiskey-Glaze",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Whiskey-Glaze | Soy, Wheat"
+  },
+  {
+   "category": "STARTERS / Wing Sauce for Classic Fridays™ Combo",
+   "name": "Crispy Green Bean Fries with TGI Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Green Bean Fries with TGI Sauce | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS / Fridays® Table-Tizer® Each Option Listed Separately",
+   "name": "Loaded Potato Skins (4) with Ranch Sour Cream",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Loaded Potato Skins (4) with Ranch Sour Cream | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS / Fridays® Table-Tizer® Each Option Listed Separately",
+   "name": "Mozzarella Sticks (6) with Frank's RedHot Buffalo",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Mozzarella Sticks (6) with Frank's RedHot Buffalo | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS / Fridays® Table-Tizer® Each Option Listed Separately",
+   "name": "Mozzarella Sticks (6) with Garlic Parmesan",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Mozzarella Sticks (6) with Garlic Parmesan | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS / Fridays® Table-Tizer® Each Option Listed Separately",
+   "name": "Mozzarella Sticks (6) with Original Marinara Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Mozzarella Sticks (6) with Original Marinara Sauce | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS / Fridays® Table-Tizer® Each Option Listed Separately",
+   "name": "Ranch Dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Ranch Dressing | Egg, Milk, Soy"
+  },
+  {
+   "category": "STARTERS / Sauce for Boneless 16 PC Wings",
+   "name": "Al Pastor",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Al Pastor | Soy"
+  },
+  {
+   "category": "STARTERS / Sauce for Boneless 16 PC Wings",
+   "name": "Apple Butter BBQ",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Apple Butter BBQ | Soy"
+  },
+  {
+   "category": "STARTERS / Sauce for Boneless 16 PC Wings",
+   "name": "Frank's RedHot® Buffalo",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Frank's RedHot® Buffalo | (no marks)"
+  },
+  {
+   "category": "STARTERS / Sauce for Boneless 16 PC Wings",
+   "name": "Garlic Parmesan",
+   "description": "",
+   "contains": [
+    "milk",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Garlic Parmesan | Milk, Sesame"
+  },
+  {
+   "category": "STARTERS / Sauce for Boneless 16 PC Wings",
+   "name": "Mozzarella Sticks with Frank's RedHot Buffalo",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Mozzarella Sticks with Frank's RedHot Buffalo | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS / Sauce for Boneless 16 PC Wings",
+   "name": "Mozzarella Sticks with Garlic Parmesan",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Mozzarella Sticks with Garlic Parmesan | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS / Sauce for Boneless 16 PC Wings",
+   "name": "Mozzarella Sticks with Original Marinara",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Mozzarella Sticks with Original Marinara | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS / Sauce for Boneless 16 PC Wings",
+   "name": "Pretzel Bites with Poblano Queso",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Pretzel Bites with Poblano Queso | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS / Sauce for Boneless 16 PC Wings",
+   "name": "Spinach & Artichoke Dip with Tortilla Chips",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Spinach & Artichoke Dip with Tortilla Chips | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS / Sauce for Boneless 16 PC Wings",
+   "name": "Whiskey-Glazed Sesame Chicken Bites",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Whiskey-Glazed Sesame Chicken Bites | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "STARTERS / Sauce for Boneless 16 PC Wings",
+   "name": "Whiskey-Glazed Sampler",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Whiskey-Glazed Sampler | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing",
+   "name": "Wings Starter - Boneless 8 PC Only",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Wings Starter - Boneless 8 PC Only | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing",
+   "name": "Wings Starter - Traditional 8 PC Only",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Wings Starter - Traditional 8 PC Only | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 8 PC Wings",
+   "name": "Apple Butter BBQ",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Apple Butter BBQ | Soy"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 8 PC Wings",
+   "name": "Dragon-Glaze",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Dragon-Glaze | Sesame, Soy, Wheat"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 8 PC Wings",
+   "name": "Frank's RedHot® Buffalo",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Frank's RedHot® Buffalo | (no marks)"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 8 PC Wings",
+   "name": "Garlic Parmesan",
+   "description": "",
+   "contains": [
+    "milk",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Garlic Parmesan | Milk, Sesame"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 8 PC Wings",
+   "name": "Nashville Hot",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Nashville Hot | (no marks)"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 8 PC Wings",
+   "name": "Whiskey-Glaze",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Whiskey-Glaze | Soy, Wheat"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing",
+   "name": "Wings Starter - Boneless 12 PC Only",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Wings Starter - Boneless 12 PC Only | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing",
+   "name": "Wings Regular - Traditional 12 PC Only",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Wings Regular - Traditional 12 PC Only | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 12 PC Wings",
+   "name": "Al Pastor",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Al Pastor | Soy"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 12 PC Wings",
+   "name": "Apple Butter BBQ",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Apple Butter BBQ | Soy"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 12 PC Wings",
+   "name": "Garlic Parmesan",
+   "description": "",
+   "contains": [
+    "milk",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Garlic Parmesan | Milk, Sesame"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 12 PC Wings",
+   "name": "Nashville Hot",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Nashville Hot | (no marks)"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 12 PC Wings",
+   "name": "Whiskey-Glaze",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Whiskey-Glaze | Soy, Wheat"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 12 PC Wings",
+   "name": "Wings Large - Boneless 16 PC Only",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Wings Large - Boneless 16 PC Only | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 12 PC Wings",
+   "name": "Wings Large - Traditional 16 PC Only",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Wings Large - Traditional 16 PC Only | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 16 PC Wings",
+   "name": "Al Pastor",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Al Pastor | Soy"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 16 PC Wings",
+   "name": "Apple Butter BBQ",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Apple Butter BBQ | Soy"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 16 PC Wings",
+   "name": "Dragon-Glaze",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Dragon-Glaze | Sesame, Soy, Wheat"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 16 PC Wings",
+   "name": "Frank's RedHot® Buffalo",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Frank's RedHot® Buffalo | (no marks)"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 16 PC Wings",
+   "name": "Garlic Parmesan",
+   "description": "",
+   "contains": [
+    "milk",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Garlic Parmesan | Milk, Sesame"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 16 PC Wings",
+   "name": "Nashville Hot",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Nashville Hot | (no marks)"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Sauce for 16 PC Wings",
+   "name": "Whiskey-Glaze",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Whiskey-Glaze | Soy, Wheat"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Dressings and Celery",
+   "name": "Celery (4)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Celery (4) | (no marks)"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Dressings and Celery",
+   "name": "Dressing - Blue Cheese (1.25 fl.)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Dressing - Blue Cheese (1.25 fl.) | Egg, Milk, Soy"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Dressings and Celery",
+   "name": "Dressing - Blue Cheese (2.5 fl.) for 16 PC Wings",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Dressing - Blue Cheese (2.5 fl.) for 16 PC Wings | Egg, Milk, Soy"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Dressings and Celery",
+   "name": "Dressing - Ranch (1.25 fl.)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Dressing - Ranch (1.25 fl.) | Egg, Milk, Soy"
+  },
+  {
+   "category": "CHICKEN WINGS Add Sauce and Dressing / Dressings and Celery",
+   "name": "Dressing - Ranch (2.5 fl.) for 16 PC Wings",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Dressing - Ranch (2.5 fl.) for 16 PC Wings | Egg, Milk, Soy"
+  },
+  {
+   "category": "SALADS & BOWLS",
+   "name": "Chicken Al Pastor Bowl",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Al Pastor Bowl | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "SALADS & BOWLS",
+   "name": "Chicken Bacon Ranch Salad (Crispy)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Bacon Ranch Salad (Crispy) | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "SALADS & BOWLS",
+   "name": "Chicken Bacon Ranch Salad (Grilled)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Bacon Ranch Salad (Grilled) | Egg, Milk, Soy"
+  },
+  {
+   "category": "SALADS & BOWLS",
+   "name": "Million Dollar Cobb Salad with Chicken and Ranch Dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Million Dollar Cobb Salad with Chicken and Ranch Dressing | Egg, Milk, Soy"
+  },
+  {
+   "category": "SALADS & BOWLS",
+   "name": "Thai Mango Salad with Pan-Seared Pot Stickers and Sweet Heat Mango Vinaigrette",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Thai Mango Salad with Pan-Seared Pot Stickers and Sweet Heat Mango Vinaigrette | Milk, Sesame, Soy, Tree Nut, Wheat"
+  },
+  {
+   "category": "UPGRADE YOUR PROTEIN",
+   "name": "Center-Cut Sirloin",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Center-Cut Sirloin | (no marks)"
+  },
+  {
+   "category": "UPGRADE YOUR PROTEIN",
+   "name": "Crispy Shrimp (6)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Shrimp (6) | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "UPGRADE YOUR PROTEIN",
+   "name": "Sautéed Garlic Shrimp (6)",
+   "description": "",
+   "contains": [
+    "soy",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Sautéed Garlic Shrimp (6) | Shellfish, Soy"
+  },
+  {
+   "category": "UPGRADE YOUR PROTEIN",
+   "name": "Sustainably Raised Salmon",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Sustainably Raised Salmon | Fish"
+  },
+  {
+   "category": "UPGRADE YOUR PROTEIN / Soup & Salad Combo Each Option Listed Separately",
+   "name": "Caesar Salad with Breadstick",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Caesar Salad with Breadstick | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "UPGRADE YOUR PROTEIN / Soup & Salad Combo Each Option Listed Separately",
+   "name": "House Salad without Dressing with Breadstick",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "House Salad without Dressing with Breadstick | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "UPGRADE YOUR PROTEIN / Soup & Salad Combo Each Option Listed Separately",
+   "name": "Soup - French Onion",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Soup - French Onion | Egg, Milk, Soy, Wheat"
+  },
+  {
+   "category": "UPGRADE YOUR PROTEIN / Soup & Salad Combo Each Option Listed Separately",
+   "name": "Soup - White Cheddar Broccoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Soup - White Cheddar Broccoli | Milk, Soy, Wheat"
+  },
+  {
+   "category": "UPGRADE YOUR PROTEIN / DRESSINGS (1.25 fl.)",
+   "name": "Balsamic Vinaigrette",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Balsamic Vinaigrette | (no marks)"
+  },
+  {
+   "category": "UPGRADE YOUR PROTEIN / DRESSINGS (1.25 fl.)",
+   "name": "Blue Cheese Dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Blue Cheese Dressing | Egg, Milk, Soy"
+  },
+  {
+   "category": "UPGRADE YOUR PROTEIN / DRESSINGS (1.25 fl.)",
+   "name": "Honey Mustard Dressing",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Honey Mustard Dressing | Egg"
+  },
+  {
+   "category": "UPGRADE YOUR PROTEIN / DRESSINGS (1.25 fl.)",
+   "name": "Lemon Vinaigrette",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Lemon Vinaigrette | (no marks)"
+  },
+  {
+   "category": "UPGRADE YOUR PROTEIN / DRESSINGS (1.25 fl.)",
+   "name": "Ranch Dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Ranch Dressing | Egg, Milk, Soy"
+  },
+  {
+   "category": "UPGRADE YOUR PROTEIN / DRESSINGS (1.25 fl.)",
+   "name": "Sweet Heat Mango Vinaigrette",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Sweet Heat Mango Vinaigrette | (no marks)"
+  },
+  {
+   "category": "BURGERS & SANDWICHES Listed without Side",
+   "name": "Side - Seasoned Fries",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Side - Seasoned Fries | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "BURGERS & SANDWICHES Listed without Side",
+   "name": "Side - Giant Onion Rings",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Side - Giant Onion Rings | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "BURGERS & SANDWICHES Listed without Side",
+   "name": "Sub - Beyond Meat® Patty (1)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Sub - Beyond Meat® Patty (1) | (no marks)"
+  },
+  {
+   "category": "BURGERS & SANDWICHES Listed without Side",
+   "name": "Sub - Potato Bun Toasted (1)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Sub - Potato Bun Toasted (1) | Milk, Soy, Wheat"
+  },
+  {
+   "category": "BURGERS & SANDWICHES Listed without Side",
+   "name": "Bacon Cheeseburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Bacon Cheeseburger | Egg, Milk, Soy, Wheat"
+  },
+  {
+   "category": "BURGERS & SANDWICHES Listed without Side",
+   "name": "Philly Cheesesteak",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Philly Cheesesteak | Egg, Milk, Soy, Wheat"
+  },
+  {
+   "category": "BURGERS & SANDWICHES Listed without Side",
+   "name": "The FRRIB™ with side of Whiskey Glaze",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "The FRRIB™ with side of Whiskey Glaze | Milk, Soy, Wheat"
+  },
+  {
+   "category": "BURGERS & SANDWICHES Listed without Side",
+   "name": "Truffle Mushroom Swiss Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Truffle Mushroom Swiss Burger | Egg, Milk, Soy, Wheat"
+  },
+  {
+   "category": "BURGERS & SANDWICHES Listed without Side",
+   "name": "Whiskey-Glazed Chicken Sandwich",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Whiskey-Glazed Chicken Sandwich | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "BURGERS & SANDWICHES Listed without Side / Customize",
+   "name": "Beyond Meat Patty (1)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Beyond Meat Patty (1) | (no marks)"
+  },
+  {
+   "category": "BURGERS & SANDWICHES Listed without Side / Customize",
+   "name": "Cheese (American)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Cheese (American) | Milk, Soy"
+  },
+  {
+   "category": "BURGERS & SANDWICHES Listed without Side / Customize",
+   "name": "Cheese (Cheddar)",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Cheese (Cheddar) | Milk"
+  },
+  {
+   "category": "BURGERS & SANDWICHES Listed without Side / Customize",
+   "name": "Gluten-Free Vegan Bun Toasted (1)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Gluten-Free Vegan Bun Toasted (1) | (no marks)"
+  },
+  {
+   "category": "BURGERS & SANDWICHES Listed without Side / Customize",
+   "name": "Hickory-Smoked Bacon (2)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Hickory-Smoked Bacon (2) | (no marks)"
+  },
+  {
+   "category": "BURGERS & SANDWICHES Listed without Side / Customize",
+   "name": "Potato Bun Toasted (1)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Potato Bun Toasted (1) | Milk, Soy, Wheat"
+  },
+  {
+   "category": "Fridays Feast Each Pick is Listed Individually without Sides",
+   "name": "6 oz. Sirloin with Garlic-Butter",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "6 oz. Sirloin with Garlic-Butter | Milk, Soy"
+  },
+  {
+   "category": "Fridays Feast Each Pick is Listed Individually without Sides",
+   "name": "6 oz. Sirloin with Whiskey-Glaze",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "6 oz. Sirloin with Whiskey-Glaze | Soy, Wheat"
+  },
+  {
+   "category": "Fridays Feast Each Pick is Listed Individually without Sides",
+   "name": "Fridays® Big Ribs Half-Rack (Apple Butter BBQ)",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Fridays® Big Ribs Half-Rack (Apple Butter BBQ) | Soy"
+  },
+  {
+   "category": "Fridays Feast Each Pick is Listed Individually without Sides",
+   "name": "Crispy Shrimp (6)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Shrimp (6) | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "Fridays Feast Each Pick is Listed Individually without Sides",
+   "name": "Crispy Chicken Fingers (3) Whiskey-Glazed without Side of Whiskey-Glaze",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Chicken Fingers (3) Whiskey-Glazed without Side of Whiskey-Glaze | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "Fridays Feast Each Pick is Listed Individually without Sides",
+   "name": "Grilled Chicken Breast (Apple Butter BBQ)",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Chicken Breast (Apple Butter BBQ) | Soy"
+  },
+  {
+   "category": "Fridays Feast Each Pick is Listed Individually without Sides",
+   "name": "Grilled Chicken Breast (Whiskey-Glaze)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Chicken Breast (Whiskey-Glaze) | Soy, Wheat"
+  },
+  {
+   "category": "HOT OFF THE GRILL",
+   "name": "12 oz. New York Strip (Garlic-Butter) with Mashed Potatoes and Garlic-Butter Broccoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "12 oz. New York Strip (Garlic-Butter) with Mashed Potatoes and Garlic-Butter Broccoli | Milk, Soy"
+  },
+  {
+   "category": "HOT OFF THE GRILL",
+   "name": "12 oz. New York Strip (Whiskey-Glaze) with Mashed Potatoes and Garlic-Butter Broccoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "12 oz. New York Strip (Whiskey-Glaze) with Mashed Potatoes and Garlic-Butter Broccoli | Milk, Soy, Wheat"
+  },
+  {
+   "category": "HOT OFF THE GRILL",
+   "name": "8 oz. Sirloin (Whiskey-Glaze) with Mashed Potatoes and Garlic-Butter Broccoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "8 oz. Sirloin (Whiskey-Glaze) with Mashed Potatoes and Garlic-Butter Broccoli | Milk, Soy, Wheat"
+  },
+  {
+   "category": "HOT OFF THE GRILL",
+   "name": "Fridays® Big Ribs Full-Rack (Apple Butter BBQ) with Seasoned Fries and Coleslaw",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Fridays® Big Ribs Full-Rack (Apple Butter BBQ) with Seasoned Fries and Coleslaw | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "HOT OFF THE GRILL",
+   "name": "Fridays® Big Ribs Full-Rack (Whiskey-Glaze) with Seasoned Fries and Coleslaw",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Fridays® Big Ribs Full-Rack (Whiskey-Glaze) with Seasoned Fries and Coleslaw | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "HOT OFF THE GRILL",
+   "name": "Fridays® Big Ribs Half-Rack (Apple Butter BBQ) with Seasoned Fries and Coleslaw",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Fridays® Big Ribs Half-Rack (Apple Butter BBQ) with Seasoned Fries and Coleslaw | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "HOT OFF THE GRILL",
+   "name": "Dragon-Glazed Salmon with Jasmine Rice and Garlic-Butter Broccoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Dragon-Glazed Salmon with Jasmine Rice and Garlic-Butter Broccoli | Fish, Milk, Sesame, Soy, Wheat"
+  },
+  {
+   "category": "HOT OFF THE GRILL",
+   "name": "Grilled Chicken (Garlic-Butter) with Mashed Potatoes and Garlic-Butter Broccoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Chicken (Garlic-Butter) with Mashed Potatoes and Garlic-Butter Broccoli | Milk, Soy"
+  },
+  {
+   "category": "HOT OFF THE GRILL",
+   "name": "Salmon Fillet with Jasmine Rice and Garlic-Butter Broccoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Salmon Fillet with Jasmine Rice and Garlic-Butter Broccoli | Fish, Milk, Soy"
+  },
+  {
+   "category": "HOT OFF THE GRILL",
+   "name": "Salmon Fillet with Mashed Potatoes and Garlic-Butter Broccoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Salmon Fillet with Mashed Potatoes and Garlic-Butter Broccoli | Fish, Milk, Soy"
+  },
+  {
+   "category": "ADD-ON A PROTEIN",
+   "name": "Crispy Shrimp (6)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Shrimp (6) | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "ADD-ON A PROTEIN",
+   "name": "Grilled Chicken Breast (1)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Grilled Chicken Breast (1) | (no marks)"
+  },
+  {
+   "category": "ADD-ON A PROTEIN",
+   "name": "Half-Rack Ribs (Apple Butter BBQ)",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Half-Rack Ribs (Apple Butter BBQ) | Soy"
+  },
+  {
+   "category": "ADD-ON A PROTEIN",
+   "name": "Half-Rack Ribs (Whiskey-Glaze)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Half-Rack Ribs (Whiskey-Glaze) | Soy, Wheat"
+  },
+  {
+   "category": "ADD-ON A PROTEIN",
+   "name": "Sautéed Garlic Shrimp (6)",
+   "description": "",
+   "contains": [
+    "soy",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Sautéed Garlic Shrimp (6) | Shellfish, Soy"
+  },
+  {
+   "category": "SIDES",
+   "name": "Coleslaw",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Coleslaw | Egg"
+  },
+  {
+   "category": "SIDES",
+   "name": "Garlic-Butter Broccoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Garlic-Butter Broccoli | Milk, Soy"
+  },
+  {
+   "category": "SIDES",
+   "name": "House Salad without Dressing with Breadstick",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "House Salad without Dressing with Breadstick | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "SIDES",
+   "name": "Mashed Potatoes",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Mashed Potatoes | Milk"
+  },
+  {
+   "category": "SIDES",
+   "name": "Seasoned Fries",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Seasoned Fries | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "PREMIUM SIDES",
+   "name": "Caesar Salad with Breadstick",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Caesar Salad with Breadstick | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "PREMIUM SIDES",
+   "name": "Giant Onion Rings",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Giant Onion Rings | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "PREMIUM SIDES",
+   "name": "Loaded Mashed Potatoes",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Loaded Mashed Potatoes | Milk"
+  },
+  {
+   "category": "MAINS",
+   "name": "Bruschetta Chicken Pasta with Breadstick",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Bruschetta Chicken Pasta with Breadstick | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "MAINS",
+   "name": "Cajun Shrimp & Chicken Pasta with Breadstick",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Cajun Shrimp & Chicken Pasta with Breadstick | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "MAINS",
+   "name": "4 ct",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "4 ct | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "MAINS",
+   "name": "5 ct",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "5 ct | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "MAINS",
+   "name": "6 ct",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "6 ct | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "Crispy Chicken Fingers with TGI Sauce, Seasoned Fries and Coleslaw",
+   "name": "4 ct",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "4 ct | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "Crispy Chicken Fingers with TGI Sauce, Seasoned Fries and Coleslaw",
+   "name": "5 ct",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "5 ct | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "Crispy Chicken Fingers with TGI Sauce, Seasoned Fries and Coleslaw",
+   "name": "6 ct",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "6 ct | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "Crispy Chicken Fingers with TGI Sauce, Seasoned Fries and Coleslaw",
+   "name": "Crispy Shrimp with Seasoned Fries and Coleslaw and Cocktail Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Shrimp with Seasoned Fries and Coleslaw and Cocktail Sauce | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "Crispy Chicken Fingers with TGI Sauce, Seasoned Fries and Coleslaw",
+   "name": "Fish & Chips with Seasoned Fries, Coleslaw and Tartar Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Fish & Chips with Seasoned Fries, Coleslaw and Tartar Sauce | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "Crispy Chicken Fingers with TGI Sauce, Seasoned Fries and Coleslaw",
+   "name": "Sizzling Chicken & Shrimp with Mashed Potatoes",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Sizzling Chicken & Shrimp with Mashed Potatoes | Milk, Shellfish, Soy"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Baileys Brownie Obsession®",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Baileys Brownie Obsession® | Egg, Milk, Peanut, Soy, Tree Nut, Wheat"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Brownie Obsession®",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Brownie Obsession® | Egg, Milk, Peanut, Soy, Tree Nut, Wheat"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Cinnamon Sugar Pretzel Bites",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Cinnamon Sugar Pretzel Bites | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "New York Cheesecake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "New York Cheesecake | Egg, Milk, Soy, Wheat"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Dubai Chocolate Espresso Martini",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Dubai Chocolate Espresso Martini | (no marks)"
+  },
+  {
+   "category": "KID'S MENU",
+   "name": "Kid's Cheddar Mac & Cheese without Side",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Kid's Cheddar Mac & Cheese without Side | Egg, Milk, Soy, Wheat"
+  },
+  {
+   "category": "KID'S MENU",
+   "name": "Kid's Crispy Chicken Fingers with Honey Mustard without Side HB",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Kid's Crispy Chicken Fingers with Honey Mustard without Side HB | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "KID'S MENU",
+   "name": "Kid's Pasta with Alfredo without Side",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Kid's Pasta with Alfredo without Side | Milk, Wheat"
+  },
+  {
+   "category": "KID'S MENU",
+   "name": "Kid's Pasta with Butter without Side",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Kid's Pasta with Butter without Side | Milk, Soy, Wheat"
+  },
+  {
+   "category": "KID'S MENU",
+   "name": "Kid's Pasta with Marinara Sauce without Side",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Kid's Pasta with Marinara Sauce without Side | Wheat"
+  },
+  {
+   "category": "KID'S MENU",
+   "name": "Kid's Sliders without Side",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Kid's Sliders without Side | Egg, Milk, Soy, Wheat"
+  },
+  {
+   "category": "KID'S MENU / Kid's Sides",
+   "name": "Garlic-Butter Broccoli",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Garlic-Butter Broccoli | Milk, Soy"
+  },
+  {
+   "category": "KID'S MENU / Kid's Sides",
+   "name": "Mashed Potatoes",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Mashed Potatoes | Milk"
+  },
+  {
+   "category": "KID'S MENU / Kid's Sides",
+   "name": "Mozzarella Sticks (3) with Marinara Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Mozzarella Sticks (3) with Marinara Sauce | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "KID'S MENU / Kid's Sides",
+   "name": "Fries",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Fries | Egg, Fish, Milk, Sesame, Shellfish, Soy, Wheat"
+  },
+  {
+   "category": "KID'S MENU / Kid's Dessert",
+   "name": "Cup of Dirt",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Cup of Dirt | Milk, Soy, Wheat"
+  },
+  {
+   "category": "KID'S MENU / Kid's Dessert",
+   "name": "Sundae",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Sundae | Milk, Soy, Tree Nut"
+  }
+ ]
+}

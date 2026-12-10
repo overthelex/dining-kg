@@ -1,0 +1,993 @@
+{
+ "chain": "Bahama Breeze",
+ "country": "US",
+ "cuisine": "Caribbean-inspired",
+ "source_url": "https://media.bahamabreeze.com/images/site/pdf/Bahama_Breeze_Allergen_Guide.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "Printed information is valid: May 4, 2026",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame"
+ ],
+ "legend": "Allergen guide linked from https://www.bahamabreeze.com/nutrition/food-allergies. As printed: 'Y Menu Item Contains this Specific Allergen (includes all cooking sauces, condiments and fixed accompaniments)'; '· Menu item presents a special risk of cross-contamination of all allergens due to the cooking method' (bullet in the PREPARATION columns 'Fried (in Soybean Oil)' / 'Grilled'; kept in raw only, not expanded into may_contain). COMMON ALLERGENS columns: Peanuts, Tree Nuts, Soy, Eggs, Dairy, Wheat, Gluten, Fish, Molluscan Shellfish, Crustacean Shellfish, Sesame Seeds. BOTH Wheat and Gluten columns exist: our 'gluten' is set when either is marked. raw = item name | column labels marked ('(no marks)' = row printed with no marks).",
+ "items": [
+  {
+   "category": "APPETIZERS",
+   "name": "Beef Empanadas",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Beef Empanadas | Fried (in Soybean Oil), Soy, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Creamy Spinach Dip",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Creamy Spinach Dip | Fried (in Soybean Oil), Soy, Dairy"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Yuca Cheese Sticks",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Yuca Cheese Sticks | Fried (in Soybean Oil), Soy, Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Chicken Tostones",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Tostones | Fried (in Soybean Oil), Soy, Dairy"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Whole Jamaican Jerk Wings",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Whole Jamaican Jerk Wings | Fried (in Soybean Oil), Soy, Wheat, Gluten"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Classic Chicken Wings (choice of sauce not included)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Classic Chicken Wings (choice of sauce not included) | Fried (in Soybean Oil)"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Spicy Habanero BBQ with Seasoned Sour Cream",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Spicy Habanero BBQ with Seasoned Sour Cream | Soy, Dairy"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Classic Buffalo with Blue Cheese Dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Classic Buffalo with Blue Cheese Dressing | Soy, Eggs, Dairy"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Crab and Three Cheese Dip",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Crab and Three Cheese Dip | Fried (in Soybean Oil), Eggs, Dairy, Wheat, Gluten, Fish, Crustacean Shellfish"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Crispy Conch Fritters",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mollusc"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Conch Fritters | Fried (in Soybean Oil), Eggs, Dairy, Wheat, Gluten, Molluscan Shellfish"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Coconut Shrimp",
+   "description": "",
+   "contains": [
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Coconut Shrimp | Fried (in Soybean Oil), Tree Nuts, Soy, Eggs, Wheat, Gluten, Crustacean Shellfish"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Firecracker Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Firecracker Shrimp | Fried (in Soybean Oil), Eggs, Dairy, Wheat, Gluten, Crustacean Shellfish"
+  },
+  {
+   "category": "SOUP & SALAD",
+   "name": "Bahamian Seafood Chowder",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [],
+   "raw": "Bahamian Seafood Chowder | Soy, Dairy, Wheat, Gluten, Molluscan Shellfish, Crustacean Shellfish"
+  },
+  {
+   "category": "SOUP & SALAD",
+   "name": "Cuban Black Bean Soup",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Cuban Black Bean Soup | Soy, Eggs, Dairy"
+  },
+  {
+   "category": "SOUP & SALAD",
+   "name": "House Salad with Island Vinaigrette",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "House Salad with Island Vinaigrette | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "LIGHT & BREEZY SALADS",
+   "name": "Salmon Tostada Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Salmon Tostada Salad | Fried (in Soybean Oil), Grilled, Dairy, Fish"
+  },
+  {
+   "category": "LIGHT & BREEZY SALADS",
+   "name": "Chicken Tostada Salad",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Tostada Salad | Fried (in Soybean Oil), Grilled, Dairy"
+  },
+  {
+   "category": "LIGHT & BREEZY SALADS",
+   "name": "Island Grille Steak Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Island Grille Steak Salad | Grilled, Eggs, Dairy"
+  },
+  {
+   "category": "LIGHT & BREEZY SALADS",
+   "name": "Tropical Chicken Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Tropical Chicken Salad | Grilled, Tree Nuts, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "LIGHT & BREEZY SALADS",
+   "name": "Tropical Salad | Vegetarian",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Tropical Salad | Vegetarian | Tree Nuts, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "HANDHELDS & COMBOS",
+   "name": "Blackened Mahi Tacos",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Blackened Mahi Tacos | Eggs, Wheat, Gluten, Fish"
+  },
+  {
+   "category": "HANDHELDS & COMBOS",
+   "name": "Coconut Shrimp Tacos",
+   "description": "",
+   "contains": [
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Coconut Shrimp Tacos | Fried (in Soybean Oil), Tree Nuts, Soy, Eggs, Wheat, Gluten, Crustacean Shellfish"
+  },
+  {
+   "category": "HANDHELDS & COMBOS",
+   "name": "Black Bean & Guac Tacos | Vegetarian",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Black Bean & Guac Tacos | Vegetarian | Soy, Wheat, Gluten"
+  },
+  {
+   "category": "HANDHELDS & COMBOS",
+   "name": "Honey Butter Crispy Chicken Sandwich",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Honey Butter Crispy Chicken Sandwich | Fried (in Soybean Oil), Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "HANDHELDS & COMBOS",
+   "name": "Cuban Sandwich",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Cuban Sandwich | Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "HANDHELDS & COMBOS",
+   "name": "Black Bean BBQ Burger | Vegetarian",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Black Bean BBQ Burger | Vegetarian | Soy, Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "HANDHELDS & COMBOS",
+   "name": "Applewood Bacon & Cheddar Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Applewood Bacon & Cheddar Burger | Grilled, Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "HANDHELDS & COMBOS",
+   "name": "Grilled Burger (choice of cheese not included)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Burger (choice of cheese not included) | Grilled, Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "HANDHELDS & COMBOS",
+   "name": "American",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "American | Soy, Dairy"
+  },
+  {
+   "category": "HANDHELDS & COMBOS",
+   "name": "Cheddar",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Cheddar | Dairy"
+  },
+  {
+   "category": "HANDHELDS & COMBOS",
+   "name": "Swiss",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Swiss | Dairy"
+  },
+  {
+   "category": "HANDHELDS & COMBOS",
+   "name": "Pepper-Jack",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Pepper-Jack | Dairy"
+  },
+  {
+   "category": "HANDHELDS & COMBOS",
+   "name": "Goat Cheese",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Goat Cheese | Dairy"
+  },
+  {
+   "category": "HANDHELDS & COMBOS",
+   "name": "Coconut Shrimp Combo",
+   "description": "",
+   "contains": [
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Coconut Shrimp Combo | Fried (in Soybean Oil), Tree Nuts, Soy, Eggs, Wheat, Gluten, Crustacean Shellfish"
+  },
+  {
+   "category": "HANDHELDS & COMBOS",
+   "name": "Beef Empanada Combo",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Beef Empanada Combo | Fried (in Soybean Oil), Soy, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "ISLAND PASTAS",
+   "name": "Jerk Chicken Pasta",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Jerk Chicken Pasta | Grilled, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "ISLAND PASTAS",
+   "name": "Jerk Shrimp Pasta",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Jerk Shrimp Pasta | Soy, Dairy, Wheat, Gluten, Crustacean Shellfish"
+  },
+  {
+   "category": "SEASIDE",
+   "name": "Island Snapper",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Island Snapper | Soy, Dairy, Fish"
+  },
+  {
+   "category": "SEASIDE",
+   "name": "Jerk Mahi Mahi",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Jerk Mahi Mahi | Soy, Dairy, Fish"
+  },
+  {
+   "category": "SEASIDE",
+   "name": "Tequila Sunburn Glazed Salmon (side choices not included)",
+   "description": "",
+   "contains": [
+    "milk",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Tequila Sunburn Glazed Salmon (side choices not included) | Dairy, Fish"
+  },
+  {
+   "category": "SEASIDE",
+   "name": "Grilled Salmon (side choices not included)",
+   "description": "",
+   "contains": [
+    "milk",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Salmon (side choices not included) | Grilled, Dairy, Fish"
+  },
+  {
+   "category": "SEASIDE",
+   "name": "Classic Lemon Butter (topping only)",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Classic Lemon Butter (topping only) | Dairy"
+  },
+  {
+   "category": "SEASIDE",
+   "name": "Shrimp Pineapple Bowl",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Shrimp Pineapple Bowl | Soy, Wheat, Gluten, Crustacean Shellfish, Sesame Seeds"
+  },
+  {
+   "category": "SEASIDE",
+   "name": "Seafood Paella",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [],
+   "raw": "Seafood Paella | Soy, Dairy, Fish, Molluscan Shellfish, Crustacean Shellfish"
+  },
+  {
+   "category": "SEASIDE",
+   "name": "Coconut Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Coconut Shrimp | Fried (in Soybean Oil), Tree Nuts, Soy, Eggs, Dairy, Wheat, Gluten, Crustacean Shellfish"
+  },
+  {
+   "category": "FROM THE MAINLAND",
+   "name": "Jamaican Curry Pork Chop",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Jamaican Curry Pork Chop | Grilled, Dairy"
+  },
+  {
+   "category": "FROM THE MAINLAND",
+   "name": "Filet and Yuca Frites",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Filet and Yuca Frites | Fried (in Soybean Oil), Grilled, Dairy"
+  },
+  {
+   "category": "FROM THE MAINLAND",
+   "name": "Filet Mignon and Coconut Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Filet Mignon and Coconut Shrimp | Fried (in Soybean Oil), Grilled, Tree Nuts, Soy, Eggs, Dairy, Wheat, Gluten, Crustacean Shellfish"
+  },
+  {
+   "category": "FROM THE MAINLAND",
+   "name": "Skirt Steak Churrasco",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Skirt Steak Churrasco | Fried (in Soybean Oil), Grilled, Soy, Dairy"
+  },
+  {
+   "category": "FROM THE MAINLAND",
+   "name": "Stuffed Plantain Bowl",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Stuffed Plantain Bowl | Fried (in Soybean Oil), Soy, Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "FROM THE MAINLAND",
+   "name": "Black Bean Stuffed Plantain Bowl | Vegetarian",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Black Bean Stuffed Plantain Bowl | Vegetarian | Fried (in Soybean Oil), Soy, Dairy"
+  },
+  {
+   "category": "FROM THE MAINLAND",
+   "name": "Grilled Chicken with Cilantro-Crema",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Chicken with Cilantro-Crema | Fried (in Soybean Oil), Grilled, Soy, Eggs, Dairy"
+  },
+  {
+   "category": "FROM THE MAINLAND",
+   "name": "Chicken Pineapple Bowl",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Pineapple Bowl | Soy, Wheat, Gluten, Sesame Seeds"
+  },
+  {
+   "category": "FROM THE MAINLAND",
+   "name": "Jamaican Jerk Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Jamaican Jerk Chicken | Fried (in Soybean Oil), Soy, Dairy"
+  },
+  {
+   "category": "KID'S MENU",
+   "name": "Bowtie Mac & Cheese (includes fresh fruit)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Bowtie Mac & Cheese (includes fresh fruit) | Soy, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "KID'S MENU",
+   "name": "Grilled Chicken Breast (includes fresh fruit)",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Chicken Breast (includes fresh fruit) | Grilled, Dairy"
+  },
+  {
+   "category": "KID'S MENU",
+   "name": "Crispy Chicken Fingers (includes fresh fruit)",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Chicken Fingers (includes fresh fruit) | Fried (in Soybean Oil), Wheat, Gluten"
+  },
+  {
+   "category": "KID'S MENU",
+   "name": "Burger Sliders (includes fresh fruit)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Burger Sliders (includes fresh fruit) | Grilled, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "SIDES",
+   "name": "Yellow Rice",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Yellow Rice | Soy"
+  },
+  {
+   "category": "SIDES",
+   "name": "Black Beans & Yellow Rice",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Black Beans & Yellow Rice | Soy, Dairy"
+  },
+  {
+   "category": "SIDES",
+   "name": "Mashed Potatoes",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Mashed Potatoes | Dairy"
+  },
+  {
+   "category": "SIDES",
+   "name": "Cinnamon Mashed Sweet Potatoes",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Cinnamon Mashed Sweet Potatoes | Dairy"
+  },
+  {
+   "category": "SIDES",
+   "name": "French Fries",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "French Fries | Fried (in Soybean Oil)"
+  },
+  {
+   "category": "SIDES",
+   "name": "Yuca Frites",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Yuca Frites | Fried (in Soybean Oil), Dairy"
+  },
+  {
+   "category": "SIDES",
+   "name": "Green Beans",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Green Beans | (no marks)"
+  },
+  {
+   "category": "SIDES",
+   "name": "Broccoli",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Broccoli | Dairy"
+  },
+  {
+   "category": "SIDES",
+   "name": "Fresh Fruit with Mango Sorbet",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Fresh Fruit with Mango Sorbet | (no marks)"
+  },
+  {
+   "category": "THE SWEET LIFE",
+   "name": "Rebecca's Key Lime Pie",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Rebecca's Key Lime Pie | Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "THE SWEET LIFE",
+   "name": "Chocolate Island",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chocolate Island | Tree Nuts, Soy, Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "THE SWEET LIFE",
+   "name": "Flaming Pineapple Butter Cake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Flaming Pineapple Butter Cake | Soy, Eggs, Dairy, Wheat, Gluten"
+  },
+  {
+   "category": "GLUTEN SENSITIVE (GS) SOUP",
+   "name": "GS Cuban Black Bean Soup",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "GS Cuban Black Bean Soup | Soy, Eggs, Dairy"
+  },
+  {
+   "category": "GLUTEN SENSITIVE (GS) SALADS",
+   "name": "GS House Salad with Island Vinaigrette",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "GS House Salad with Island Vinaigrette | Dairy"
+  },
+  {
+   "category": "GLUTEN SENSITIVE (GS) SALADS",
+   "name": "GS Tropical Chicken Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut"
+   ],
+   "may_contain": [],
+   "raw": "GS Tropical Chicken Salad | Grilled, Tree Nuts, Dairy"
+  },
+  {
+   "category": "GLUTEN SENSITIVE (GS) SALADS",
+   "name": "GS Tropical Salad | Vegetarian",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut"
+   ],
+   "may_contain": [],
+   "raw": "GS Tropical Salad | Vegetarian | Tree Nuts, Dairy"
+  },
+  {
+   "category": "GLUTEN SENSITIVE (GS) SALADS",
+   "name": "GS Chicken Salad",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "GS Chicken Salad | Grilled, Dairy"
+  },
+  {
+   "category": "GLUTEN SENSITIVE (GS) SALADS",
+   "name": "GS Salmon Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "GS Salmon Salad | Grilled, Dairy, Fish"
+  },
+  {
+   "category": "GLUTEN SENSITIVE (GS) SALADS",
+   "name": "GS Island Grille Steak Salad",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "GS Island Grille Steak Salad | Grilled, Dairy"
+  },
+  {
+   "category": "GLUTEN SENSITIVE (GS) ENTREES",
+   "name": "GS Jamaican Curry Pork Chop",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "GS Jamaican Curry Pork Chop | Dairy"
+  },
+  {
+   "category": "GLUTEN SENSITIVE (GS) ENTREES",
+   "name": "GS Grilled Chicken with Cilantro-Crema",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "GS Grilled Chicken with Cilantro-Crema | Grilled, Soy, Eggs, Dairy"
+  },
+  {
+   "category": "GLUTEN SENSITIVE (GS) ENTREES",
+   "name": "GS Grilled Salmon with Lemon Butter",
+   "description": "",
+   "contains": [
+    "milk",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "GS Grilled Salmon with Lemon Butter | Grilled, Dairy, Fish"
+  },
+  {
+   "category": "GLUTEN SENSITIVE (GS) ENTREES",
+   "name": "GS Tequila Sunburn Glazed Salmon",
+   "description": "",
+   "contains": [
+    "milk",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "GS Tequila Sunburn Glazed Salmon | Grilled, Dairy, Fish"
+  },
+  {
+   "category": "GLUTEN SENSITIVE (GS) ENTREES",
+   "name": "GS Seafood Paella",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [],
+   "raw": "GS Seafood Paella | Soy, Dairy, Fish, Molluscan Shellfish, Crustacean Shellfish"
+  },
+  {
+   "category": "GLUTEN SENSITIVE (GS) ENTREES",
+   "name": "GS Island Snapper",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "GS Island Snapper | Soy, Dairy, Fish"
+  },
+  {
+   "category": "GLUTEN SENSITIVE (GS) ENTREES",
+   "name": "GS Jerk Mahi Mahi",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "GS Jerk Mahi Mahi | Soy, Dairy, Fish"
+  },
+  {
+   "category": "GLUTEN SENSITIVE (GS) DESSERT",
+   "name": "GS Fresh Fruit with Mango Sorbet",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "GS Fresh Fruit with Mango Sorbet | (no marks)"
+  }
+ ]
+}
