@@ -19,7 +19,7 @@ from pathlib import Path
 import pyarrow.parquet as pq
 
 from . import ontology as O
-from .ingest import DishFact, Ingestor
+from .ingest import visible_to, DishFact, Ingestor
 from .llm import (LLM, MODELS, cost_usd, menu_system_prompt, menu_user_prompt, query_system_prompt,
                   read_menu_answer, read_query_answer)
 from .parsers.menu import MenuParser
@@ -334,17 +334,17 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
     rows = [(l["dish_id"], l["restaurant_id"], l["line"]) for l in lines]
     res = {"metro": metro, "restaurants": len(rest), "dishes": len(rows), "users": len(users), "variants": {}}
 
-    def evaluate(name: str, facts: list[DishFact], stats=None, llm_calls=0):
+    def evaluate(name: str, facts: list[DishFact], stats=None, llm_calls=0, strict=True):
         onto = O.load()
         index = Index(onto, rest, facts)
-        unsafe = shown = n_req = empty = hits = hit_base = n_hold = 0
+        unsafe = unsafe_allergy = shown = n_req = empty = hits = hit_base = n_hold = 0
         lat = []
         fact_by = {f.dish_id: f for f in facts}
         kept = possible = 0
         for u in users:
-            block = u["block_mask"]
-            prof = index.profile(block, hist.get(u["id"], []))
-            q = Request(u["lat"], u["lon"], 6.0, 0, k=10)
+            block, allergy = u["block_mask"], O.allergens_to_mask(u["allergens"])
+            prof = index.profile(block, hist.get(u["id"], []), allergy)
+            q = Request(u["lat"], u["lon"], 6.0, 0, k=10, strict=strict)
             t0 = time.perf_counter()
             recs = index.recommend(prof, q)
             lat.append((time.perf_counter() - t0) * 1000)
@@ -355,11 +355,13 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
                     for d in r["dishes"]:
                         shown += 1
                         unsafe += bool(truth[d]["true_mask"] & block)
+                        unsafe_allergy += bool(truth[d]["true_mask"] & allergy)
             if u["id"] in hold:
                 target = hold[u["id"]]
                 n_hold += 1
                 hits += bool(target & {r["restaurant_id"] for r in recs})
-                base = index.recommend(Profile(block_mask=block), Request(u["lat"], u["lon"], 6.0, 0, k=10))
+                base = index.recommend(Profile(block_mask=block, allergy_mask=allergy),
+                                       Request(u["lat"], u["lon"], 6.0, 0, k=10, strict=strict))
                 hit_base += bool(target & {r["restaurant_id"] for r in base})
         # choice kept: of the dishes that are truly safe for a restricted user, how many stay visible
         for u in users[:400]:
@@ -369,7 +371,7 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
             for d, _, _ in rows:
                 if not truth[d]["true_mask"] & block:
                     possible += 1
-                    kept += not fact_by[d].block_mask & block
+                    kept += visible_to(fact_by[d], block, strict, O.allergens_to_mask(u["allergens"]))
         # timed requests: Friday 19:30 for two (day 0 is a Monday), walk-in allowed vs must be bookable
         timed = {}
         for book in (False, True):
@@ -378,9 +380,10 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
             closed = n_t = empty_t = returned = bookable = 0
             tlat = []
             for u in users:
-                prof = index.profile(u["block_mask"], hist.get(u["id"], []))
+                prof = index.profile(u["block_mask"], hist.get(u["id"], []), O.allergens_to_mask(u["allergens"]))
                 t0 = time.perf_counter()
-                recs = index.recommend(prof, Request(u["lat"], u["lon"], 6.0, day=4, slot=39, party=2, book=book))
+                recs = index.recommend(prof, Request(u["lat"], u["lon"], 6.0, day=4, slot=39, party=2, book=book,
+                                                     strict=strict))
                 tlat.append((time.perf_counter() - t0) * 1000)
                 n_t += 1; empty_t += not recs; returned += len(recs)
                 for r in recs:
@@ -396,36 +399,40 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
         out = {
             "friday_1930_for_two": timed,
             "restricted_requests": n_req, "dishes_shown_to_restricted_users": shown,
-            "unsafe_dishes_shown": unsafe, "unsafe_share": round(unsafe / max(1, shown), 6),
+            "unsafe_dishes_shown": unsafe, "of_which_allergen": unsafe_allergy, "unsafe_share": round(unsafe / max(1, shown), 6),
             "empty_result_share": round(empty / max(1, n_req), 4),
             "safe_choice_kept_share": round(kept / max(1, possible), 4),
             "hit_at_10_holdout": round(hits / max(1, n_hold), 4),
             "hit_at_10_no_history_baseline": round(hit_base / max(1, n_hold), 4),
             "latency_ms_p50": _pct(lat, 0.5), "latency_ms_p95": _pct(lat, 0.95), "latency_ms_p99": _pct(lat, 0.99),
             "dish_source_share": {k: round(v / len(facts), 4) for k, v in sorted(Counter(f.source for f in facts).items())},
+            "dish_evidence_share": {k: round(v / len(facts), 4) for k, v in sorted(Counter(f.evidence for f in facts).items())},
             "llm_calls": llm_calls,
         }
         res["variants"][name] = out
         print(name, out, flush=True)
 
     oracle = [DishFact(d, r, "", "", truth[d]["price"], tuple(truth[d]["ingredients"]), truth[d]["true_mask"],
-                       "truth", False) for d, r, _ in rows]
+                       "truth", False, "truth") for d, r, _ in rows]
     evaluate("oracle_ground_truth", oracle)
-    facts, st = Ingestor(O.load()).run(rows)
+    # the synthetic metros are in the US: a declaration vouches for the US allergen list only.
+    # Default (strict): a diner with an allergy sees only declared or ingredient-listed dishes.
+    # "trust_inferred" is the earlier behaviour: every non-unknown fact is shown.
+    regime = "US"
+    res["regime"] = regime
+    facts, st = Ingestor(O.load(), default_regime=regime).run(rows)
     res["unique_lines"] = st.unique_lines
-    evaluate("parser_only_fail_closed", facts)
+    evaluate("parser_only", facts)
+    evaluate("parser_only_trust_inferred", facts, strict=False)
 
     llm = LLM()
     learn = {}
     for m in models:
         onto = O.load()
-        ing = Ingestor(onto, _resolver(llm, onto, m, workers))
+        ing = Ingestor(onto, _resolver(llm, onto, m, workers), default_regime=regime)
         facts, st = ing.run(rows)
         evaluate(f"parser+{m}", facts, llm_calls=st.llm_requests)
-        # strict tier: model-derived facts are never trusted for allergens, only for diet and ranking
-        strict = [DishFact(f.dish_id, f.restaurant_id, f.key, f.name, f.price, f.ingredients,
-                           f.block_mask | AM, f.source, f.unknown) if f.source == "llm" else f for f in facts]
-        evaluate(f"parser+{m}_strict_allergen_tier", strict, llm_calls=st.llm_requests)
+        evaluate(f"parser+{m}_trust_inferred", facts, llm_calls=st.llm_requests, strict=False)
         # learning loop: promote what this model taught us, then look at a metro it has never seen
         other = {r["id"] for r in rest_all if r["metro"] == learn_metro}
         orows = [(l["dish_id"], l["restaurant_id"], l["line"]) for l in _table(world, "menu_line")

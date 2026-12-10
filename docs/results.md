@@ -179,18 +179,33 @@ What this changes:
 Charleston: 1,786 real locations, 52,291 dishes, 362 diners (164 requests with
 a restriction), menus read by the parser and gpt-oss-120b (12,544 calls).
 
-| variant | unsafe dishes shown to a restricted diner | diner's safe restaurant kept | held-out visit in top 10 | p50 / p99 |
-|---|---|---|---|---|
-| ground truth (upper bound) | 0 | 100 % | 87.0 % | 3.7 / 8.4 ms |
-| parser only, unknown hidden | 0 | 74.0 % | 86.4 % | 3.2 / 7.0 ms |
-| parser + model | 22 of 4,820 (0.46 %) | 99.1 % | 87.0 % | 3.3 / 7.2 ms |
-| parser + model, model facts hidden from allergic diners | 0 | 72.8 % | 86.4 % | 3.2 / 7.0 ms |
+| variant | dishes shown that violate an allergy | … a diet | truly safe dishes still visible | restricted requests with no result | p50 |
+|---|---|---|---|---|---|
+| ground truth (upper bound) | 0 | 0 | 100 % | 0 % | 3.8 ms |
+| **parser + model, strict (the default)** | **0** | 19 of 3,949 | 18.6 % | 15.9 % | 2.8 ms |
+| parser + model, inferred facts trusted | 60 of 4,824 | 20 | 96.2 % | 0 % | 3.2 ms |
+| parser only, strict | 0 | 0 | 16.5 % | 15.9 % | 2.8 ms |
+| parser only, inferred facts trusted | 0 | 0 | 71.3 % | 0 % | 3.1 ms |
 
-- The trade is explicit: trusting model facts keeps 99 % of the choice and
-  shows 22 unsafe dishes; not trusting them shows none and loses a quarter of
-  the safe choice. (Synthetic menus: see §5 for why real ones are worse.)
+Strict = a diner with an allergy sees only dishes backed by the restaurant's
+declaration or a printed ingredient list, and a US declaration vouches for
+the US allergen list only (architecture §7).
+
+- **Strict mode removes every allergy violation and most of the choice.** Only
+  13.5 % of dishes in this world carry a declaration and none prints an
+  ingredient list, so 18.6 % of the truly safe dishes stay visible and 15.9 %
+  of restricted requests get no restaurant. This is the price of §5, stated in
+  numbers: the product for allergic diners is as wide as the declarations it
+  has collected. Trusting inferred facts shows 60 allergy-violating dishes on
+  synthetic menus, where inference is far easier than on real ones.
+- **Diets still rely on inferred facts:** 19 dishes shown to vegetarian or
+  vegan diners contained meat or animal products the model did not infer.
+  Diets are preferences here, not medical restrictions; whether they deserve
+  the strict rule is a product decision.
 - **History works from statement lines alone:** the restaurant of a held-out
-  visit is in the top 10 for 87 % of diners, against 45 % with no history.
+  visit is in the top 10 for 86 % of diners, against 45 % with no history
+  (inferred facts trusted; 68 % against 40 % in strict mode, where allergic
+  diners lose most restaurants). Most held-out visits are repeat visits.
 - **Friday 19:30 for two:** no closed restaurant was returned. Checking live
   tables only for the best candidates costs 4.6 availability calls per
   request when walk-in is acceptable and 42 when a bookable table is required
@@ -310,13 +325,16 @@ restaurants change something per day, 2.5 lines each.
 
 ## Open work
 
-- Split the `parser` evidence tier into "ingredients printed" and "known dish
-  name", and hide the second from diners with an allergy (architecture §7).
+- Widen what strict mode can show: collect declarations and printed
+  ingredient lists (the generator has no ingredient-list lines yet, so the
+  `listed` tier is exercised by tests only).
+- Decide whether diets get the strict rule too.
 - Score grok-4.7 against the real chain tables; so far it is measured on
   synthetic lines only.
 - Measure how fast parser coverage grows on real menus as model answers are
   promoted.
-- Apply the allergen regime per restaurant's country in the recommender.
+- Give restaurants a country so the allergen regime is per restaurant (the
+  ingest takes a per-restaurant map; the synthetic world is all US).
 - Find the cause of the 6.6 % unusable answers of gpt-oss-120b on the English
   chain tables (none on synthetic lines).
 - Per-source extraction (HTML/PDF → menu lines) and a real reservation API.

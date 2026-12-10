@@ -70,6 +70,7 @@ class ParsedLine:
     may_mask: int
     status: str                   # resolved | escalate
     reason: str                   # why it was escalated ('' if resolved)
+    listed: bool = False          # the line prints an explicit ingredient list ("Ingredients: ...")
 
     @property
     def block_mask(self) -> int:
@@ -108,6 +109,9 @@ class FuzzyIndex:
                 if len(w) == len(token):
                     cands.add(w)
         return next(iter(cands)) if len(cands) == 1 else None
+
+
+INGREDIENT_LIST_RE = re.compile(r"^\s*ingredients?\s*(?:[:\u2014\u2013-]|list\b)\s*", re.I)
 
 
 class MenuParser:
@@ -218,6 +222,11 @@ class MenuParser:
         if declared is None:
             declared, name, decl_text = self._declared(name)
 
+        # an explicit ingredient list is a different kind of evidence from a menu blurb:
+        # it claims to be complete (the stored description and the line key keep the marker)
+        m = INGREDIENT_LIST_RE.match(desc)
+        listed, body = bool(m), desc[m.end():] if m else desc
+
         name_norm = normalize(name)
         dish = self._gazetteer(name_norm)
         # a known dish defines itself ("Vegan Mac and Cheese" has no cheese);
@@ -225,7 +234,7 @@ class MenuParser:
         name_ings = [] if dish else self._match(name_norm.split(), strict=False)[0]
 
         ings, unresolved = list(name_ings), []
-        for seg in SEG_SPLIT_RE.split(desc.lower()):
+        for seg in SEG_SPLIT_RE.split(body.lower()):
             toks = normalize(seg).split()
             if not toks:
                 continue
@@ -241,14 +250,14 @@ class MenuParser:
         ings = tuple(dict.fromkeys(ings))
         contains = self.onto.mask(ings) | (declared or 0)
         may = self.onto.mask(dish.core) if dish else 0
-        if dish is None and declared is not None:
+        if dish is None and declared is not None and not listed:
             # an unknown dish with a declaration: allergens are settled by the restaurant,
             # but the line may leave out meat or honey, so the diet bits stay blocked
             may |= MEAT_BIT | ANIMAL_BIT
 
         if unresolved:
             status, reason = "escalate", "unknown_term"
-        elif dish is None and not (declared is not None and ings):
+        elif dish is None and not ((declared is not None or listed) and ings):
             status, reason = "escalate", "unknown_dish"
         else:
             status, reason = "resolved", ""
@@ -260,7 +269,7 @@ class MenuParser:
             key=line_key(name, desc, decl_text), name=name, description=desc, price=price,
             ingredients=ings, gazetteer=dish.name if dish else None, declared_mask=declared,
             unresolved=tuple(unresolved), contains_mask=contains, may_mask=may,
-            status=status, reason=reason,
+            status=status, reason=reason, listed=listed and bool(ings),
         )
 
 

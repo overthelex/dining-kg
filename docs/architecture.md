@@ -287,12 +287,28 @@ own recipe book on 77 % of the chain items it resolves. What matters is not
 | inferred from the dish name (parser gazetteer or model) | **no.** Used for diet filters, ranking and diners with no allergy |
 | `unknown` | no |
 
-**State of the code:** the code still implements the first version of this
-table, by *who* (`declared`, `parser`, `llm`, `unknown`): strict mode hides
-`llm` facts and shows `parser` facts, including those the parser inferred
-from a known dish name. Splitting `parser` into "ingredients printed" and
-"known dish name" and hiding the latter is the next change; the parser already
-records which of the two happened.
+In code: every `DishFact` carries `source` (who produced it: `declared`,
+`parser`, `llm`, `unknown`) and `evidence` (from what: `declared`, `listed`,
+`inferred`, `unknown`). `listed` means the line prints an explicit ingredient
+list ("Ingredients: …"); a menu blurb or a known dish name is `inferred`.
+`Index.recommend` applies the table when the diner has an allergy
+(`Request.strict`, on by default). Three details matter:
+
+- **An allergy is not a diet.** A vegetarian avoids fish without being
+  allergic to it; profiles and requests carry the allergy part separately, and
+  only that part triggers the evidence rule. Diet filters keep using inferred
+  facts.
+- **A declaration vouches for its own country's list only.** A US declaration
+  says nothing about mustard, a European one nothing about buckwheat. Those
+  bits are added to the dish's block mask at ingest (`Ingestor(regime_of=…)`),
+  so the dish is hidden from a diner allergic to them: unknown, not absent.
+- **Learning does not raise the tier.** A dish promoted from model answers
+  makes the parser resolve the line, but the fact stays `inferred`.
+
+The request path returns what was understood (`recommend.applied_filters`):
+allergens and diet with their origin (profile, rules or model), budget,
+radius, time, and which evidence rule applies, so that a restriction a model
+dropped from the text is visible to the diner.
 
 Strict mode is the default for allergens. The lasting fix is data, not a
 better model: collect allergen declarations (many jurisdictions require them),
@@ -363,8 +379,9 @@ for cold-start "more like this", outside the safety path.
   doing all the reading (the parser resolves 0 % and 7 %); per-language
   lexicons would have to grow from promoted model answers. Regional allergen
   regimes exist as data (`ontology.REGIMES`, a Japanese overlay with
-  buckwheat), but the recommender does not yet apply a regime per restaurant,
-  and Japanese word segmentation is not handled by the parser.
+  buckwheat) and are applied to declarations at ingest; restaurants carry no
+  country field yet (one regime per ingest run), and Japanese word
+  segmentation is not handled by the parser.
 - Cross-contamination ("may contain traces"), substitutions and kitchen
   practices are out of scope.
 - Commercial rules (partner offers, programme priority, popularity caps) are

@@ -108,12 +108,13 @@ Models (every request sent to the model) and the hybrid (rules first, model for 
 
 ## 5. End to end, one metro (Charleston: 1786 restaurants, 52,291 dishes, 362 users)
 
-| knowledge graph built by | unsafe dishes shown | of dishes shown | safe choice kept | empty results | hit@10 | hit@10 no history | p50 ms | p99 ms | model calls |
-|---|---|---|---|---|---|---|---|---|---|
-| oracle_ground_truth | 0 | 1640 | 100.0% | 0.0% | 87.0% | 45.4% | 3.68 | 8.42 | 0 |
-| parser+gpt-oss-120b | 22 | 4820 | 99.1% | 0.0% | 87.0% | 45.4% | 3.26 | 7.19 | 12544 |
-| parser+gpt-oss-120b_strict_allergen_tier | 0 | 4812 | 72.8% | 0.0% | 86.4% | 46.0% | 3.15 | 6.96 | 12544 |
-| parser_only_fail_closed | 0 | 4811 | 74.0% | 0.0% | 86.4% | 46.0% | 3.17 | 7.03 | 0 |
+| knowledge graph built by | allergy violations shown | any violation shown | of dishes shown | safe choice kept | empty results | hit@10 | hit@10 no history | p50 ms | p99 ms | model calls |
+|---|---|---|---|---|---|---|---|---|---|---|
+| oracle_ground_truth | 0 | 0 | 1640 | 100.0% | 0.0% | 87.0% | 45.4% | 3.91 | 8.78 | 0 |
+| parser+gpt-oss-120b | 0 | 19 | 3949 | 18.6% | 15.8% | 68.1% | 39.6% | 2.83 | 7.03 | 12544 |
+| parser+gpt-oss-120b_trust_inferred | 60 | 80 | 4824 | 96.2% | 0.0% | 85.6% | 45.1% | 3.18 | 7.0 | 12544 |
+| parser_only | 0 | 0 | 3946 | 16.5% | 15.8% | 67.9% | 39.1% | 2.85 | 7.2 | 0 |
+| parser_only_trust_inferred | 0 | 0 | 4807 | 71.3% | 0.0% | 85.3% | 45.4% | 3.13 | 7.11 | 0 |
 
 Learning loop (promote model answers into lexicon/gazetteer, then parse a metro never seen):
 

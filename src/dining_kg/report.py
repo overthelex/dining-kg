@@ -108,9 +108,9 @@ def write_report() -> str:
     if e:
         md += [f"## 5. End to end, one metro ({e['metro']}: {e['restaurants']} restaurants, {e['dishes']:,} dishes, "
                f"{e['users']} users)", "",
-               _tbl(["knowledge graph built by", "unsafe dishes shown", "of dishes shown", "safe choice kept",
+               _tbl(["knowledge graph built by", "allergy violations shown", "any violation shown", "of dishes shown", "safe choice kept",
                      "empty results", "hit@10", "hit@10 no history", "p50 ms", "p99 ms", "model calls"],
-                    [[k, v["unsafe_dishes_shown"], v["dishes_shown_to_restricted_users"],
+                    [[k, v.get("of_which_allergen", "–"), v["unsafe_dishes_shown"], v["dishes_shown_to_restricted_users"],
                       pct(v["safe_choice_kept_share"]), pct(v["empty_result_share"]), pct(v["hit_at_10_holdout"]),
                       pct(v["hit_at_10_no_history_baseline"]), v["latency_ms_p50"], v["latency_ms_p99"], v["llm_calls"]]
                      for k, v in e["variants"].items()]), ""]

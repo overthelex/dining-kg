@@ -9,7 +9,7 @@ import pyarrow.parquet as pq
 from . import ontology as O
 from .ingest import Ingestor
 from .parsers.query import QueryParser
-from .recommend import Index, Request, request_from_intent
+from .recommend import Index, Request, applied_filters, request_from_intent
 
 
 def demo(world: Path, metro: str, text: str = "") -> None:
@@ -18,7 +18,7 @@ def demo(world: Path, metro: str, text: str = "") -> None:
     rest = [r for r in t("restaurant") if r["metro"] == metro]
     rids = {r["id"] for r in rest}
     lines = [(l["dish_id"], l["restaurant_id"], l["line"]) for l in t("menu_line") if l["restaurant_id"] in rids]
-    facts, stats = Ingestor(onto).run(lines)
+    facts, stats = Ingestor(onto, default_regime="US").run(lines)
     print(f"ingest: {stats.lines} lines, {stats.unique_lines} unique, sources {dict(stats.by_source)}")
     index = Index(onto, rest, facts)
     user = next(u for u in t("user") if u["metro"] == metro and u["allergens"])
@@ -27,7 +27,7 @@ def demo(world: Path, metro: str, text: str = "") -> None:
     tx = [x for x in t("transaction") if x["user_id"] == user["id"]]
     got = [resolver.resolve(x["descriptor"], (user["lat"], user["lon"])) for x in tx]
     hist = [g.restaurant_id for g in got if g.status in ("restaurant", "chain")]
-    prof = index.profile(user["block_mask"], hist)
+    prof = index.profile(user["block_mask"], hist, O.allergens_to_mask(user["allergens"]))
     print(f"user {user['id']}: allergens {user['allergens']}, diet '{user['diet']}', "
           f"{len(tx)} statement lines, {len(hist)} resolved to a restaurant")
     for x, g in list(zip(tx, got))[:4]:
@@ -39,12 +39,14 @@ def demo(world: Path, metro: str, text: str = "") -> None:
             from .llm import LLM, query_system_prompt, read_query_answer
             r = LLM().chat("gpt-5.4-mini", query_system_prompt(onto), text, 300)
             intent = read_query_answer(onto, r["content"]) or q.intent
+            understood_by = "model"
             print(f"  model intent: {json.dumps(intent)}")
         else:
-            intent = q.intent
+            intent, understood_by = q.intent, "rules"
         req = request_from_intent(user["lat"], user["lon"], intent)
     else:
-        req = Request(user["lat"], user["lon"], 5.0)
+        req, understood_by = Request(user["lat"], user["lon"], 5.0), "structured"
+    print("applied filters:", json.dumps(applied_filters(prof, req, understood_by)))
     names = {r["id"]: r for r in rest}
     by_dish = {f.dish_id: f for f in facts}
     for i, r in enumerate(index.recommend(prof, req), 1):
@@ -52,4 +54,4 @@ def demo(world: Path, metro: str, text: str = "") -> None:
         print(f"{i:2}. {m['name']} ({m['cuisine']}, {'$' * m['price_tier']}, {m['rating']}) "
               f"{r['distance_km']} km, score {r['score']}, {r['safe_dishes']} safe dishes")
         for d in r["dishes"]:
-            print(f"      - {by_dish[d].name} [{by_dish[d].source}]")
+            print(f"      - {by_dish[d].name} [{by_dish[d].evidence}, read by {by_dish[d].source}]")

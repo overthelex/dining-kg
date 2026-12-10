@@ -12,6 +12,7 @@ import h3
 import numpy as np
 
 from . import ontology as O
+from .ingest import ALLERGEN_EVIDENCE_MAX_TIER, EVIDENCE_TIER
 from .parsers.hours import parse_hours
 
 H3_RES = 7
@@ -25,6 +26,7 @@ class Profile:
     """What is known about a diner. Built by counting visits; there is no dish-level history:
     a card transaction or a reservation says where someone ate, not what."""
     block_mask: int = 0
+    allergy_mask: int | None = None   # allergies within block_mask; None = all its allergen bits
     cuisine_w: np.ndarray = field(default_factory=lambda: np.zeros(len(O.CUISINES)))
     tier: int = 0
     visits: dict = field(default_factory=dict)      # restaurant id -> number of visits
@@ -46,6 +48,9 @@ class Request:
     slot: int = -1           # half-hour slot of the day (39 = 19:30)
     party: int = 2
     book: bool = False       # True = only restaurants with a free table to book
+    allergy_mask: int | None = None   # allergies within block_mask; None = all its allergen bits
+    strict: bool = True      # a diner with an allergy sees only dishes backed by a declaration or a
+                             # printed ingredient list (False = trust inferred facts too)
 
 
 class Index:
@@ -84,8 +89,7 @@ class Index:
         self.d_rest = np.fromiter((f.restaurant_id for f in facts), np.int64, m)
         self.d_block = np.fromiter((f.block_mask for f in facts), np.uint32, m)
         self.d_name = [O.normalize(f.name) for f in facts]
-        tier = {"declared": 0, "truth": 0, "parser": 1, "llm": 2, "unknown": 3}
-        self.d_tier = np.fromiter((tier.get(f.source, 3) for f in facts), np.int8, m)
+        self.d_tier = np.fromiter((EVIDENCE_TIER.get(f.evidence, 3) for f in facts), np.int8, m)
         self.d_price = np.fromiter((f.price if f.price is not None else 0.0 for f in facts), float, m)
         self.d_ing = np.full((m, MAX_ING), self.pad, np.int16)
         df = np.zeros(n_ing + 1)
@@ -100,9 +104,9 @@ class Index:
         self.dish_row = {int(d): j for j, d in enumerate(self.d_id)}
 
     # ---- profile from visit history (pure counting) -------------------------
-    def profile(self, block_mask: int, visits: list[int]) -> Profile:
+    def profile(self, block_mask: int, visits: list[int], allergy_mask: int | None = None) -> Profile:
         """visits: restaurant ids the diner went to (resolved transactions and reservations)."""
-        p = Profile(block_mask=block_mask)
+        p = Profile(block_mask=block_mask, allergy_mask=allergy_mask)
         if not visits:
             return p
         tiers = []
@@ -117,6 +121,7 @@ class Index:
     # ---- query --------------------------------------------------------------
     def recommend(self, profile: Profile, q: Request) -> list[dict]:
         block = profile.block_mask | q.block_mask
+        allergy = _allergy(profile) | _allergy(q)
         ring = h3.grid_disk(h3.latlng_to_cell(q.lat, q.lon, H3_RES), int(math.ceil(q.radius_km / CELL_KM)) + 1)
         parts = [self.cells[c] for c in sorted(ring) if c in self.cells]
         if not parts:
@@ -142,6 +147,8 @@ class Index:
         for rid, d in zip(cand.tolist(), dist.tolist()):
             s, e = self.start[rid], self.end[rid]
             ok = (self.d_block[s:e] & block) == 0
+            if q.strict and allergy:
+                ok &= self.d_tier[s:e] <= ALLERGEN_EVIDENCE_MAX_TIER
             if q.max_price is not None:
                 ok &= self.d_price[s:e] <= q.max_price
             n_safe = int(ok.sum())
@@ -150,7 +157,7 @@ class Index:
             if n_safe < MIN_SAFE_DISHES or not ok.any():
                 continue
             rows = np.nonzero(ok)[0] + s
-            # dishes to show: best-evidenced first (declared > parser > model), then stable id order
+            # dishes to show: best-evidenced first (declared > listed > inferred), then stable id order
             dishes, seen = [], set()
             for j in np.lexsort((self.d_id[rows], self.d_tier[rows])):
                 name = self.d_name[rows[j]]
@@ -205,4 +212,37 @@ def request_from_intent(lat: float, lon: float, intent: dict, default_radius: fl
         block |= O.DIETS.get(d, 0)
     return Request(lat, lon, intent.get("radius_km") or default_radius, block,
                    tuple(intent.get("cuisines", ())), tuple(intent.get("exclude_cuisines", ())),
-                   intent.get("max_price"), tuple(intent.get("want", ())), intent.get("sort"), k)
+                   intent.get("max_price"), tuple(intent.get("want", ())), intent.get("sort"), k,
+                   allergy_mask=O.allergens_to_mask(intent.get("exclude_allergens", ())))
+
+
+def _allergy(x) -> int:
+    return x.block_mask & O.ALL_ALLERGEN_MASK if x.allergy_mask is None else x.allergy_mask
+
+
+def applied_filters(profile: Profile, q: Request, request_from: str = "request") -> dict:
+    """What the system understood and will apply, to be shown back to the diner.
+
+    ``request_from`` says how the request part was obtained: "structured", "rules" or "model".
+    Restrictions stored in the profile always apply, whatever the request text said.
+    """
+    def origin(bit: int, masks) -> list[str]:
+        return [n for n, m in zip(("profile", request_from), masks) if m & bit == bit]
+
+    block = profile.block_mask | q.block_mask
+    allergy = _allergy(profile) | _allergy(q)
+    diet = next((d for d in ("vegan", "vegetarian", "pescatarian") if block & O.DIETS[d] == O.DIETS[d]), None)
+    out = {
+        "avoid_allergens": [{"id": a, "from": origin(O.BIT[a], (_allergy(profile), _allergy(q)))}
+                            for a in O.mask_to_allergens(allergy)],
+        "diet": {"id": diet, "from": origin(O.DIETS[diet], (profile.block_mask, q.block_mask))} if diet else None,
+        "cuisines": list(q.cuisines), "exclude_cuisines": list(q.exclude_cuisines),
+        "max_price": q.max_price, "radius_km": q.radius_km, "must_have": list(q.want), "sort": q.sort,
+        "when": None if q.slot < 0 else {"day": max(q.day, 0), "time": f"{q.slot // 2:02d}:{q.slot % 2 * 30:02d}",
+                                         "party": q.party, "bookable_only": q.book},
+        "request_from": request_from,
+    }
+    if allergy:
+        out["allergen_evidence"] = ("declaration or printed ingredient list only" if q.strict
+                                    else "includes dishes inferred from the dish name")
+    return out

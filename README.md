@@ -33,6 +33,9 @@ opening hours and table availability (the American Express dining scenario).
 - Against real chain allergen tables (15 English, 4 Japanese, 4 German chains) every model, and the
   parser's own recipe book, misses a declared allergen on roughly half to three quarters of items
   when only the dish name is known. A dish name is not allergen evidence; a declaration is.
+- So a diner with an allergy is shown only dishes backed by a declaration or a printed ingredient
+  list (strict mode, the default): 0 allergy violations end to end, at the cost of most of the choice
+  until declarations are collected.
 - Serving is about 3 ms per request with no model; history from card-statement lines puts a held-out
   visit in the top 10 for 87 % of diners (45 % without history).
 - Details and caveats: [docs/results.md](docs/results.md).
@@ -62,7 +65,7 @@ results/           raw benchmark output
 
 ```bash
 python -m venv .venv && . .venv/bin/activate && pip install -e '.[dev]'
-pytest                                    # 22 tests, no network
+pytest                                    # 26 tests, no network
 dining-kg generate                        # 50,000 restaurants, 1.44 M dishes → data/world (≈ 75 MB, not committed)
 dining-kg bench-parser                    # no model
 dining-kg bench-delta                     # no model

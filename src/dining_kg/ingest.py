@@ -18,6 +18,32 @@ from .parsers.menu import MenuParser, ParsedLine
 UNKNOWN_BLOCK = 0xFFFFFFFF       # blocks every restriction bit
 DIET_BITS = O.MEAT_BIT | O.ANIMAL_BIT
 
+# Evidence tiers, by what a fact was derived from (not by who derived it):
+#   declared - the restaurant's own allergen statement
+#   listed   - an explicit ingredient list printed on the line, read by the parser or a model
+#   inferred - anything else: a known dish name (recipe book), a menu blurb, a model's knowledge
+#   unknown  - nothing explained the line
+# Measured against real allergen tables, facts inferred from a dish name miss a declared
+# allergen on 42-77 % of items, whoever infers them, so only the first two tiers are
+# allergen evidence.
+EVIDENCE_TIER = {"declared": 0, "truth": 0, "listed": 1, "inferred": 2, "unknown": 3}
+ALLERGEN_EVIDENCE_MAX_TIER = 1
+
+
+def visible_to(fact: "DishFact", block: int, strict: bool = True, allergy: int | None = None) -> bool:
+    """May this dish be shown to a diner with restriction mask ``block``?
+
+    ``allergy`` is the part of ``block`` that is a medical restriction rather than a diet
+    (a vegetarian avoids fish without being allergic to it). Not given = every allergen bit
+    in ``block`` is treated as an allergy."""
+    if fact.block_mask & block:
+        return False
+    if allergy is None:
+        allergy = block & O.ALL_ALLERGEN_MASK
+    if strict and allergy:
+        return EVIDENCE_TIER.get(fact.evidence, 3) <= ALLERGEN_EVIDENCE_MAX_TIER
+    return True
+
 
 @dataclass
 class DishFact:
@@ -28,8 +54,9 @@ class DishFact:
     price: float | None
     ingredients: tuple[str, ...]
     block_mask: int              # contains | may contain | (all bits if unknown)
-    source: str                  # parser | declared | llm | unknown
+    source: str                  # who produced it: parser | declared | llm | unknown
     unknown: bool
+    evidence: str = "inferred"   # what it was derived from: declared | listed | inferred | unknown
 
 
 @dataclass
@@ -44,8 +71,14 @@ class IngestStats:
 class Ingestor:
     """``resolver(parsed_lines) -> {key: read_menu_answer dict | None}`` is the LLM stage."""
 
-    def __init__(self, onto: O.Ontology, resolver=None):
+    def __init__(self, onto: O.Ontology, resolver=None, regime_of: dict | None = None, default_regime: str = "EU"):
+        """regime_of: restaurant id -> allergen regime of its country (a key of ``ontology.REGIMES``).
+        A declaration is only required to cover the local regime; allergens outside it are unknown."""
         self.onto = onto
+        self.regime_of = regime_of or {}
+        self.default_regime = default_regime
+        # allergens a reader of ingredients could have detected with this ontology
+        self.readable = O.ALLERGEN_MASK | (onto.mask(onto.ingredients) & O.ALL_ALLERGEN_MASK)
         self.parser = MenuParser(onto)
         self.resolver = resolver
         self.memo: dict[str, ParsedLine] = {}      # raw line -> parse
@@ -60,20 +93,29 @@ class Ingestor:
     def fact(self, dish_id: int, restaurant_id: int, p: ParsedLine) -> DishFact:
         gaz = self.onto.gazetteer.get(O.normalize(p.gazetteer)) if p.gazetteer else None
         ings = tuple(dict.fromkeys([*p.ingredients, *(gaz.core if gaz else ())]))
-        if p.status == "resolved":
-            src = "declared" if p.declared_mask is not None else "parser"
-            return DishFact(dish_id, restaurant_id, p.key, p.name, p.price, ings, p.block_mask, src, False)
+        declared = p.declared_mask is not None
         ans = self.answers.get(p.key)
-        if ans and ans["confident"]:
+        if p.status == "resolved":
+            mask, source = p.block_mask, "declared" if declared else "parser"
+        elif ans and ans["confident"]:
             ings = tuple(dict.fromkeys([*ings, *ans["ingredients"]]))
-            return DishFact(dish_id, restaurant_id, p.key, p.name, p.price, ings,
-                            p.block_mask | ans["mask"], "llm", False)
-        if p.declared_mask is not None and (p.ingredients or p.gazetteer):
+            mask, source = p.block_mask | ans["mask"], "llm"
+        elif declared and (p.ingredients or p.gazetteer):
             # allergens are settled by the restaurant's own declaration; only the
             # diet bits (meat / animal product) stay unknown, so block those
-            return DishFact(dish_id, restaurant_id, p.key, p.name, p.price, ings,
-                            p.block_mask | DIET_BITS, "declared", False)
-        return DishFact(dish_id, restaurant_id, p.key, p.name, p.price, ings, UNKNOWN_BLOCK, "unknown", True)
+            mask, source = p.block_mask | DIET_BITS, "declared"
+        else:
+            return DishFact(dish_id, restaurant_id, p.key, p.name, p.price, ings, UNKNOWN_BLOCK, "unknown", True, "unknown")
+        evidence = "declared" if declared else "listed" if p.listed else "inferred"
+        # which allergens this evidence can vouch for; the rest are unknown, never "absent"
+        covered = 0
+        if declared:
+            regime = self.regime_of.get(restaurant_id, self.default_regime)
+            covered |= O.allergens_to_mask(O.REGIMES[regime])
+        if p.listed or not declared:
+            covered |= self.readable
+        mask |= O.ALL_ALLERGEN_MASK & ~covered
+        return DishFact(dish_id, restaurant_id, p.key, p.name, p.price, ings, mask, source, False, evidence)
 
     def run(self, rows) -> tuple[list[DishFact], IngestStats]:
         """rows: iterable of (dish_id, restaurant_id, line)."""

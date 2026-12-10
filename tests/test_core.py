@@ -243,3 +243,78 @@ def test_regional_overlay_does_not_touch_the_base_ontology():
     assert "gluten" in O.mask_to_allergens(jp.mask(["soba"]))
     assert O.BIT["buckwheat"] & (O.MEAT_BIT | O.ANIMAL_BIT | O.ALLERGEN_MASK) == 0
     assert "buckwheat" not in menu_system_prompt(base) and "buckwheat" in menu_system_prompt(jp, "JP")
+
+
+# ---- evidence tiers -----------------------------------------------------------
+def _facts(lines, **kw):
+    from dining_kg.ingest import Ingestor
+    ing = Ingestor(O.load(), **kw)
+    return ing, ing.run([(i, 1, l) for i, l in enumerate(lines)])[0]
+
+
+def test_evidence_is_what_the_fact_was_derived_from():
+    from dining_kg.ingest import visible_to
+    _, (name_only, declared, listed, blurb) = _facts([
+        "Tiramisu  $9",
+        "Tiramisu — mascarpone, espresso. Contains: milk, egg, gluten  $9",
+        "House Slaw — Ingredients: cabbage, carrot, mayonnaise  $5",
+        "Tiramisu — mascarpone, espresso  $9"])
+    assert [f.evidence for f in (name_only, declared, listed, blurb)] == ["inferred", "declared", "listed", "inferred"]
+    peanut, vegan = O.BIT["peanut"], O.DIETS["vegan"]
+    # a known dish name is a recipe-book guess: fine for ranking and diets, not for an allergy
+    assert not visible_to(name_only, peanut) and visible_to(name_only, peanut, strict=False)
+    assert visible_to(declared, peanut) and visible_to(listed, peanut)
+    assert not visible_to(listed, O.BIT["egg"])                       # mayonnaise
+    # a diet is not an allergy: a pescatarian still sees name-inferred dishes
+    assert visible_to(name_only, O.DIETS["pescatarian"], allergy=0)
+    assert not visible_to(name_only, vegan, allergy=0)                 # blocked by the mask itself (milk, egg)
+
+
+def test_declaration_covers_only_the_local_regime():
+    from dining_kg.ingest import visible_to
+    line = "Grilled Chicken — chicken, rice. Contains: none  $12"
+    _, (eu,) = _facts([line])
+    _, (us,) = _facts([line], default_regime="US")
+    mustard, buckwheat = O.BIT["mustard"], O.BIT["buckwheat"]
+    assert visible_to(eu, mustard) and not visible_to(us, mustard)    # US law does not ask about mustard
+    assert visible_to(us, O.BIT["peanut"])
+    assert not visible_to(eu, buckwheat) and not visible_to(us, buckwheat)   # neither regime covers it
+    _, (jp,) = _facts([line], default_regime="JP")
+    assert visible_to(jp, buckwheat) and not visible_to(jp, O.BIT["sesame"])
+
+
+def test_learned_dish_never_becomes_allergen_evidence():
+    from dining_kg.ingest import Ingestor, visible_to
+    onto = O.load()
+    ans = {"ingredients": ["rice", "chicken"], "allergens": [], "terms": {}, "confident": True,
+           "mask": onto.mask(["rice", "chicken"])}
+    ing = Ingestor(onto, resolver=lambda todo: {p.key: ans for p in todo})
+    rows = [(0, 1, "Zorbo Bowl  $9"), (1, 2, "Zorbo Bowl — house special  $11")]
+    ing.run(rows)
+    assert ing.promote()["dishes"] == 1
+    fact = ing.run([(2, 3, "Zorbo Bowl  $10")])[0][0]
+    assert fact.source == "parser" and fact.evidence == "inferred"     # resolved by the parser now ...
+    assert not visible_to(fact, O.BIT["peanut"])                       # ... and still not shown to an allergic diner
+    assert visible_to(fact, O.BIT["peanut"], strict=False)
+
+
+def test_recommender_applies_strict_mode_and_reports_filters():
+    from dining_kg.recommend import Index, Profile, Request, applied_filters
+    onto = O.load()
+    lines = (["Tiramisu  $9", "Margherita Pizza  $12", "Caesar Salad  $10", "Pad Thai  $13"],            # names only
+             [f"Plate {i} — Ingredients: rice, chicken, carrot  ${10 + i}" for i in range(4)])           # ingredient lists
+    from dining_kg.ingest import Ingestor
+    rows = [(r * 10 + i, r, l) for r, ls in enumerate(lines) for i, l in enumerate(ls)]
+    facts, _ = Ingestor(onto).run(rows)
+    rest = [{"id": r, "cuisine": "italian", "lat": 40.0, "lon": -74.0 + r * 0.001, "price_tier": 2, "rating": 4.0}
+            for r in range(2)]
+    index = Index(onto, rest, facts)
+    sesame = O.BIT["sesame"]
+    ids = lambda p, q: [r["restaurant_id"] for r in index.recommend(p, q)]
+    assert ids(Profile(), Request(40.0, -74.0)) == [0, 1]
+    assert ids(Profile(block_mask=sesame), Request(40.0, -74.0)) == [1]                 # strict by default
+    assert 0 in ids(Profile(block_mask=sesame), Request(40.0, -74.0, strict=False))
+    assert 0 in ids(Profile(block_mask=O.DIETS["pescatarian"], allergy_mask=0), Request(40.0, -74.0))
+    f = applied_filters(Profile(block_mask=sesame), Request(40.0, -74.0, block_mask=O.BIT["peanut"], max_price=30), "model")
+    assert f["avoid_allergens"] == [{"id": "peanut", "from": ["model"]}, {"id": "sesame", "from": ["profile"]}]
+    assert f["allergen_evidence"].startswith("declaration") and f["max_price"] == 30 and f["diet"] is None
