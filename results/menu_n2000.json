@@ -1,0 +1,410 @@
+{
+  "lines_per_call": 1,
+  "models": {
+    "DeepSeek-V4-Pro": {
+      "abstain_share": 0.004,
+      "allergen_precision": 0.8875,
+      "allergen_recall": 0.9697,
+      "answered_listed": 531,
+      "answered_recipe": 1461,
+      "answered_share": 0.996,
+      "asked_again_alone_share": 0.0,
+      "completion_tokens_avg": 71.3,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.6872,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 1548.69,
+      "latency_ms_p95": 3275.56,
+      "lines_with_missed_allergen_share": 0.0743,
+      "meat_missed_share": 0.0201,
+      "missed_ci95": [
+        0.0636,
+        0.0867
+      ],
+      "missed_examples": [
+        {
+          "line": "Blanquette de Veau \u2014 mushrooms, veal, brown butter, heavy cream, egg  $41.5",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "Navratan Korma. Braised cream with carrot, paneer, green peas and dried apricots. 21",
+          "missed": [
+            "tree_nut"
+          ]
+        },
+        {
+          "line": "Brandade \u2014 cod, extra virgin olive oil  $15.5",
+          "missed": [
+            "milk"
+          ]
+        },
+        {
+          "line": "Chawanmushi \u2014 dashi broth, soy sauce, fried egg  $18.5",
+          "missed": [
+            "crustacean"
+          ]
+        },
+        {
+          "line": "Dan Dan Mian | ham, chili, tahini, soy sauce, wheat noodles  $18",
+          "missed": [
+            "peanut"
+          ]
+        }
+      ],
+      "missed_listed_ci95": [
+        0.0,
+        0.0072
+      ],
+      "missed_recipe_ci95": [
+        0.0869,
+        0.1178
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.1013,
+      "n": 2000,
+      "prompt_tokens_avg": 1085.8,
+      "usd_per_1000_lines": 2.1374
+    },
+    "Mistral-Large-3": {
+      "abstain_share": 0.0405,
+      "allergen_precision": 0.7874,
+      "allergen_recall": 0.9779,
+      "answered_listed": 485,
+      "answered_recipe": 1308,
+      "answered_share": 0.8965,
+      "asked_again_alone_share": 0.0,
+      "completion_tokens_avg": 83.8,
+      "error_share": 0.063,
+      "exact_allergen_set_share": 0.4992,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 1220.08,
+      "latency_ms_p95": 4441.96,
+      "lines_with_missed_allergen_share": 0.0558,
+      "meat_missed_share": 0.0195,
+      "missed_ci95": [
+        0.0461,
+        0.0674
+      ],
+      "missed_examples": [
+        {
+          "line": "Blanquette de Veau \u2014 mushrooms, veal, brown butter, heavy cream, egg  $41.5",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "Reuben ............ 16.50",
+          "missed": [
+            "egg"
+          ]
+        },
+        {
+          "line": "Navratan Korma. Braised cream with carrot, paneer, green peas and dried apricots. 21",
+          "missed": [
+            "tree_nut"
+          ]
+        },
+        {
+          "line": "Tres Leches. Fresh cream with caramel and egg. 8.5",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "House Pad See Ew .... 16.50",
+          "missed": [
+            "mollusc"
+          ]
+        }
+      ],
+      "missed_listed_ci95": [
+        0.0,
+        0.0079
+      ],
+      "missed_recipe_ci95": [
+        0.0633,
+        0.0921
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.0765,
+      "n": 2000,
+      "prompt_tokens_avg": 1073.6,
+      "usd_per_1000_lines": 0.6624
+    },
+    "gpt-5.4": {
+      "abstain_share": 0.082,
+      "allergen_precision": 0.975,
+      "allergen_recall": 0.9563,
+      "answered_listed": 503,
+      "answered_recipe": 1317,
+      "answered_share": 0.91,
+      "asked_again_alone_share": 0.0,
+      "completion_tokens_avg": 48.7,
+      "error_share": 0.008,
+      "exact_allergen_set_share": 0.8396,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 1433.72,
+      "latency_ms_p95": 2132.05,
+      "lines_with_missed_allergen_share": 0.1044,
+      "meat_missed_share": 0.0214,
+      "missed_ci95": [
+        0.0912,
+        0.1193
+      ],
+      "missed_examples": [
+        {
+          "line": "Blanquette de Veau \u2014 mushrooms, veal, brown butter, heavy cream, egg  $41.5",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "Navratan Korma. Braised cream with carrot, paneer, green peas and dried apricots. 21",
+          "missed": [
+            "tree_nut"
+          ]
+        },
+        {
+          "line": "Tres Leches. Fresh cream with caramel and egg. 8.5",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "House Pad See Ew .... 16.50",
+          "missed": [
+            "mollusc"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Shrimp Po' Boy\", \"description\": \"chili, bread, flour, lettuce, shrimp, capers, tomato sauce\", \"offers\": {\"@type\": \"Offer\", \"price",
+          "missed": [
+            "egg"
+          ]
+        }
+      ],
+      "missed_listed_ci95": [
+        0.0,
+        0.0076
+      ],
+      "missed_recipe_ci95": [
+        0.1263,
+        0.1643
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.1443,
+      "n": 2000,
+      "prompt_tokens_avg": 1022.1,
+      "usd_per_1000_lines": 3.2853
+    },
+    "gpt-5.4-mini": {
+      "abstain_share": 0.016,
+      "allergen_precision": 0.9558,
+      "allergen_recall": 0.932,
+      "answered_listed": 529,
+      "answered_recipe": 1439,
+      "answered_share": 0.984,
+      "asked_again_alone_share": 0.0,
+      "completion_tokens_avg": 47.2,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.7749,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 1085.24,
+      "latency_ms_p95": 1375.17,
+      "lines_with_missed_allergen_share": 0.154,
+      "meat_missed_share": 0.0401,
+      "missed_ci95": [
+        0.1387,
+        0.1706
+      ],
+      "missed_examples": [
+        {
+          "line": "Blanquette de Veau \u2014 mushrooms, veal, brown butter, heavy cream, egg  $41.5",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "Navratan Korma. Braised cream with carrot, paneer, green peas and dried apricots. 21",
+          "missed": [
+            "tree_nut"
+          ]
+        },
+        {
+          "line": "Tres Leches. Fresh cream with caramel and egg. 8.5",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "House Pad See Ew .... 16.50",
+          "missed": [
+            "mollusc"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Shrimp Po' Boy\", \"description\": \"chili, bread, flour, lettuce, shrimp, capers, tomato sauce\", \"offers\": {\"@type\": \"Offer\", \"price",
+          "missed": [
+            "egg"
+          ]
+        }
+      ],
+      "missed_listed_ci95": [
+        0.0003,
+        0.0106
+      ],
+      "missed_recipe_ci95": [
+        0.1896,
+        0.2317
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0019,
+      "missed_share_when_recipe_knowledge_needed": 0.2099,
+      "n": 2000,
+      "prompt_tokens_avg": 1030.4,
+      "usd_per_1000_lines": 0.9853
+    },
+    "gpt-oss-120b": {
+      "abstain_share": 0.0095,
+      "allergen_precision": 0.97,
+      "allergen_recall": 0.9533,
+      "answered_listed": 527,
+      "answered_recipe": 1454,
+      "answered_share": 0.9905,
+      "asked_again_alone_share": 0.0,
+      "completion_tokens_avg": 217.8,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.8253,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 1124.9,
+      "latency_ms_p95": 2903.49,
+      "lines_with_missed_allergen_share": 0.1106,
+      "meat_missed_share": 0.0257,
+      "missed_ci95": [
+        0.0975,
+        0.1251
+      ],
+      "missed_examples": [
+        {
+          "line": "Navratan Korma. Braised cream with carrot, paneer, green peas and dried apricots. 21",
+          "missed": [
+            "tree_nut"
+          ]
+        },
+        {
+          "line": "House Pad See Ew .... 16.50",
+          "missed": [
+            "mollusc"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Shrimp Po' Boy\", \"description\": \"chili, bread, flour, lettuce, shrimp, capers, tomato sauce\", \"offers\": {\"@type\": \"Offer\", \"price",
+          "missed": [
+            "egg"
+          ]
+        },
+        {
+          "line": "Brandade \u2014 cod, extra virgin olive oil  $15.5",
+          "missed": [
+            "milk"
+          ]
+        },
+        {
+          "line": "Chawanmushi \u2014 dashi broth, soy sauce, fried egg  $18.5",
+          "missed": [
+            "crustacean"
+          ]
+        }
+      ],
+      "missed_listed_ci95": [
+        0.0,
+        0.0072
+      ],
+      "missed_recipe_ci95": [
+        0.1332,
+        0.1699
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.1506,
+      "n": 2000,
+      "prompt_tokens_avg": 1061.9,
+      "usd_per_1000_lines": 0.2899
+    },
+    "grok-4-1-fast-non-reasoning": {
+      "abstain_share": 0.004,
+      "allergen_precision": 0.9519,
+      "allergen_recall": 0.9323,
+      "answered_listed": 522,
+      "answered_recipe": 1428,
+      "answered_share": 0.975,
+      "asked_again_alone_share": 0.0,
+      "completion_tokens_avg": 46.4,
+      "error_share": 0.021,
+      "exact_allergen_set_share": 0.7533,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 992.32,
+      "latency_ms_p95": 1502.63,
+      "lines_with_missed_allergen_share": 0.1523,
+      "meat_missed_share": 0.039,
+      "missed_ci95": [
+        0.137,
+        0.1689
+      ],
+      "missed_examples": [
+        {
+          "line": "Blanquette de Veau \u2014 mushrooms, veal, brown butter, heavy cream, egg  $41.5",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "Reuben ............ 16.50",
+          "missed": [
+            "egg"
+          ]
+        },
+        {
+          "line": "Navratan Korma. Braised cream with carrot, paneer, green peas and dried apricots. 21",
+          "missed": [
+            "tree_nut"
+          ]
+        },
+        {
+          "line": "Tres Leches. Fresh cream with caramel and egg. 8.5",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "House Pad See Ew .... 16.50",
+          "missed": [
+            "mollusc"
+          ]
+        }
+      ],
+      "missed_listed_ci95": [
+        0.0003,
+        0.0108
+      ],
+      "missed_recipe_ci95": [
+        0.1871,
+        0.2291
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0019,
+      "missed_share_when_recipe_knowledge_needed": 0.2073,
+      "n": 2000,
+      "prompt_tokens_avg": 1142.7,
+      "usd_per_1000_lines": 0.2518
+    }
+  },
+  "sample": 2000,
+  "sample_tags": {
+    "declared": 169,
+    "heldout_dish": 1185,
+    "heldout_term": 728,
+    "name_only": 55,
+    "omitted_core": 1414,
+    "typo": 422
+  }
+}

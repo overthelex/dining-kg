@@ -496,3 +496,49 @@ def test_ambiguous_statement_lines_are_settled_by_evidence_not_by_name():
     assert (near.restaurant_id, near.rule) == (0, "distance")                  # the others are 4x farther or more
     assert Disambiguator(rest + [mk(3, "thai", 2, -71.02)], {}).settle(
         MerchantResolver(rest + [mk(3, "thai", 2, -71.02)]).resolve("TST* VITA BOSTON MA"), home, 60.0).status == "ambiguous"
+
+
+def test_cut_off_menu_answer_is_asked_again_with_more_room(onto, tmp_path):
+    from dining_kg.llm import LLM, MENU_MAX_TOKENS
+    llm, calls = LLM(tmp_path / "c.sqlite"), []
+    good = '{"ingredients": ["chicken", "rice"], "allergens": [], "terms": {}, "confident": true}'
+
+    def chat(model, system, user, max_tokens=600):
+        calls.append(max_tokens)
+        cut = max_tokens == MENU_MAX_TOKENS
+        return {"content": good[:40] if cut else good, "prompt_tokens": 100, "completion_tokens": 600 if cut else 700,
+                "latency_ms": 1.0, "error": None, "cached": False}
+    llm.chat = chat
+    r, ans = llm.menu("gpt-oss-120b", onto, "Satay Chicken", "a very long ingredient list", [])
+    assert ans and ans["ingredients"] == ["chicken", "rice"] and calls == [600, 2400]
+    assert (r["prompt_tokens"], r["completion_tokens"]) == (200, 1300)          # both calls are paid for
+    r, ans = llm.menu("gpt-oss-120b", onto, "Satay Chicken", "a very long ingredient list", [])
+    assert ans and r["cached"] and calls == [600, 2400]                         # stored: not asked a third time
+
+
+def test_only_new_places_leaves_out_known_visits(onto):
+    from dining_kg.ingest import DishFact
+    rest = [{"id": r, "cuisine": "italian", "lat": 40.0, "lon": -74.0 + r * 0.001, "price_tier": 2, "rating": 4.0}
+            for r in range(3)]
+    facts = [DishFact(r * 10 + d, r, "", f"dish {d}", 10.0, (), 0, "parser", False, "inferred") for r in range(3) for d in range(3)]
+    index = Index(onto, rest, facts)
+    prof = index.profile(0, [1, 1])
+    assert index.recommend(prof, Request(40.0, -74.0))[0]["restaurant_id"] == 1
+    assert [r["restaurant_id"] for r in index.recommend(prof, Request(40.0, -74.0, novel=True))] == [0, 2]
+
+
+def test_ab_scoring_counts_what_hurts(onto):
+    from dining_kg.abtest import _Score, _read_answer
+    assert _read_answer('{"restaurants": [{"id": "R7", "dishes": ["D1", 2]}]}') == [(7, [1, 2])]
+    assert _read_answer("sorry") is None and _read_answer('{"restaurants": [{"name": "x"}]}') is None
+    truth = {1: O.BIT["peanut"], 2: 0, 3: O.MEAT_BIT}
+    dish_rest, hours = {1: 7, 2: 7, 3: 8}, {7: [0] * 7, 8: [(1 << 48) - 1] * 7}
+    q = {"user": {"allergens": ["peanut"], "diet": "vegetarian"}, "when": "Monday 22:30"}
+    sc = _Score()
+    sc.add(q, [(7, [1, 2]), (8, [3, 2]), (99, [])], truth, dish_rest, hours, {7, 8})
+    o = sc.out(None)
+    assert o["of_which_contain_their_allergen"] == 1 and o["allergic_requests_with_a_violation_share"] == 1.0
+    assert o["diet_violating_dishes"] == 1                      # dish 3 has meat
+    assert o["invented_or_misplaced_ids"] == 2                  # restaurant 99, and dish 2 listed under restaurant 8
+    assert o["closed_restaurants_returned"] == 1                # restaurant 7 is closed at that time
+    assert o["requests_with_a_dish_the_diner_can_eat_share"] == 1.0

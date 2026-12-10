@@ -33,6 +33,9 @@ def main(argv=None) -> None:
                       ("bench-query", "rule parser and models on free-text requests"),
                       ("bench-e2e", "full pipeline on one metro"),
                       ("bench-real", "real restaurant menus"),
+                      ("ab-metro", "A/B: knowledge graph vs a model reading raw rows, one synthetic metro"),
+                      ("ab-chains", "A/B on real chains, scored against their own allergen tables"),
+                      ("ab-charts", "draw docs/img/ab_*.svg from the A/B results"),
                       ("bench-coverage", "parser coverage of real menus as model answers are promoted"),
                       ("report", "write docs/benchmark-results.md from results/*.json"),
                       ("demo", "one recommendation, end to end")):
@@ -43,6 +46,7 @@ def main(argv=None) -> None:
         p.add_argument("--metro", default="Charleston")
         p.add_argument("--text", default="")
         p.add_argument("--menus", default="data/real/allmenus/food_menu_items.csv")
+        p.add_argument("--agent-models", default="gpt-oss-120b,gpt-5.4")
         p.add_argument("--batch", type=int, default=1, help="menu lines per model call (bench-menu, bench-gold)")
     a = ap.parse_args(argv)
 
@@ -76,6 +80,16 @@ def main(argv=None) -> None:
         bench.bench_e2e(world, models, a.metro)
     elif a.cmd == "bench-coverage":
         bench.bench_coverage(Path(a.menus), models[0] if a.models != ",".join(REQUEST_MODELS) else "gpt-oss-120b")
+    elif a.cmd == "ab-metro":
+        from . import abtest
+        abtest.ab_metro(world, a.metro, models, [m for m in a.agent_models.split(",") if m])
+    elif a.cmd == "ab-charts":
+        from . import charts
+        for p in charts.build():
+            print(p)
+    elif a.cmd == "ab-chains":
+        from . import abtest
+        abtest.ab_chains(models)
     elif a.cmd == "bench-real":
         bench.bench_real(models)
     elif a.cmd == "report":

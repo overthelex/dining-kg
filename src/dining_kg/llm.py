@@ -102,11 +102,12 @@ class LLM:
         self.timeout = timeout
         self.ssl = ssl.create_default_context(cafile=certifi.where())
 
-    def chat(self, model: str, system: str, user: str, max_tokens: int = 600) -> dict:
-        """-> {content, prompt_tokens, completion_tokens, latency_ms, error, cached}"""
+    def chat(self, model: str, system: str, user: str, max_tokens: int = 600, messages: list | None = None) -> dict:
+        """-> {content, prompt_tokens, completion_tokens, latency_ms, error, cached}
+        messages: a whole conversation instead of system + user (used only by the A/B test's SQL agent)."""
         resource, extra, _, _ = MODELS[model]
-        body = {"model": extra.get("_deployment", model), "messages": [{"role": "system", "content": system},
-                                              {"role": "user", "content": user}]}
+        body = {"model": extra.get("_deployment", model),
+                "messages": messages or [{"role": "system", "content": system}, {"role": "user", "content": user}]}
         body[extra.get("_max_tokens_key", "max_completion_tokens")] = max_tokens
         if not extra.get("_no_json_mode"):
             body["response_format"] = {"type": "json_object"}
@@ -188,13 +189,25 @@ class LLM:
         changed since the answer was stored, the answer is kept unless the change could improve it:
         the model was not confident, left an unresolved term unmapped, or used an id that no longer
         exists. The ``allergens`` list of an answer does not depend on the vocabulary at all."""
+        system, user = menu_system_prompt(onto, regime), menu_user_prompt(name, description, unresolved)
         hit = self.menu_get(model, onto, name, description, unresolved, regime)
-        if hit:
+        if hit and not _cut_short(*hit):
             return hit
-        r = self.chat(model, menu_system_prompt(onto, regime), menu_user_prompt(name, description, unresolved))
-        if not r["error"]:
-            self.menu_put(model, onto, name, description, unresolved, regime, r)
-        return r, (read_menu_answer(onto, r["content"]) if not r["error"] else None)
+        r = hit[0] if hit else self.chat(model, system, user, MENU_MAX_TOKENS)
+        if r["error"]:
+            return r, None
+        ans = read_menu_answer(onto, r["content"])
+        if _cut_short(r, ans):
+            # A long ingredient list (or the model's own reasoning) used up the output limit and the
+            # JSON was cut off. Ask once more with room to finish; both calls are paid for.
+            r2 = self.chat(model, system, user, MENU_RETRY_TOKENS)
+            if not r2["error"]:
+                r = dict(r2, prompt_tokens=r["prompt_tokens"] + r2["prompt_tokens"],
+                         completion_tokens=r["completion_tokens"] + r2["completion_tokens"],
+                         latency_ms=r["latency_ms"] + r2["latency_ms"], retried=True)
+                ans = read_menu_answer(onto, r["content"])
+        self.menu_put(model, onto, name, description, unresolved, regime, r)
+        return r, ans
 
     def menu_batch(self, model: str, onto: O.Ontology, items, regime: str | None = None, store: bool = False) -> list:
         """Several lines in one call: the instruction (about 1,000 tokens) is paid once per call.
@@ -303,6 +316,14 @@ def menu_resolver(llm: "LLM", onto: O.Ontology, model: str, workers: int = 12, b
         return out
     resolve.stats = stats
     return resolve
+
+
+MENU_MAX_TOKENS, MENU_RETRY_TOKENS = 600, 2400
+
+
+def _cut_short(r: dict, ans) -> bool:
+    """The answer is unusable and the call stopped at the output limit (not yet asked again)."""
+    return ans is None and not r.get("error") and MENU_MAX_TOKENS <= r["completion_tokens"] < MENU_MAX_TOKENS + 50
 
 
 MENU_PROMPT_VERSION = "menu-1"      # bump when the instruction text changes its meaning

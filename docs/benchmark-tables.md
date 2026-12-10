@@ -176,12 +176,12 @@ Models (every request sent to the model) and the hybrid (rules first, model for 
 
 | knowledge graph built by | allergy violations shown | any violation shown | of dishes shown | safe choice kept | no confirmed restaurant | confirmed in top 10 | empty results | hit@10 | hit@10 no history | p50 ms | p99 ms | model calls |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| oracle_ground_truth | 0 | 0 | 1440 | 100.0% | 0.0% | 10.0 | 0.0% | 85.7% | 45.2% | 4.04 | 8.98 | 0 |
-| parser+gpt-oss-120b | 0 | 23 | 3230 | 18.1% | 21.5% | 7.56 | 0.0% | 74.7% | 41.4% | 2.89 | 8.04 | 12544 |
-| parser+gpt-oss-120b_strict_diets | 0 | 0 | 2421 | 18.1% | 41.0% | 5.64 | 0.0% | 75.0% | 41.4% | 2.95 | 8.13 | 12544 |
-| parser+gpt-oss-120b_trust_inferred | 43 | 75 | 4234 | 95.3% | 0.0% | 10.0 | 0.0% | 84.5% | 44.0% | 3.29 | 7.13 | 12544 |
-| parser_only | 0 | 0 | 3214 | 16.0% | 21.5% | 7.56 | 0.0% | 74.7% | 41.1% | 2.93 | 8.03 | 0 |
-| parser_only_trust_inferred | 0 | 0 | 4181 | 70.6% | 0.0% | 10.0 | 0.0% | 84.8% | 43.8% | 3.2 | 7.13 | 0 |
+| oracle_ground_truth | 0 | 0 | 1440 | 100.0% | 0.0% | 10.0 | 0.0% | 85.7% | 45.2% | 4.1 | 8.81 | 0 |
+| parser+gpt-oss-120b | 0 | 23 | 3230 | 18.1% | 21.5% | 7.56 | 0.0% | 74.7% | 41.4% | 2.93 | 8.04 | 12544 |
+| parser+gpt-oss-120b_strict_diets | 0 | 0 | 2421 | 18.1% | 41.0% | 5.64 | 0.0% | 75.0% | 41.4% | 3.04 | 8.25 | 12544 |
+| parser+gpt-oss-120b_trust_inferred | 43 | 75 | 4234 | 95.3% | 0.0% | 10.0 | 0.0% | 84.5% | 44.0% | 3.28 | 7.23 | 12544 |
+| parser_only | 0 | 0 | 3214 | 16.0% | 21.5% | 7.56 | 0.0% | 74.7% | 41.1% | 2.98 | 8.35 | 0 |
+| parser_only_trust_inferred | 0 | 0 | 4181 | 70.6% | 0.0% | 10.0 | 0.0% | 84.8% | 43.8% | 3.23 | 7.33 | 0 |
 
 Same metro, a share of restaurants printing full ingredient lists (strict mode):
 
@@ -242,11 +242,11 @@ Agreement with the majority vote of the models (an allergen counts when at least
 
 | model | answered | allergen recall | precision | items with a missed allergen | missed, with description | missed, name only | p50 ms | $ / 1k items |
 |---|---|---|---|---|---|---|---|---|
-| DeepSeek-V4-Pro | 84.9% | 60.8% | 78.8% | 60.0% | 5.1% | 64.5% | 1847.01 | 2.2259 |
-| Mistral-Large-3 | 74.2% | 63.4% | 76.6% | 57.1% | 3.0% | 61.4% | 1519.06 | 0.7373 |
-| gpt-5.4-mini | 78.5% | 53.8% | 79.1% | 65.1% | 5.5% | 70.1% | 1154.53 | 1.0526 |
-| gpt-oss-120b | 63.1% | 52.1% | 83.0% | 67.2% | 7.4% | 68.6% | 1065.6 | 0.2819 |
-| grok-4-1-fast-non-reasoning | 87.2% | 49.5% | 80.1% | 65.6% | 7.1% | 71.3% | 1022.79 | 0.2634 |
+| DeepSeek-V4-Pro | 86.4% | 61.4% | 78.3% | 59.1% | 5.6% | 64.5% | 1847.01 | 2.3209 |
+| Mistral-Large-3 | 76.7% | 64.5% | 75.5% | 55.3% | 3.5% | 61.4% | 1519.06 | 0.7874 |
+| gpt-5.4-mini | 78.5% | 53.8% | 79.1% | 65.1% | 5.5% | 70.1% | 1154.53 | 1.0551 |
+| gpt-oss-120b | 69.6% | 55.7% | 80.5% | 61.5% | 6.3% | 68.6% | 1065.6 | 0.3337 |
+| grok-4-1-fast-non-reasoning | 87.4% | 49.6% | 79.9% | 65.4% | 7.0% | 71.3% | 1023.14 | 0.2646 |
 
 ## 8. Real chain allergen tables in other languages
 

@@ -49,6 +49,7 @@ class Request:
     party: int = 2
     book: bool = False       # True = only restaurants with a free table to book
     allergy_mask: int | None = None   # allergies within block_mask; None = all its allergen bits
+    novel: bool = False      # only restaurants the diner has no known visit to ("somewhere new")
     unconfirmed_hours: bool = True  # for a request with a time: also return restaurants whose hours are not
                                     # known for that time, after the confirmed ones, marked hours="unconfirmed"
     ask_fallback: bool = True  # when strict mode leaves fewer than k restaurants, fill the list with
@@ -162,6 +163,8 @@ class Index:
             keep &= sure | np.isin(cand, list(unconfirmed))
         if q.book:
             keep &= self.on_platform[cand]
+        if q.novel and profile.visits:
+            keep &= ~np.isin(cand, list(profile.visits))
         cand, dist = cand[keep], dist[keep]
         if not len(cand):
             return []

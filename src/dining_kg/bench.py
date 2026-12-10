@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import json
+import math
 import random
 import re
 import statistics
@@ -45,6 +46,15 @@ def _save(name: str, obj: dict) -> dict:
 def _pct(xs, q):
     xs = sorted(xs)
     return round(xs[min(len(xs) - 1, int(q * len(xs)))], 2) if xs else None
+
+
+def _wilson(k: int, n: int) -> list[float]:
+    """95 % Wilson interval for a share k/n."""
+    if not n:
+        return [0.0, 1.0]
+    z, p = 1.96, k / n
+    mid, half = p + z * z / (2 * n), z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n))
+    return [round(max(0.0, (mid - half) / (1 + z * z / n)), 4), round(min(1.0, (mid + half) / (1 + z * z / n)), 4)]
 
 
 def _table(world: Path, name: str) -> list[dict]:
@@ -175,6 +185,8 @@ def _menu_metrics(model: str, items, outs) -> dict:
         "missed_share_when_all_ingredients_listed": round(split["listed"][1] / max(1, split["listed"][0]), 4),
         "missed_share_when_recipe_knowledge_needed": round(split["recipe"][1] / max(1, split["recipe"][0]), 4),
         "answered_listed": split["listed"][0], "answered_recipe": split["recipe"][0],
+        "missed_ci95": _wilson(miss_lines, answered), "missed_listed_ci95": _wilson(split["listed"][1], split["listed"][0]),
+        "missed_recipe_ci95": _wilson(split["recipe"][1], split["recipe"][0]),
         "meat_missed_share": round(meat_miss / max(1, answered), 4),
         "latency_ms_p50": _pct(lat, 0.5), "latency_ms_p95": _pct(lat, 0.95),
         "prompt_tokens_avg": round(pin / n, 1), "completion_tokens_avg": round(pout / n, 1),
@@ -185,7 +197,7 @@ def _menu_metrics(model: str, items, outs) -> dict:
 
 def bench_menu(world: Path, models: list[str], n: int = 400, workers: int = 12, batch: int = 1) -> dict:
     onto, llm = O.load(), LLM()
-    path = Path("bench_sets/menu_eval.jsonl")
+    path = Path("bench_sets/menu_eval.jsonl" if n == 400 else f"bench_sets/menu_eval_{n}.jsonl")
     if path.exists():                      # the evaluation set is fixed once built
         items = [json.loads(x) for x in path.read_text().splitlines()]
     else:
@@ -199,7 +211,7 @@ def bench_menu(world: Path, models: list[str], n: int = 400, workers: int = 12, 
         res["models"][m]["asked_again_alone_share"] = round(sum(bool(r.get("fallback")) for r, _ in outs) / len(items), 4)
         print(m, {k: v for k, v in res["models"][m].items() if k != "missed_examples"}, flush=True)
     res["lines_per_call"] = batch
-    return _save("menu" if batch <= 1 else f"menu_batch{batch}", res)
+    return _save(("menu" if batch <= 1 else f"menu_batch{batch}") + ("" if n == 400 else f"_n{n}"), res)
 
 
 # ---------------------------------------------------------------------------
@@ -323,7 +335,10 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
         if r["user_id"] in uids:
             seen_visit.add((r["user_id"], r["day"], r["hour"]))
     holdout_tx, holdout_rs = set(), set()
+    been: dict = {}                                    # restaurants each diner really visited before the held-out period
     for v in _table(world, "truth_visit"):
+        if v["user_id"] in uids and v["split"] != "holdout":
+            been.setdefault(v["user_id"], set()).add(v["restaurant_id"])
         if v["user_id"] in uids and v["split"] == "holdout":
             hold.setdefault(v["user_id"], set()).add(v["restaurant_id"])
             holdout_tx.add(v["transaction_id"]); holdout_rs.add(v["reservation_id"])
@@ -516,6 +531,31 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
             "visits_known_per_diner": round(sum(len(h.get(u["id"], ())) + len(ch.get(u["id"], ())) for u in users) / len(users), 2),
             "hit_at_10_holdout": round(hit / max(1, n_h), 4), "holdout_restaurants_in_top_10_share": round(found / max(1, total), 4)}
     print("history", res["history"], flush=True)
+
+    # ---- somewhere new: held-out restaurants the diner had never been to ----------------------------
+    res["new_restaurants"] = {}
+    k_new = [(u, hold[u["id"]] - been.get(u["id"], set())) for u in users if u["id"] in hold]
+    k_new = [(u, t) for u, t in k_new if t]
+    res["new_restaurants"]["diners_with_a_new_held_out_restaurant"] = len(k_new)
+    res["new_restaurants"]["new_share_of_held_out_restaurants"] = round(
+        sum(len(t) for _, t in k_new) / max(1, sum(len(hold[u["id"]]) for u in users if u["id"] in hold)), 4)
+    for name, with_profile, novel in (("profile", True, False), ("profile, only new places", True, True),
+                                      ("no profile, only new places", False, True), ("no profile", False, False)):
+        for k in (10, 30):
+            hit = found = total = 0
+            for u, target in k_new:
+                prof = index.profile(u["block_mask"], hist.get(u["id"], []), O.allergens_to_mask(u["allergens"]),
+                                     cuisine_hist.get(u["id"], ()))
+                if not with_profile:                   # keep the visits (to leave them out), drop the taste
+                    prof = Profile(block_mask=prof.block_mask, allergy_mask=prof.allergy_mask,
+                                   visits=dict.fromkeys(prof.visits, 0) if novel else {})
+                got = {r["restaurant_id"] for r in index.recommend(
+                    prof, Request(u["lat"], u["lon"], 6.0, 0, k=k, strict=False, novel=novel))}
+                hit += bool(target & got); found += len(target & got); total += len(target)
+            res["new_restaurants"].setdefault(name, {})[f"top_{k}"] = {
+                "diners_with_a_hit_share": round(hit / max(1, len(k_new)), 4),
+                "new_restaurants_found_share": round(found / max(1, total), 4)}
+    print("new restaurants", res["new_restaurants"], flush=True)
 
     # ---- opening hours written as prose: parser only, flagged fallback, hours model ----------------
     refused = sorted({r["hours_text"] for r in rest if parse_hours(r["hours_text"]) is None})
@@ -961,6 +1001,9 @@ def bench_real(models: list[str], workers: int = 12) -> dict:
 
 
 # ---------------------------------------------------------------------------
+BATCHED_SECOND_READERS = ("DeepSeek-V4-Pro",)
+
+
 def bench_gold(models: list[str], workers: int = 12, pattern: str = "seeds/chain_allergens/*.json",
                out: str = "gold", by_language: bool = False, batch: int = 1) -> dict:
     """Real chain allergen tables: the restaurant's own declaration is the truth.
@@ -1027,18 +1070,49 @@ def _gold(models, workers, pattern, lang, batch=1) -> dict:
            "items_with_description": sum(bool(i["description"]) for i in items),
            "parser_resolved_share": round(len(resolved) / len(items), 4),
            "parser_on_resolved": score([(it, it["parser_mask"]) for it in resolved]), "models": {}}
-    for m in models:
-        outs = _run_menu(llm, onto, m, [dict(it, line=it["name"], tags=[]) for it in items], workers, regime, batch)
+    runs = [(m, m, batch) for m in models]
+    if batch <= 1 and not lang:
+        runs += [(f"{m} (20 lines per call)", m, 20) for m in models if m in BATCHED_SECOND_READERS]
+    answers, usd = {}, {}
+    for label, m, b in runs:
+        outs = _run_menu(llm, onto, m, [dict(it, line=it["name"], tags=[]) for it in items], workers, regime, b)
         pairs = [(it, (it["parser_mask"] | a["mask"]) & AMX if a and a["confident"] else None)
                  for it, (_, a) in zip(items, outs)]
+        answers[label] = [pm for _, pm in pairs]
         lat = [r["latency_ms"] for r, _ in outs if r["latency_ms"]]
         pin = sum(r["prompt_tokens"] for r, _ in outs); pout = sum(r["completion_tokens"] for r, _ in outs)
         cost = cost_usd(m, pin, pout)
-        res["models"][m] = dict(score(pairs),
+        usd[label] = None if cost is None else cost / len(items) * 1000
+        res["models"][label] = dict(score(pairs),
                                 answered_share=round(sum(pm is not None for _, pm in pairs) / len(items), 4),
+                                declined_share=round(sum(a is not None and not a["confident"] for _, a in outs) / len(items), 4),
+                                unusable_share=round(sum(a is None and not r["error"] for r, a in outs) / len(items), 4),
+                                error_share=round(sum(bool(r["error"]) for r, _ in outs) / len(items), 4),
+                                asked_again_with_more_room_share=round(sum(bool(r.get("retried")) or r["completion_tokens"] > 650
+                                                                           for r, _ in outs) / len(items), 4),
                                 with_description=score([p for p in pairs if p[0]["description"]]),
                                 name_only=score([p for p in pairs if not p[0]["description"]]),
                                 latency_ms_p50=_pct(lat, 0.5),
                                 usd_per_1000_lines=round(cost / len(items) * 1000, 4) if cost is not None else None)
-        print(lang or "", m, {k: v for k, v in res["models"][m].items() if k not in ("recall_by_allergen", "with_description", "name_only")}, flush=True)
+        print(lang or "", label, {k: v for k, v in res["models"][label].items() if k not in ("recall_by_allergen", "with_description", "name_only")}, flush=True)
+    # two readers: an allergen counts when either names it
+    res["ensembles"] = {}
+    labels = list(answers)
+    for i, a in enumerate(labels):
+        for bname in labels[i + 1:]:
+            if a.split(" (")[0] == bname.split(" (")[0]:
+                continue
+            for policy in ("both_answered", "either_answered"):
+                masks = []
+                for x, y in zip(answers[a], answers[bname]):
+                    if x is None and y is None or (policy == "both_answered" and (x is None or y is None)):
+                        masks.append(None)
+                    else:
+                        masks.append((x or 0) | (y or 0))
+                pairs = list(zip(items, masks))
+                cost = None if usd[a] is None or usd[bname] is None else round(usd[a] + usd[bname], 4)
+                res["ensembles"][f"{a} + {bname} | {policy}"] = dict(
+                    score(pairs), answered_share=round(sum(m is not None for m in masks) / len(items), 4),
+                    with_description=score([p for p in pairs if p[0]["description"]]),
+                    name_only=score([p for p in pairs if not p[0]["description"]]), usd_per_1000_lines=cost)
     return res

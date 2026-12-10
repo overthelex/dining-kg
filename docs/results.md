@@ -81,6 +81,23 @@ not flagged, among lines the model answered.
   Mistral and DeepSeek towards recall.
 - **gpt-5-mini is unusable for this:** it declines to answer 36 % of lines.
 
+**The same on 2,000 lines** (a fresh sample, six models; 95 % intervals):
+
+| model | answered | missed, every ingredient on the line | missed, ingredients left out | $ / 1,000 lines |
+|---|---|---|---|---|
+| Mistral-Large-3 | 89.7 % | 0.0 % (0–0.8) | 7.7 % (6.3–9.2) | 0.66 |
+| DeepSeek-V4-Pro | 99.6 % | 0.0 % (0–0.7) | 10.1 % (8.7–11.8) | 2.14 |
+| gpt-5.4 | 91.0 % | 0.0 % (0–0.8) | 14.4 % (12.6–16.4) | 3.29 |
+| gpt-oss-120b | 99.1 % | 0.0 % (0–0.7) | 15.1 % (13.3–17.0) | 0.29 |
+| grok-4.1-fast | 97.5 % | 0.2 % (0–1.1) | 20.7 % (18.7–22.9) | 0.25 |
+| gpt-5.4-mini | 98.4 % | 0.2 % (0–1.1) | 21.0 % (19.0–23.2) | 0.99 |
+
+The order of the 400-line table holds and three groups are now separate:
+Mistral and DeepSeek (8–10 %), gpt-oss-120b and gpt-5.4 (14–15 %),
+grok-4.1-fast and gpt-5.4-mini (21 %). Within a group the intervals overlap.
+Mistral pays for its place by declining 10 % of lines. "Price does not buy
+safety" holds: gpt-5.4 is level with gpt-oss-120b at eleven times the price.
+
 Consequence for the design (already in [architecture.md](architecture.md) §7):
 a model-derived fact is not shown to a diner with an allergy by default. The
 model's job is mapping wording to ontology ids; the allergen truth has to come
@@ -139,16 +156,44 @@ allergen tables in §5 give that.
 
 | model | gave a confident answer | allergen recall | precision | items with a missed allergen: name only | … with ingredients printed |
 |---|---|---|---|---|---|
-| Mistral-Large-3 | 74.2 % | 63.4 % | 76.6 % | 61.4 % | 3.0 % |
-| DeepSeek-V4-Pro | 84.9 % | 60.8 % | 78.8 % | 64.5 % | 5.1 % |
-| gpt-5.4-mini | 78.5 % | 53.8 % | 79.1 % | 70.1 % | 5.5 % |
-| gpt-oss-120b | 63.1 % | 52.1 % | 83.0 % | 68.6 % | 7.4 % |
-| grok-4.1-fast | 87.2 % | 49.5 % | 80.1 % | 71.3 % | 7.1 % |
+| Mistral-Large-3 | 76.7 % | 64.5 % | 75.5 % | 61.4 % | 3.5 % |
+| grok-4.7 (minimal reasoning) | 73.5 % | 61.8 % | 81.1 % | 64.1 % | 7.0 % |
+| DeepSeek-V4-Pro | 86.4 % | 61.4 % | 78.3 % | 64.5 % | 5.6 % |
+| gpt-oss-120b | 69.6 % | 55.7 % | 80.5 % | 68.6 % | 6.3 % |
+| gpt-5.4-mini | 78.6 % | 53.8 % | 79.1 % | 70.1 % | 5.5 % |
+| grok-4.1-fast | 87.4 % | 49.6 % | 79.9 % | 71.3 % | 7.0 % |
 | deterministic parser, on the 9.6 % it resolves | – | 55.7 % | 91.6 % | 77.3 % (172 items) | – |
 
 Every model misses a declared allergen on 61–71 % of items it answers from
-the name alone, and on 3–7 % when the ingredients are printed. Why (looked at
-in detail for gpt-oss-120b, 1,136 answered items):
+the name alone, and on 3–7 % when the ingredients are printed:
+
+- **Reasoning does not help here.** grok-4.7, which missed 1.3 % on synthetic
+  recipes (§2), misses 64 % of name-only items like the rest, at $6.41 per
+  1,000 items and 11 s each: a recipe it can reason out is still not this
+  kitchen's declaration.
+- **Two readers do not help either.** Counting an allergen when either of two
+  models names it:
+
+  | pair (items both answered) | answered | recall | precision | missed, name only | missed, ingredients printed | $ / 1,000 |
+  |---|---|---|---|---|---|---|
+  | gpt-oss-120b + Mistral-Large-3 | 64.2 % | 67.5 % | 75.1 % | 58.3 % | 3.5 % | 1.12 |
+  | Mistral-Large-3 + DeepSeek-V4-Pro (20 lines per call) | 72.0 % | 68.2 % | 75.0 % | 57.5 % | 3.5 % | 1.56 |
+  | gpt-oss-120b + DeepSeek-V4-Pro (20 lines per call) | 65.9 % | 61.2 % | 79.6 % | 64.7 % | 5.6 % | 1.11 |
+  | Mistral-Large-3 + grok-4.7 | 66.9 % | 70.6 % | 75.2 % | 55.2 % | 3.5 % | 7.20 |
+
+  The best pair still misses on 55 % of name-only items, and on printed
+  ingredients no pair beats Mistral alone (3.5 %). A second reader buys 3–6
+  points of recall on names and nothing where it would matter.
+- **Answers cut off at the output limit were the "unusable" ones.** 6.5 % of
+  gpt-oss-120b's answers (116 items, all with long printed ingredient lists)
+  stopped at 600 output tokens: the model lists every term it cannot map, or
+  spends the limit reasoning. Such a line is now asked once more with room
+  to finish (`LLM.menu`); unusable answers fell to 0 % for every model, at
+  $0.33 instead of $0.30 per 1,000 items for gpt-oss-120b. grok-4.7 needed
+  the second call on 46 % of items.
+
+Why the misses happen (looked at in detail for gpt-oss-120b on its first
+1,136 answered items):
 
 - **About half of the misses are allergens no home recipe contains.** Recall
   for mustard is 5 %, sulfite 14 %, sesame 26 %, soy 33 %, against gluten 78 %
@@ -173,8 +218,8 @@ What this changes:
   evidence. Only a declaration, or a printed ingredient list, is.
 - So the evidence tiers need one more distinction than the first design had:
   `declared` > `listed ingredients` (parser or model) > `inferred from the
-  name` (parser gazetteer or model). The last tier should be hidden from
-  diners with an allergy exactly like model facts are today. **Not built yet.**
+  name` (parser gazetteer or model). The last tier is hidden from diners with
+  an allergy (built: architecture §7).
 - The realistic product for allergic diners at the start is therefore
   restaurants that publish a declaration or full ingredient lists; everything
   else is "ask the restaurant".
@@ -232,11 +277,27 @@ dish. The share is an assumption, not a measurement.
 
 Other results of the same run:
 
+- **Most held-out visits are to places the diner had never been** (71.5 % of
+  held-out restaurants; 333 of 338 diners have one). For those, the share of
+  diners with a new place in the list:
+
+  | | top 10 | top 30 |
+  |---|---|---|
+  | profile, normal list | 26.1 % | 73.6 % |
+  | profile, only new places (`Request.novel`) | 55.0 % | 80.5 % |
+  | no profile, only new places | 30.3 % | 61.3 % |
+  | no profile | 27.9 % | 58.0 % |
+
+  The profile does find new places (55 % against 30 %), but in the normal
+  list the top 10 is taken by places the diner already knows, and new ones do
+  slightly worse than with no profile at all (26 % against 28 %). A request
+  for "somewhere new" therefore needs its own mode, which now exists; the
+  scoring weights were not changed.
 - **History works from statement lines alone:** the restaurant of a held-out
   visit is in the top 10 for 85 % of diners with inferred facts trusted,
   against 44 % with no history; 75 % against 41 % in strict mode, where an
   allergic diner's usual place is often an "ask the restaurant" entry ranked
-  after the confirmed ones. Most held-out visits are repeat visits.
+  after the confirmed ones. These hits are mostly the diner's known places.
 - **Friday 19:30 for two:** no closed restaurant was returned. Checking live
   tables only for the best candidates costs 4.6 availability calls per
   request when walk-in is acceptable and 38 when a bookable table is required
@@ -473,7 +534,7 @@ There is no single leader; it depends on the job.
 | second reader where a missed allergen matters most | **Mistral-Large-3**, or DeepSeek-V4-Pro in 20-line calls (3.3 % missed on synthetic lines at $0.41–0.49 per 1,000) | fewest misses on real tables in all three languages (42–61 % vs 48–72 %), paid for with the lowest precision (73–84 %) and 23–30 % declined |
 | opening hours in prose → timetable with gaps (offline, once per restaurant) | **gpt-5.4** or gpt-4o | the only two with no wrong slot in 550 texts; about $3.5 per 1,000 |
 | dish name alone → allergens | **nothing: no model and not the parser's recipe book** | 42–77 % of items miss a declared allergen |
-| second opinion on lines that matter | grok-4.7 (minimal reasoning) | 1 % missed on synthetic recipes; not yet scored against real declarations; 12 s, $7 per 1,000 |
+| second opinion on lines that matter | **none worth its price** | grok-4.7 misses 1 % on synthetic recipes but 64 % of real name-only items, like every other model; pairs of models gain 3–6 points of recall on names and nothing on printed ingredients (§5) |
 | not suitable | gpt-5-mini (declines 36 %), gpt-5.4 / gpt-4o (10× the price, no safer) | |
 
 If one model has to do everything, it is gpt-oss-120b: best on requests,
@@ -566,8 +627,6 @@ restaurants change something per day, 2.5 lines each.
 - Let the parser read description sentences (quantities, cooking words,
   "served with"), which is what stops 58 % of real lines after learning.
 - Decide whether diets get the strict rule by default (`Request.strict_diets`).
-- Score grok-4.7 against the real chain tables; so far it is measured on
-  synthetic lines only.
 - Record the provider's cached-token counts per call so that cached prices
   come from usage, not from a probe.
 - Extend the real-menu learning curve beyond 800 restaurants to see where it
@@ -575,6 +634,5 @@ restaurants change something per day, 2.5 lines each.
 - Real opening-hours prose (and holiday hours) for the hours model.
 - Give restaurants a country so the allergen regime is per restaurant (the
   ingest takes a per-restaurant map; the synthetic world is all US).
-- Find the cause of the 6.6 % unusable answers of gpt-oss-120b on the English
-  chain tables (none on synthetic lines).
+- Blend known and new places in the normal list (now a separate mode).
 - Per-source extraction (HTML/PDF → menu lines) and a real reservation API.
