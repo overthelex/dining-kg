@@ -25,7 +25,8 @@ query front: almost all engineering and all model spend sit on keeping
 
 1. **Compile the graph, do not traverse it.** The knowledge graph (ingredient →
    parent class → allergen, sauce → components) is small and slow-changing. Its
-   transitive closure is materialised into a 16-bit mask per ingredient. A dish
+   transitive closure is materialised into a bit mask per ingredient (16 base
+   bits plus regional allergens, held in 32). A dish
    is then one integer; "safe for this diner" is `dish_mask & diner_mask == 0`.
 2. **A parser never guesses.** Each parser either explains every token of its
    input or reports `escalate`. There is no confidence score to tune.
@@ -273,12 +274,25 @@ ingredient out, no reader, human or model, can know this kitchen's recipe.
 Models read what is written almost perfectly and still miss allergens that
 are simply not on the page (see results).
 
+Measured against the official allergen tables of 23 chains in three
+languages, this applies to code as much as to models: from a dish name alone
+five models miss a declared allergen on 42–72 % of items, and the parser's
+own recipe book on 77 % of the chain items it resolves. What matters is not
+*who* derived the fact but *from what*.
+
 | source of the dish fact | may be shown to a diner with an allergy? |
 |---|---|
 | `declared` (restaurant's own allergen statement) | yes |
-| `parser` with a known canonical dish | yes, with "confirm with the restaurant" wording |
-| `llm` | **strict mode: no.** Used for diet filters, ranking and diners with no allergy |
+| printed ingredient list, read by the parser or a model | yes, with "confirm with the restaurant" wording |
+| inferred from the dish name (parser gazetteer or model) | **no.** Used for diet filters, ranking and diners with no allergy |
 | `unknown` | no |
+
+**State of the code:** the code still implements the first version of this
+table, by *who* (`declared`, `parser`, `llm`, `unknown`): strict mode hides
+`llm` facts and shows `parser` facts, including those the parser inferred
+from a known dish name. Splitting `parser` into "ingredients printed" and
+"known dish name" and hiding the latter is the next change; the parser already
+records which of the two happened.
 
 Strict mode is the default for allergens. The lasting fix is data, not a
 better model: collect allergen declarations (many jurisdictions require them),
@@ -345,8 +359,12 @@ for cold-start "more like this", outside the safety path.
 - Statement descriptors are simulated from documented patterns (processor
   prefixes, 22-character truncation, store numbers, aggregators); real ones
   are messier and need a merchant-id join where the network provides one.
-- One language (English) and one country's conventions. A worldwide base needs
-  per-language lexicons and both allergen regimes (EU-14, US-9).
+- The lexicon is English. Japanese and German were measured with the model
+  doing all the reading (the parser resolves 0 % and 7 %); per-language
+  lexicons would have to grow from promoted model answers. Regional allergen
+  regimes exist as data (`ontology.REGIMES`, a Japanese overlay with
+  buckwheat), but the recommender does not yet apply a regime per restaurant,
+  and Japanese word segmentation is not handled by the parser.
 - Cross-contamination ("may contain traces"), substitutions and kitchen
   practices are out of scope.
 - Commercial rules (partner offers, programme priority, popularity caps) are

@@ -39,7 +39,8 @@ The parser's value in production is therefore not the starting coverage, it is:
 - everything that is not a menu line (hours, statement lines, price changes,
   structured requests) stays model-free from day one,
 - coverage that grows as model answers are promoted into the lexicon. How fast
-  it grows on real menus is not measured yet.
+  it grows on real menus is not measured yet (on synthetic menus one metro's
+  promoted answers cut escalations from 29.9 % to 11.7 %, §6).
 
 ### 2. Models read what is written; they cannot know what is not written
 
@@ -124,7 +125,7 @@ from the restaurant's declaration.
 
 On real, terse, chef-named dishes gpt-5.4 declines a third of the time, which
 is the honest answer. Agreement between models is not correctness; the chain
-allergen tables (running) give that.
+allergen tables in §5 give that.
 
 ### 5. Against the restaurants' own declarations, a dish name is not enough
 
@@ -246,15 +247,21 @@ Japanese items are scored with the Japanese regime (buckwheat added).
   per changed line (on synthetic vocabulary; closer to 0.18 if every new text
   needs a model, as real menus currently would).
 
-## Which model for which role (interim)
+## Which model for which role
+
+There is no single leader; it depends on the job.
 
 | role | choice | why |
 |---|---|---|
 | request text → filters (live) | **gpt-oss-120b**, after the rule parser | best accuracy, 0.63 s, $0.23 per 1,000 |
 | menu line with printed ingredients → ontology ids (offline) | **gpt-oss-120b** or Mistral-Large-3 | 0 % missed on synthetic, 4–10 % against real declarations; $0.30–0.70 per 1,000 |
-| dish name alone → allergens | **nothing: no model and not the parser's recipe book** | 61–77 % of items miss a declared allergen |
+| second reader where a missed allergen matters most | **Mistral-Large-3** | fewest misses on real tables in all three languages (42–61 % vs 48–72 %), paid for with the lowest precision (73–84 %) and 23–30 % declined |
+| dish name alone → allergens | **nothing: no model and not the parser's recipe book** | 42–77 % of items miss a declared allergen |
 | second opinion on lines that matter | grok-4.7 (minimal reasoning) | 1 % missed on synthetic recipes; not yet scored against real declarations; 12 s, $7 per 1,000 |
 | not suitable | gpt-5-mini (declines 36 %), gpt-5.4 / gpt-4o (10× the price, no safer) | |
+
+If one model has to do everything, it is gpt-oss-120b: best on requests,
+reads printed ingredients as well as any, cheapest.
 
 "Sufficient" therefore means: sufficient to *read*. No model here is
 sufficient to *know* what a kitchen puts in a dish, and the system must not
@@ -300,3 +307,16 @@ restaurants change something per day, 2.5 lines each.
 - Prices are Azure list prices read from the Retail Prices API on 2026-12-10;
   gpt-5-mini's standard price is the published list price (the API returned
   only its priority tier); DeepSeek-V4-Pro had no listed price.
+
+## Open work
+
+- Split the `parser` evidence tier into "ingredients printed" and "known dish
+  name", and hide the second from diners with an allergy (architecture §7).
+- Score grok-4.7 against the real chain tables; so far it is measured on
+  synthetic lines only.
+- Measure how fast parser coverage grows on real menus as model answers are
+  promoted.
+- Apply the allergen regime per restaurant's country in the recommender.
+- Find the cause of the 6.6 % unusable answers of gpt-oss-120b on the English
+  chain tables (none on synthetic lines).
+- Per-source extraction (HTML/PDF → menu lines) and a real reservation API.

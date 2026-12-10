@@ -15,7 +15,7 @@ opening hours and table availability (the American Express dining scenario).
 
 ## The idea in five lines
 
-1. The ingredient/allergen graph is compiled into a 16-bit mask per ingredient.
+1. The ingredient/allergen graph is compiled into a bit mask per ingredient.
 2. A menu line is parsed by code; if every token is explained, no model is involved.
 3. Otherwise one model call maps the line to ontology ids; the answer is stored and never asked again.
 4. A dish nobody could explain is hidden from every diner with a restriction.
