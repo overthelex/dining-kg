@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 242" width="860" height="242" role="img" aria-label="Strict mode: what an allergic diner still gets as restaurants print ingredient lists">
+<rect width="860" height="242" fill="#ffffff"/>
+<text x="16" y="26" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#191919">Strict mode: what an allergic diner still gets as restaurants print ingredient lists</text>
+<rect x="16" y="40" width="10" height="10" rx="2" fill="#257de0"/><text x="31" y="49" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#666666">truly safe dishes still visible</text>
+<rect x="263" y="40" width="10" height="10" rx="2" fill="#f47230"/><text x="278" y="49" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#666666">requests with no confirmed restaurant</text>
+<line x1="330.0" y1="70" x2="330.0" y2="198" stroke="#e6e6e6"/>
+<line x1="440.0" y1="70" x2="440.0" y2="198" stroke="#e6e6e6"/>
+<line x1="550.0" y1="70" x2="550.0" y2="198" stroke="#e6e6e6"/>
+<line x1="660.0" y1="70" x2="660.0" y2="198" stroke="#e6e6e6"/>
+<line x1="770.0" y1="70" x2="770.0" y2="198" stroke="#e6e6e6"/>
+<text x="320" y="99" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">0 % of restaurants print ingredients</text>
+<path d="M330,82 h75.5 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-75.5 z" fill="#257de0"><title>0 % of restaurants print ingredients, truly safe dishes still visible: 18.1 %</title></path>
+<text x="415.5" y="93" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">18.1 %</text>
+<path d="M330,98 h90.7 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-90.7 z" fill="#f47230"><title>0 % of restaurants print ingredients, requests with no confirmed restaurant: 21.5 %</title></path>
+<text x="430.7" y="109" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">21.5 %</text>
+<text x="320" y="139" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">15 % of restaurants print ingredients</text>
+<path d="M330,122 h135.4 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-135.4 z" fill="#257de0"><title>15 % of restaurants print ingredients, truly safe dishes still visible: 31.7 %</title></path>
+<text x="475.4" y="133" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">31.7 %</text>
+<text x="336.0" y="149" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0.0 %</text>
+<text x="320" y="179" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">30 % of restaurants print ingredients</text>
+<path d="M330,162 h185.8 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-185.8 z" fill="#257de0"><title>30 % of restaurants print ingredients, truly safe dishes still visible: 43.1 %</title></path>
+<text x="525.8" y="173" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">43.1 %</text>
+<text x="336.0" y="189" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0.0 %</text>
+<line x1="330" y1="70" x2="330" y2="198" stroke="#666666"/>
+<text x="16" y="228" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">Same metro, three synthetic worlds. Allergy violations are 0 in all three.</text></svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 398" width="860" height="398" role="img" aria-label="Real US menus: what the parser can read as it learns from model answers">
+<rect width="860" height="398" fill="#ffffff"/>
+<text x="16" y="26" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#191919">Real US menus: what the parser can read as it learns from model answers</text>
+<line x1="60" y1="320.0" x2="650" y2="320.0" stroke="#e6e6e6"/><text x="52" y="324.0" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">0 %</text>
+<line x1="60" y1="257.5" x2="650" y2="257.5" stroke="#e6e6e6"/><text x="52" y="261.5" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">20 %</text>
+<line x1="60" y1="195.0" x2="650" y2="195.0" stroke="#e6e6e6"/><text x="52" y="199.0" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">40 %</text>
+<line x1="60" y1="132.5" x2="650" y2="132.5" stroke="#e6e6e6"/><text x="52" y="136.5" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">60 %</text>
+<line x1="60" y1="70.0" x2="650" y2="70.0" stroke="#e6e6e6"/><text x="52" y="74.0" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">80 %</text>
+<text x="60.0" y="336" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">0</text>
+<text x="133.8" y="336" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">100</text>
+<text x="207.5" y="336" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">200</text>
+<text x="355.0" y="336" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">400</text>
+<text x="650.0" y="336" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">800</text>
+<text x="355.0" y="356" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">restaurants the ontology has learned from</text>
+<polyline points="60.0,298.8 78.4,290.8 96.9,286.3 133.8,265.6 207.5,213.8 355.0,167.8 650.0,122.8" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="60.0" cy="298.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>dish name known, 0: 6.8 %</title></circle>
+<circle cx="78.4" cy="290.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>dish name known, 25: 9.3 %</title></circle>
+<circle cx="96.9" cy="286.3" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>dish name known, 50: 10.8 %</title></circle>
+<circle cx="133.8" cy="265.6" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>dish name known, 100: 17.4 %</title></circle>
+<circle cx="207.5" cy="213.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>dish name known, 200: 34.0 %</title></circle>
+<circle cx="355.0" cy="167.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>dish name known, 400: 48.7 %</title></circle>
+<circle cx="650.0" cy="122.8" r="4" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>dish name known, 800: 63.1 %</title></circle>
+<text x="660.0" y="120.8" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">dish name known</text><text x="660.0" y="135.8" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#191919">63.1 %</text>
+<polyline points="60.0,313.0 78.4,309.6 96.9,307.0 133.8,297.8 207.5,276.4 355.0,255.5 650.0,236.1" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="60.0" cy="313.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>line fully read by the parser, 0: 2.2 %</title></circle>
+<circle cx="78.4" cy="309.6" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>line fully read by the parser, 25: 3.3 %</title></circle>
+<circle cx="96.9" cy="307.0" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>line fully read by the parser, 50: 4.2 %</title></circle>
+<circle cx="133.8" cy="297.8" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>line fully read by the parser, 100: 7.1 %</title></circle>
+<circle cx="207.5" cy="276.4" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>line fully read by the parser, 200: 14.0 %</title></circle>
+<circle cx="355.0" cy="255.5" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>line fully read by the parser, 400: 20.6 %</title></circle>
+<circle cx="650.0" cy="236.1" r="4" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>line fully read by the parser, 800: 26.9 %</title></circle>
+<text x="660.0" y="234.1" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">line fully read by the parser</text><text x="660.0" y="249.1" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#191919">26.9 %</text>
+<text x="16" y="384" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">300 held-out restaurants, 16,479 lines (allmenus dataset). Terms and dishes the model explained are added to the ontology.</text></svg>

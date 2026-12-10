@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 282" width="860" height="282" role="img" aria-label="Dishes shown to restricted diners that break the restriction">
+<rect width="860" height="282" fill="#ffffff"/>
+<text x="16" y="26" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#191919">Dishes shown to restricted diners that break the restriction</text>
+<rect x="16" y="40" width="10" height="10" rx="2" fill="#257de0"/><text x="31" y="49" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#666666">contain the diner&#x27;s allergen</text>
+<rect x="242" y="40" width="10" height="10" rx="2" fill="#f47230"/><text x="257" y="49" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#666666">break the diet only</text>
+<line x1="330.0" y1="70" x2="330.0" y2="238" stroke="#e6e6e6"/>
+<line x1="440.0" y1="70" x2="440.0" y2="238" stroke="#e6e6e6"/>
+<line x1="550.0" y1="70" x2="550.0" y2="238" stroke="#e6e6e6"/>
+<line x1="660.0" y1="70" x2="660.0" y2="238" stroke="#e6e6e6"/>
+<line x1="770.0" y1="70" x2="770.0" y2="238" stroke="#e6e6e6"/>
+<text x="320" y="99" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">ground truth (upper bound)</text>
+<text x="336.0" y="93" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0</text>
+<text x="336.0" y="109" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0</text>
+<text x="320" y="139" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">graph, strict (default)</text>
+<text x="336.0" y="133" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0</text>
+<path d="M330,138 h231.3 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-231.3 z" fill="#f47230"><title>graph, strict (default), break the diet only: 23</title></path>
+<text x="571.3" y="149" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">23</text>
+<text x="320" y="179" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">graph, strict incl. diets</text>
+<text x="336.0" y="173" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0</text>
+<text x="336.0" y="189" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0</text>
+<text x="320" y="219" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">graph, trusting inferred facts</text>
+<path d="M330,202 h436.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-436.0 z" fill="#257de0"><title>graph, trusting inferred facts, contain the diner&#x27;s allergen: 43</title></path>
+<text x="776.0" y="213" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">43</text>
+<path d="M330,218 h323.4 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-323.4 z" fill="#f47230"><title>graph, trusting inferred facts, break the diet only: 32</title></path>
+<text x="663.4" y="229" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">32</text>
+<line x1="330" y1="70" x2="330" y2="238" stroke="#666666"/>
+<text x="16" y="268" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">Charleston, 338 diners, 144 requests from diners with a restriction; no model call at request time.</text></svg>

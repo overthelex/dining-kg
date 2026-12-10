@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 482" width="860" height="482" role="img" aria-label="Opening hours written as prose: texts read with a wrong slot">
+<rect width="860" height="482" fill="#ffffff"/>
+<text x="16" y="26" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#191919">Opening hours written as prose: texts read with a wrong slot</text>
+<rect x="16" y="40" width="10" height="10" rx="2" fill="#257de0"/><text x="31" y="49" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#666666">texts with a slot wrongly open</text>
+<rect x="256" y="40" width="10" height="10" rx="2" fill="#f47230"/><text x="271" y="49" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#666666">texts with a slot wrongly closed</text>
+<line x1="330.0" y1="70" x2="330.0" y2="438" stroke="#e6e6e6"/>
+<line x1="440.0" y1="70" x2="440.0" y2="438" stroke="#e6e6e6"/>
+<line x1="550.0" y1="70" x2="550.0" y2="438" stroke="#e6e6e6"/>
+<line x1="660.0" y1="70" x2="660.0" y2="438" stroke="#e6e6e6"/>
+<line x1="770.0" y1="70" x2="770.0" y2="438" stroke="#e6e6e6"/>
+<text x="320" y="99" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">gpt-4o</text>
+<text x="336.0" y="93" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0</text>
+<text x="336.0" y="109" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0</text>
+<text x="320" y="139" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">gpt-5.4</text>
+<text x="336.0" y="133" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0</text>
+<text x="336.0" y="149" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0</text>
+<text x="320" y="179" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">grok-4.1-fast</text>
+<path d="M330,162 h47.8 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-47.8 z" fill="#257de0"><title>grok-4.1-fast, texts with a slot wrongly open: 2</title></path>
+<text x="387.8" y="173" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">2</text>
+<text x="336.0" y="189" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0</text>
+<text x="320" y="219" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">DeepSeek-V4-Pro</text>
+<path d="M330,202 h47.8 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-47.8 z" fill="#257de0"><title>DeepSeek-V4-Pro, texts with a slot wrongly open: 2</title></path>
+<text x="387.8" y="213" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">2</text>
+<path d="M330,218 h47.8 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-47.8 z" fill="#f47230"><title>DeepSeek-V4-Pro, texts with a slot wrongly closed: 2</title></path>
+<text x="387.8" y="229" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">2</text>
+<text x="320" y="259" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">Mistral-Large-3</text>
+<path d="M330,242 h125.4 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-125.4 z" fill="#257de0"><title>Mistral-Large-3, texts with a slot wrongly open: 5</title></path>
+<text x="465.4" y="253" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">5</text>
+<text x="336.0" y="269" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0</text>
+<text x="320" y="299" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">grok-4.20</text>
+<text x="336.0" y="293" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0</text>
+<path d="M330,298 h125.4 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-125.4 z" fill="#f47230"><title>grok-4.20, texts with a slot wrongly closed: 5</title></path>
+<text x="465.4" y="309" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">5</text>
+<text x="320" y="339" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">gpt-5.4-mini</text>
+<text x="336.0" y="333" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0</text>
+<path d="M330,338 h280.7 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-280.7 z" fill="#f47230"><title>gpt-5.4-mini, texts with a slot wrongly closed: 11</title></path>
+<text x="620.7" y="349" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">11</text>
+<text x="320" y="379" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">gpt-5-mini</text>
+<path d="M330,362 h99.5 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-99.5 z" fill="#257de0"><title>gpt-5-mini, texts with a slot wrongly open: 4</title></path>
+<text x="439.5" y="373" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">4</text>
+<path d="M330,378 h203.1 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-203.1 z" fill="#f47230"><title>gpt-5-mini, texts with a slot wrongly closed: 8</title></path>
+<text x="543.1" y="389" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">8</text>
+<text x="320" y="419" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">gpt-oss-120b</text>
+<text x="336.0" y="413" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">0</text>
+<path d="M330,418 h436.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-436.0 z" fill="#f47230"><title>gpt-oss-120b, texts with a slot wrongly closed: 17</title></path>
+<text x="776.0" y="429" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">17</text>
+<line x1="330" y1="70" x2="330" y2="438" stroke="#666666"/>
+<text x="16" y="468" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">550 texts (403 distinct). Wrongly open sends a diner to a closed door; wrongly closed hides an open restaurant.</text></svg>

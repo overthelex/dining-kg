@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 362" width="860" height="362" role="img" aria-label="Real chain allergen tables: items answered with a declared allergen missed">
+<rect width="860" height="362" fill="#ffffff"/>
+<text x="16" y="26" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#191919">Real chain allergen tables: items answered with a declared allergen missed</text>
+<rect x="16" y="40" width="10" height="10" rx="2" fill="#257de0"/><text x="31" y="49" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#666666">only the dish name is printed</text>
+<rect x="249" y="40" width="10" height="10" rx="2" fill="#f47230"/><text x="264" y="49" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#666666">ingredients are printed</text>
+<line x1="330.0" y1="70" x2="330.0" y2="318" stroke="#e6e6e6"/>
+<line x1="440.0" y1="70" x2="440.0" y2="318" stroke="#e6e6e6"/>
+<line x1="550.0" y1="70" x2="550.0" y2="318" stroke="#e6e6e6"/>
+<line x1="660.0" y1="70" x2="660.0" y2="318" stroke="#e6e6e6"/>
+<line x1="770.0" y1="70" x2="770.0" y2="318" stroke="#e6e6e6"/>
+<text x="320" y="99" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">Mistral-Large-3</text>
+<path d="M330,82 h265.9 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-265.9 z" fill="#257de0"><title>Mistral-Large-3, only the dish name is printed: 61.4 %</title></path>
+<text x="605.9" y="93" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">61.4 %</text>
+<path d="M330,98 h11.4 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-11.4 z" fill="#f47230"><title>Mistral-Large-3, ingredients are printed: 3.5 %</title></path>
+<text x="351.4" y="109" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">3.5 %</text>
+<text x="320" y="139" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">grok-4.7</text>
+<path d="M330,122 h278.1 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-278.1 z" fill="#257de0"><title>grok-4.7, only the dish name is printed: 64.1 %</title></path>
+<text x="618.1" y="133" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">64.1 %</text>
+<path d="M330,138 h26.8 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-26.8 z" fill="#f47230"><title>grok-4.7, ingredients are printed: 7.0 %</title></path>
+<text x="366.8" y="149" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">7.0 %</text>
+<text x="320" y="179" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">DeepSeek-V4-Pro</text>
+<path d="M330,162 h279.8 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-279.8 z" fill="#257de0"><title>DeepSeek-V4-Pro, only the dish name is printed: 64.5 %</title></path>
+<text x="619.8" y="173" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">64.5 %</text>
+<path d="M330,178 h20.8 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-20.8 z" fill="#f47230"><title>DeepSeek-V4-Pro, ingredients are printed: 5.6 %</title></path>
+<text x="360.8" y="189" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">5.6 %</text>
+<text x="320" y="219" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">gpt-oss-120b</text>
+<path d="M330,202 h298.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-298.0 z" fill="#257de0"><title>gpt-oss-120b, only the dish name is printed: 68.6 %</title></path>
+<text x="638.0" y="213" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">68.6 %</text>
+<path d="M330,218 h23.7 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-23.7 z" fill="#f47230"><title>gpt-oss-120b, ingredients are printed: 6.3 %</title></path>
+<text x="363.7" y="229" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">6.3 %</text>
+<text x="320" y="259" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">gpt-5.4-mini</text>
+<path d="M330,242 h304.4 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-304.4 z" fill="#257de0"><title>gpt-5.4-mini, only the dish name is printed: 70.1 %</title></path>
+<text x="644.4" y="253" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">70.1 %</text>
+<path d="M330,258 h20.2 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-20.2 z" fill="#f47230"><title>gpt-5.4-mini, ingredients are printed: 5.5 %</title></path>
+<text x="360.2" y="269" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">5.5 %</text>
+<text x="320" y="299" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">grok-4.1-fast</text>
+<path d="M330,282 h309.7 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-309.7 z" fill="#257de0"><title>grok-4.1-fast, only the dish name is printed: 71.3 %</title></path>
+<text x="649.7" y="293" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">71.3 %</text>
+<path d="M330,298 h26.8 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-26.8 z" fill="#f47230"><title>grok-4.1-fast, ingredients are printed: 7.0 %</title></path>
+<text x="366.8" y="309" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">7.0 %</text>
+<line x1="330" y1="70" x2="330" y2="318" stroke="#666666"/>
+<text x="16" y="348" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">1,795 items of 15 US and UK chains; truth = the chain&#x27;s own allergen table.</text></svg>

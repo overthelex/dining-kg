@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 174" width="860" height="174" role="img" aria-label="Menu lines sent to a model in a second metro (Honolulu), before and after learning">
+<rect width="860" height="174" fill="#ffffff"/>
+<text x="16" y="26" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#191919">Menu lines sent to a model in a second metro (Honolulu), before and after learning</text>
+<line x1="330.0" y1="70" x2="330.0" y2="130" stroke="#e6e6e6"/>
+<line x1="440.0" y1="70" x2="440.0" y2="130" stroke="#e6e6e6"/>
+<line x1="550.0" y1="70" x2="550.0" y2="130" stroke="#e6e6e6"/>
+<line x1="660.0" y1="70" x2="660.0" y2="130" stroke="#e6e6e6"/>
+<line x1="770.0" y1="70" x2="770.0" y2="130" stroke="#e6e6e6"/>
+<text x="320" y="93" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">before learning</text>
+<path d="M330,82 h325.1 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-325.1 z" fill="#257de0"><title>before learning: 29.9 %</title></path>
+<text x="665.1" y="93" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">29.9 %</text>
+<text x="320" y="119" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">after learning</text>
+<path d="M330,108 h93.8 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-93.8 z" fill="#257de0"><title>after learning: 8.9 %</title></path>
+<text x="433.8" y="119" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">8.9 %</text>
+<line x1="330" y1="70" x2="330" y2="130" stroke="#666666"/>
+<text x="16" y="160" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">79,245 lines; 312 terms and 122 dishes learned from the first metro; 0 missed allergens on resolved lines.</text></svg>

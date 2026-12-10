@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 226" width="860" height="226" role="img" aria-label="Where 3,092,285 menu lines are settled">
+<rect width="860" height="226" fill="#ffffff"/>
+<text x="16" y="26" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#191919">Where 3,092,285 menu lines are settled</text>
+<line x1="330.0" y1="70" x2="330.0" y2="182" stroke="#e6e6e6"/>
+<line x1="440.0" y1="70" x2="440.0" y2="182" stroke="#e6e6e6"/>
+<line x1="550.0" y1="70" x2="550.0" y2="182" stroke="#e6e6e6"/>
+<line x1="660.0" y1="70" x2="660.0" y2="182" stroke="#e6e6e6"/>
+<line x1="770.0" y1="70" x2="770.0" y2="182" stroke="#e6e6e6"/>
+<text x="320" y="93" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">settled by the parser, no model</text>
+<path d="M330,82 h307.1 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-307.1 z" fill="#257de0"><title>settled by the parser, no model: 70.7 %</title></path>
+<text x="647.1" y="93" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">70.7 %</text>
+<text x="320" y="119" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">to a model: a word not in the ontology</text>
+<path d="M330,108 h58.9 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-58.9 z" fill="#257de0"><title>to a model: a word not in the ontology: 14.3 %</title></path>
+<text x="398.9" y="119" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">14.3 %</text>
+<text x="320" y="145" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">to a model: a dish name not known</text>
+<path d="M330,134 h50.2 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-50.2 z" fill="#257de0"><title>to a model: a dish name not known: 12.3 %</title></path>
+<text x="390.2" y="145" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">12.3 %</text>
+<text x="320" y="171" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">to a model: unknown word, allergens declared</text>
+<path d="M330,160 h7.8 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-7.8 z" fill="#257de0"><title>to a model: unknown word, allergens declared: 2.7 %</title></path>
+<text x="347.8" y="171" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">2.7 %</text>
+<line x1="330" y1="70" x2="330" y2="182" stroke="#666666"/>
+<text x="16" y="212" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">Whole synthetic world. Parser: 0 resolved lines with a missed allergen, 34 microseconds per line.</text></svg>

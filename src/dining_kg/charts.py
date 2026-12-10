@@ -1,4 +1,4 @@
-"""Static SVG charts for docs/ab-test.md, drawn from results/ab_metro.json and results/ab_chains.json.
+"""Static SVG charts for the docs, drawn from results/*.json (docs/charts.md, docs/ab-test.md).
 
 Plain SVG written by hand (no plotting dependency): horizontal bars, one measure per chart,
 colour = which arm (knowledge graph or model without it), every bar labelled with its value."""
@@ -15,7 +15,8 @@ W, LEFT, RIGHT, ROW, BAR = 860, 330, 90, 26, 14
 FONT = "font-family=\"-apple-system,'Segoe UI',Helvetica,Arial,sans-serif\""
 
 
-def hbar(path: Path, title: str, note: str, rows: list[tuple[str, float | None, str, str]], vmax: float | None = None):
+def hbar(path: Path, title: str, note: str, rows: list[tuple[str, float | None, str, str]], vmax: float | None = None,
+         legend: bool = True):
     """rows: (label, value, arm 'A'|'B', printed value). A value of None draws no bar ("not measured")."""
     vmax = vmax or max([v for _, v, _, _ in rows if v] + [1e-9]) * 1.0
     top, plot = 78, W - LEFT - RIGHT
@@ -25,7 +26,7 @@ def hbar(path: Path, title: str, note: str, rows: list[tuple[str, float | None, 
          f'<text x="16" y="26" {FONT} font-size="15" font-weight="600" fill="{TEXT}">{escape(title)}</text>']
     x = 16
     for arm in ("A", "B"):
-        if any(r[2] == arm for r in rows):
+        if legend and any(r[2] == arm for r in rows):
             o.append(f'<rect x="{x}" y="40" width="10" height="10" rx="2" fill="{COLOR[arm]}"/>'
                      f'<text x="{x + 15}" y="49" {FONT} font-size="12" fill="{MUTED}">{LEGEND[arm]}</text>')
             x += 160
@@ -44,6 +45,233 @@ def hbar(path: Path, title: str, note: str, rows: list[tuple[str, float | None, 
     o.append(f'<line x1="{LEFT}" y1="{top - 8}" x2="{LEFT}" y2="{top + ROW * len(rows)}" stroke="{MUTED}"/>')
     o.append(f'<text x="16" y="{h - 14}" {FONT} font-size="11" fill="{MUTED}">{escape(note)}</text></svg>')
     path.write_text("\n".join(o) + "\n")
+
+
+
+S1, S2 = "#257de0", "#f47230"
+
+
+def _frame(title: str, h: int, legend: list[tuple[str, str]] = ()) -> list[str]:
+    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {h}" width="{W}" height="{h}" role="img" '
+         f'aria-label="{escape(title)}">', f'<rect width="{W}" height="{h}" fill="{SURFACE}"/>',
+         f'<text x="16" y="26" {FONT} font-size="15" font-weight="600" fill="{TEXT}">{escape(title)}</text>']
+    x = 16
+    for color, name in legend:
+        o.append(f'<rect x="{x}" y="40" width="10" height="10" rx="2" fill="{color}"/>'
+                 f'<text x="{x + 15}" y="49" {FONT} font-size="12" fill="{MUTED}">{escape(name)}</text>')
+        x += 30 + 7 * len(name)
+    return o
+
+
+def _note(o: list[str], h: int, note: str, path: Path):
+    o.append(f'<text x="16" y="{h - 14}" {FONT} font-size="11" fill="{MUTED}">{escape(note)}</text></svg>')
+    path.write_text("\n".join(o) + "\n")
+
+
+def grouped(path: Path, title: str, note: str, series: tuple[str, str], rows: list[tuple[str, float, float, str, str]],
+            vmax: float | None = None):
+    """Two bars per row. rows: (label, value 1, value 2, printed 1, printed 2)."""
+    vmax = vmax or max(max(a, b) for _, a, b, _, _ in rows) or 1e-9
+    top, plot, rh = 78, W - LEFT - RIGHT, 40
+    h = top + rh * len(rows) + 44
+    o = _frame(title, h, [(S1, series[0]), (S2, series[1])])
+    for i in range(5):
+        gx = LEFT + plot * i / 4
+        o.append(f'<line x1="{gx:.1f}" y1="{top - 8}" x2="{gx:.1f}" y2="{top + rh * len(rows)}" stroke="{GRID}"/>')
+    for i, (label, a, b, sa, sb) in enumerate(rows):
+        y = top + rh * i
+        o.append(f'<text x="{LEFT - 10}" y="{y + 21}" text-anchor="end" {FONT} font-size="12" fill="{TEXT}">{escape(label)}</text>')
+        for k, (v, shown, color, name) in enumerate(((a, sa, S1, series[0]), (b, sb, S2, series[1]))):
+            yy, w = y + 4 + 16 * k, 0.0
+            if v:
+                w = max(5.0, plot * min(v, vmax) / vmax)
+                o.append(f'<path d="M{LEFT},{yy} h{w - 4:.1f} a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-{w - 4:.1f} z" fill="{color}">'
+                         f'<title>{escape(label)}, {escape(name)}: {escape(shown)}</title></path>')
+            o.append(f'<text x="{LEFT + w + 6:.1f}" y="{yy + 11}" {FONT} font-size="11" fill="{TEXT}">{escape(shown)}</text>')
+    o.append(f'<line x1="{LEFT}" y1="{top - 8}" x2="{LEFT}" y2="{top + rh * len(rows)}" stroke="{MUTED}"/>')
+    _note(o, h, note, path)
+
+
+def interval(path: Path, title: str, note: str, rows: list[tuple[str, float, float, float]], vmax: float):
+    """A dot with its 95 % interval per row. rows: (label, value, low, high), all shares."""
+    top, plot = 62, W - LEFT - RIGHT
+    h = top + ROW * len(rows) + 62
+    o = _frame(title, h)
+    X = lambda v: LEFT + plot * v / vmax
+    for i in range(6):
+        v = vmax * i / 5
+        o.append(f'<line x1="{X(v):.1f}" y1="{top - 8}" x2="{X(v):.1f}" y2="{top + ROW * len(rows)}" stroke="{GRID}"/>'
+                 f'<text x="{X(v):.1f}" y="{top + ROW * len(rows) + 16}" text-anchor="middle" {FONT} font-size="11" '
+                 f'fill="{MUTED}">{v * 100:.0f} %</text>')
+    for i, (label, v, lo, hi) in enumerate(rows):
+        y = top + ROW * i + 11
+        o.append(f'<text x="{LEFT - 10}" y="{y + 4}" text-anchor="end" {FONT} font-size="12" fill="{TEXT}">{escape(label)}</text>'
+                 f'<line x1="{X(lo):.1f}" y1="{y}" x2="{X(hi):.1f}" y2="{y}" stroke="{S1}" stroke-width="2"/>'
+                 f'<circle cx="{X(v):.1f}" cy="{y}" r="5" fill="{S1}" stroke="{SURFACE}" stroke-width="2">'
+                 f'<title>{escape(label)}: {v * 100:.1f} % ({lo * 100:.1f}–{hi * 100:.1f})</title></circle>'
+                 f'<text x="{X(hi) + 8:.1f}" y="{y + 4}" {FONT} font-size="12" fill="{TEXT}">{v * 100:.1f} %</text>')
+    _note(o, h, note, path)
+
+
+def lines(path: Path, title: str, note: str, xs: list[float], series: list[tuple[str, list[float]]], xlabel: str,
+          ymax: float):
+    """Up to two lines over the same x values; y values are shares."""
+    left, top, ph, pw = 60, 70, 250, W - 60 - 210
+    h = top + ph + 78
+    o = _frame(title, h)
+    X = lambda v: left + pw * v / max(xs)
+    Y = lambda v: top + ph * (1 - v / ymax)
+    for i in range(5):
+        v = ymax * i / 4
+        o.append(f'<line x1="{left}" y1="{Y(v):.1f}" x2="{left + pw}" y2="{Y(v):.1f}" stroke="{GRID}"/>'
+                 f'<text x="{left - 8}" y="{Y(v) + 4:.1f}" text-anchor="end" {FONT} font-size="11" fill="{MUTED}">{v * 100:.0f} %</text>')
+    for x in xs:
+        if x in (xs[0], xs[-1]) or x >= max(xs) / 8:
+            o.append(f'<text x="{X(x):.1f}" y="{top + ph + 16}" text-anchor="middle" {FONT} font-size="11" fill="{MUTED}">{x:,.0f}</text>')
+    o.append(f'<text x="{left + pw / 2:.1f}" y="{top + ph + 36}" text-anchor="middle" {FONT} font-size="11" fill="{MUTED}">{escape(xlabel)}</text>')
+    for (name, ys), color in zip(series, (S1, S2)):
+        pts = " ".join(f"{X(x):.1f},{Y(y):.1f}" for x, y in zip(xs, ys))
+        o.append(f'<polyline points="{pts}" fill="none" stroke="{color}" stroke-width="2" stroke-linejoin="round"/>')
+        for x, y in zip(xs, ys):
+            o.append(f'<circle cx="{X(x):.1f}" cy="{Y(y):.1f}" r="4" fill="{color}" stroke="{SURFACE}" stroke-width="2">'
+                     f'<title>{escape(name)}, {x:,.0f}: {y * 100:.1f} %</title></circle>')
+        o.append(f'<text x="{X(xs[-1]) + 10:.1f}" y="{Y(ys[-1]) - 2:.1f}" {FONT} font-size="12" fill="{TEXT}">{escape(name)}</text>'
+                 f'<text x="{X(xs[-1]) + 10:.1f}" y="{Y(ys[-1]) + 13:.1f}" {FONT} font-size="12" font-weight="600" fill="{TEXT}">{ys[-1] * 100:.1f} %</text>')
+    _note(o, h, note, path)
+
+
+def scatter(path: Path, title: str, note: str, pts: list[tuple[str, float, float]], xlabel: str, ylabel: str,
+            xmax: float, ymax: float):
+    """One labelled dot per model. pts: (label, x in USD, y as a share)."""
+    left, top, ph, pw = 60, 70, 280, W - 60 - 170
+    h = top + ph + 78
+    o = _frame(title, h)
+    X = lambda v: left + pw * v / xmax
+    Y = lambda v: top + ph * (1 - v / ymax)
+    for i in range(5):
+        v = ymax * i / 4
+        o.append(f'<line x1="{left}" y1="{Y(v):.1f}" x2="{left + pw}" y2="{Y(v):.1f}" stroke="{GRID}"/>'
+                 f'<text x="{left - 8}" y="{Y(v) + 4:.1f}" text-anchor="end" {FONT} font-size="11" fill="{MUTED}">{v * 100:.0f} %</text>')
+        x = xmax * i / 4
+        o.append(f'<text x="{X(x):.1f}" y="{top + ph + 16}" text-anchor="middle" {FONT} font-size="11" fill="{MUTED}">${x:.2f}</text>')
+    o.append(f'<text x="{left + pw / 2:.1f}" y="{top + ph + 36}" text-anchor="middle" {FONT} font-size="11" fill="{MUTED}">{escape(xlabel)}</text>'
+             f'<text x="{left}" y="{top - 12}" {FONT} font-size="11" fill="{MUTED}">{escape(ylabel)}</text>')
+    for label, x, y in pts:
+        o.append(f'<circle cx="{X(x):.1f}" cy="{Y(y):.1f}" r="5" fill="{S1}" stroke="{SURFACE}" stroke-width="2">'
+                 f'<title>{escape(label)}: ${x:.2f}, {y * 100:.1f} %</title></circle>'
+                 f'<text x="{X(x) + 9:.1f}" y="{Y(y) + 4:.1f}" {FONT} font-size="12" fill="{TEXT}">{escape(label)}</text>')
+    _note(o, h, note, path)
+
+
+def _m(name: str) -> str:
+    return name.replace("-non-reasoning", "").replace("-2024-11-20", "").replace("grok-4-1-fast", "grok-4.1-fast").replace("grok-4-20", "grok-4.20")
+
+
+def build_bench(results: Path = Path("results"), out: Path = Path("docs/img")) -> list[Path]:
+    """Charts of what the graph does and of the model benchmarks."""
+    out.mkdir(parents=True, exist_ok=True)
+    L = lambda f: json.loads((results / f).read_text())
+    made = []
+
+    def add(name):
+        made.append(out / name)
+        return out / name
+
+    # ---- what the graph does -----------------------------------------------------------------------
+    p = L("parser.json")
+    st = p["status_share"]
+    names = {"resolved": "settled by the parser, no model", "escalate:unknown_term": "to a model: a word not in the ontology",
+             "escalate:unknown_dish": "to a model: a dish name not known",
+             "escalate:unknown_term+declared": "to a model: unknown word, allergens declared"}
+    hbar(add("kg_parser_share.svg"), f"Where {p['lines']:,} menu lines are settled",
+         f"Whole synthetic world. Parser: {p['resolved_lines_with_missed_allergen']} resolved lines with a missed allergen, "
+         f"{p['microseconds_per_line']:.0f} microseconds per line.",
+         [(names.get(k, k), v, "A", pct(v)) for k, v in sorted(st.items(), key=lambda kv: -kv[1])], 1.0, legend=False)
+    d = L("delta.json")
+    steps = [("menu lines changed", d["lines_changed"]), ("of them: text is new (not a price change)", d["lines_needing_parse"]),
+             ("of them: need a model", d["lines_needing_llm"])]
+    hbar(add("kg_daily_change.svg"), "One day of menu changes: how little reaches a model",
+         f"{d['restaurants_changed']:,} of {d['restaurants']:,} restaurants changed their menu that day; "
+         f"{d['llm_calls_per_changed_line']:.3f} model calls per changed line.",
+         [(n, v, "A", f"{v:,}") for n, v in steps], d["lines_changed"] * 1.05, legend=False)
+    c = L("coverage.json")["curve"]
+    lines(add("kg_learning_curve.svg"), "Real US menus: what the parser can read as it learns from model answers",
+          "300 held-out restaurants, 16,479 lines (allmenus dataset). Terms and dishes the model explained are added to the ontology.",
+          [x["restaurants_learned_from"] for x in c],
+          [("dish name known", [x["dish_name_known_share"] for x in c]),
+           ("line fully read by the parser", [x["resolved_share"] for x in c])],
+          "restaurants the ontology has learned from", 0.8)
+    e = L("e2e.json")
+    v = e["variants"]
+    order = [("oracle_ground_truth", "ground truth (upper bound)"), ("parser+gpt-oss-120b", "graph, strict (default)"),
+             ("parser+gpt-oss-120b_strict_diets", "graph, strict incl. diets"),
+             ("parser+gpt-oss-120b_trust_inferred", "graph, trusting inferred facts")]
+    note = f"{e['metro']}, {e['users']} diners, {v['parser+gpt-oss-120b']['restricted_requests']} requests from diners with a restriction; no model call at request time."
+    grouped(add("kg_e2e_violations.svg"), "Dishes shown to restricted diners that break the restriction", note,
+            ("contain the diner's allergen", "break the diet only"),
+            [(n, v[k]["of_which_allergen"], v[k]["unsafe_dishes_shown"] - v[k]["of_which_allergen"],
+              str(v[k]["of_which_allergen"]), str(v[k]["unsafe_dishes_shown"] - v[k]["of_which_allergen"])) for k, n in order])
+    grouped(add("kg_e2e_hit.svg"), "A held-out visit of the diner is in the top 10", note,
+            ("with the diner's history", "without history"),
+            [(n, v[k]["hit_at_10_holdout"], v[k]["hit_at_10_no_history_baseline"], pct(v[k]["hit_at_10_holdout"]),
+              pct(v[k]["hit_at_10_no_history_baseline"])) for k, n in order], 1.0)
+    rows = []
+    for f, share in (("il0", "0 %"), ("il15", "15 %"), ("il30", "30 %")):
+        x = L(f"e2e_real_world_{f}.json")["variants"]["parser+gpt-oss-120b"]
+        rows.append((f"{share} of restaurants print ingredients", x["safe_choice_kept_share"], x["no_confirmed_restaurant_share"],
+                     pct(x["safe_choice_kept_share"]), pct(x["no_confirmed_restaurant_share"])))
+    grouped(add("kg_ingredient_lists.svg"), "Strict mode: what an allergic diner still gets as restaurants print ingredient lists",
+            "Same metro, three synthetic worlds. Allergy violations are 0 in all three.",
+            ("truly safe dishes still visible", "requests with no confirmed restaurant"), rows, 1.0)
+    nr = e["new_restaurants"]
+    grouped(add("kg_new_places.svg"), "Diners for whom a never-visited held-out restaurant is in the list",
+            f"{nr['diners_with_a_new_held_out_restaurant']} diners; {pct(nr['new_share_of_held_out_restaurants'])} of held-out restaurants are new to the diner.",
+            ("top 10", "top 30"),
+            [(k, nr[k]["top_10"]["diners_with_a_hit_share"], nr[k]["top_30"]["diners_with_a_hit_share"],
+              pct(nr[k]["top_10"]["diners_with_a_hit_share"]), pct(nr[k]["top_30"]["diners_with_a_hit_share"]))
+             for k in ("profile", "profile, only new places", "no profile, only new places", "no profile")], 1.0)
+    ll = next(iter(e["learning_loop"].values()))
+    hbar(add("kg_learning_loop.svg"), f"Menu lines sent to a model in a second metro ({ll['metro']}), before and after learning",
+         f"{ll['lines']:,} lines; {ll['promoted']['terms']} terms and {ll['promoted']['dishes']} dishes learned from the first metro; "
+         f"{ll['after']['resolved_lines_with_missed_allergen']} missed allergens on resolved lines.",
+         [("before learning", ll["before"]["escalated_share"], "A", pct(ll["before"]["escalated_share"])),
+          ("after learning", ll["after"]["escalated_share"], "A", pct(ll["after"]["escalated_share"]))], 0.4, legend=False)
+
+    # ---- model benchmarks --------------------------------------------------------------------------
+    m = L("menu_n2000.json")["models"]
+    ms = sorted(m, key=lambda k: m[k]["missed_share_when_recipe_knowledge_needed"])
+    interval(add("models_menu_missed.svg"), "Menu lines that leave ingredients out: answers with a missed allergen (95 % interval)",
+             "2,000 synthetic lines the parser escalated. When every ingredient is printed all six models miss 0–0.2 %.",
+             [(_m(k), m[k]["missed_share_when_recipe_knowledge_needed"], *m[k]["missed_recipe_ci95"]) for k in ms], 0.25)
+    scatter(add("models_menu_price.svg"), "Menu lines: price against missed allergens",
+            "Same 2,000 lines. Lower and further left is better; price is per 1,000 lines, one line per call.",
+            [(_m(k), m[k]["usd_per_1000_lines"], m[k]["missed_share_when_recipe_knowledge_needed"]) for k in ms],
+            "USD per 1,000 menu lines", "missed an allergen, ingredients left out", 3.6, 0.24)
+    g = L("gold.json")
+    gm = {k: x for k, x in g["models"].items() if "per call" not in k}
+    gs = sorted(gm, key=lambda k: gm[k]["name_only"]["items_with_missed_allergen_share"])
+    grouped(add("models_chain_tables.svg"), "Real chain allergen tables: items answered with a declared allergen missed",
+            f"{g['items']:,} items of 15 US and UK chains; truth = the chain's own allergen table.",
+            ("only the dish name is printed", "ingredients are printed"),
+            [(_m(k), gm[k]["name_only"]["items_with_missed_allergen_share"], gm[k]["with_description"]["items_with_missed_allergen_share"],
+              pct(gm[k]["name_only"]["items_with_missed_allergen_share"]), pct(gm[k]["with_description"]["items_with_missed_allergen_share"]))
+             for k in gs], 1.0)
+    hm = L("hours_model.json")
+    hs = sorted(hm["models"], key=lambda k: (hm["models"][k]["all"]["texts_with_wrongly_open_slot"]
+                                             + hm["models"][k]["all"]["texts_with_wrongly_closed_slot"]))
+    grouped(add("models_hours.svg"), "Opening hours written as prose: texts read with a wrong slot",
+            f"{hm['n']} texts ({hm['distinct_texts']} distinct). Wrongly open sends a diner to a closed door; wrongly closed hides an open restaurant.",
+            ("texts with a slot wrongly open", "texts with a slot wrongly closed"),
+            [(_m(k), hm["models"][k]["all"]["texts_with_wrongly_open_slot"], hm["models"][k]["all"]["texts_with_wrongly_closed_slot"],
+              str(hm["models"][k]["all"]["texts_with_wrongly_open_slot"]), str(hm["models"][k]["all"]["texts_with_wrongly_closed_slot"]))
+             for k in hs])
+    q = L("query.json")["models"]
+    qs = sorted(q, key=lambda k: -q[k]["all_requests"]["exact_intent_share"])
+    hbar(add("models_requests.svg"), "Free-text requests: the whole intent read exactly",
+         "All fields right at once: cuisines, diets, allergens to exclude, price limit, radius, sort order.",
+         [(_m(k), q[k]["all_requests"]["exact_intent_share"], "A", pct(q[k]["all_requests"]["exact_intent_share"])) for k in qs],
+         1.0, legend=False)
+    return made
 
 
 def _label(name: str) -> str:

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 200" width="860" height="200" role="img" aria-label="One day of menu changes: how little reaches a model">
+<rect width="860" height="200" fill="#ffffff"/>
+<text x="16" y="26" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#191919">One day of menu changes: how little reaches a model</text>
+<line x1="330.0" y1="70" x2="330.0" y2="156" stroke="#e6e6e6"/>
+<line x1="440.0" y1="70" x2="440.0" y2="156" stroke="#e6e6e6"/>
+<line x1="550.0" y1="70" x2="550.0" y2="156" stroke="#e6e6e6"/>
+<line x1="660.0" y1="70" x2="660.0" y2="156" stroke="#e6e6e6"/>
+<line x1="770.0" y1="70" x2="770.0" y2="156" stroke="#e6e6e6"/>
+<text x="320" y="93" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">menu lines changed</text>
+<path d="M330,82 h415.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-415.0 z" fill="#257de0"><title>menu lines changed: 8,004</title></path>
+<text x="755.0" y="93" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">8,004</text>
+<text x="320" y="119" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">of them: text is new (not a price change)</text>
+<path d="M330,108 h72.6 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-72.6 z" fill="#257de0"><title>of them: text is new (not a price change): 1,463</title></path>
+<text x="412.6" y="119" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">1,463</text>
+<text x="320" y="145" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">of them: need a model</text>
+<path d="M330,134 h26.3 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-26.3 z" fill="#257de0"><title>of them: need a model: 578</title></path>
+<text x="366.3" y="145" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#191919">578</text>
+<line x1="330" y1="70" x2="330" y2="156" stroke="#666666"/>
+<text x="16" y="186" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">3,188 of 106,279 restaurants changed their menu that day; 0.072 model calls per changed line.</text></svg>
