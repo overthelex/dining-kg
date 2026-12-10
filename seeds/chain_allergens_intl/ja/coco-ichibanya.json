@@ -1,0 +1,2166 @@
+{
+ "chain": "CoCo Ichibanya (カレーハウスCoCo壱番屋)",
+ "country": "JP",
+ "language": "ja",
+ "cuisine": "Japanese curry",
+ "source_url": "https://www.ichibanya.co.jp/menu/pdf/allergy.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "2026年12月1日 現在",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "buckwheat"
+ ],
+ "legend": "PDF linked from https://www.ichibanya.co.jp/menu/ (ココイチ アレルギー情報). 28 columns = 8 特定原材料 + 20 特定原材料に準ずるもの; every cell is filled. Legend as printed (the legend box and the date are a picture in the PDF, read from the rendered page): '●：原材料に使用(含有)しているもの', '○：ポークソースの原材料に使用(含有)しているもの', '◎：甘口ポークソースの原材料に使用(含有)しているもの', '▲：工場で製造ラインを共有している製品の原材料に含まれるもの', '—：原材料に使用(含有)していないもの'. Mapping: ●/○/◎ (alone or combined, e.g. '●○', '▲○') -> contains; ▲ alone -> may_contain (shared factory line). Curry dishes are listed 'ポークソースをベースとした場合' (with the default pork sauce), kept in the category. General notes printed: '揚げ物は全て同じフライヤーの油で揚げています' (all fried items share one fryer) - not marked per item. Rows with '不明' (unknown) cells and the ドリンク section were left out. name_en is the English name printed next to the Japanese one in the same PDF. Notes printed under a name ('* ... は含みません') are kept in raw. The category '麺類' above the two '特定原材料を使用していないカレー' rows is as printed in the source. Non-id columns marked '▲' appear in other as '<gloss> (may contain)'.",
+ "column_names": {
+  "卵": "egg",
+  "乳": "milk",
+  "小麦": "gluten",
+  "そば": "buckwheat",
+  "落花生(ピーナッツ)": "peanut",
+  "えび": "crustacean",
+  "かに": "crustacean",
+  "くるみ": "tree_nut",
+  "あわび": "mollusc",
+  "いか": "mollusc",
+  "いくら": "fish",
+  "オレンジ": "other:orange",
+  "キウイフルーツ": "other:kiwi",
+  "牛肉": "other:beef",
+  "さけ": "fish",
+  "さば": "fish",
+  "大豆": "soy",
+  "鶏肉": "other:chicken",
+  "豚肉": "other:pork",
+  "マカダミアナッツ": "tree_nut",
+  "もも": "other:peach",
+  "やまいも": "other:yam",
+  "りんご": "other:apple",
+  "ゼラチン": "other:gelatin",
+  "バナナ": "other:banana",
+  "ごま": "sesame",
+  "カシューナッツ": "tree_nut",
+  "アーモンド": "tree_nut"
+ },
+ "items": [
+  {
+   "category": "基本ソース",
+   "name": "ポークソース",
+   "name_en": "Pork curry sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "ポークソース | Pork curry sauce | 乳=○; 小麦=○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "基本ソース",
+   "name": "甘口ポークソース",
+   "name_en": "Mild pork curry sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "banana"
+   ],
+   "raw": "甘口ポークソース | Mild pork curry sauce | 乳=◎; 小麦=◎; 落花生(ピーナッツ)=◎; 牛肉=◎; 大豆=◎; 鶏肉=◎; 豚肉=◎; りんご=◎; バナナ=◎"
+  },
+  {
+   "category": "基本ソース",
+   "name": "ビーフソース",
+   "name_en": "Beef curry sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "ビーフソース | Beef curry sauce | 乳=●; 小麦=●; 落花生(ピーナッツ)=●; 牛肉=●; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●"
+  },
+  {
+   "category": "基本ソース",
+   "name": "ココイチベジソース",
+   "name_en": "CoCoICHI vegetarian curry sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "other": [],
+   "raw": "ココイチベジソース | CoCoICHI vegetarian curry sauce | 乳=▲; 小麦=●; 大豆=●; ごま=●"
+  },
+  {
+   "category": "ライス",
+   "name": "ライス",
+   "name_en": "Rice",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "ライス | Rice | "
+  },
+  {
+   "category": "数量限定(なくなり次第終了) / * ポークソースをベースとした場合",
+   "name": "手仕込デミオムチキンカツカレー",
+   "name_en": "Hand-made chicken cutlet and demi- glace omelet curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "fish",
+    "sesame"
+   ],
+   "other": [
+    "orange (may contain)",
+    "beef",
+    "chicken",
+    "pork",
+    "yam (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "手仕込デミオムチキンカツカレー | Hand-made chicken cutlet and demi- glace omelet curry | 卵=●; 乳=●○; 小麦=●○; 落花生(ピーナッツ)=○; オレンジ=▲; 牛肉=●○; さば=▲; 大豆=●○; 鶏肉=●○; 豚肉=●○; やまいも=▲; りんご=▲○; ゼラチン=▲; ごま=▲; アーモンド=▲"
+  },
+  {
+   "category": "期間限定(なくなり次第終了)",
+   "name": "ローストチキンスープカレー",
+   "name_en": "Roast chicken soup curry (with rice)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "ローストチキンスープカレー | Roast chicken soup curry (with rice) | 乳=▲; 小麦=●; 大豆=●; 鶏肉=●; ごま=●"
+  },
+  {
+   "category": "期間限定(なくなり次第終了)",
+   "name": "ベーススープカレー",
+   "name_en": "Base soup curry (with rice)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "other": [],
+   "raw": "ベーススープカレー | Base soup curry (with rice) | 乳=▲; 小麦=●; 大豆=●; ごま=●"
+  },
+  {
+   "category": "期間限定(なくなり次第終了)",
+   "name": "ローストチキン4個",
+   "name_en": "Roast chicken 4 pieces",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken"
+   ],
+   "raw": "ローストチキン4個 | Roast chicken 4 pieces | 小麦=●; 大豆=●; 鶏肉=●"
+  },
+  {
+   "category": "数量限定(なくなり次第終了)",
+   "name": "もちっと揚げあんぱん",
+   "name_en": "Deep-fried anpan (sweet red bean bun)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "もちっと揚げあんぱん | Deep-fried anpan (sweet red bean bun) | 卵=●; 乳=●; 小麦=●; 牛肉=▲; 大豆=●; ゼラチン=▲"
+  },
+  {
+   "category": "期間限定(なくなり次第終了) / * ポークソースをベースとした場合",
+   "name": "手仕込チキンカツカレー",
+   "name_en": "Hand-made chicken cutlet curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "fish",
+    "sesame"
+   ],
+   "other": [
+    "orange (may contain)",
+    "beef",
+    "chicken",
+    "pork",
+    "yam (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "手仕込チキンカツカレー | Hand-made chicken cutlet curry | 卵=●; 乳=●○; 小麦=●○; 落花生(ピーナッツ)=○; オレンジ=▲; 牛肉=▲○; さば=▲; 大豆=●○; 鶏肉=●○; 豚肉=▲○; やまいも=▲; りんご=▲○; ゼラチン=▲; ごま=▲; アーモンド=▲ | note: *「芳醇ソース」は含みません。別表でご確認ください。"
+  },
+  {
+   "category": "期間限定(なくなり次第終了) / * ポークソースをベースとした場合",
+   "name": "カキフライカレー",
+   "name_en": "Fried oyster curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "カキフライカレー | Fried oyster curry | 卵=●; 乳=●○; 小麦=●○; 落花生(ピーナッツ)=○; かに=▲; 牛肉=○; 大豆=●○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "期間限定(なくなり次第終了)",
+   "name": "2個カキフライ",
+   "name_en": "2 pieces of fried oyster",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [],
+   "raw": "2個カキフライ | 2 pieces of fried oyster | 卵=●; 乳=●; 小麦=●; かに=▲; 大豆=●"
+  },
+  {
+   "category": "肉類のカレー / * ポークソースをベースとした場合",
+   "name": "チキンにこみカレー",
+   "name_en": "Stewed chicken curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "チキンにこみカレー | Stewed chicken curry | 乳=○; 小麦=●○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=○; 鶏肉=●○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "肉類のカレー / * ポークソースをベースとした場合",
+   "name": "フライドチキン(5個)カレー",
+   "name_en": "Fried chicken (5 pieces) curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "フライドチキン(5個)カレー | Fried chicken (5 pieces) curry | 乳=○; 小麦=●○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=●○; 鶏肉=●○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "肉類のカレー / * ポークソースをベースとした場合",
+   "name": "ハンバーグ(2個)カレー",
+   "name_en": "Hamburger (2 pieces) curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin"
+   ],
+   "raw": "ハンバーグ(2個)カレー | Hamburger (2 pieces) curry | 卵=●; 乳=●○; 小麦=●○; 落花生(ピーナッツ)=○; 牛肉=●○; 大豆=●○; 鶏肉=○; 豚肉=●○; りんご=○; ゼラチン=●"
+  },
+  {
+   "category": "肉類のカレー / * ポークソースをベースとした場合",
+   "name": "豚しゃぶカレー",
+   "name_en": "Thin-sliced pork curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "豚しゃぶカレー | Thin-sliced pork curry | 乳=○; 小麦=○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=●○; りんご=○"
+  },
+  {
+   "category": "肉類のカレー / * ポークソースをベースとした場合",
+   "name": "メンチカツカレー",
+   "name_en": "Minced meat cutlet curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "fish",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "orange (may contain)",
+    "beef",
+    "chicken",
+    "pork",
+    "peach (may contain)",
+    "yam (may contain)",
+    "apple",
+    "gelatin"
+   ],
+   "raw": "メンチカツカレー | Minced meat cutlet curry | 卵=●; 乳=●○; 小麦=●○; 落花生(ピーナッツ)=○; いか=▲; オレンジ=▲; 牛肉=●○; さけ=▲; さば=▲; 大豆=●○; 鶏肉=●○; 豚肉=●○; もも=▲; やまいも=▲; りんご=▲○; ゼラチン=●; ごま=▲"
+  },
+  {
+   "category": "肉類のカレー / * ポークソースをベースとした場合",
+   "name": "ソーセージ(4本)カレー",
+   "name_en": "Sausage (4 pieces) curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "ソーセージ(4本)カレー | Sausage (4 pieces) curry | 乳=○; 小麦=○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=●○; りんご=○"
+  },
+  {
+   "category": "肉類のカレー / * ポークソースをベースとした場合",
+   "name": "チキンカツカレー",
+   "name_en": "Chicken cutlet curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "fish",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "orange (may contain)",
+    "beef",
+    "chicken",
+    "pork",
+    "peach (may contain)",
+    "yam (may contain)",
+    "apple",
+    "gelatin"
+   ],
+   "raw": "チキンカツカレー | Chicken cutlet curry | 卵=●; 乳=●○; 小麦=●○; 落花生(ピーナッツ)=○; いか=▲; オレンジ=▲; 牛肉=▲○; さけ=▲; さば=▲; 大豆=●○; 鶏肉=●○; 豚肉=▲○; もも=▲; やまいも=▲; りんご=▲○; ゼラチン=●; ごま=▲"
+  },
+  {
+   "category": "肉類のカレー / * ポークソースをベースとした場合",
+   "name": "パリパリチキンカレー",
+   "name_en": "Lightly crisped chicken curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "パリパリチキンカレー | Lightly crisped chicken curry | 卵=●; 乳=○; 小麦=●○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=●○; 鶏肉=●○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "肉類のカレー / * ポークソースをベースとした場合",
+   "name": "ロースカツカレー",
+   "name_en": "Pork cutlet curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "orange (may contain)",
+    "beef",
+    "chicken",
+    "pork",
+    "peach (may contain)",
+    "yam (may contain)",
+    "apple",
+    "gelatin"
+   ],
+   "raw": "ロースカツカレー | Pork cutlet curry | 卵=●; 乳=●○; 小麦=●○; 落花生(ピーナッツ)=○; えび=▲; かに=▲; いか=▲; オレンジ=▲; 牛肉=▲○; さけ=▲; さば=▲; 大豆=●○; 鶏肉=●○; 豚肉=●○; もも=▲; やまいも=▲; りんご=▲○; ゼラチン=●; ごま=▲"
+  },
+  {
+   "category": "肉類のカレー / * ポークソースをベースとした場合",
+   "name": "手仕込とんかつカレー",
+   "name_en": "Hand-made“Tonkatsu”curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "fish",
+    "sesame"
+   ],
+   "other": [
+    "orange (may contain)",
+    "beef",
+    "chicken",
+    "pork",
+    "yam (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "手仕込とんかつカレー | Hand-made“Tonkatsu”curry | 卵=●; 乳=●○; 小麦=●○; 落花生(ピーナッツ)=○; オレンジ=▲; 牛肉=▲○; さば=▲; 大豆=●○; 鶏肉=▲○; 豚肉=●○; やまいも=▲; りんご=▲○; ゼラチン=▲; ごま=▲; アーモンド=▲ | note: *「芳醇ソース」は含みません。別表でご確認ください。"
+  },
+  {
+   "category": "野菜類のカレー / * ポークソースをベースとした場合",
+   "name": "なす(6個)カレー",
+   "name_en": "Eggplant (6 pieces) curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "なす(6個)カレー | Eggplant (6 pieces) curry | 乳=○; 小麦=○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=●○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "野菜類のカレー / * ポークソースをベースとした場合",
+   "name": "ほうれん草カレー",
+   "name_en": "Spinach curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "ほうれん草カレー | Spinach curry | 乳=○; 小麦=○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "野菜類のカレー / * ポークソースをベースとした場合",
+   "name": "やさいカレー",
+   "name_en": "Vegetable curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "やさいカレー | Vegetable curry | 乳=○; 小麦=○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "その他のカレー / * ポークソースをベースとした場合",
+   "name": "低糖質カレー",
+   "name_en": "Low carb curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "低糖質カレー | Low carb curry | 乳=○; 小麦=○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "その他のカレー / * ポークソースをベースとした場合",
+   "name": "納豆カレー",
+   "name_en": "Natto(fermented soy beans)curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "納豆カレー | Natto(fermented soy beans)curry | 乳=○; 小麦=○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=●○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "その他のカレー / * ポークソースをベースとした場合",
+   "name": "スクランブルエッグカレー",
+   "name_en": "Scrambled egg curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "スクランブルエッグカレー | Scrambled egg curry | 卵=●; 乳=●○; 小麦=●○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=●○; 鶏肉=●○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "その他のカレー / * ポークソースをベースとした場合",
+   "name": "チーズカレー",
+   "name_en": "Cheese curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "チーズカレー | Cheese curry | 乳=●○; 小麦=○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "その他のカレー / * ポークソースをベースとした場合",
+   "name": "クリームコロッケ(カニ入り）(2個)カレー",
+   "name_en": "Cream croquette (with crab) (2 pieces) curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "クリームコロッケ(カニ入り）(2個)カレー | Cream croquette (with crab) (2 pieces) curry | 卵=●; 乳=●○; 小麦=●○; 落花生(ピーナッツ)=○; かに=●; 牛肉=●○; 大豆=●○; 鶏肉=●○; 豚肉=●○; りんご=○"
+  },
+  {
+   "category": "その他のカレー / * ポークソースをベースとした場合",
+   "name": "きのこカレー",
+   "name_en": "Mushroom curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "きのこカレー | Mushroom curry | 乳=○; 小麦=○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "その他のカレー",
+   "name": "たっぷりチーズのビーフ焼きカレー",
+   "name_en": "Plenty of cheese baked beef curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin"
+   ],
+   "raw": "たっぷりチーズのビーフ焼きカレー | Plenty of cheese baked beef curry | 卵=●; 乳=●; 小麦=●; 落花生(ピーナッツ)=●; 牛肉=●; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=●"
+  },
+  {
+   "category": "その他のカレー / * ポークソースをベースとした場合",
+   "name": "えびとあさりのシーフード焼きカレー",
+   "name_en": "Shrimp and Asari clam baked seafood curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin"
+   ],
+   "raw": "えびとあさりのシーフード焼きカレー | Shrimp and Asari clam baked seafood curry | 卵=●; 乳=●○; 小麦=●○; 落花生(ピーナッツ)=○; えび=●; かに=▲; 牛肉=○; 大豆=●○; 鶏肉=●○; 豚肉=○; りんご=○; ゼラチン=●"
+  },
+  {
+   "category": "魚介類のカレー / * ポークソースをベースとした場合",
+   "name": "フィッシュフライ(2本)カレー",
+   "name_en": "Fried fish (2 pieces) curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "フィッシュフライ(2本)カレー | Fried fish (2 pieces) curry | 卵=▲; 乳=○; 小麦=●○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=●○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "魚介類のカレー / * ポークソースをベースとした場合",
+   "name": "たっぷりあさりカレー",
+   "name_en": "Full of Asari clam curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "たっぷりあさりカレー | Full of Asari clam curry | 乳=○; 小麦=○; 落花生(ピーナッツ)=○; かに=▲; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "魚介類のカレー / * ポークソースをベースとした場合",
+   "name": "イカカレー",
+   "name_en": "Squid curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten",
+    "mollusc"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "イカカレー | Squid curry | 卵=▲; 乳=○; 小麦=●○; 落花生(ピーナッツ)=○; いか=●; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "魚介類のカレー / * ポークソースをベースとした場合",
+   "name": "エビにこみカレー",
+   "name_en": "Stewed shrimp curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "エビにこみカレー | Stewed shrimp curry | 乳=○; 小麦=○; 落花生(ピーナッツ)=○; えび=●; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "魚介類のカレー / * ポークソースをベースとした場合",
+   "name": "エビあさりカレー",
+   "name_en": "Shrimp and Asari clam curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "エビあさりカレー | Shrimp and Asari clam curry | 乳=○; 小麦=○; 落花生(ピーナッツ)=○; えび=●; かに=▲; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "魚介類のカレー / * ポークソースをベースとした場合",
+   "name": "海の幸カレー",
+   "name_en": "Seafood curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "海の幸カレー | Seafood curry | 卵=▲; 乳=○; 小麦=●○; 落花生(ピーナッツ)=○; えび=●; かに=▲; いか=●; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "魚介類のカレー / * ポークソースをベースとした場合",
+   "name": "プチエビフライカレー",
+   "name_en": "Crispy breaded shrimp curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "プチエビフライカレー | Crispy breaded shrimp curry | 乳=○; 小麦=●○; 落花生(ピーナッツ)=○; えび=●; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "麺類",
+   "name": "特定原材料を使用していないカレー200g",
+   "name_en": "Allergen-free curry(rice 200g)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [
+    "apple"
+   ],
+   "raw": "特定原材料を使用していないカレー200g | Allergen-free curry(rice 200g) | りんご=●"
+  },
+  {
+   "category": "麺類",
+   "name": "特定原材料を使用していないカレー100g",
+   "name_en": "Allergen-free curry(rice 100g)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [
+    "apple"
+   ],
+   "raw": "特定原材料を使用していないカレー100g | Allergen-free curry(rice 100g) | りんご=●"
+  },
+  {
+   "category": "ニコニコジュニアカレー / (トッピング11種類の中より２つ選択。)",
+   "name": "ニコニコジュニアカレー (甘口ポークソース)",
+   "name_en": "Juniors' Niko-niko curry (Mild pork curry sauce)",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "banana"
+   ],
+   "raw": "ニコニコジュニアカレー (甘口ポークソース) | Mild pork curry sauce | 乳=◎; 小麦=◎; 落花生(ピーナッツ)=◎; 牛肉=◎; 大豆=◎; 鶏肉=◎; 豚肉=◎; りんご=◎; バナナ=◎"
+  },
+  {
+   "category": "ニコニコジュニアカレー / (トッピング11種類の中より２つ選択。)",
+   "name": "ニコニコジュニアカレー (ポークソース)",
+   "name_en": "Juniors' Niko-niko curry (Pork curry sauce)",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "ニコニコジュニアカレー (ポークソース) | Pork curry sauce | 乳=○; 小麦=○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "ニコニコジュニアカレー / (トッピング11種類の中より２つ選択。)",
+   "name": "【トッピング】 ソーセージ2本",
+   "name_en": "Topping: Sausages 2 pieces",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [
+    "pork"
+   ],
+   "raw": "【トッピング】 ソーセージ2本 | Sausages 2 pieces | 豚肉=●"
+  },
+  {
+   "category": "ニコニコジュニアカレー / (トッピング11種類の中より２つ選択。)",
+   "name": "【トッピング】 フライドチキン2個",
+   "name_en": "Topping: Fried chicken 2 pieces",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken"
+   ],
+   "raw": "【トッピング】 フライドチキン2個 | Fried chicken 2 pieces | 小麦=●; 大豆=●; 鶏肉=●"
+  },
+  {
+   "category": "ニコニコジュニアカレー / (トッピング11種類の中より２つ選択。)",
+   "name": "【トッピング】 クリームコロッケ(カニ入り）1個",
+   "name_en": "Topping: Cream croquette(with crab)1 piece",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork"
+   ],
+   "raw": "【トッピング】 クリームコロッケ(カニ入り）1個 | Cream croquette(with crab)1 piece | 卵=●; 乳=●; 小麦=●; かに=●; 牛肉=●; 大豆=●; 鶏肉=●; 豚肉=●"
+  },
+  {
+   "category": "ニコニコジュニアカレー / (トッピング11種類の中より２つ選択。)",
+   "name": "【トッピング】 チーズ(ハーフ)",
+   "name_en": "Topping: Cheese",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "【トッピング】 チーズ(ハーフ) | Cheese | 乳=●"
+  },
+  {
+   "category": "ニコニコジュニアカレー / (トッピング11種類の中より２つ選択。)",
+   "name": "【トッピング】 ほうれん草(ハーフ)",
+   "name_en": "Topping: Spinach",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "【トッピング】 ほうれん草(ハーフ) | Spinach | "
+  },
+  {
+   "category": "ニコニコジュニアカレー / (トッピング11種類の中より２つ選択。)",
+   "name": "【トッピング】 ハンバーグ",
+   "name_en": "Topping: hamburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "pork",
+    "gelatin"
+   ],
+   "raw": "【トッピング】 ハンバーグ | hamburger | 卵=●; 乳=●; 小麦=●; 牛肉=●; 大豆=●; 豚肉=●; ゼラチン=●"
+  },
+  {
+   "category": "ニコニコジュニアカレー / (トッピング11種類の中より２つ選択。)",
+   "name": "【トッピング】 イカ(ハーフ)",
+   "name_en": "Topping: Squid",
+   "description": "",
+   "contains": [
+    "gluten",
+    "mollusc"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "【トッピング】 イカ(ハーフ) | Squid | 卵=▲; 小麦=●; いか=●"
+  },
+  {
+   "category": "ニコニコジュニアカレー / (トッピング11種類の中より２つ選択。)",
+   "name": "【トッピング】 スクランブルエッグ(ハーフ)",
+   "name_en": "Topping: Scrambled egg",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken"
+   ],
+   "raw": "【トッピング】 スクランブルエッグ(ハーフ) | Scrambled egg | 卵=●; 乳=●; 小麦=●; 大豆=●; 鶏肉=●"
+  },
+  {
+   "category": "お子さまメニュー",
+   "name": "お子さまカレー ソーセージ",
+   "name_en": "Children's curry with sausage",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "banana"
+   ],
+   "raw": "お子さまカレー ソーセージ | Children's curry with sausage | 卵=●; 乳=●◎; 小麦=●◎; 落花生(ピーナッツ)=◎; 牛肉=◎; 大豆=●◎; 鶏肉=●◎; 豚肉=●◎; りんご=◎; バナナ=◎"
+  },
+  {
+   "category": "お子さまメニュー",
+   "name": "お子さまカレー プチエビフライ",
+   "name_en": "Children's curry with crispy breaded shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "banana"
+   ],
+   "raw": "お子さまカレー プチエビフライ | Children's curry with crispy breaded shrimp | 卵=●; 乳=●◎; 小麦=●◎; 落花生(ピーナッツ)=◎; えび=●; 牛肉=◎; 大豆=●◎; 鶏肉=●◎; 豚肉=◎; りんご=◎; バナナ=◎"
+  },
+  {
+   "category": "お子さまメニュー",
+   "name": "お子さまオムカレー ソーセージ",
+   "name_en": "Children's omelet curry with sausage",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "banana"
+   ],
+   "raw": "お子さまオムカレー ソーセージ | Children's omelet curry with sausage | 卵=●; 乳=●◎; 小麦=●◎; 落花生(ピーナッツ)=◎; 牛肉=◎; 大豆=●◎; 鶏肉=●◎; 豚肉=●◎; りんご=◎; バナナ=◎"
+  },
+  {
+   "category": "お子さまメニュー",
+   "name": "お子さまオムカレー プチエビフライ",
+   "name_en": "Children's omelet curry with crispy breaded shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "banana"
+   ],
+   "raw": "お子さまオムカレー プチエビフライ | Children's omelet curry with crispy breaded shrimp | 卵=●; 乳=●◎; 小麦=●◎; 落花生(ピーナッツ)=◎; えび=●; 牛肉=◎; 大豆=●◎; 鶏肉=●◎; 豚肉=◎; りんご=◎; バナナ=◎"
+  },
+  {
+   "category": "お子さまメニュー",
+   "name": "ミニお子さまカレー",
+   "name_en": "Mini kids curry",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "banana"
+   ],
+   "raw": "ミニお子さまカレー | Mini kids curry | 乳=◎; 小麦=◎; 落花生(ピーナッツ)=◎; 牛肉=◎; 大豆=◎; 鶏肉=◎; 豚肉=◎; りんご=◎; バナナ=◎"
+  },
+  {
+   "category": "お子さまメニュー",
+   "name": "ミニお子さまナンカレー",
+   "name_en": "Mini kids curry with nan bread",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "tree_nut"
+   ],
+   "other": [
+    "orange (may contain)",
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "banana"
+   ],
+   "raw": "ミニお子さまナンカレー | Mini kids curry with nan bread | 卵=▲; 乳=▲◎; 小麦=●◎; 落花生(ピーナッツ)=◎; くるみ=▲; オレンジ=▲; 牛肉=▲◎; 大豆=▲◎; 鶏肉=▲◎; 豚肉=▲◎; りんご=▲◎; バナナ=◎"
+  },
+  {
+   "category": "お子さまメニュー",
+   "name": "1歳からのやさしい野菜カレー",
+   "name_en": "Vegetable curry for children aged one year or more",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [
+    "pork"
+   ],
+   "raw": "1歳からのやさしい野菜カレー | Vegetable curry for children aged one year or more | 豚肉=●"
+  },
+  {
+   "category": "お子さまメニュー",
+   "name": "単品ミニナン",
+   "name_en": "Small-size nan bread",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy"
+   ],
+   "other": [
+    "orange (may contain)",
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple (may contain)"
+   ],
+   "raw": "単品ミニナン | Small-size nan bread | 卵=▲; 乳=▲; 小麦=●; くるみ=▲; オレンジ=▲; 牛肉=▲; 大豆=▲; 鶏肉=▲; 豚肉=▲; りんご=▲"
+  },
+  {
+   "category": "お子さまメニュー使用食材",
+   "name": "甘口ポークソース",
+   "name_en": "Mild pork curry sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "banana"
+   ],
+   "raw": "甘口ポークソース | Mild pork curry sauce | 乳=◎; 小麦=◎; 落花生(ピーナッツ)=◎; 牛肉=◎; 大豆=◎; 鶏肉=◎; 豚肉=◎; りんご=◎; バナナ=◎"
+  },
+  {
+   "category": "お子さまメニュー使用食材",
+   "name": "ライス",
+   "name_en": "Rice",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "ライス | Rice | "
+  },
+  {
+   "category": "お子さまメニュー使用食材",
+   "name": "ソーセージ",
+   "name_en": "Sausage",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [
+    "pork"
+   ],
+   "raw": "ソーセージ | Sausage | 豚肉=●"
+  },
+  {
+   "category": "お子さまメニュー使用食材",
+   "name": "プチエビフライ",
+   "name_en": "Crispy breaded shrimp",
+   "description": "",
+   "contains": [
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "プチエビフライ | Crispy breaded shrimp | 小麦=●; えび=●"
+  },
+  {
+   "category": "お子さまメニュー使用食材",
+   "name": "スクランブルエッグ",
+   "name_en": "Scrambled egg",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken"
+   ],
+   "raw": "スクランブルエッグ | Scrambled egg | 卵=●; 乳=●; 小麦=●; 大豆=●; 鶏肉=●"
+  },
+  {
+   "category": "お子さまメニュー使用食材",
+   "name": "ミニからあげ",
+   "name_en": "Mini karaage",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken"
+   ],
+   "raw": "ミニからあげ | Mini karaage | 卵=●; 乳=●; 小麦=●; 大豆=●; 鶏肉=●"
+  },
+  {
+   "category": "お子さまメニュー使用食材",
+   "name": "コーン",
+   "name_en": "Corn",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "コーン | Corn | "
+  },
+  {
+   "category": "お子さまメニュー使用食材",
+   "name": "ミニナン",
+   "name_en": "Small-size nan bread",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy"
+   ],
+   "other": [
+    "orange (may contain)",
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple (may contain)"
+   ],
+   "raw": "ミニナン | Small-size nan bread | 卵=▲; 乳=▲; 小麦=●; くるみ=▲; オレンジ=▲; 牛肉=▲; 大豆=▲; 鶏肉=▲; 豚肉=▲; りんご=▲"
+  },
+  {
+   "category": "麺類",
+   "name": "カレーうどん",
+   "name_en": "Curry udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "カレーうどん | Curry udon | 乳=●; 小麦=●; 落花生(ピーナッツ)=●; 牛肉=●; 大豆=●; 鶏肉=●; 豚肉=●; りんご=● | note: *「七味唐辛子」は含みません。現物でご確認ください。"
+  },
+  {
+   "category": "麺類",
+   "name": "カレーうどん(マイルド)",
+   "name_en": "Curry udon(mild)",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "banana"
+   ],
+   "raw": "カレーうどん(マイルド) | Curry udon(mild) | 乳=●; 小麦=●; 落花生(ピーナッツ)=●; 牛肉=●; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; バナナ=● | note: *「七味唐辛子」は含みません。現物でご確認ください。"
+  },
+  {
+   "category": "麺類",
+   "name": "カレーらーめん",
+   "name_en": "Curry ramen",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "カレーらーめん | Curry ramen | 乳=●; 小麦=●; 落花生(ピーナッツ)=●; 牛肉=●; さば=●; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ごま=●"
+  },
+  {
+   "category": "麺類",
+   "name": "チャーシューカレーらーめん",
+   "name_en": "Curry ramen with Chinese barbecued pork",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "チャーシューカレーらーめん | Curry ramen with Chinese barbecued pork | 乳=●; 小麦=●; 落花生(ピーナッツ)=●; 牛肉=●; さば=●; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ごま=●"
+  },
+  {
+   "category": "サラダ",
+   "name": "ヤサイサラダ",
+   "name_en": "Green salad",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "ヤサイサラダ | Green salad | "
+  },
+  {
+   "category": "サラダ",
+   "name": "シーザーサラダ",
+   "name_en": "Caesar salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "シーザーサラダ | Caesar salad | 卵=●; 乳=●; 小麦=●; 大豆=● | note: *専用ドレッシング込みのアレルギー情報です。"
+  },
+  {
+   "category": "サラダ",
+   "name": "タマゴサラダ",
+   "name_en": "Egg salad",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "タマゴサラダ | Egg salad | 卵=●"
+  },
+  {
+   "category": "サラダ",
+   "name": "コーンサラダ",
+   "name_en": "Corn salad",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "コーンサラダ | Corn salad | "
+  },
+  {
+   "category": "サラダ",
+   "name": "ツナサラダ",
+   "name_en": "Tuna salad",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ツナサラダ | Tuna salad | 大豆=●"
+  },
+  {
+   "category": "サラダ",
+   "name": "ポテトサラダ",
+   "name_en": "Potato salad",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ポテトサラダ | Potato salad | 卵=●"
+  },
+  {
+   "category": "サラダ",
+   "name": "イカサラダ",
+   "name_en": "Squid salad",
+   "description": "",
+   "contains": [
+    "gluten",
+    "mollusc"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "イカサラダ | Squid salad | 卵=▲; 小麦=●; いか=●"
+  },
+  {
+   "category": "サラダ",
+   "name": "フライドチキン(3個)サラダ",
+   "name_en": "Fried chicken (3 pieces) salad",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken"
+   ],
+   "raw": "フライドチキン(3個)サラダ | Fried chicken (3 pieces) salad | 小麦=●; 大豆=●; 鶏肉=●"
+  },
+  {
+   "category": "サラダ",
+   "name": "ソーセージ(2本)サラダ",
+   "name_en": "Sausage (2 pieces) salad",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [
+    "pork"
+   ],
+   "raw": "ソーセージ(2本)サラダ | Sausage (2 pieces) salad | 豚肉=●"
+  },
+  {
+   "category": "サラダ",
+   "name": "プチエビフライサラダ",
+   "name_en": "Crispy breaded shrimp salad",
+   "description": "",
+   "contains": [
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "プチエビフライサラダ | Crispy breaded shrimp salad | 小麦=●; えび=●"
+  },
+  {
+   "category": "トッピング",
+   "name": "とろ～りたまフライ",
+   "name_en": "Deep-fried soft-boiled egg-style omelet",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "fish",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "orange (may contain)",
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "peach (may contain)",
+    "yam (may contain)",
+    "apple (may contain)",
+    "gelatin"
+   ],
+   "raw": "とろ～りたまフライ | Deep-fried soft-boiled egg-style omelet | 卵=●; 乳=●; 小麦=●; いか=▲; オレンジ=▲; 牛肉=▲; さけ=▲; さば=▲; 大豆=●; 鶏肉=▲; 豚肉=▲; もも=▲; やまいも=▲; りんご=▲; ゼラチン=●; ごま=▲"
+  },
+  {
+   "category": "トッピング",
+   "name": "クリーミータルタルソース",
+   "name_en": "Creamy tartar sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "クリーミータルタルソース | Creamy tartar sauce | 卵=●; 乳=●; 大豆=●"
+  },
+  {
+   "category": "トッピング",
+   "name": "半熟タマゴ",
+   "name_en": "Soft boiled egg",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "半熟タマゴ | Soft boiled egg | 卵=●"
+  },
+  {
+   "category": "トッピング",
+   "name": "ゆでタマゴ",
+   "name_en": "Hard boiled egg",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ゆでタマゴ | Hard boiled egg | 卵=●"
+  },
+  {
+   "category": "トッピング",
+   "name": "コーン",
+   "name_en": "Corn",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "コーン | Corn | "
+  },
+  {
+   "category": "トッピング",
+   "name": "単品ポテト",
+   "name_en": "Potato",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "単品ポテト | Potato | 卵=●"
+  },
+  {
+   "category": "トッピング",
+   "name": "ツナ",
+   "name_en": "Tuna",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ツナ | Tuna | 大豆=●"
+  },
+  {
+   "category": "トッピング",
+   "name": "半熟タマゴタルタルソース",
+   "name_en": "Soft boiled egg tartar sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "半熟タマゴタルタルソース | Soft boiled egg tartar sauce | 卵=●; 乳=●; 大豆=●"
+  },
+  {
+   "category": "トッピング",
+   "name": "旨辛にんにく",
+   "name_en": "Delicious and spicy garlic",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "旨辛にんにく | Delicious and spicy garlic | 卵=●; 小麦=●; 大豆=●; ごま=●"
+  },
+  {
+   "category": "トッピング",
+   "name": "ハンバーグ",
+   "name_en": "hamburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "pork",
+    "gelatin"
+   ],
+   "raw": "ハンバーグ | hamburger | 卵=●; 乳=●; 小麦=●; 牛肉=●; 大豆=●; 豚肉=●; ゼラチン=●"
+  },
+  {
+   "category": "トッピング",
+   "name": "フィッシュフライ",
+   "name_en": "Fried fish",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "フィッシュフライ | Fried fish | 卵=▲; 小麦=●; 大豆=●"
+  },
+  {
+   "category": "トッピング",
+   "name": "プチエビフライ",
+   "name_en": "Crispy breaded shrimp",
+   "description": "",
+   "contains": [
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "プチエビフライ | Crispy breaded shrimp | 小麦=●; えび=●"
+  },
+  {
+   "category": "デザート",
+   "name": "濃厚バニラアイスクリーム",
+   "name_en": "Vanilla ice cream",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "濃厚バニラアイスクリーム | Vanilla ice cream | 卵=●; 乳=●"
+  },
+  {
+   "category": "数量限定(なくなり次第終了)",
+   "name": "4種のチーズカレーパン",
+   "name_en": "4 kinds of cheese curry bread",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "4種のチーズカレーパン | 4 kinds of cheese curry bread | 卵=●; 乳=●; 小麦=●; 落花生(ピーナッツ)=●; 牛肉=●; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●"
+  },
+  {
+   "category": "その他",
+   "name": "ココイチバラエティボックスA",
+   "name_en": "CoCo Ichibanya Variety Box A",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken"
+   ],
+   "raw": "ココイチバラエティボックスA | CoCo Ichibanya Variety Box A | 卵=●; 乳=●; 小麦=●; 大豆=●; 鶏肉=● | note: *「カレーパウダー」は含みません。現物でご確認ください。"
+  },
+  {
+   "category": "その他",
+   "name": "ココイチバラエティボックスB",
+   "name_en": "CoCo Ichibanya Variety Box B",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "ココイチバラエティボックスB | CoCo Ichibanya Variety Box B | 卵=●; 乳=●; 小麦=●; 大豆=●; 鶏肉=●; 豚肉=●; りんご=● | note: *「カレーパウダー」は含みません。現物でご確認ください。"
+  },
+  {
+   "category": "その他",
+   "name": "ココイチバラエティボックスC",
+   "name_en": "CoCo Ichibanya Variety Box C",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken",
+    "pork"
+   ],
+   "raw": "ココイチバラエティボックスC | CoCo Ichibanya Variety Box C | 卵=●; 乳=●; 小麦=●; 大豆=●; 鶏肉=●; 豚肉=● | note: *「カレーパウダー」は含みません。現物でご確認ください。"
+  },
+  {
+   "category": "その他",
+   "name": "ＣｏＣｏ ｄｅ チキン",
+   "name_en": "CoCo de chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken"
+   ],
+   "raw": "ＣｏＣｏ ｄｅ チキン | CoCo de chicken | 卵=●; 乳=●; 小麦=●; 大豆=●; 鶏肉=●"
+  },
+  {
+   "category": "その他",
+   "name": "らっきょう",
+   "name_en": "Pickled scallions",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "らっきょう | Pickled scallions | "
+  },
+  {
+   "category": "その他",
+   "name": "ナン",
+   "name_en": "Nan bread",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy"
+   ],
+   "other": [
+    "orange (may contain)",
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple (may contain)"
+   ],
+   "raw": "ナン | Nan bread | 卵=▲; 乳=▲; 小麦=●; くるみ=▲; オレンジ=▲; 牛肉=▲; 大豆=▲; 鶏肉=▲; 豚肉=▲; りんご=▲"
+  },
+  {
+   "category": "その他",
+   "name": "追加ソース(ポーク)",
+   "name_en": "Pork curry sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "追加ソース(ポーク) | Pork curry sauce | 乳=○; 小麦=○; 落花生(ピーナッツ)=○; 牛肉=○; 大豆=○; 鶏肉=○; 豚肉=○; りんご=○"
+  },
+  {
+   "category": "その他",
+   "name": "追加ソース(甘口ポーク)",
+   "name_en": "Mild pork curry sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "banana"
+   ],
+   "raw": "追加ソース(甘口ポーク) | Mild pork curry sauce | 乳=◎; 小麦=◎; 落花生(ピーナッツ)=◎; 牛肉=◎; 大豆=◎; 鶏肉=◎; 豚肉=◎; りんご=◎; バナナ=◎"
+  },
+  {
+   "category": "その他",
+   "name": "追加ソース(ビーフ)",
+   "name_en": "Beef curry sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "peanut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "追加ソース(ビーフ) | Beef curry sauce | 乳=●; 小麦=●; 落花生(ピーナッツ)=●; 牛肉=●; 大豆=●; 鶏肉=●; 豚肉=●; りんご=● | note: * 肉なし"
+  },
+  {
+   "category": "その他",
+   "name": "追加ソース(ココイチベジ)",
+   "name_en": "CoCoICHI vegetarian curry sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "other": [],
+   "raw": "追加ソース(ココイチベジ) | CoCoICHI vegetarian curry sauce | 乳=▲; 小麦=●; 大豆=●; ごま=●"
+  },
+  {
+   "category": "その他",
+   "name": "フライドポテト",
+   "name_en": "French fries",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "フライドポテト | French fries | 小麦=●"
+  },
+  {
+   "category": "その他",
+   "name": "ココロッケ",
+   "name_en": "COCOROKKE〈Potato croquette〉",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "pork",
+    "apple"
+   ],
+   "raw": "ココロッケ | COCOROKKE〈Potato croquette〉 | 乳=●; 小麦=●; 大豆=●; 豚肉=●; りんご=●"
+  },
+  {
+   "category": "その他",
+   "name": "ハリケーンポテト",
+   "name_en": "Hurricane potato",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken"
+   ],
+   "raw": "ハリケーンポテト | Hurricane potato | 卵=●; 乳=●; 小麦=●; 大豆=●; 鶏肉=●"
+  },
+  {
+   "category": "その他",
+   "name": "芳醇ソース",
+   "name_en": "Mellow sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "芳醇ソース | Mellow sauce | 小麦=●; 大豆=●"
+  },
+  {
+   "category": "その他",
+   "name": "とび辛スパイス",
+   "name_en": "Spicy powder",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "とび辛スパイス | Spicy powder | "
+  },
+  {
+   "category": "その他",
+   "name": "ふくじん漬",
+   "name_en": "Fukujinzuke (pickled vegetables)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ふくじん漬 | Fukujinzuke (pickled vegetables) | 小麦=●; 大豆=●"
+  },
+  {
+   "category": "その他",
+   "name": "ウスターソース",
+   "name_en": "Worcester sauce",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [
+    "apple"
+   ],
+   "raw": "ウスターソース | Worcester sauce | 大豆=●; りんご=●"
+  },
+  {
+   "category": "その他",
+   "name": "オリジナルドレッシング",
+   "name_en": "Original house dressing",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "オリジナルドレッシング | Original house dressing | 小麦=●; 大豆=●"
+  },
+  {
+   "category": "その他",
+   "name": "ごまドレッシング",
+   "name_en": "Sesame dressing",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "apple"
+   ],
+   "raw": "ごまドレッシング | Sesame dressing | 卵=●; 小麦=●; 大豆=●; りんご=●; ごま=●"
+  },
+  {
+   "category": "その他",
+   "name": "とろ～り甘くなるソース",
+   "name_en": "Honey and fruit syrup",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [
+    "apple"
+   ],
+   "raw": "とろ～り甘くなるソース | Honey and fruit syrup | りんご=●"
+  },
+  {
+   "category": "その他",
+   "name": "塩",
+   "name_en": "Salt",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "塩 | Salt | "
+  },
+  {
+   "category": "その他",
+   "name": "1辛～20辛",
+   "name_en": "Spice Levels 1 to 20",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "1辛～20辛 | Spice Levels 1 to 20 | "
+  }
+ ]
+}

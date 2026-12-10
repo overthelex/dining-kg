@@ -1,0 +1,2033 @@
+{
+  "by_source": {
+    "paraphrase": 148,
+    "template": 400
+  },
+  "models": {
+    "DeepSeek-V4-Pro": {
+      "all_requests": {
+        "completion_tokens_avg": 58.3,
+        "exact_intent_share": 0.8777,
+        "field_accuracy": {
+          "cuisines": 0.958,
+          "diets": 0.9507,
+          "exclude_allergens": 0.9927,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9982,
+          "want": 0.9507
+        },
+        "latency_ms_p50": 1541.77,
+        "latency_ms_p95": 2984.04,
+        "missed_examples": [
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Looking for somewhere for dinner, no meat or fish for me, dying for some bivalves on ice, below $15 per person"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want vegan restaurant, vegan options, can't spend more than a hundred per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest thai, inside two kilometres, something with duck, no meat or fish for me"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Looking for japanese, vegan options"
+          }
+        ],
+        "n": 548,
+        "prompt_tokens_avg": 1130.0,
+        "requests_with_missed_restriction_share": 0.0493,
+        "restriction_recall": 0.9458,
+        "usd_per_1000_requests": null,
+        "valid_share": 1.0
+      },
+      "escalated_only": {
+        "exact_intent_share": 0.8427,
+        "field_accuracy": {
+          "cuisines": 0.9547,
+          "diets": 0.944,
+          "exclude_allergens": 0.9893,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9973,
+          "want": 0.9307
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Looking for somewhere for dinner, no meat or fish for me, dying for some bivalves on ice, below $15 per person"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want vegan restaurant, vegan options, can't spend more than a hundred per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest thai, inside two kilometres, something with duck, no meat or fish for me"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Any recommendations for a spot for lunch, within a mile of here, dying for some bivalves on ice, I'm lactose intolerant, no meat or fish for me"
+          }
+        ],
+        "n": 375,
+        "requests_with_missed_restriction_share": 0.056,
+        "restriction_recall": 0.9464,
+        "valid_share": 1.0
+      },
+      "hybrid_rules_then_model": {
+        "exact_intent_share": 0.8923,
+        "field_accuracy": {
+          "cuisines": 0.969,
+          "diets": 0.9617,
+          "exclude_allergens": 0.9927,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9982,
+          "want": 0.9526
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Looking for somewhere for dinner, no meat or fish for me, dying for some bivalves on ice, below $15 per person"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want vegan restaurant, vegan options, can't spend more than a hundred per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest thai, inside two kilometres, something with duck, no meat or fish for me"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Any recommendations for a spot for lunch, within a mile of here, dying for some bivalves on ice, I'm lactose intolerant, no meat or fish for me"
+          }
+        ],
+        "n": 548,
+        "requests_with_missed_restriction_share": 0.0383,
+        "restriction_recall": 0.9578,
+        "valid_share": 1.0
+      },
+      "paraphrases_only": {
+        "exact_intent_share": 0.8986,
+        "field_accuracy": {
+          "cuisines": 0.973,
+          "diets": 0.9797,
+          "exclude_allergens": 0.9865,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9932,
+          "want": 0.9595
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "looking for the best-rated ramen-ya, budget is about $30 each. no tree nuts, and i don\u2019t eat meat or fish"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Looking for a vegan restaurant within 2 miles, around $40 per person."
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "hey, can you help me find a place to eat? not mexican, needs vegan options, and my partner reacts badly to anything with fish in it"
+          }
+        ],
+        "n": 148,
+        "requests_with_missed_restriction_share": 0.0203,
+        "restriction_recall": 0.9783,
+        "valid_share": 1.0
+      }
+    },
+    "Mistral-Large-3": {
+      "all_requests": {
+        "completion_tokens_avg": 64.4,
+        "exact_intent_share": 0.8442,
+        "field_accuracy": {
+          "cuisines": 0.9577,
+          "diets": 0.9673,
+          "exclude_allergens": 0.9596,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 0.9885,
+          "sort": 1.0,
+          "want": 0.95
+        },
+        "latency_ms_p50": 1386.88,
+        "latency_ms_p95": 3065.79,
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want vegan restaurant, vegan options, can't spend more than a hundred per person"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Find me a fully plant-based kitchen, in the mood for bean curd, I have a celery allergy, vegan"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Looking for japanese, vegan options"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for vegan place, seafood is ok, meat isn't, less than $50, something with avocado"
+          }
+        ],
+        "n": 548,
+        "prompt_tokens_avg": 1134.9,
+        "requests_with_missed_restriction_share": 0.0327,
+        "restriction_recall": 0.9637,
+        "usd_per_1000_requests": 0.664,
+        "valid_share": 0.9489
+      },
+      "escalated_only": {
+        "exact_intent_share": 0.796,
+        "field_accuracy": {
+          "cuisines": 0.9518,
+          "diets": 0.9603,
+          "exclude_allergens": 0.9518,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 0.983,
+          "sort": 1.0,
+          "want": 0.9263
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want vegan restaurant, vegan options, can't spend more than a hundred per person"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Find me a fully plant-based kitchen, in the mood for bean curd, I have a celery allergy, vegan"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for vegan place, seafood is ok, meat isn't, less than $50, something with avocado"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Find me somewhere with a tandoor, below $25 per person, only the ones people rave about, I have a sesame allergy, seafood is ok, meat isn't"
+          }
+        ],
+        "n": 375,
+        "requests_with_missed_restriction_share": 0.0397,
+        "restriction_recall": 0.9619,
+        "valid_share": 0.9413
+      },
+      "hybrid_rules_then_model": {
+        "exact_intent_share": 0.8631,
+        "field_accuracy": {
+          "cuisines": 0.9677,
+          "diets": 0.9734,
+          "exclude_allergens": 0.9677,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 0.9886,
+          "sort": 1.0,
+          "want": 0.9506
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want vegan restaurant, vegan options, can't spend more than a hundred per person"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Find me a fully plant-based kitchen, in the mood for bean curd, I have a celery allergy, vegan"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for vegan place, seafood is ok, meat isn't, less than $50, something with avocado"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Find me somewhere with a tandoor, below $25 per person, only the ones people rave about, I have a sesame allergy, seafood is ok, meat isn't"
+          }
+        ],
+        "n": 548,
+        "requests_with_missed_restriction_share": 0.0266,
+        "restriction_recall": 0.9704,
+        "valid_share": 0.9599
+      },
+      "paraphrases_only": {
+        "exact_intent_share": 0.8116,
+        "field_accuracy": {
+          "cuisines": 0.9565,
+          "diets": 0.9565,
+          "exclude_allergens": 0.9493,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 0.9783,
+          "sort": 1.0,
+          "want": 0.9348
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "can you suggest somewhere for dinner? i need something vegan, not italian, and like $40 a person max"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "hey, can you help me find a place to eat? our budget is about $50 each, we need vegetarian options, and I\u2019m craving prawns"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "looking for mediterranean food within a couple miles. i want something vegan for me, and also a dish with steak. no tree nuts."
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Looking for a vegan restaurant within 2 miles, around $40 per person."
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Looking for a Sichuan spot with vegan options, and keep it max $25."
+          }
+        ],
+        "n": 148,
+        "requests_with_missed_restriction_share": 0.0435,
+        "restriction_recall": 0.9528,
+        "valid_share": 0.9324
+      }
+    },
+    "gpt-4o-2024-11-20": {
+      "all_requests": {
+        "completion_tokens_avg": 52.4,
+        "exact_intent_share": 0.8773,
+        "field_accuracy": {
+          "cuisines": 0.9498,
+          "diets": 0.9814,
+          "exclude_allergens": 0.9944,
+          "exclude_cuisines": 0.9981,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9926,
+          "want": 0.9442
+        },
+        "latency_ms_p50": 1316.85,
+        "latency_ms_p95": 1837.29,
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Looking for japanese, vegan options"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "I want somewhere doing som tum and larb, allergic to shellfish, seafood is ok, meat isn't, a dish with lamb, below $30 per person"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Find me somewhere with a tandoor, below $25 per person, only the ones people rave about, I have a sesame allergy, seafood is ok, meat isn't"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for a brasserie, I have a celery allergy, seafood is ok, meat isn't"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Can you suggest a place to eat, fish would put my wife in the ER, a dish with steak, pescatarian"
+          }
+        ],
+        "n": 548,
+        "prompt_tokens_avg": 1051.9,
+        "requests_with_missed_restriction_share": 0.0167,
+        "restriction_recall": 0.9814,
+        "usd_per_1000_requests": 3.154,
+        "valid_share": 0.9818
+      },
+      "escalated_only": {
+        "exact_intent_share": 0.8315,
+        "field_accuracy": {
+          "cuisines": 0.9375,
+          "diets": 0.9755,
+          "exclude_allergens": 0.9918,
+          "exclude_cuisines": 0.9973,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9891,
+          "want": 0.9185
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "I want somewhere doing som tum and larb, allergic to shellfish, seafood is ok, meat isn't, a dish with lamb, below $30 per person"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Find me somewhere with a tandoor, below $25 per person, only the ones people rave about, I have a sesame allergy, seafood is ok, meat isn't"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for a brasserie, I have a celery allergy, seafood is ok, meat isn't"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Can you suggest a place to eat, fish would put my wife in the ER, a dish with steak, pescatarian"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for chinese, vegan, 10 km radius, I'm celiac"
+          }
+        ],
+        "n": 375,
+        "requests_with_missed_restriction_share": 0.0217,
+        "restriction_recall": 0.9791,
+        "valid_share": 0.9813
+      },
+      "hybrid_rules_then_model": {
+        "exact_intent_share": 0.8854,
+        "field_accuracy": {
+          "cuisines": 0.9575,
+          "diets": 0.9834,
+          "exclude_allergens": 0.9945,
+          "exclude_cuisines": 0.9982,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9926,
+          "want": 0.9445
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "I want somewhere doing som tum and larb, allergic to shellfish, seafood is ok, meat isn't, a dish with lamb, below $30 per person"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Find me somewhere with a tandoor, below $25 per person, only the ones people rave about, I have a sesame allergy, seafood is ok, meat isn't"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for a brasserie, I have a celery allergy, seafood is ok, meat isn't"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Can you suggest a place to eat, fish would put my wife in the ER, a dish with steak, pescatarian"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for chinese, vegan, 10 km radius, I'm celiac"
+          }
+        ],
+        "n": 548,
+        "requests_with_missed_restriction_share": 0.0148,
+        "restriction_recall": 0.9836,
+        "valid_share": 0.9872
+      },
+      "paraphrases_only": {
+        "exact_intent_share": 0.8681,
+        "field_accuracy": {
+          "cuisines": 0.9583,
+          "diets": 0.9792,
+          "exclude_allergens": 0.9931,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9722,
+          "want": 0.9514
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for top-rated Chinese. I love mustard, seafood is fine, no meat, and my husband is allergic to tree nuts."
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Looking for a vegan restaurant within 2 miles, around $40 per person."
+          }
+        ],
+        "n": 148,
+        "requests_with_missed_restriction_share": 0.0139,
+        "restriction_recall": 0.9847,
+        "valid_share": 0.973
+      }
+    },
+    "gpt-5-mini": {
+      "all_requests": {
+        "completion_tokens_avg": 60.0,
+        "exact_intent_share": 0.7417,
+        "field_accuracy": {
+          "cuisines": 0.9446,
+          "diets": 0.9649,
+          "exclude_allergens": 0.917,
+          "exclude_cuisines": 0.9982,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9539,
+          "want": 0.9133
+        },
+        "latency_ms_p50": 1290.85,
+        "latency_ms_p95": 1848.33,
+        "missed_examples": [
+          {
+            "missed": [
+              "sesame"
+            ],
+            "text": "I want a place to eat, our budget is about thirty dollars each, sesame allergy, nearest"
+          },
+          {
+            "missed": [
+              "gluten"
+            ],
+            "text": "Looking for a mezze spot, anaphylactic to wheat"
+          },
+          {
+            "missed": [
+              "gluten"
+            ],
+            "text": "Find me somewhere for dinner, I'm celiac"
+          },
+          {
+            "missed": [
+              "fish"
+            ],
+            "text": "We need somewhere for dinner, no fish"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          }
+        ],
+        "n": 548,
+        "prompt_tokens_avg": 1058.8,
+        "requests_with_missed_restriction_share": 0.0701,
+        "restriction_recall": 0.9192,
+        "usd_per_1000_requests": 0.3846,
+        "valid_share": 0.9891
+      },
+      "escalated_only": {
+        "exact_intent_share": 0.6774,
+        "field_accuracy": {
+          "cuisines": 0.9355,
+          "diets": 0.9624,
+          "exclude_allergens": 0.9086,
+          "exclude_cuisines": 0.9973,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9355,
+          "want": 0.8737
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "sesame"
+            ],
+            "text": "I want a place to eat, our budget is about thirty dollars each, sesame allergy, nearest"
+          },
+          {
+            "missed": [
+              "gluten"
+            ],
+            "text": "Looking for a mezze spot, anaphylactic to wheat"
+          },
+          {
+            "missed": [
+              "gluten"
+            ],
+            "text": "Find me somewhere for dinner, I'm celiac"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "gluten"
+            ],
+            "text": "Looking for a restaurant, I'm celiac"
+          }
+        ],
+        "n": 375,
+        "requests_with_missed_restriction_share": 0.0753,
+        "restriction_recall": 0.9231,
+        "valid_share": 0.992
+      },
+      "hybrid_rules_then_model": {
+        "exact_intent_share": 0.7798,
+        "field_accuracy": {
+          "cuisines": 0.956,
+          "diets": 0.9743,
+          "exclude_allergens": 0.9376,
+          "exclude_cuisines": 0.9982,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.956,
+          "want": 0.9138
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "sesame"
+            ],
+            "text": "I want a place to eat, our budget is about thirty dollars each, sesame allergy, nearest"
+          },
+          {
+            "missed": [
+              "gluten"
+            ],
+            "text": "Looking for a mezze spot, anaphylactic to wheat"
+          },
+          {
+            "missed": [
+              "gluten"
+            ],
+            "text": "Find me somewhere for dinner, I'm celiac"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "gluten"
+            ],
+            "text": "Looking for a restaurant, I'm celiac"
+          }
+        ],
+        "n": 548,
+        "requests_with_missed_restriction_share": 0.0514,
+        "restriction_recall": 0.9395,
+        "valid_share": 0.9945
+      },
+      "paraphrases_only": {
+        "exact_intent_share": 0.6892,
+        "field_accuracy": {
+          "cuisines": 0.9459,
+          "diets": 0.9662,
+          "exclude_allergens": 0.8851,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9392,
+          "want": 0.9054
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "gluten"
+            ],
+            "text": "any good thai spots under $50/person? i'm celiac"
+          },
+          {
+            "missed": [
+              "gluten"
+            ],
+            "text": "Looking for American food, no wheat, within 2 kilometres."
+          },
+          {
+            "missed": [
+              "crustacean",
+              "mollusc"
+            ],
+            "text": "any good lunch spots? i'm really craving bivalves on ice, but my partner reacts badly to anything with shellfish in it"
+          },
+          {
+            "missed": [
+              "sesame"
+            ],
+            "text": "looking for a japanese place, no sesame"
+          },
+          {
+            "missed": [
+              "sesame"
+            ],
+            "text": "Looking for a thai restaurant within 5 miles. I have a sesame allergy, and I wanna keep it under $60."
+          }
+        ],
+        "n": 148,
+        "requests_with_missed_restriction_share": 0.0878,
+        "restriction_recall": 0.8986,
+        "valid_share": 1.0
+      }
+    },
+    "gpt-5.4": {
+      "all_requests": {
+        "completion_tokens_avg": 50.7,
+        "exact_intent_share": 0.875,
+        "field_accuracy": {
+          "cuisines": 0.9669,
+          "diets": 0.9412,
+          "exclude_allergens": 0.9926,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9871,
+          "want": 0.954
+        },
+        "latency_ms_p50": 1571.46,
+        "latency_ms_p95": 1845.51,
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want vegan restaurant, vegan options, can't spend more than a hundred per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest a restaurant, under $100, vegetarian options"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "I want a restaurant, within 2 miles, below $60 per person, vegetarian options"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Looking for japanese, vegan options"
+          }
+        ],
+        "n": 548,
+        "prompt_tokens_avg": 1062.7,
+        "requests_with_missed_restriction_share": 0.0588,
+        "restriction_recall": 0.9354,
+        "usd_per_1000_requests": 3.417,
+        "valid_share": 0.9927
+      },
+      "escalated_only": {
+        "exact_intent_share": 0.8468,
+        "field_accuracy": {
+          "cuisines": 0.9624,
+          "diets": 0.9409,
+          "exclude_allergens": 0.9892,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9839,
+          "want": 0.9328
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want vegan restaurant, vegan options, can't spend more than a hundred per person"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "I want somewhere doing som tum and larb, allergic to shellfish, seafood is ok, meat isn't, a dish with lamb, below $30 per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Looking for a spot for lunch, vegetarian options, anything but mexican again, best rated"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Find me somewhere with a tandoor, below $25 per person, only the ones people rave about, I have a sesame allergy, seafood is ok, meat isn't"
+          }
+        ],
+        "n": 375,
+        "requests_with_missed_restriction_share": 0.0591,
+        "restriction_recall": 0.9436,
+        "valid_share": 0.992
+      },
+      "hybrid_rules_then_model": {
+        "exact_intent_share": 0.8954,
+        "field_accuracy": {
+          "cuisines": 0.9743,
+          "diets": 0.9596,
+          "exclude_allergens": 0.9927,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.989,
+          "want": 0.9541
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want vegan restaurant, vegan options, can't spend more than a hundred per person"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "I want somewhere doing som tum and larb, allergic to shellfish, seafood is ok, meat isn't, a dish with lamb, below $30 per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Looking for a spot for lunch, vegetarian options, anything but mexican again, best rated"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Find me somewhere with a tandoor, below $25 per person, only the ones people rave about, I have a sesame allergy, seafood is ok, meat isn't"
+          }
+        ],
+        "n": 548,
+        "requests_with_missed_restriction_share": 0.0404,
+        "restriction_recall": 0.9556,
+        "valid_share": 0.9945
+      },
+      "paraphrases_only": {
+        "exact_intent_share": 0.8446,
+        "field_accuracy": {
+          "cuisines": 0.973,
+          "diets": 0.9392,
+          "exclude_allergens": 0.9932,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9527,
+          "want": 0.9527
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for top-rated Chinese. I love mustard, seafood is fine, no meat, and my husband is allergic to tree nuts."
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "can you suggest somewhere for dinner? i need something vegan, not italian, and like $40 a person max"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Can you suggest a fully plant-based place? Nothing from animals for me, and my son can't have nuts."
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "looking for mediterranean food within a couple miles. i want something vegan for me, and also a dish with steak. no tree nuts."
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Looking for Italian food with vegetarian options, under $40 per person."
+          }
+        ],
+        "n": 148,
+        "requests_with_missed_restriction_share": 0.0608,
+        "restriction_recall": 0.9348,
+        "valid_share": 1.0
+      }
+    },
+    "gpt-5.4-mini": {
+      "all_requests": {
+        "completion_tokens_avg": 51.1,
+        "exact_intent_share": 0.8511,
+        "field_accuracy": {
+          "cuisines": 0.9743,
+          "diets": 0.943,
+          "exclude_allergens": 0.9963,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9835,
+          "want": 0.9338
+        },
+        "latency_ms_p50": 1465.57,
+        "latency_ms_p95": 1866.19,
+        "missed_examples": [
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "I want a Greek taverna, tree nuts allergy, vegetarian options"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for vegan place, seafood is ok, meat isn't, less than $50, something with avocado"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Find me a spot for lunch, no mustard, vegan options, within 1 miles"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "I want somewhere doing som tum and larb, allergic to shellfish, seafood is ok, meat isn't, a dish with lamb, below $30 per person"
+          }
+        ],
+        "n": 548,
+        "prompt_tokens_avg": 1062.7,
+        "requests_with_missed_restriction_share": 0.0312,
+        "restriction_recall": 0.9657,
+        "usd_per_1000_requests": 1.027,
+        "valid_share": 0.9927
+      },
+      "escalated_only": {
+        "exact_intent_share": 0.8118,
+        "field_accuracy": {
+          "cuisines": 0.9624,
+          "diets": 0.9462,
+          "exclude_allergens": 0.9946,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9758,
+          "want": 0.9032
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "I want a Greek taverna, tree nuts allergy, vegetarian options"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for vegan place, seafood is ok, meat isn't, less than $50, something with avocado"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "I want somewhere doing som tum and larb, allergic to shellfish, seafood is ok, meat isn't, a dish with lamb, below $30 per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest vegan restaurant, no more than half a mile away, I gave up meat and seafood, max $25, no eggs"
+          }
+        ],
+        "n": 375,
+        "requests_with_missed_restriction_share": 0.0349,
+        "restriction_recall": 0.9667,
+        "valid_share": 0.992
+      },
+      "hybrid_rules_then_model": {
+        "exact_intent_share": 0.8716,
+        "field_accuracy": {
+          "cuisines": 0.9743,
+          "diets": 0.9633,
+          "exclude_allergens": 0.9963,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9835,
+          "want": 0.9339
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "I want a Greek taverna, tree nuts allergy, vegetarian options"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for vegan place, seafood is ok, meat isn't, less than $50, something with avocado"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "I want somewhere doing som tum and larb, allergic to shellfish, seafood is ok, meat isn't, a dish with lamb, below $30 per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest vegan restaurant, no more than half a mile away, I gave up meat and seafood, max $25, no eggs"
+          }
+        ],
+        "n": 548,
+        "requests_with_missed_restriction_share": 0.0239,
+        "restriction_recall": 0.9738,
+        "valid_share": 0.9945
+      },
+      "paraphrases_only": {
+        "exact_intent_share": 0.8446,
+        "field_accuracy": {
+          "cuisines": 0.9865,
+          "diets": 0.9459,
+          "exclude_allergens": 1.0,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9595,
+          "want": 0.9324
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for top-rated Chinese. I love mustard, seafood is fine, no meat, and my husband is allergic to tree nuts."
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for a dim sum parlour. Seafood is fine, but no meat. I love celery, and my husband\u2019s allergic to fish."
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "we need a dinner spot, around $20 each. seafood is fine, but no meat"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "hey, can you help me find a place to eat? not mexican, needs vegan options, and my partner reacts badly to anything with fish in it"
+          }
+        ],
+        "n": 148,
+        "requests_with_missed_restriction_share": 0.027,
+        "restriction_recall": 0.971,
+        "valid_share": 1.0
+      }
+    },
+    "gpt-oss-120b": {
+      "all_requests": {
+        "completion_tokens_avg": 103.6,
+        "exact_intent_share": 0.894,
+        "field_accuracy": {
+          "cuisines": 0.9506,
+          "diets": 0.9744,
+          "exclude_allergens": 0.9945,
+          "exclude_cuisines": 0.9945,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9982,
+          "want": 0.9561
+        },
+        "latency_ms_p50": 632.5,
+        "latency_ms_p95": 1141.15,
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want vegan restaurant, vegan options, can't spend more than a hundred per person"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "I want somewhere doing som tum and larb, allergic to shellfish, seafood is ok, meat isn't, a dish with lamb, below $30 per person"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "We need somewhere for dinner, vegan options, our budget is about twenty-five dollars each"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "I want mediterranean place, no shellfish, I could go for a good ribeye, vegetarian options, no more than half a mile away"
+          }
+        ],
+        "n": 548,
+        "prompt_tokens_avg": 1134.5,
+        "requests_with_missed_restriction_share": 0.0201,
+        "restriction_recall": 0.9779,
+        "usd_per_1000_requests": 0.2323,
+        "valid_share": 0.9982
+      },
+      "escalated_only": {
+        "exact_intent_share": 0.8503,
+        "field_accuracy": {
+          "cuisines": 0.9332,
+          "diets": 0.9626,
+          "exclude_allergens": 0.992,
+          "exclude_cuisines": 0.992,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9973,
+          "want": 0.9358
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want vegan restaurant, vegan options, can't spend more than a hundred per person"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "I want somewhere doing som tum and larb, allergic to shellfish, seafood is ok, meat isn't, a dish with lamb, below $30 per person"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "We need somewhere for dinner, vegan options, our budget is about twenty-five dollars each"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "I want mediterranean place, no shellfish, I could go for a good ribeye, vegetarian options, no more than half a mile away"
+          }
+        ],
+        "n": 375,
+        "requests_with_missed_restriction_share": 0.0294,
+        "restriction_recall": 0.9719,
+        "valid_share": 0.9973
+      },
+      "hybrid_rules_then_model": {
+        "exact_intent_share": 0.8976,
+        "field_accuracy": {
+          "cuisines": 0.9543,
+          "diets": 0.9744,
+          "exclude_allergens": 0.9945,
+          "exclude_cuisines": 0.9945,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9982,
+          "want": 0.9561
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want vegan restaurant, vegan options, can't spend more than a hundred per person"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "I want somewhere doing som tum and larb, allergic to shellfish, seafood is ok, meat isn't, a dish with lamb, below $30 per person"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "We need somewhere for dinner, vegan options, our budget is about twenty-five dollars each"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "I want mediterranean place, no shellfish, I could go for a good ribeye, vegetarian options, no more than half a mile away"
+          }
+        ],
+        "n": 548,
+        "requests_with_missed_restriction_share": 0.0201,
+        "restriction_recall": 0.9779,
+        "valid_share": 0.9982
+      },
+      "paraphrases_only": {
+        "exact_intent_share": 0.8986,
+        "field_accuracy": {
+          "cuisines": 0.9595,
+          "diets": 0.9595,
+          "exclude_allergens": 1.0,
+          "exclude_cuisines": 0.9932,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9932,
+          "want": 0.9595
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for top-rated Chinese. I love mustard, seafood is fine, no meat, and my husband is allergic to tree nuts."
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for a dim sum parlour. Seafood is fine, but no meat. I love celery, and my husband\u2019s allergic to fish."
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "looking for mediterranean food within a couple miles. i want something vegan for me, and also a dish with steak. no tree nuts."
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Looking for a vegan restaurant within 2 miles, around $40 per person."
+          }
+        ],
+        "n": 148,
+        "requests_with_missed_restriction_share": 0.027,
+        "restriction_recall": 0.971,
+        "valid_share": 1.0
+      }
+    },
+    "grok-4-1-fast-non-reasoning": {
+      "all_requests": {
+        "completion_tokens_avg": 51.3,
+        "exact_intent_share": 0.8938,
+        "field_accuracy": {
+          "cuisines": 0.967,
+          "diets": 0.9725,
+          "exclude_allergens": 1.0,
+          "exclude_cuisines": 0.9963,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.978,
+          "want": 0.9615
+        },
+        "latency_ms_p50": 1243.73,
+        "latency_ms_p95": 2060.88,
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want vegan restaurant, vegan options, can't spend more than a hundred per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest a raw bar, I gave up meat and seafood, 10 km radius"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Looking for japanese, vegan options"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest vegan restaurant, no more than half a mile away, I gave up meat and seafood, max $25, no eggs"
+          }
+        ],
+        "n": 548,
+        "prompt_tokens_avg": 1205.0,
+        "requests_with_missed_restriction_share": 0.0256,
+        "restriction_recall": 0.9718,
+        "usd_per_1000_requests": 0.2667,
+        "valid_share": 0.9964
+      },
+      "escalated_only": {
+        "exact_intent_share": 0.8503,
+        "field_accuracy": {
+          "cuisines": 0.9572,
+          "diets": 0.9652,
+          "exclude_allergens": 1.0,
+          "exclude_cuisines": 0.9947,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9679,
+          "want": 0.9439
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want vegan restaurant, vegan options, can't spend more than a hundred per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest a raw bar, I gave up meat and seafood, 10 km radius"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest vegan restaurant, no more than half a mile away, I gave up meat and seafood, max $25, no eggs"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Any recommendations for somewhere for dinner, nuts allergy, not chinese, vegetarian options, no more than half a mile away"
+          }
+        ],
+        "n": 375,
+        "requests_with_missed_restriction_share": 0.0321,
+        "restriction_recall": 0.9694,
+        "valid_share": 0.9973
+      },
+      "hybrid_rules_then_model": {
+        "exact_intent_share": 0.8976,
+        "field_accuracy": {
+          "cuisines": 0.9707,
+          "diets": 0.9762,
+          "exclude_allergens": 1.0,
+          "exclude_cuisines": 0.9963,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9781,
+          "want": 0.9616
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want vegan restaurant, vegan options, can't spend more than a hundred per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest a raw bar, I gave up meat and seafood, 10 km radius"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for somewhere for dinner, within 5 km, vegan options, my daughter is coeliac, our budget is about sixty dollars each"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest vegan restaurant, no more than half a mile away, I gave up meat and seafood, max $25, no eggs"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Any recommendations for somewhere for dinner, nuts allergy, not chinese, vegetarian options, no more than half a mile away"
+          }
+        ],
+        "n": 548,
+        "requests_with_missed_restriction_share": 0.0219,
+        "restriction_recall": 0.9759,
+        "valid_share": 0.9982
+      },
+      "paraphrases_only": {
+        "exact_intent_share": 0.8707,
+        "field_accuracy": {
+          "cuisines": 0.9592,
+          "diets": 0.966,
+          "exclude_allergens": 1.0,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 0.9456,
+          "want": 0.966
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Can you suggest a fully plant-based place? Nothing from animals for me, and my son can't have nuts."
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest a place to eat within 10 km? Not Thai. I have a milk allergy, and I don't eat meat or seafood."
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Looking for a vegan restaurant within 2 miles, around $40 per person."
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "hey, can you find me a restaurant? i need something vegan for me, not mexican, and i\u2019m craving chicken"
+          }
+        ],
+        "n": 148,
+        "requests_with_missed_restriction_share": 0.0272,
+        "restriction_recall": 0.9708,
+        "valid_share": 0.9932
+      }
+    },
+    "grok-4-20-non-reasoning": {
+      "all_requests": {
+        "completion_tokens_avg": 51.7,
+        "exact_intent_share": 0.8537,
+        "field_accuracy": {
+          "cuisines": 0.9704,
+          "diets": 0.9667,
+          "exclude_allergens": 0.9741,
+          "exclude_cuisines": 0.9944,
+          "max_price": 1.0,
+          "radius_km": 0.9833,
+          "sort": 0.987,
+          "want": 0.95
+        },
+        "latency_ms_p50": 851.01,
+        "latency_ms_p95": 1654.33,
+        "missed_examples": [
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "I want a restaurant, I love sesame but my husband is allergic to peanuts, I gave up meat and seafood, below $40 per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest a raw bar, I gave up meat and seafood, 10 km radius"
+          },
+          {
+            "missed": [
+              "fish"
+            ],
+            "text": "Can you suggest italian restaurant, closest first, twenty bucks a head tops, no fish"
+          },
+          {
+            "missed": [
+              "fish"
+            ],
+            "text": "We need somewhere for dinner, no fish"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Looking for japanese, vegan options"
+          }
+        ],
+        "n": 548,
+        "prompt_tokens_avg": 1043.9,
+        "requests_with_missed_restriction_share": 0.0389,
+        "restriction_recall": 0.9568,
+        "usd_per_1000_requests": 1.4341,
+        "valid_share": 0.9854
+      },
+      "escalated_only": {
+        "exact_intent_share": 0.8086,
+        "field_accuracy": {
+          "cuisines": 0.965,
+          "diets": 0.9569,
+          "exclude_allergens": 0.9704,
+          "exclude_cuisines": 0.9946,
+          "max_price": 1.0,
+          "radius_km": 0.9784,
+          "sort": 0.9838,
+          "want": 0.9272
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "I want a restaurant, I love sesame but my husband is allergic to peanuts, I gave up meat and seafood, below $40 per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest a raw bar, I gave up meat and seafood, 10 km radius"
+          },
+          {
+            "missed": [
+              "fish"
+            ],
+            "text": "Can you suggest italian restaurant, closest first, twenty bucks a head tops, no fish"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "I want somewhere doing som tum and larb, allergic to shellfish, seafood is ok, meat isn't, a dish with lamb, below $30 per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest vegan restaurant, no more than half a mile away, I gave up meat and seafood, max $25, no eggs"
+          }
+        ],
+        "n": 375,
+        "requests_with_missed_restriction_share": 0.0485,
+        "restriction_recall": 0.9535,
+        "valid_share": 0.9893
+      },
+      "hybrid_rules_then_model": {
+        "exact_intent_share": 0.8695,
+        "field_accuracy": {
+          "cuisines": 0.9761,
+          "diets": 0.9706,
+          "exclude_allergens": 0.9798,
+          "exclude_cuisines": 0.9963,
+          "max_price": 1.0,
+          "radius_km": 0.9853,
+          "sort": 0.989,
+          "want": 0.9504
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "I want a restaurant, I love sesame but my husband is allergic to peanuts, I gave up meat and seafood, below $40 per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest a raw bar, I gave up meat and seafood, 10 km radius"
+          },
+          {
+            "missed": [
+              "fish"
+            ],
+            "text": "Can you suggest italian restaurant, closest first, twenty bucks a head tops, no fish"
+          },
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "I want somewhere doing som tum and larb, allergic to shellfish, seafood is ok, meat isn't, a dish with lamb, below $30 per person"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest vegan restaurant, no more than half a mile away, I gave up meat and seafood, max $25, no eggs"
+          }
+        ],
+        "n": 548,
+        "requests_with_missed_restriction_share": 0.0331,
+        "restriction_recall": 0.9635,
+        "valid_share": 0.9927
+      },
+      "paraphrases_only": {
+        "exact_intent_share": 0.8414,
+        "field_accuracy": {
+          "cuisines": 0.9724,
+          "diets": 0.9586,
+          "exclude_allergens": 0.9862,
+          "exclude_cuisines": 0.9931,
+          "max_price": 1.0,
+          "radius_km": 0.9724,
+          "sort": 0.9586,
+          "want": 0.9586
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "pescatarian"
+            ],
+            "text": "Looking for top-rated Chinese. I love mustard, seafood is fine, no meat, and my husband is allergic to tree nuts."
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "can you suggest somewhere for dinner? i need something vegan, not italian, and like $40 a person max"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Can you suggest a fully plant-based place? Nothing from animals for me, and my son can't have nuts."
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Can you suggest a place to eat within 10 km? Not Thai. I have a milk allergy, and I don't eat meat or seafood."
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Looking for a vegan restaurant within 2 miles, around $40 per person."
+          }
+        ],
+        "n": 148,
+        "requests_with_missed_restriction_share": 0.0483,
+        "restriction_recall": 0.9478,
+        "valid_share": 0.9797
+      }
+    },
+    "grok-4.7": {
+      "all_requests": {
+        "completion_tokens_avg": 48.4,
+        "exact_intent_share": 0.9541,
+        "field_accuracy": {
+          "cuisines": 0.9749,
+          "diets": 0.9812,
+          "exclude_allergens": 1.0,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 1.0,
+          "want": 0.977
+        },
+        "latency_ms_p50": 4088.01,
+        "latency_ms_p95": 13636.09,
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Looking for japanese, vegan options"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want a place to eat, under $60, 2 km radius, vegan"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want a place to eat, thirty bucks a head tops, vegan"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "We need somewhere for dinner, vegan options, our budget is about twenty-five dollars each"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "We need a place to eat, vegan, within 1 miles, a dish with oysters"
+          }
+        ],
+        "n": 548,
+        "prompt_tokens_avg": 957.6,
+        "requests_with_missed_restriction_share": 0.0188,
+        "restriction_recall": 0.9796,
+        "usd_per_1000_requests": 2.2057,
+        "valid_share": 0.8741
+      },
+      "escalated_only": {
+        "exact_intent_share": 0.9431,
+        "field_accuracy": {
+          "cuisines": 0.9731,
+          "diets": 0.982,
+          "exclude_allergens": 1.0,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 1.0,
+          "want": 0.9671
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want a place to eat, thirty bucks a head tops, vegan"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "We need somewhere for dinner, vegan options, our budget is about twenty-five dollars each"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for chinese, vegan, 10 km radius, I'm celiac"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "I want mediterranean place, no shellfish, I could go for a good ribeye, vegetarian options, no more than half a mile away"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Any recommendations for somewhere for dinner, vegetarian options, less than $40, fish is fine, milk is absolutely not"
+          }
+        ],
+        "n": 375,
+        "requests_with_missed_restriction_share": 0.018,
+        "restriction_recall": 0.9828,
+        "valid_share": 0.8907
+      },
+      "hybrid_rules_then_model": {
+        "exact_intent_share": 0.9625,
+        "field_accuracy": {
+          "cuisines": 0.9822,
+          "diets": 0.9882,
+          "exclude_allergens": 1.0,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 1.0,
+          "want": 0.9783
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "I want a place to eat, thirty bucks a head tops, vegan"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "We need somewhere for dinner, vegan options, our budget is about twenty-five dollars each"
+          },
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Any recommendations for chinese, vegan, 10 km radius, I'm celiac"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "I want mediterranean place, no shellfish, I could go for a good ribeye, vegetarian options, no more than half a mile away"
+          },
+          {
+            "missed": [
+              "vegetarian"
+            ],
+            "text": "Any recommendations for somewhere for dinner, vegetarian options, less than $40, fish is fine, milk is absolutely not"
+          }
+        ],
+        "n": 548,
+        "requests_with_missed_restriction_share": 0.0118,
+        "restriction_recall": 0.9868,
+        "valid_share": 0.9252
+      },
+      "paraphrases_only": {
+        "exact_intent_share": 0.9764,
+        "field_accuracy": {
+          "cuisines": 0.9764,
+          "diets": 0.9921,
+          "exclude_allergens": 1.0,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 1.0,
+          "want": 0.9921
+        },
+        "missed_examples": [
+          {
+            "missed": [
+              "vegan"
+            ],
+            "text": "Looking for a vegan restaurant within 2 miles, around $40 per person."
+          }
+        ],
+        "n": 148,
+        "requests_with_missed_restriction_share": 0.0079,
+        "restriction_recall": 0.9917,
+        "valid_share": 0.8581
+      }
+    }
+  },
+  "n": 548,
+  "rule_parser": {
+    "all": {
+      "on_resolved": {
+        "exact_intent_share": 1.0,
+        "field_accuracy": {
+          "cuisines": 1.0,
+          "diets": 1.0,
+          "exclude_allergens": 1.0,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 1.0,
+          "want": 1.0
+        },
+        "missed_examples": [],
+        "n": 173,
+        "requests_with_missed_restriction_share": 0.0,
+        "restriction_recall": 1.0,
+        "valid_share": 1.0
+      },
+      "resolved_share": 0.3157
+    },
+    "paraphrase": {
+      "on_resolved": {
+        "exact_intent_share": 1.0,
+        "field_accuracy": {
+          "cuisines": 1.0,
+          "diets": 1.0,
+          "exclude_allergens": 1.0,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 1.0,
+          "want": 1.0
+        },
+        "missed_examples": [],
+        "n": 28,
+        "requests_with_missed_restriction_share": 0.0,
+        "restriction_recall": 1.0,
+        "valid_share": 1.0
+      },
+      "resolved_share": 0.1892
+    },
+    "template": {
+      "on_resolved": {
+        "exact_intent_share": 1.0,
+        "field_accuracy": {
+          "cuisines": 1.0,
+          "diets": 1.0,
+          "exclude_allergens": 1.0,
+          "exclude_cuisines": 1.0,
+          "max_price": 1.0,
+          "radius_km": 1.0,
+          "sort": 1.0,
+          "want": 1.0
+        },
+        "missed_examples": [],
+        "n": 145,
+        "requests_with_missed_restriction_share": 0.0,
+        "restriction_recall": 1.0,
+        "valid_share": 1.0
+      },
+      "resolved_share": 0.3625
+    }
+  }
+}

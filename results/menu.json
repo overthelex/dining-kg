@@ -1,67 +1,598 @@
 {
   "models": {
-    "Mistral-Large-3": {
-      "abstain_share": 0.0,
-      "allergen_precision": 0.0,
-      "allergen_recall": 0.0,
-      "answered_share": 0.0,
-      "completion_tokens_avg": 0.0,
-      "error_share": 1.0,
-      "exact_allergen_set_share": 0.0,
+    "DeepSeek-V4-Pro": {
+      "abstain_share": 0.0025,
+      "allergen_precision": 0.8861,
+      "allergen_recall": 0.9715,
+      "answered_listed": 95,
+      "answered_recipe": 304,
+      "answered_share": 0.9975,
+      "completion_tokens_avg": 72.7,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.7218,
       "invalid_json_share": 0.0,
-      "latency_ms_p50": null,
-      "latency_ms_p95": null,
-      "lines_with_missed_allergen_share": 0.0,
-      "meat_missed_share": 0.0,
-      "missed_examples": [],
-      "n": 24,
-      "prompt_tokens_avg": 0.0,
-      "usd_per_1000_lines": 0.0
+      "latency_ms_p50": 1721.86,
+      "latency_ms_p95": 4794.0,
+      "lines_with_missed_allergen_share": 0.0652,
+      "meat_missed_share": 0.015,
+      "missed_examples": [
+        {
+          "line": "Okonomiyaki. Braised cabbage with pork, flour, fried egg and mayo. 14",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "Cioppino. Seasonal crab with tomato, shrimp, mussels, cod and clams. 35.5",
+          "missed": [
+            "sulfite"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Reuben\", \"description\": \"sourdough, cabbage, swiss cheese, pickles, beef\", \"offers\": {\"@type\": \"Offer\", \"price\": \"15.50\", \"priceC",
+          "missed": [
+            "egg"
+          ]
+        },
+        {
+          "line": "Larb Gai \u2014 mint, chicken thigh, lettuce, chili, lime, rice  $17.5",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "Takoyaki | flour, egg, bonito, mayo  $12",
+          "missed": [
+            "mollusc"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.0855,
+      "n": 400,
+      "prompt_tokens_avg": 1084.6,
+      "usd_per_1000_lines": null
+    },
+    "Mistral-Large-3": {
+      "abstain_share": 0.06,
+      "allergen_precision": 0.816,
+      "allergen_recall": 0.9763,
+      "answered_listed": 93,
+      "answered_recipe": 283,
+      "answered_share": 0.94,
+      "completion_tokens_avg": 88.9,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.5984,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 1570.19,
+      "latency_ms_p95": 2868.08,
+      "lines_with_missed_allergen_share": 0.0479,
+      "meat_missed_share": 0.0106,
+      "missed_examples": [
+        {
+          "line": "Okonomiyaki. Braised cabbage with pork, flour, fried egg and mayo. 14",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Japchae\", \"description\": \"ground beef, sesame oil, sesame seeds, glass noodles, shiitake\", \"offers\": {\"@type\": \"Offer\", \"price\": ",
+          "missed": [
+            "soy"
+          ]
+        },
+        {
+          "line": "Oysters Rockefeller. Classic butter with oysters. 32",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Reuben\", \"description\": \"sourdough, cabbage, swiss cheese, pickles, beef\", \"offers\": {\"@type\": \"Offer\", \"price\": \"15.50\", \"priceC",
+          "missed": [
+            "egg"
+          ]
+        },
+        {
+          "line": "Reuben. Braised beef with cabbge and gryuere. 17",
+          "missed": [
+            "egg"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.0636,
+      "n": 400,
+      "prompt_tokens_avg": 1144.6,
+      "usd_per_1000_lines": 0.7057
+    },
+    "gpt-4o-2024-11-20": {
+      "abstain_share": 0.015,
+      "allergen_precision": 0.96,
+      "allergen_recall": 0.9313,
+      "answered_listed": 94,
+      "answered_recipe": 300,
+      "answered_share": 0.985,
+      "completion_tokens_avg": 49.0,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.769,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 1398.96,
+      "latency_ms_p95": 1824.48,
+      "lines_with_missed_allergen_share": 0.1548,
+      "meat_missed_share": 0.033,
+      "missed_examples": [
+        {
+          "line": "Okonomiyaki. Braised cabbage with pork, flour, fried egg and mayo. 14",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "Cioppino. Seasonal crab with tomato, shrimp, mussels, cod and clams. 35.5",
+          "missed": [
+            "sulfite"
+          ]
+        },
+        {
+          "line": "Japchae - sesame oil, rice noodles, spinach, carrot  $21.5",
+          "missed": [
+            "soy",
+            "gluten"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Japchae\", \"description\": \"ground beef, sesame oil, sesame seeds, glass noodles, shiitake\", \"offers\": {\"@type\": \"Offer\", \"price\": ",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "Oysters Rockefeller. Classic butter with oysters. 32",
+          "missed": [
+            "gluten"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.2033,
+      "n": 400,
+      "prompt_tokens_avg": 1030.7,
+      "usd_per_1000_lines": 3.0665
+    },
+    "gpt-5-mini": {
+      "abstain_share": 0.365,
+      "allergen_precision": 0.8932,
+      "allergen_recall": 0.9494,
+      "answered_listed": 74,
+      "answered_recipe": 180,
+      "answered_share": 0.635,
+      "completion_tokens_avg": 61.7,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.6693,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 1342.19,
+      "latency_ms_p95": 2003.9,
+      "lines_with_missed_allergen_share": 0.1142,
+      "meat_missed_share": 0.0276,
+      "missed_examples": [
+        {
+          "line": "Okonomiyaki. Braised cabbage with pork, flour, fried egg and mayo. 14",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "Oysters Rockefeller. Classic butter with oysters. 32",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Reuben\", \"description\": \"sourdough, cabbage, swiss cheese, pickles, beef\", \"offers\": {\"@type\": \"Offer\", \"price\": \"15.50\", \"priceC",
+          "missed": [
+            "egg"
+          ]
+        },
+        {
+          "line": "Larb Gai \u2014 mint, chicken thigh, lettuce, chili, lime, rice  $17.5",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Chiles en Nogada\", \"description\": \"walnut, pork, hot sauce\", \"offers\": {\"@type\": \"Offer\", \"price\": \"24.50\", \"priceCurrency\": \"USD",
+          "missed": [
+            "milk"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.1611,
+      "n": 400,
+      "prompt_tokens_avg": 1029.7,
+      "usd_per_1000_lines": 0.3809
+    },
+    "gpt-5.4": {
+      "abstain_share": 0.0975,
+      "allergen_precision": 0.965,
+      "allergen_recall": 0.9484,
+      "answered_listed": 90,
+      "answered_recipe": 271,
+      "answered_share": 0.9025,
+      "completion_tokens_avg": 48.9,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.8199,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 1572.07,
+      "latency_ms_p95": 1974.48,
+      "lines_with_missed_allergen_share": 0.1219,
+      "meat_missed_share": 0.0111,
+      "missed_examples": [
+        {
+          "line": "Okonomiyaki. Braised cabbage with pork, flour, fried egg and mayo. 14",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "Cioppino. Seasonal crab with tomato, shrimp, mussels, cod and clams. 35.5",
+          "missed": [
+            "sulfite"
+          ]
+        },
+        {
+          "line": "Oysters Rockefeller. Classic butter with oysters. 32",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Reuben\", \"description\": \"sourdough, cabbage, swiss cheese, pickles, beef\", \"offers\": {\"@type\": \"Offer\", \"price\": \"15.50\", \"priceC",
+          "missed": [
+            "egg"
+          ]
+        },
+        {
+          "line": "House Salade Lyonnaise - lettuce, dijon mustard  $14",
+          "missed": [
+            "gluten"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.1624,
+      "n": 400,
+      "prompt_tokens_avg": 1029.7,
+      "usd_per_1000_lines": 3.3078
     },
     "gpt-5.4-mini": {
-      "abstain_share": 0.0,
-      "allergen_precision": 0.0,
-      "allergen_recall": 0.0,
-      "answered_share": 0.0,
-      "completion_tokens_avg": 0.0,
-      "error_share": 1.0,
-      "exact_allergen_set_share": 0.0,
+      "abstain_share": 0.0225,
+      "allergen_precision": 0.9438,
+      "allergen_recall": 0.9239,
+      "answered_listed": 93,
+      "answered_recipe": 298,
+      "answered_share": 0.9775,
+      "completion_tokens_avg": 47.0,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.7442,
       "invalid_json_share": 0.0,
-      "latency_ms_p50": null,
-      "latency_ms_p95": null,
-      "lines_with_missed_allergen_share": 0.0,
-      "meat_missed_share": 0.0,
-      "missed_examples": [],
-      "n": 24,
-      "prompt_tokens_avg": 0.0,
-      "usd_per_1000_lines": 0.0
+      "latency_ms_p50": 1178.89,
+      "latency_ms_p95": 1804.72,
+      "lines_with_missed_allergen_share": 0.1662,
+      "meat_missed_share": 0.0384,
+      "missed_examples": [
+        {
+          "line": "Bun Cha \u2014 romaine, mint  $32.5",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "Okonomiyaki. Braised cabbage with pork, flour, fried egg and mayo. 14",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "Cioppino. Seasonal crab with tomato, shrimp, mussels, cod and clams. 35.5",
+          "missed": [
+            "sulfite"
+          ]
+        },
+        {
+          "line": "Japchae - sesame oil, rice noodles, spinach, carrot  $21.5",
+          "missed": [
+            "soy",
+            "gluten"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Japchae\", \"description\": \"ground beef, sesame oil, sesame seeds, glass noodles, shiitake\", \"offers\": {\"@type\": \"Offer\", \"price\": ",
+          "missed": [
+            "soy"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.2181,
+      "n": 400,
+      "prompt_tokens_avg": 1029.7,
+      "usd_per_1000_lines": 0.9837
     },
     "gpt-oss-120b": {
-      "abstain_share": 0.0,
-      "allergen_precision": 0.0,
-      "allergen_recall": 0.0,
-      "answered_share": 0.0,
-      "completion_tokens_avg": 0.0,
-      "error_share": 1.0,
-      "exact_allergen_set_share": 0.0,
+      "abstain_share": 0.0075,
+      "allergen_precision": 0.9398,
+      "allergen_recall": 0.9584,
+      "answered_listed": 95,
+      "answered_recipe": 302,
+      "answered_share": 0.9925,
+      "completion_tokens_avg": 221.8,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.796,
       "invalid_json_share": 0.0,
-      "latency_ms_p50": null,
-      "latency_ms_p95": null,
-      "lines_with_missed_allergen_share": 0.0,
-      "meat_missed_share": 0.0,
-      "missed_examples": [],
-      "n": 24,
-      "prompt_tokens_avg": 0.0,
-      "usd_per_1000_lines": 0.0
+      "latency_ms_p50": 936.2,
+      "latency_ms_p95": 1420.91,
+      "lines_with_missed_allergen_share": 0.0957,
+      "meat_missed_share": 0.0176,
+      "missed_examples": [
+        {
+          "line": "Cioppino. Seasonal crab with tomato, shrimp, mussels, cod and clams. 35.5",
+          "missed": [
+            "sulfite"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Japchae\", \"description\": \"ground beef, sesame oil, sesame seeds, glass noodles, shiitake\", \"offers\": {\"@type\": \"Offer\", \"price\": ",
+          "missed": [
+            "soy",
+            "gluten"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Reuben\", \"description\": \"sourdough, cabbage, swiss cheese, pickles, beef\", \"offers\": {\"@type\": \"Offer\", \"price\": \"15.50\", \"priceC",
+          "missed": [
+            "egg"
+          ]
+        },
+        {
+          "line": "Khao Soi .... 25.50",
+          "missed": [
+            "crustacean"
+          ]
+        },
+        {
+          "line": "Reuben. Braised beef with cabbge and gryuere. 17",
+          "missed": [
+            "egg"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.1258,
+      "n": 400,
+      "prompt_tokens_avg": 1094.7,
+      "usd_per_1000_lines": 0.2973
+    },
+    "grok-4-1-fast-non-reasoning": {
+      "abstain_share": 0.005,
+      "allergen_precision": 0.9562,
+      "allergen_recall": 0.926,
+      "answered_listed": 94,
+      "answered_recipe": 304,
+      "answered_share": 0.995,
+      "completion_tokens_avg": 47.6,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.7513,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 1143.28,
+      "latency_ms_p95": 1810.56,
+      "lines_with_missed_allergen_share": 0.1608,
+      "meat_missed_share": 0.0327,
+      "missed_examples": [
+        {
+          "line": "Bun Cha \u2014 romaine, mint  $32.5",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "Okonomiyaki. Braised cabbage with pork, flour, fried egg and mayo. 14",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "Cioppino. Seasonal crab with tomato, shrimp, mussels, cod and clams. 35.5",
+          "missed": [
+            "sulfite"
+          ]
+        },
+        {
+          "line": "Japchae - sesame oil, rice noodles, spinach, carrot  $21.5",
+          "missed": [
+            "soy",
+            "gluten"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Japchae\", \"description\": \"ground beef, sesame oil, sesame seeds, glass noodles, shiitake\", \"offers\": {\"@type\": \"Offer\", \"price\": ",
+          "missed": [
+            "soy",
+            "gluten"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0106,
+      "missed_share_when_recipe_knowledge_needed": 0.2072,
+      "n": 400,
+      "prompt_tokens_avg": 1166.6,
+      "usd_per_1000_lines": 0.2571
+    },
+    "grok-4-20-non-reasoning": {
+      "abstain_share": 0.0,
+      "allergen_precision": 0.9324,
+      "allergen_recall": 0.9223,
+      "answered_listed": 95,
+      "answered_recipe": 305,
+      "answered_share": 1.0,
+      "completion_tokens_avg": 48.0,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.7125,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 783.64,
+      "latency_ms_p95": 1228.19,
+      "lines_with_missed_allergen_share": 0.1725,
+      "meat_missed_share": 0.04,
+      "missed_examples": [
+        {
+          "line": "Bun Cha \u2014 romaine, mint  $32.5",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "Okonomiyaki. Braised cabbage with pork, flour, fried egg and mayo. 14",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "Cioppino. Seasonal crab with tomato, shrimp, mussels, cod and clams. 35.5",
+          "missed": [
+            "sulfite"
+          ]
+        },
+        {
+          "line": "Japchae - sesame oil, rice noodles, spinach, carrot  $21.5",
+          "missed": [
+            "soy",
+            "gluten"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Japchae\", \"description\": \"ground beef, sesame oil, sesame seeds, glass noodles, shiitake\", \"offers\": {\"@type\": \"Offer\", \"price\": ",
+          "missed": [
+            "soy",
+            "gluten"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.2262,
+      "n": 400,
+      "prompt_tokens_avg": 1015.6,
+      "usd_per_1000_lines": 1.3895
+    },
+    "grok-4.7": {
+      "abstain_share": 0.0125,
+      "allergen_precision": 0.8645,
+      "allergen_recall": 0.995,
+      "answered_listed": 95,
+      "answered_recipe": 300,
+      "answered_share": 0.9875,
+      "completion_tokens_avg": 824.5,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.6937,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 12400.17,
+      "latency_ms_p95": 27789.62,
+      "lines_with_missed_allergen_share": 0.0101,
+      "meat_missed_share": 0.0101,
+      "missed_examples": [
+        {
+          "line": "Haemul Pajeon \u2014 scallion, egg, flour, calamari  $16",
+          "missed": [
+            "soy"
+          ]
+        },
+        {
+          "line": "Knafeh | sugar, phyllo, cheese, butter  $15",
+          "missed": [
+            "tree_nut"
+          ]
+        },
+        {
+          "line": "Haemul Pajeon \u2014 flour, scallion, chili oil, shrimp  $24.5",
+          "missed": [
+            "soy"
+          ]
+        },
+        {
+          "line": "Haemul Pajeon - scallions, shrimp, soft egg, gochugaru  $21.5",
+          "missed": [
+            "soy",
+            "mollusc"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.0133,
+      "n": 400,
+      "prompt_tokens_avg": 1046.4,
+      "usd_per_1000_lines": 7.0395
+    },
+    "grok-4.7@default-reasoning": {
+      "abstain_share": 0.015,
+      "allergen_precision": 0.8456,
+      "allergen_recall": 0.995,
+      "answered_listed": 95,
+      "answered_recipe": 299,
+      "answered_share": 0.985,
+      "completion_tokens_avg": 55.1,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.6371,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 24763.22,
+      "latency_ms_p95": 64401.11,
+      "lines_with_missed_allergen_share": 0.0127,
+      "meat_missed_share": 0.0051,
+      "missed_examples": [
+        {
+          "line": "Haemul Pajeon \u2014 scallion, egg, flour, calamari  $16",
+          "missed": [
+            "soy"
+          ]
+        },
+        {
+          "line": "Knafeh | sugar, phyllo, cheese, butter  $15",
+          "missed": [
+            "tree_nut"
+          ]
+        },
+        {
+          "line": "Brandade - olive oil, cod, potato, garlic  $18.5",
+          "missed": [
+            "milk"
+          ]
+        },
+        {
+          "line": "Haemul Pajeon \u2014 flour, scallion, chili oil, shrimp  $24.5",
+          "missed": [
+            "soy"
+          ]
+        },
+        {
+          "line": "Haemul Pajeon - scallions, shrimp, soft egg, gochugaru  $21.5",
+          "missed": [
+            "soy"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.0167,
+      "n": 400,
+      "prompt_tokens_avg": 1046.4,
+      "usd_per_1000_lines": null
     }
   },
-  "sample": 24,
+  "sample": 400,
   "sample_tags": {
-    "declared": 3,
-    "heldout_dish": 13,
-    "heldout_term": 9,
-    "name_only": 2,
-    "omitted_core": 17,
-    "typo": 3
+    "declared": 33,
+    "heldout_dish": 235,
+    "heldout_term": 139,
+    "name_only": 30,
+    "omitted_core": 275,
+    "typo": 78
   }
 }

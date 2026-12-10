@@ -5,8 +5,8 @@ parsers do the work and language models are called only for what parsers
 cannot explain.
 
 Target case: 15 million restaurants with changing menus, 100,000 requests a
-day; each answer must respect the diner's location, order history and
-allergies (the American Express dining scenario).
+day; each answer must respect the diner's location, history, allergies,
+opening hours and table availability (the American Express dining scenario).
 
 - [docs/architecture.md](docs/architecture.md) — the design
 - [docs/results.md](docs/results.md) — what was measured and which models are sufficient
@@ -19,32 +19,50 @@ allergies (the American Express dining scenario).
 2. A menu line is parsed by code; if every token is explained, no model is involved.
 3. Otherwise one model call maps the line to ontology ids; the answer is stored and never asked again.
 4. A dish nobody could explain is hidden from every diner with a restriction.
-5. A request is: geo cells → `dish_mask & diner_mask == 0` → rank by counted preferences. No model.
+5. A request is: geo cells → open at that time → `dish_mask & diner_mask == 0` → rank by counted
+   preferences → check live table availability for the best few. No model.
+
+## Headline numbers so far
+
+- Code alone explains 70.7 % of synthetic menu lines with zero missed allergens, but only 0.7 % of
+  real menu items: at the start nearly every real line needs a model.
+- Models read printed ingredients almost perfectly (0 % missed) and miss an allergen on 6–23 % of
+  lines that leave ingredients out. Only a slow reasoning model gets that near 1 %.
+- gpt-oss-120b is sufficient for request parsing (89 % exact, 0.6 s, $0.23 per 1,000) and for
+  mapping menu wording; no fast model is sufficient as the allergen authority.
+- Details and caveats: [docs/results.md](docs/results.md).
 
 ## Layout
 
 ```
 src/dining_kg/
-  ontology/      ingredients.txt, dishes.txt, closure → bitmasks
-  parsers/       menu.py (menu lines), query.py (free-text requests)
-  llm.py         the two model functions, content-addressed cache, output validation
-  ingest.py      hash → parser → model → fail closed; learning loop
-  recommend.py   H3 index, profile from order history, ranking
-  synth/         synthetic world with ground truth (seeded, reproducible)
-  bench.py       measurements → results/*.json
-seeds/           22 real menus from restaurants' own sites + their Resy profiles
-bench_sets/      fixed evaluation sets used for the model comparison
-results/         raw benchmark output
+  ontology/        ingredients.txt, dishes.txt, regional overlays, closure → bitmasks
+  parsers/menu.py      menu line → ingredients, allergens, or "escalate"
+  parsers/query.py     free-text request → filters, or "escalate"
+  parsers/hours.py     opening-hours text → 7 × 48-bit week
+  parsers/merchant.py  card-statement line → restaurant
+  llm.py           the two model functions, content-addressed cache, output validation
+  ingest.py        hash → parser → model → fail closed; learning loop
+  recommend.py     H3 index, profile from visits, ranking, rank-then-check availability
+  availability.py  simulated live reservation service
+  synth/           synthetic world with ground truth (seeded, reproducible)
+  bench.py         measurements → results/*.json
+scripts/           fetch_overture_places.py (real restaurant locations)
+seeds/             real menus, Resy profiles, chain allergen tables
+bench_sets/        fixed evaluation sets used for the model comparison
+results/           raw benchmark output
 ```
 
 ## Run
 
 ```bash
 python -m venv .venv && . .venv/bin/activate && pip install -e '.[dev]'
-pytest                                    # 16 tests, no network
+pytest                                    # 22 tests, no network
 dining-kg generate                        # 50,000 restaurants, 1.44 M dishes → data/world (≈ 75 MB, not committed)
 dining-kg bench-parser                    # no model
 dining-kg bench-delta                     # no model
+dining-kg bench-hours                     # no model
+dining-kg bench-merchant                  # no model
 dining-kg demo --metro Charleston         # one recommendation, no model
 ```
 
@@ -62,6 +80,7 @@ dining-kg bench-menu  --n 400             # every model in llm.MODELS on escalat
 dining-kg bench-query                     # rule parser and models on free-text requests
 dining-kg bench-e2e   --models gpt-5.4-mini,gpt-oss-120b
 dining-kg bench-real  --models gpt-5.4,gpt-5.4-mini,gpt-oss-120b
+dining-kg bench-gold  --models gpt-oss-120b,Mistral-Large-3    # real chain allergen tables
 dining-kg report                          # → docs/benchmark-tables.md
 ```
 
@@ -70,6 +89,9 @@ Or in a container (this is how the published numbers were produced):
 ```bash
 docker build -t dining-kg . && docker run -d --name dining-kg -v "$PWD":/work dining-kg
 docker exec dining-kg dining-kg generate
+# real geography (downloads ~5 MB of extracted places from Overture's public bucket):
+docker exec dining-kg sh -c "pip install duckdb && python scripts/fetch_overture_places.py"
+docker exec dining-kg dining-kg generate --out data/real_world --restaurants 200000 --places data/real/places.parquet
 ```
 
 All model calls are stored in `.cache/llm.sqlite`; rerunning a benchmark

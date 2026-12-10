@@ -4,7 +4,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from .llm import MODELS
+from .llm import MODELS, REQUEST_MODELS
 
 R = Path("results")
 
@@ -15,7 +15,8 @@ def _load(name):
         return None
     j = json.loads(p.read_text())
     if isinstance(j.get("models"), dict):          # models dropped from llm.MODELS are not reported
-        j["models"] = {k: v for k, v in j["models"].items() if k in MODELS}
+        keep = MODELS if name == "menu" else REQUEST_MODELS      # menu-only models appear in the menu table only
+        j["models"] = {k: v for k, v in j["models"].items() if k in keep}
     return j
 
 
@@ -52,6 +53,26 @@ def write_report() -> str:
             ["lines that needed parsing (new content hash)", f"{d['lines_needing_parse']:,}"],
             ["lines that needed a model", f"{d['lines_needing_llm']:,}"],
             ["model calls per changed line", d["llm_calls_per_changed_line"]]]), ""]
+    h = _load("hours")
+    if h:
+        md += ["## 2a. Opening-hours text", "", _tbl(["measure", "value"], [
+            ["restaurants", f"{h['restaurants']:,}"], ["parsed into a weekly bitmap", pct(h["parsed_share"])],
+            ["parsed but different from the truth", h["parsed_but_wrong"]],
+            ["refused (free prose) → unknown hours", pct(h["refused_share"])],
+            ["speed", f"{h['microseconds_per_restaurant']} µs per restaurant"]]), ""]
+    mr = _load("merchant")
+    if mr:
+        ss = mr["status_share"]
+        md += ["## 2b. Card-statement lines → restaurants", "", _tbl(["measure", "value"], [
+            ["statement lines sampled", f"{mr['transactions']:,}"],
+            ["resolved to one restaurant", pct(ss.get("restaurant"))],
+            ["resolved to a chain (nearest branch taken)", pct(ss.get("chain"))],
+            ["ambiguous name, not used", pct(ss.get("ambiguous"))],
+            ["merchant not named (delivery aggregator) or no match, not used", pct(ss.get("unknown"))],
+            ["of used lines: exact restaurant", pct(mr["used_exact_restaurant_share"])],
+            ["of used lines: right chain, another branch", pct(mr["used_right_chain_other_branch_share"])],
+            ["of used lines: wrong restaurant", f"{mr['used_wrong_share'] * 100:.4f}%"],
+            ["speed", f"{mr['microseconds_per_line']} µs per line"]]), ""]
     m = _load("menu")
     if m:
         rows = [[k, pct(v["answered_share"]), pct(v["abstain_share"]), pct(v["invalid_json_share"] + v["error_share"]),
@@ -108,6 +129,31 @@ def write_report() -> str:
                _tbl(["model", "answered", "allergens per item", "recall vs majority", "precision vs majority", "p50 ms"],
                     [[k, pct(v["answered_share"]), v["allergens_per_item_avg"], pct(v.get("vs_majority_recall")),
                       pct(v.get("vs_majority_precision")), v["latency_ms_p50"]] for k, v in r["models"].items()]), ""]
+    for name, title in (("gold", "## 7. Real chain allergen tables (English; the chain's declaration is the truth)"),):
+        g = _load(name)
+        if g:
+            md += [title, "", f"{g['chains']} chains, {g['items']:,} items, {g['items_with_description']} with a description. "
+                   f"Deterministic parser resolved {pct(g['parser_resolved_share'])} of items "
+                   f"({g['parser_on_resolved']['scored_items']} items; missed an allergen on "
+                   f"{pct(g['parser_on_resolved']['items_with_missed_allergen_share'])} of them).", "",
+                   _tbl(["model", "answered", "allergen recall", "precision", "items with a missed allergen",
+                         "missed, with description", "missed, name only", "p50 ms", "$ / 1k items"],
+                        [[k, pct(v["answered_share"]), pct(v["allergen_recall"]), pct(v["allergen_precision"]),
+                          pct(v["items_with_missed_allergen_share"]),
+                          pct(v["with_description"]["items_with_missed_allergen_share"]),
+                          pct(v["name_only"]["items_with_missed_allergen_share"]), v["latency_ms_p50"],
+                          v["usd_per_1000_lines"]] for k, v in g["models"].items()]), ""]
+    gi = R / "gold_intl.json"
+    if gi.exists():
+        allg = json.loads(gi.read_text())
+        md += ["## 8. Real chain allergen tables in other languages", ""]
+        for lang, g in allg.items():
+            md += [f"**{lang}**: {g['chains']} chains, {g['items']:,} items; deterministic parser resolved "
+                   f"{pct(g['parser_resolved_share'])}.", "",
+                   _tbl(["model", "answered", "allergen recall", "precision", "items with a missed allergen", "p50 ms"],
+                        [[k, pct(v["answered_share"]), pct(v["allergen_recall"]), pct(v["allergen_precision"]),
+                          pct(v["items_with_missed_allergen_share"]), v["latency_ms_p50"]]
+                         for k, v in g["models"].items() if k in REQUEST_MODELS]), ""]
     Path("docs").mkdir(exist_ok=True)
     Path("docs/benchmark-tables.md").write_text("\n".join(md))
     return "docs/benchmark-tables.md"

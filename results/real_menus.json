@@ -1,0 +1,57 @@
+{
+  "items": 571,
+  "models": {
+    "Mistral-Large-3": {
+      "allergens_per_item_avg": 2.55,
+      "answered_share": 0.8126,
+      "compared_items": 464,
+      "invalid_or_error_share": 0.0385,
+      "latency_ms_p50": 2254.7,
+      "vs_majority_precision": 0.7978,
+      "vs_majority_recall": 0.9762
+    },
+    "gpt-5.4": {
+      "allergens_per_item_avg": 1.9,
+      "answered_share": 0.6673,
+      "compared_items": 381,
+      "invalid_or_error_share": 0.0,
+      "latency_ms_p50": 1612.21,
+      "vs_majority_precision": 0.9724,
+      "vs_majority_recall": 0.9015
+    },
+    "gpt-5.4-mini": {
+      "allergens_per_item_avg": 1.94,
+      "answered_share": 0.8231,
+      "compared_items": 464,
+      "invalid_or_error_share": 0.0,
+      "latency_ms_p50": 1128.75,
+      "vs_majority_precision": 0.935,
+      "vs_majority_recall": 0.8958
+    },
+    "gpt-oss-120b": {
+      "allergens_per_item_avg": 1.78,
+      "answered_share": 0.8862,
+      "compared_items": 503,
+      "invalid_or_error_share": 0.0018,
+      "latency_ms_p50": 1306.53,
+      "vs_majority_precision": 0.9631,
+      "vs_majority_recall": 0.8619
+    },
+    "grok-4-1-fast-non-reasoning": {
+      "allergens_per_item_avg": 1.79,
+      "answered_share": 0.9387,
+      "compared_items": 532,
+      "invalid_or_error_share": 0.014,
+      "latency_ms_p50": 1160.58,
+      "vs_majority_precision": 0.9383,
+      "vs_majority_recall": 0.8528
+    }
+  },
+  "parser_reasons": {
+    "resolved": 4,
+    "unknown_dish": 146,
+    "unknown_term": 421
+  },
+  "parser_resolved_share": 0.007,
+  "restaurants": 22
+}

@@ -133,6 +133,13 @@ chain of is-a / made-of", is answered at ingest time and stored as 16 bits:
 other animal product). Vegan, vegetarian and pescatarian are just masks over
 those bits.
 
+Allergen law differs by country, so the mask has room for regional allergens
+above those 16 bits and the ontology takes regional overlays: Japan and Korea
+require buckwheat to be labelled, which the EU list does not contain
+(`ontology/ingredients_jp.txt` adds it without touching the base file). A
+restaurant's declaration covers only its local regime (`ontology.REGIMES`); an
+allergen outside that regime is *unknown* for that restaurant, never "absent".
+
 When the ontology changes, only lines whose resolved ingredients or dish touch
 the changed nodes are re-derived (the facts keep ingredient ids, so this is an
 indexed lookup, not a re-parse of 450 M lines).

@@ -2,60 +2,66 @@
   "examples": {
     "ambiguous": [
       [
-        "DD *DOORDASH CORNER MARKET CA",
-        "Corner Market Mezze"
+        "TST* VITA NEW YORK NY",
+        "Vita"
       ],
       [
-        "COPPER OVEN LAS VEGAS NV",
-        "Copper Oven"
+        "TST* GREENPOINT FISH & LOBS NEW YORK NY",
+        "Greenpoint Fish & Lobster Co."
       ],
       [
-        "IN *RED ROOM NASHVILLE TN",
-        "Red Room"
+        "FRIENDS WITH BENEDICTS SAN FRANCISCO CA",
+        "Friends with Benedicts"
       ],
       [
-        "DD *DOORDASH KENJIS SALT & LA",
-        "Kenji's Salt & Pantry Smokehouse"
+        "SHOO LOONG KAN NEW YORK NY",
+        "Shoo Loong Kan"
       ],
       [
-        "OLD OVEN NEW YORK NY",
-        "Old Oven"
+        "SQ *HAPPY CAMPER CHICAGO IL",
+        "Happy Camper"
       ]
     ],
     "unknown": [
       [
         "UBER EATS PENDING HELP.UBER.COM CA",
-        "Wild Kitchen Sushi"
+        "Sushi Koo"
+      ],
+      [
+        "UBER   *EATS HELP.UBER.COM CA",
+        "Mitla New York City"
+      ],
+      [
+        "UBER   *EATS HELP.UBER.COM CA",
+        "La Zona Sushi"
       ],
       [
         "UBER EATS PENDING HELP.UBER.COM CA",
-        "Theo's Lucky Kitchen Plant Kitchen"
+        "Serafina Italian Restaurant In The Sky | Pod Hotel"
       ],
       [
-        "UBER   *EATS HELP.UBER.COM CA",
-        "Corner Fork"
-      ],
-      [
-        "UBER   *EATS HELP.UBER.COM CA",
-        "Lucky Table Osteria"
-      ],
-      [
-        "UBER   *EATS HELP.UBER.COM CA",
-        "Blue Anchor"
+        "KFC #2825 LOS ANGELES CA",
+        "KFC"
       ]
     ],
-    "wrong": []
+    "wrong": [
+      [
+        "NINOS PZZR NEW YORK NY",
+        "Nino\"s Pizzeria",
+        "Nino's Pizzeria"
+      ]
+    ]
   },
-  "microseconds_per_line": 32.6,
+  "microseconds_per_line": 43.7,
   "status_share": {
-    "ambiguous": 0.0534,
-    "chain": 0.1993,
-    "restaurant": 0.7071,
-    "unknown": 0.0402
+    "ambiguous": 0.1993,
+    "chain": 0.0761,
+    "restaurant": 0.6727,
+    "unknown": 0.0519
   },
-  "transactions": 42516,
-  "used_exact_restaurant_share": 0.9613,
-  "used_right_chain_other_branch_share": 0.0387,
-  "used_share": 0.9064,
-  "used_wrong_share": 0.0
+  "transactions": 100000,
+  "used_exact_restaurant_share": 0.9522,
+  "used_right_chain_other_branch_share": 0.0478,
+  "used_share": 0.7488,
+  "used_wrong_share": 1.3e-05
 }
