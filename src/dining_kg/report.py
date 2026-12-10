@@ -4,12 +4,19 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from .llm import MODELS
+
 R = Path("results")
 
 
 def _load(name):
     p = R / f"{name}.json"
-    return json.loads(p.read_text()) if p.exists() else None
+    if not p.exists():
+        return None
+    j = json.loads(p.read_text())
+    if isinstance(j.get("models"), dict):          # models dropped from llm.MODELS are not reported
+        j["models"] = {k: v for k, v in j["models"].items() if k in MODELS}
+    return j
 
 
 def _tbl(headers, rows):

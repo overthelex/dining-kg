@@ -15,7 +15,7 @@ from dataclasses import dataclass, field
 from . import ontology as O
 from .parsers.menu import MenuParser, ParsedLine
 
-UNKNOWN_BLOCK = 0xFFFF           # blocks every restriction bit
+UNKNOWN_BLOCK = 0xFFFFFFFF       # blocks every restriction bit
 DIET_BITS = O.MEAT_BIT | O.ANIMAL_BIT
 
 

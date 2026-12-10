@@ -1,0 +1,6 @@
+# Regional overlay for Japan (and Korea): buckwheat is a mandatory labelled allergen there
+# and is not in the EU-14 list. Loaded only when the "jp" overlay is requested, so the
+# base ontology (and every stored model answer keyed on it) stays unchanged.
+# Columns as in ingredients.txt.
+buckwheat | | buckwheat | | | buckwheat, buckwheat flour, そば粉, 蕎麦粉
+soba | gluten_grain | | buckwheat | | soba, soba noodles, そば, 蕎麦

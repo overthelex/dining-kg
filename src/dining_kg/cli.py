@@ -5,7 +5,7 @@ import argparse
 import json
 from pathlib import Path
 
-from .llm import MODELS
+from .llm import MODELS, REQUEST_MODELS
 
 DEFAULT_MODELS = ",".join(MODELS)
 
@@ -25,6 +25,7 @@ def main(argv=None) -> None:
                       ("bench-merchant", "card-statement lines -> restaurants"),
                       ("bench-hours", "opening-hours text -> weekly bitmap"),
                       ("bench-gold", "real chain allergen tables"),
+                      ("bench-gold-intl", "real chain allergen tables in Japanese and German"),
                       ("bench-menu", "models on escalated menu lines"),
                       ("bench-query", "rule parser and models on free-text requests"),
                       ("bench-e2e", "full pipeline on one metro"),
@@ -44,6 +45,8 @@ def main(argv=None) -> None:
         print(json.dumps(generate(a.out, a.restaurants, a.users, a.requests, a.seed, a.places or None), indent=2))
         return
     from . import bench
+    if a.cmd != "bench-menu" and a.models == DEFAULT_MODELS:
+        a.models = ",".join(REQUEST_MODELS)          # menu-only models are skipped elsewhere
     world, models = Path(a.world), [m for m in a.models.split(",") if m]
     if a.cmd == "bench-parser":
         print(json.dumps(bench.bench_parser(world), indent=2))
@@ -53,6 +56,8 @@ def main(argv=None) -> None:
         print(json.dumps(bench.bench_hours(world), indent=2))
     elif a.cmd == "bench-merchant":
         print(json.dumps(bench.bench_merchant(world), indent=2))
+    elif a.cmd == "bench-gold-intl":
+        bench.bench_gold(models, pattern="seeds/chain_allergens_intl/*/*.json", out="gold_intl", by_language=True)
     elif a.cmd == "bench-gold":
         bench.bench_gold(models)
     elif a.cmd == "bench-menu":

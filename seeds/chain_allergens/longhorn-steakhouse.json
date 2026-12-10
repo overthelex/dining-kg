@@ -1,0 +1,1181 @@
+{
+ "chain": "LongHorn Steakhouse",
+ "country": "US",
+ "cuisine": "Steakhouse",
+ "source_url": "https://media.longhornsteakhouse.com/en_us/pdf/nutrition_allergen_guide.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "VALID AS OF 11/24/26",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame"
+ ],
+ "legend": "Allergen Guide section of the Nutrition/Allergen PDF linked from https://www.longhornsteakhouse.com/nutrition. As printed: 'Y Menu item contains this specific allergen'; '• Menu item presents a special risk of cross-contact of all allergens due to the cooking method' (bullets in the PREPARATION columns Grilled / Fried In Soybean Oil; kept in raw only, not expanded into may_contain); 'M Ask for our Gluten Sensitive Guide; this item can be Modified to remove gluten' (appears in the Gluten* column; recorded as contains gluten because the standard item has it, shown as 'Gluten*=M' in raw). COMMON ALLERGIES columns: Peanut, Tree Nut, Soy, Egg, Dairy, Wheat, Finfish, Molluscan Shellfish (Oysters, Clams, Mussels, Scallops), Crustacean Shellfish (Shrimp, Crab, Lobster), Sesame, Gluten* (contains gluten ingredients). BOTH Wheat and Gluten* columns exist: our 'gluten' is set when either is marked. As printed, 'Unless noted, information excludes accompaniments, dressings and dipping sauces, which are shown separately' ('+ ...' rows). raw = item name | column labels marked.",
+ "items": [
+  {
+   "category": "APPETIZERS",
+   "name": "Spicy Chicken Bites",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Spicy Chicken Bites | Fried In Soybean Oil, Soy, Egg, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "+ Sweet Chili-Ginger Sauce",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "+ Sweet Chili-Ginger Sauce | Soy, Egg"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Surf & Surf Dip (where available)",
+   "description": "",
+   "contains": [
+    "milk",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Surf & Surf Dip (where available) | Grilled, Dairy, Crustacean Shellfish"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "+ Flatbread (where available)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "+ Flatbread (where available) | Fried In Soybean Oil, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Parmesan Cheese Fries",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Parmesan Cheese Fries | Fried In Soybean Oil, Soy, Dairy, Wheat"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Wild West Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Wild West Shrimp | Fried In Soybean Oil, Soy, Dairy, Wheat, Crustacean Shellfish, Gluten*"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "+ Ranch Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "+ Ranch Sauce | Egg, Dairy"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Seasoned Steakhouse Wings",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Seasoned Steakhouse Wings | Fried In Soybean Oil"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "+ Blue Cheese Dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "+ Blue Cheese Dressing | Egg, Dairy"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "+ Buffalo Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "+ Buffalo Sauce | Egg, Dairy"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Texas Tonion",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Texas Tonion | Fried In Soybean Oil, Soy, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "+ Tonion Sauce",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "+ Tonion Sauce | Egg"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "White Cheddar Stuffed Mushrooms",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "White Cheddar Stuffed Mushrooms | Soy, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Firecracker Chicken Wraps",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Firecracker Chicken Wraps | Fried In Soybean Oil, Soy, Egg, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "+ Avocado-Lime Dip",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "+ Avocado-Lime Dip | Egg, Dairy"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Texas Brisket Queso (where available)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Texas Brisket Queso (where available) | Fried In Soybean Oil, Soy, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Parmesan Crusted Spinach Dip (where available)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Parmesan Crusted Spinach Dip (where available) | Soy, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "+ Flatbread Chips (where available)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "+ Flatbread Chips (where available) | Fried In Soybean Oil, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "APPETIZERS",
+   "name": "Texas Brisket Nachos (where available)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Texas Brisket Nachos (where available) | Fried In Soybean Oil, Soy, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "SOUPS",
+   "name": "Southwest Chicken Tortilla Soup (where available)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Southwest Chicken Tortilla Soup (where available) | Fried In Soybean Oil, Soy, Dairy"
+  },
+  {
+   "category": "SOUPS",
+   "name": "Loaded Potato Soup",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Loaded Potato Soup | Grilled, Soy, Dairy"
+  },
+  {
+   "category": "SOUPS",
+   "name": "Shrimp & Lobster Chowder",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [],
+   "raw": "Shrimp & Lobster Chowder | Soy, Dairy, Molluscan Shellfish, Crustacean Shellfish"
+  },
+  {
+   "category": "SOUPS",
+   "name": "French Onion Soup (where available)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "French Onion Soup (where available) | Soy, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "SIDE SALADS",
+   "name": "Mixed Green Side Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Mixed Green Side Salad | Dairy, Wheat, Gluten*=M"
+  },
+  {
+   "category": "SIDE SALADS",
+   "name": "Caesar Side Salad with Caesar Dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Caesar Side Salad with Caesar Dressing | Egg, Dairy, Wheat, Finfish, Gluten*=M"
+  },
+  {
+   "category": "SIDE SALADS",
+   "name": "Strawberry Pecan Salad with Dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut"
+   ],
+   "may_contain": [],
+   "raw": "Strawberry Pecan Salad with Dressing | Tree Nut, Dairy"
+  },
+  {
+   "category": "STEAKHOUSE SALADS",
+   "name": "Grilled Chicken & Strawberry",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Grilled Chicken & Strawberry | (no marks)"
+  },
+  {
+   "category": "STEAKHOUSE SALADS",
+   "name": "Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut"
+   ],
+   "may_contain": [],
+   "raw": "Salad | Grilled, Tree Nut, Dairy"
+  },
+  {
+   "category": "STEAKHOUSE SALADS",
+   "name": "with Vinaigrette",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "with Vinaigrette | (no marks)"
+  },
+  {
+   "category": "STEAKHOUSE SALADS",
+   "name": "7-Pepper Sirloin Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "7-Pepper Sirloin Salad | Grilled, Dairy, Wheat, Gluten*=M"
+  },
+  {
+   "category": "STEAKHOUSE SALADS",
+   "name": "Farm Fresh Field Greens with Crispy Chicken Tenders",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Farm Fresh Field Greens with Crispy Chicken Tenders | Fried In Soybean Oil, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "STEAKHOUSE SALADS",
+   "name": "Farm Fresh Field Greens with Salmon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Farm Fresh Field Greens with Salmon | Grilled, Soy, Dairy, Wheat, Finfish, Gluten*=M"
+  },
+  {
+   "category": "STEAKHOUSE LUNCH PLATES",
+   "name": "Loaded Potato Soup",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Loaded Potato Soup | Grilled, Soy, Dairy"
+  },
+  {
+   "category": "STEAKHOUSE LUNCH PLATES",
+   "name": "Shrimp & Lobster Chowder",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [],
+   "raw": "Shrimp & Lobster Chowder | Soy, Dairy, Molluscan Shellfish, Crustacean Shellfish"
+  },
+  {
+   "category": "STEAKHOUSE LUNCH PLATES",
+   "name": "Half-Pound Steakhouse Cheeseburger*",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "Half-Pound Steakhouse Cheeseburger* | Grilled, Soy, Egg, Dairy, Wheat, Finfish, Gluten*=M"
+  },
+  {
+   "category": "STEAKHOUSE LUNCH PLATES",
+   "name": "Crispy Buttermilk Chicken Sandwich",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Buttermilk Chicken Sandwich | Fried In Soybean Oil, Egg, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "STEAKHOUSE LUNCH PLATES",
+   "name": "Grilled Chicken & Strawberry Lunch Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Chicken & Strawberry Lunch Salad | Grilled, Tree Nut, Dairy"
+  },
+  {
+   "category": "STEAKHOUSE LUNCH PLATES",
+   "name": "7-Pepper Sirloin Lunch Salad",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "7-Pepper Sirloin Lunch Salad | Grilled, Dairy, Wheat, Gluten*=M"
+  },
+  {
+   "category": "SEAFOOD",
+   "name": "LongHorn Salmon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "LongHorn Salmon | Grilled, Soy, Wheat, Finfish, Gluten*=M"
+  },
+  {
+   "category": "SEAFOOD",
+   "name": "Red Rock Grilled Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Red Rock Grilled Shrimp | Grilled, Soy, Dairy, Crustacean Shellfish"
+  },
+  {
+   "category": "SEAFOOD",
+   "name": "+ Garlic Butter Sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "+ Garlic Butter Sauce | Soy, Dairy"
+  },
+  {
+   "category": "CHICKEN",
+   "name": "Parmesan Crusted Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Parmesan Crusted Chicken | Grilled, Soy, Egg, Dairy, Wheat, Gluten*=M"
+  },
+  {
+   "category": "CHICKEN",
+   "name": "Hand-Breaded Chicken Tenders",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Hand-Breaded Chicken Tenders | Fried In Soybean Oil, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "CHICKEN",
+   "name": "Chicken Fried Chicken (where available)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Fried Chicken (where available) | Fried In Soybean Oil, Soy, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "CHICKEN",
+   "name": "Lemon Garlic Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Lemon Garlic Chicken | Soy, Dairy"
+  },
+  {
+   "category": "RIBS, CHOPS & MORE",
+   "name": "Baby Back Ribs",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Baby Back Ribs | Grilled"
+  },
+  {
+   "category": "RIBS, CHOPS & MORE",
+   "name": "Cowboy Pork Chops",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Cowboy Pork Chops | Grilled"
+  },
+  {
+   "category": "RIBS, CHOPS & MORE",
+   "name": "The LH Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "raw": "The LH Burger | Grilled, Soy, Egg, Dairy, Wheat, Finfish, Gluten*=M"
+  },
+  {
+   "category": "RIBS, CHOPS & MORE",
+   "name": "Chop Steak",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chop Steak | Grilled, Fried In Soybean Oil, Soy, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "RIBS, CHOPS & MORE",
+   "name": "Fire Grilled Lamb Chops (while available)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Fire Grilled Lamb Chops (while available) | Soy, Dairy"
+  },
+  {
+   "category": "LEGENDARY STEAKS",
+   "name": "Renegade Sirloin",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Renegade Sirloin | Grilled"
+  },
+  {
+   "category": "LEGENDARY STEAKS",
+   "name": "Chop Steak",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chop Steak | Grilled, Fried In Soybean Oil, Soy, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "LEGENDARY STEAKS",
+   "name": "Renegade Sirloin & Red Rock Grilled Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Renegade Sirloin & Red Rock Grilled Shrimp | Grilled, Soy, Dairy, Crustacean Shellfish"
+  },
+  {
+   "category": "LEGENDARY STEAKS",
+   "name": "Flo's Filet",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Flo's Filet | Grilled"
+  },
+  {
+   "category": "LEGENDARY STEAKS",
+   "name": "New York/Kansas City Strip",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "New York/Kansas City Strip | Grilled"
+  },
+  {
+   "category": "LEGENDARY STEAKS",
+   "name": "Ribeye",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Ribeye | Grilled"
+  },
+  {
+   "category": "LEGENDARY STEAKS",
+   "name": "Fire-Grilled T-Bone",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Fire-Grilled T-Bone | Grilled"
+  },
+  {
+   "category": "LEGENDARY STEAKS",
+   "name": "Outlaw Ribeye",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Outlaw Ribeye | Grilled"
+  },
+  {
+   "category": "LEGENDARY STEAKS",
+   "name": "The Longhorn 22 oz.",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "The Longhorn 22 oz. | Grilled"
+  },
+  {
+   "category": "LEGENDARY STEAKS",
+   "name": "LongHorn Steak Tips (where available)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "LongHorn Steak Tips (where available) | Grilled, Soy, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "LEGENDARY STEAKS",
+   "name": "LongHorn Churrasco Steak (where available)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "LongHorn Churrasco Steak (where available) | Grilled, Soy, Wheat, Gluten*"
+  },
+  {
+   "category": "LEGENDARY STEAKS",
+   "name": "Chicken Fried Steak (where available)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Fried Steak (where available) | Fried In Soybean Oil, Soy, Egg, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "GREAT STEAK ADDITIONS",
+   "name": "Parmesan Cheese Crust (Topping)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Parmesan Cheese Crust (Topping) | Soy, Egg, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "GREAT STEAK ADDITIONS",
+   "name": "Grilled Mushrooms",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Grilled Mushrooms | Grilled, Dairy"
+  },
+  {
+   "category": "GREAT STEAK ADDITIONS",
+   "name": "Redrock Grilled Shrimp",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Redrock Grilled Shrimp | Grilled, Soy, Dairy, Crustacean Shellfish"
+  },
+  {
+   "category": "GREAT STEAK ADDITIONS",
+   "name": "Lobster Tail (where available)",
+   "description": "",
+   "contains": [
+    "milk",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Lobster Tail (where available) | Grilled, Dairy, Crustacean Shellfish"
+  },
+  {
+   "category": "GRILL MASTER COMBOS (WHERE AVAILABLE)",
+   "name": "Renegade Sirloin 6 oz. with",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Renegade Sirloin 6 oz. with | (no marks)"
+  },
+  {
+   "category": "GRILL MASTER COMBOS (WHERE AVAILABLE)",
+   "name": "Red Rock",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Red Rock | Grilled, Soy, Dairy, Crustacean Shellfish"
+  },
+  {
+   "category": "GRILL MASTER COMBOS (WHERE AVAILABLE)",
+   "name": "Grilled Shrimp",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Grilled Shrimp | (no marks)"
+  },
+  {
+   "category": "GRILL MASTER COMBOS (WHERE AVAILABLE)",
+   "name": "9 oz. Parmesan Crusted",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "9 oz. Parmesan Crusted | (no marks)"
+  },
+  {
+   "category": "GRILL MASTER COMBOS (WHERE AVAILABLE)",
+   "name": "Chicken with",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chicken with | Grilled, Soy, Egg, Dairy, Wheat, Gluten*=M"
+  },
+  {
+   "category": "GRILL MASTER COMBOS (WHERE AVAILABLE)",
+   "name": "Half rack Baby Back Ribs",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Half rack Baby Back Ribs | (no marks)"
+  },
+  {
+   "category": "GRILL MASTER COMBOS (WHERE AVAILABLE)",
+   "name": "Flo's Filet 6 oz. with Lobster Tail",
+   "description": "",
+   "contains": [
+    "milk",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "Flo's Filet 6 oz. with Lobster Tail | Grilled, Dairy, Crustacean Shellfish"
+  },
+  {
+   "category": "GRILL MASTER COMBOS (WHERE AVAILABLE)",
+   "name": "7 oz. Longhorn® Salmon*",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "7 oz. Longhorn® Salmon* | (no marks)"
+  },
+  {
+   "category": "GRILL MASTER COMBOS (WHERE AVAILABLE)",
+   "name": "with 8 ct. Redrock Grilled",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "raw": "with 8 ct. Redrock Grilled | Grilled, Soy, Dairy, Wheat, Finfish, Crustacean Shellfish, Gluten*=M"
+  },
+  {
+   "category": "GRILL MASTER COMBOS (WHERE AVAILABLE)",
+   "name": "Shrimp",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Shrimp | (no marks)"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "Honey Glazed Carrots",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut"
+   ],
+   "may_contain": [],
+   "raw": "Honey Glazed Carrots | Tree Nut, Dairy"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "Fire Roasted Corn",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Fire Roasted Corn | Dairy"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "Fresh Steamed Asparagus",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Fresh Steamed Asparagus | Dairy"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "Steakhouse Mac & Cheese",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Steakhouse Mac & Cheese | Grilled, Soy, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "Crispy Brussels Sprouts",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Crispy Brussels Sprouts | Fried In Soybean Oil, Dairy"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "Plain Baked Potato",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Plain Baked Potato | (no marks)"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "Loaded Baked Potato",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Loaded Baked Potato | Grilled, Dairy"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "Mashed Potatoes",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "raw": "Mashed Potatoes | Soy, Dairy"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "Plain Sweet Potato",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Plain Sweet Potato | (no marks)"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "Sweet Potato with Cinnamon- Sugar & Butter",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Sweet Potato with Cinnamon- Sugar & Butter | Dairy"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "Fresh Steamed Broccoli",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "Fresh Steamed Broccoli | Dairy"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "Seasoned French Fries",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Seasoned French Fries | Fried In Soybean Oil"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "Seasoned Rice Pilaf",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Seasoned Rice Pilaf | (no marks)"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "Freshly Baked Bread",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Freshly Baked Bread | Wheat, Gluten*"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "+ Butter",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "+ Butter | Dairy"
+  },
+  {
+   "category": "SIDE DISHES",
+   "name": "Fried Okra/Crispy Texas Okra (where available)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Fried Okra/Crispy Texas Okra (where available) | Fried In Soybean Oil, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "DRESSING & DIPPING SAUCES",
+   "name": "Ranch",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Ranch | Egg, Dairy"
+  },
+  {
+   "category": "DRESSING & DIPPING SAUCES",
+   "name": "Blue Cheese",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Blue Cheese | Egg, Dairy"
+  },
+  {
+   "category": "DRESSING & DIPPING SAUCES",
+   "name": "White Balsamic Vinaigrette",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "White Balsamic Vinaigrette | Dairy"
+  },
+  {
+   "category": "DRESSING & DIPPING SAUCES",
+   "name": "Honey Mustard",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Honey Mustard | Egg"
+  },
+  {
+   "category": "DRESSING & DIPPING SAUCES",
+   "name": "Thousand Island",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "raw": "Thousand Island | Egg"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "The Cheesecake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "The Cheesecake | Tree Nut, Soy, Egg, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Chocolate Stampede",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chocolate Stampede | Soy, Egg, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Strawberries & Cream Shortcake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Strawberries & Cream Shortcake | Soy, Egg, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Molten Lava Cake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Molten Lava Cake | Soy, Egg, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "CHILDREN’S MENU",
+   "name": "Cheeseburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Cheeseburger | Grilled, Dairy, Wheat, Gluten*=M"
+  },
+  {
+   "category": "CHILDREN’S MENU",
+   "name": "Chicken Tenders",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Chicken Tenders | Fried In Soybean Oil, Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "CHILDREN’S MENU",
+   "name": "Grilled Chicken Tenders",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Grilled Chicken Tenders | Grilled"
+  },
+  {
+   "category": "CHILDREN’S MENU",
+   "name": "Kid's Sirloin Steak",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Kid's Sirloin Steak | Grilled"
+  },
+  {
+   "category": "CHILDREN’S MENU",
+   "name": "Kraft Macaroni & Cheese",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "raw": "Kraft Macaroni & Cheese | Dairy, Wheat, Gluten*"
+  },
+  {
+   "category": "CHILDREN’S MENU",
+   "name": "1% Milk Chug",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "raw": "1% Milk Chug | Dairy"
+  },
+  {
+   "category": "CHILDREN’S MENU",
+   "name": "Seasoned French Fries",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "raw": "Seasoned French Fries | Fried In Soybean Oil"
+  }
+ ]
+}

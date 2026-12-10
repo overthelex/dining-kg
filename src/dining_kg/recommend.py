@@ -82,7 +82,7 @@ class Index:
         m = len(facts)
         self.d_id = np.fromiter((f.dish_id for f in facts), np.int64, m)
         self.d_rest = np.fromiter((f.restaurant_id for f in facts), np.int64, m)
-        self.d_block = np.fromiter((f.block_mask for f in facts), np.uint16, m)
+        self.d_block = np.fromiter((f.block_mask for f in facts), np.uint32, m)
         self.d_name = [O.normalize(f.name) for f in facts]
         tier = {"declared": 0, "truth": 0, "parser": 1, "llm": 2, "unknown": 3}
         self.d_tier = np.fromiter((tier.get(f.source, 3) for f in facts), np.int8, m)

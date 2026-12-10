@@ -109,8 +109,8 @@ def _menu_sample(world: Path, n: int, seed: int = 11) -> list[dict]:
     return pool["unknown_dish"][:n // 2] + pool["unknown_term"][:n - n // 2]
 
 
-def _run_menu(llm: LLM, onto, model: str, items: list[dict], workers: int) -> list[dict]:
-    system = menu_system_prompt(onto)
+def _run_menu(llm: LLM, onto, model: str, items: list[dict], workers: int, regime: str | None = None) -> list[dict]:
+    system = menu_system_prompt(onto, regime)
 
     def one(it):
         r = llm.chat(model, system, menu_user_prompt(it["name"], it["description"], it["unresolved"]))
@@ -590,23 +590,40 @@ def bench_real(models: list[str], workers: int = 12) -> dict:
 
 
 # ---------------------------------------------------------------------------
-def bench_gold(models: list[str], workers: int = 12) -> dict:
-    """Real chain allergen tables (seeds/chain_allergens): the restaurant's own declaration is the truth.
+def bench_gold(models: list[str], workers: int = 12, pattern: str = "seeds/chain_allergens/*.json",
+               out: str = "gold", by_language: bool = False) -> dict:
+    """Real chain allergen tables: the restaurant's own declaration is the truth.
 
     Only allergens the chain's table has a column for are scored. A "may contain" mark is not
-    required from the system and is not counted as an error when flagged.
+    required from the system and is not counted as an error when flagged. With by_language the
+    result is split by the file's ``language`` and Japanese files use the JP regime (buckwheat).
     """
-    onto, llm = O.load(), LLM()
+    if by_language:
+        res = {}
+        langs = sorted({json.loads(f.read_text()).get("language", "en") for f in Path().glob(pattern)})
+        for lang in langs:
+            res[lang] = _gold(models, workers, pattern, lang)
+        return _save(out, res)
+    return _save(out, _gold(models, workers, pattern, None))
+
+
+def _gold(models, workers, pattern, lang) -> dict:
+    jp = lang == "ja"
+    onto, llm = O.load(overlays=("jp",) if jp else ()), LLM()
+    regime = "JP" if jp else None
     parser = MenuParser(onto)
+    AMX = O.ALL_ALLERGEN_MASK
     items = []
-    for f in sorted(Path("seeds/chain_allergens").glob("*.json")):
+    for f in sorted(Path().glob(pattern)):
         j = json.loads(f.read_text())
+        if lang and j.get("language", "en") != lang:
+            continue
         covered = O.allergens_to_mask(j["covered"])
         for it in j["items"]:
             p = parser.parse_parts(it["name"], it.get("description") or "")
             items.append({"chain": j["chain"], "country": j["country"], "name": it["name"],
                           "description": it.get("description") or "", "unresolved": list(p.unresolved),
-                          "status": p.status, "parser_mask": p.block_mask & AM, "covered": covered,
+                          "status": p.status, "parser_mask": p.block_mask & AMX, "covered": covered,
                           "true_mask": O.allergens_to_mask(it["contains"]) & covered,
                           "may_mask": O.allergens_to_mask(it.get("may_contain") or []) & covered})
 
@@ -626,6 +643,9 @@ def bench_gold(models: list[str], workers: int = 12) -> dict:
                 if tm & O.BIT[a]:
                     per[a][0] += 1
                     per[a][1] += bool(pm & O.BIT[a])
+        for a in O.REGIONAL_ALLERGENS:
+            t = [(it, pm) for it, pm in pairs if pm is not None and it["true_mask"] & O.BIT[a]]
+            per[a] = [len(t), sum(bool(pm & O.BIT[a]) for _, pm in t)]
         return {"scored_items": n, "allergen_recall": round(tp / max(1, tp + fn), 4),
                 "allergen_precision": round(tp / max(1, tp + fp), 4),
                 "items_with_missed_allergen_share": round(miss / max(1, n), 4),
@@ -637,8 +657,8 @@ def bench_gold(models: list[str], workers: int = 12) -> dict:
            "parser_resolved_share": round(len(resolved) / len(items), 4),
            "parser_on_resolved": score([(it, it["parser_mask"]) for it in resolved]), "models": {}}
     for m in models:
-        outs = _run_menu(llm, onto, m, [dict(it, line=it["name"], tags=[]) for it in items], workers)
-        pairs = [(it, (it["parser_mask"] | a["mask"]) & AM if a and a["confident"] else None)
+        outs = _run_menu(llm, onto, m, [dict(it, line=it["name"], tags=[]) for it in items], workers, regime)
+        pairs = [(it, (it["parser_mask"] | a["mask"]) & AMX if a and a["confident"] else None)
                  for it, (_, a) in zip(items, outs)]
         lat = [r["latency_ms"] for r, _ in outs if r["latency_ms"]]
         pin = sum(r["prompt_tokens"] for r, _ in outs); pout = sum(r["completion_tokens"] for r, _ in outs)
@@ -649,5 +669,5 @@ def bench_gold(models: list[str], workers: int = 12) -> dict:
                                 name_only=score([p for p in pairs if not p[0]["description"]]),
                                 latency_ms_p50=_pct(lat, 0.5),
                                 usd_per_1000_lines=round(cost / len(items) * 1000, 4) if cost is not None else None)
-        print(m, {k: v for k, v in res["models"][m].items() if k not in ("recall_by_allergen", "with_description", "name_only")}, flush=True)
-    return _save("gold", res)
+        print(lang or "", m, {k: v for k, v in res["models"][m].items() if k not in ("recall_by_allergen", "with_description", "name_only")}, flush=True)
+    return res

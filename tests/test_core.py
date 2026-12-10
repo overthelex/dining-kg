@@ -226,3 +226,20 @@ def test_time_request_only_returns_open_and_free(world, onto):
                 else:
                     assert not book and not platform[rid]
     assert got > 50
+
+
+def test_normalize_keeps_other_scripts_and_old_behaviour():
+    assert O.normalize("Crème Brûlée — Chef's!") == "creme brulee chefs"
+    assert O.normalize("Käsespätzle") == "kasespatzle"
+    assert O.normalize("海老の天ぷら") == "海老の天ぷら" and O.normalize("えびグラタン") == "えびグラタン"
+    from dining_kg.parsers.menu import line_key
+    assert line_key("親子丼", "") != line_key("カツ丼", "")          # non-Latin lines must not collide
+
+
+def test_regional_overlay_does_not_touch_the_base_ontology():
+    from dining_kg.llm import menu_system_prompt
+    base, jp = O.load(), O.load(overlays=("jp",))
+    assert "soba" not in base.ingredients and "buckwheat" in O.mask_to_allergens(jp.mask(["soba"]))
+    assert "gluten" in O.mask_to_allergens(jp.mask(["soba"]))
+    assert O.BIT["buckwheat"] & (O.MEAT_BIT | O.ANIMAL_BIT | O.ALLERGEN_MASK) == 0
+    assert "buckwheat" not in menu_system_prompt(base) and "buckwheat" in menu_system_prompt(jp, "JP")

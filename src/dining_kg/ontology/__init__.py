@@ -23,6 +23,18 @@ BIT = {a: 1 << i for i, a in enumerate(ALLERGENS)}
 MEAT_BIT = 1 << 14      # diet bit: meat
 ANIMAL_BIT = 1 << 15    # diet bit: non-allergen animal product (honey)
 ALLERGEN_MASK = (1 << 14) - 1
+# Regional allergens live above the diet bits so that the EU-14 layout never moves.
+REGIONAL_ALLERGENS = ["buckwheat"]
+for _i, _a in enumerate(REGIONAL_ALLERGENS):
+    BIT[_a] = 1 << (16 + _i)
+ALL_ALLERGEN_MASK = ALLERGEN_MASK | sum(BIT[a] for a in REGIONAL_ALLERGENS)
+# What a restaurant's declaration is required to cover, by jurisdiction. An allergen outside
+# the local regime is *unknown* for that restaurant, not absent.
+REGIMES = {
+    "EU": list(ALLERGENS),
+    "US": ["milk", "egg", "fish", "crustacean", "tree_nut", "peanut", "gluten", "soy", "sesame"],
+    "JP": ["egg", "milk", "gluten", "crustacean", "peanut", "tree_nut", "buckwheat"],
+}
 
 SEAFOOD = BIT["fish"] | BIT["crustacean"] | BIT["mollusc"]
 DIETS = {
@@ -38,17 +50,26 @@ CUISINES = ["italian", "japanese", "mexican", "indian", "thai", "chinese",
 
 
 def normalize(text: str) -> str:
-    """Lowercase, strip accents and punctuation. Deterministic and idempotent."""
-    text = unicodedata.normalize("NFKD", text.lower())
-    text = "".join(c for c in text if not unicodedata.combining(c))
+    """Lowercase, strip Latin accents and all punctuation; keep letters of every script.
+    Deterministic and idempotent."""
+    out, last_latin = [], False
+    for c in unicodedata.normalize("NFKD", text.lower()):
+        if unicodedata.combining(c):
+            if last_latin:
+                continue                 # é -> e, ü -> u; kana voicing marks are kept
+            out.append(c)
+        else:
+            last_latin = "a" <= c <= "z"
+            out.append(c)
+    text = unicodedata.normalize("NFC", "".join(out))
     text = text.replace("&", " and ")
     text = re.sub(r"['’`]", "", text)
-    text = re.sub(r"[^a-z0-9]+", " ", text)
-    return text.strip()
+    text = "".join(c if c.isalnum() else " " for c in text)
+    return " ".join(text.split())
 
 
 def mask_to_allergens(mask: int) -> list[str]:
-    return [a for a in ALLERGENS if mask & BIT[a]]
+    return [a for a in [*ALLERGENS, *REGIONAL_ALLERGENS] if mask & BIT[a]]
 
 
 def allergens_to_mask(names) -> int:
@@ -148,9 +169,13 @@ def _closure(ings: dict[str, Ingredient]) -> None:
         ings[i].mask = visit(i)
 
 
-def load(ingredients_path: Path | None = None, dishes_path: Path | None = None) -> Ontology:
+def load(ingredients_path: Path | None = None, dishes_path: Path | None = None, overlays=()) -> Ontology:
+    """overlays: regional ingredient files to add, e.g. ("jp",) -> ingredients_jp.txt."""
     ings: dict[str, Ingredient] = {}
-    for raw in (ingredients_path or HERE / "ingredients.txt").read_text().splitlines():
+    text = (ingredients_path or HERE / "ingredients.txt").read_text()
+    for o in overlays:
+        text += "\n" + (HERE / f"ingredients_{o}.txt").read_text()
+    for raw in text.splitlines():
         line = raw.strip()
         if not line or line.startswith("#"):
             continue

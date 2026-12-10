@@ -37,7 +37,11 @@ MODELS = {
     "gpt-oss-120b":     ("LEXAI", {"temperature": 0, "reasoning_effort": "low", "_no_json_mode": True}, 0.15, 0.60),
     "DeepSeek-V4-Pro":  ("LEXAI", {"temperature": 0}, None, None),
     "Mistral-Large-3":  ("LEXAI", {"temperature": 0, "_max_tokens_key": "max_tokens"}, 0.50, 1.50),
-    "grok-4.7":         ("LEXAI", {"temperature": 0}, 2.00, 6.00),
+    # grok-4.7 always reasons ("none" is rejected); "minimal" roughly halves the reasoning.
+    # Too slow for requests, so it is measured on menu lines only (offline ingest, asked once per line).
+    "grok-4.7":         ("LEXAI", {"temperature": 0, "reasoning_effort": "minimal", "_menu_only": True}, 2.00, 6.00),
+    "grok-4.7@default-reasoning": ("LEXAI", {"temperature": 0, "_menu_only": True, "_deployment": "grok-4.7"},
+                                   None, None),   # first run; reasoning tokens were not recorded, so no cost
     "grok-4-1-fast-non-reasoning": ("IVIA", {"temperature": 0}, 0.20, 0.50),
     "grok-4-20-non-reasoning":     ("IVIA", {"temperature": 0}, 1.25, 2.50),
 }
@@ -93,7 +97,7 @@ class LLM:
     def chat(self, model: str, system: str, user: str, max_tokens: int = 600) -> dict:
         """-> {content, prompt_tokens, completion_tokens, latency_ms, error, cached}"""
         resource, extra, _, _ = MODELS[model]
-        body = {"model": model, "messages": [{"role": "system", "content": system},
+        body = {"model": extra.get("_deployment", model), "messages": [{"role": "system", "content": system},
                                               {"role": "user", "content": user}]}
         body[extra.get("_max_tokens_key", "max_completion_tokens")] = max_tokens
         if not extra.get("_no_json_mode"):
@@ -119,7 +123,12 @@ class LLM:
                 out["latency_ms"] = (time.perf_counter() - t0) * 1000
                 out["content"] = j["choices"][0]["message"].get("content") or ""
                 out["prompt_tokens"] = j.get("usage", {}).get("prompt_tokens", 0)
-                out["completion_tokens"] = j.get("usage", {}).get("completion_tokens", 0)
+                usage = j.get("usage", {})
+                out["completion_tokens"] = usage.get("completion_tokens", 0)
+                # some providers report reasoning tokens outside completion_tokens; they are billed as output
+                billed = usage.get("total_tokens", 0) - out["prompt_tokens"]
+                if billed > out["completion_tokens"]:
+                    out["completion_tokens"] = billed
                 out["error"] = None
                 break
             except urllib.error.HTTPError as e:
@@ -145,7 +154,18 @@ class LLM:
 # ---------------------------------------------------------------------------
 # Task 1: menu line -> ingredients and allergens
 # ---------------------------------------------------------------------------
-def menu_system_prompt(onto: O.Ontology) -> str:
+def menu_system_prompt(onto: O.Ontology, regime: str | None = None) -> str:
+    """regime None = the base prompt (EU-14). "JP" adds buckwheat and says the menu may not be in English."""
+    base = _menu_prompt(onto)
+    if regime == "JP":
+        base = base.replace(f"from exactly this list: {', '.join(O.ALLERGENS)}.",
+                            f"from exactly this list: {', '.join(O.ALLERGENS)}, buckwheat.")
+        base += ("\n\nThe menu item may be written in Japanese. Ids stay as given above. "
+                 "\"buckwheat\" is soba (そば) and anything made with buckwheat flour.")
+    return base
+
+
+def _menu_prompt(onto: O.Ontology) -> str:
     ids = ", ".join(sorted(onto.ingredients))
     return f"""You extract food-safety facts from one restaurant menu item. The answer feeds an allergen filter, so a missed allergen can hurt someone; an extra one only hides a dish.
 
@@ -228,3 +248,6 @@ def cost_usd(model: str, prompt_tokens: int, completion_tokens: int) -> float | 
     if pin is None:
         return None
     return (prompt_tokens * pin + completion_tokens * pout) / 1e6
+
+
+REQUEST_MODELS = [m for m, cfg in MODELS.items() if not cfg[1].get("_menu_only")]
