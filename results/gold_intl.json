@@ -41,7 +41,7 @@
           "tree_nut": 0.486
         },
         "scored_items": 345,
-        "usd_per_1000_lines": null,
+        "usd_per_1000_lines": 2.1628,
         "with_description": {
           "allergen_precision": 0.8562,
           "allergen_recall": 0.7711,
@@ -59,55 +59,57 @@
         }
       },
       "Mistral-Large-3": {
-        "allergen_precision": 0.73,
-        "allergen_recall": 0.7052,
-        "answered_share": 0.772,
-        "items_with_missed_allergen_share": 0.4228,
-        "latency_ms_p50": 3262.91,
+        "allergen_precision": 0.7313,
+        "allergen_recall": 0.7087,
+        "answered_share": 0.785,
+        "items_with_missed_allergen_share": 0.4158,
+        "latency_ms_p50": 3223.29,
         "name_only": {
-          "allergen_precision": 0.6778,
-          "allergen_recall": 0.6247,
-          "items_with_missed_allergen_share": 0.4749,
+          "allergen_precision": 0.676,
+          "allergen_recall": 0.6265,
+          "items_with_missed_allergen_share": 0.467,
           "recall_by_allergen": {
             "celery": 0.071,
             "egg": 0.736,
             "fish": 0.812,
-            "gluten": 0.842,
+            "gluten": 0.844,
             "milk": 0.724,
             "mustard": 0.256,
             "sesame": 0.586,
-            "soy": 0.522,
+            "soy": 0.532,
             "tree_nut": 0.5
           },
-          "scored_items": 179
+          "scored_items": 182
         },
         "recall_by_allergen": {
           "celery": 0.182,
           "crustacean": 0.533,
-          "egg": 0.659,
-          "fish": 0.885,
-          "gluten": 0.908,
-          "milk": 0.853,
+          "egg": 0.663,
+          "fish": 0.889,
+          "gluten": 0.91,
+          "milk": 0.855,
           "mustard": 0.281,
           "sesame": 0.579,
-          "soy": 0.532,
+          "soy": 0.54,
+          "sulfite": 0.5,
           "tree_nut": 0.567
         },
-        "scored_items": 298,
-        "usd_per_1000_lines": 0.6968,
+        "scored_items": 303,
+        "usd_per_1000_lines": 0.7091,
         "with_description": {
-          "allergen_precision": 0.7926,
-          "allergen_recall": 0.8127,
-          "items_with_missed_allergen_share": 0.3445,
+          "allergen_precision": 0.797,
+          "allergen_recall": 0.8168,
+          "items_with_missed_allergen_share": 0.3388,
           "recall_by_allergen": {
-            "egg": 0.553,
+            "egg": 0.564,
             "fish": 1.0,
-            "gluten": 0.97,
+            "gluten": 0.971,
             "milk": 0.978,
             "mustard": 0.333,
-            "soy": 0.562
+            "soy": 0.562,
+            "sulfite": 0.5
           },
-          "scored_items": 119
+          "scored_items": 121
         }
       },
       "gpt-5.4-mini": {
@@ -115,7 +117,7 @@
         "allergen_recall": 0.593,
         "answered_share": 0.785,
         "items_with_missed_allergen_share": 0.5347,
-        "latency_ms_p50": 1165.43,
+        "latency_ms_p50": 1167.37,
         "name_only": {
           "allergen_precision": 0.7093,
           "allergen_recall": 0.5137,
@@ -323,7 +325,7 @@
           "soy": 0.578
         },
         "scored_items": 401,
-        "usd_per_1000_lines": null,
+        "usd_per_1000_lines": 2.2018,
         "with_description": {
           "allergen_precision": 0.0,
           "allergen_recall": 0.0,
@@ -333,43 +335,43 @@
         }
       },
       "Mistral-Large-3": {
-        "allergen_precision": 0.842,
-        "allergen_recall": 0.74,
-        "answered_share": 0.7045,
-        "items_with_missed_allergen_share": 0.5484,
-        "latency_ms_p50": 2199.95,
+        "allergen_precision": 0.844,
+        "allergen_recall": 0.7405,
+        "answered_share": 0.7295,
+        "items_with_missed_allergen_share": 0.5452,
+        "latency_ms_p50": 2184.49,
         "name_only": {
-          "allergen_precision": 0.842,
-          "allergen_recall": 0.74,
-          "items_with_missed_allergen_share": 0.5484,
+          "allergen_precision": 0.844,
+          "allergen_recall": 0.7405,
+          "items_with_missed_allergen_share": 0.5452,
           "recall_by_allergen": {
             "buckwheat": 1.0,
-            "crustacean": 0.951,
-            "egg": 0.862,
-            "fish": 0.955,
-            "gluten": 0.891,
-            "milk": 0.352,
-            "mollusc": 0.44,
+            "crustacean": 0.952,
+            "egg": 0.85,
+            "fish": 0.956,
+            "gluten": 0.89,
+            "milk": 0.368,
+            "mollusc": 0.444,
             "peanut": 0.0,
             "sesame": 0.5,
-            "soy": 0.786
+            "soy": 0.78
           },
-          "scored_items": 310
+          "scored_items": 321
         },
         "recall_by_allergen": {
           "buckwheat": 1.0,
-          "crustacean": 0.951,
-          "egg": 0.862,
-          "fish": 0.955,
-          "gluten": 0.891,
-          "milk": 0.352,
-          "mollusc": 0.44,
+          "crustacean": 0.952,
+          "egg": 0.85,
+          "fish": 0.956,
+          "gluten": 0.89,
+          "milk": 0.368,
+          "mollusc": 0.444,
           "peanut": 0.0,
           "sesame": 0.5,
-          "soy": 0.786
+          "soy": 0.78
         },
-        "scored_items": 310,
-        "usd_per_1000_lines": 0.687,
+        "scored_items": 321,
+        "usd_per_1000_lines": 0.7074,
         "with_description": {
           "allergen_precision": 0.0,
           "allergen_recall": 0.0,
@@ -471,43 +473,43 @@
         }
       },
       "grok-4-1-fast-non-reasoning": {
-        "allergen_precision": 0.8738,
-        "allergen_recall": 0.5256,
-        "answered_share": 0.8523,
-        "items_with_missed_allergen_share": 0.7173,
-        "latency_ms_p50": 987.75,
+        "allergen_precision": 0.8743,
+        "allergen_recall": 0.5232,
+        "answered_share": 0.8591,
+        "items_with_missed_allergen_share": 0.7196,
+        "latency_ms_p50": 988.58,
         "name_only": {
-          "allergen_precision": 0.8738,
-          "allergen_recall": 0.5256,
-          "items_with_missed_allergen_share": 0.7173,
+          "allergen_precision": 0.8743,
+          "allergen_recall": 0.5232,
+          "items_with_missed_allergen_share": 0.7196,
           "recall_by_allergen": {
             "buckwheat": 1.0,
-            "crustacean": 0.924,
-            "egg": 0.602,
-            "fish": 0.702,
-            "gluten": 0.752,
+            "crustacean": 0.914,
+            "egg": 0.593,
+            "fish": 0.698,
+            "gluten": 0.75,
             "milk": 0.366,
             "mollusc": 0.296,
             "peanut": 0.0,
             "sesame": 0.2,
-            "soy": 0.274
+            "soy": 0.271
           },
-          "scored_items": 375
+          "scored_items": 378
         },
         "recall_by_allergen": {
           "buckwheat": 1.0,
-          "crustacean": 0.924,
-          "egg": 0.602,
-          "fish": 0.702,
-          "gluten": 0.752,
+          "crustacean": 0.914,
+          "egg": 0.593,
+          "fish": 0.698,
+          "gluten": 0.75,
           "milk": 0.366,
           "mollusc": 0.296,
           "peanut": 0.0,
           "sesame": 0.2,
-          "soy": 0.274
+          "soy": 0.271
         },
-        "scored_items": 375,
-        "usd_per_1000_lines": 0.2563,
+        "scored_items": 378,
+        "usd_per_1000_lines": 0.2587,
         "with_description": {
           "allergen_precision": 0.0,
           "allergen_recall": 0.0,

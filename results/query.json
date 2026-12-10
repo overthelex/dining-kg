@@ -56,7 +56,7 @@
         "prompt_tokens_avg": 1130.0,
         "requests_with_missed_restriction_share": 0.0493,
         "restriction_recall": 0.9458,
-        "usd_per_1000_requests": null,
+        "usd_per_1000_requests": 2.1691,
         "valid_share": 1.0
       },
       "escalated_only": {
@@ -197,20 +197,20 @@
     },
     "Mistral-Large-3": {
       "all_requests": {
-        "completion_tokens_avg": 64.4,
-        "exact_intent_share": 0.8442,
+        "completion_tokens_avg": 67.8,
+        "exact_intent_share": 0.8449,
         "field_accuracy": {
-          "cuisines": 0.9577,
-          "diets": 0.9673,
-          "exclude_allergens": 0.9596,
+          "cuisines": 0.9599,
+          "diets": 0.9672,
+          "exclude_allergens": 0.9599,
           "exclude_cuisines": 1.0,
           "max_price": 1.0,
-          "radius_km": 0.9885,
+          "radius_km": 0.9872,
           "sort": 1.0,
-          "want": 0.95
+          "want": 0.9507
         },
-        "latency_ms_p50": 1386.88,
-        "latency_ms_p95": 3065.79,
+        "latency_ms_p50": 1394.85,
+        "latency_ms_p95": 3143.09,
         "missed_examples": [
           {
             "missed": [
@@ -244,23 +244,23 @@
           }
         ],
         "n": 548,
-        "prompt_tokens_avg": 1134.9,
-        "requests_with_missed_restriction_share": 0.0327,
-        "restriction_recall": 0.9637,
-        "usd_per_1000_requests": 0.664,
-        "valid_share": 0.9489
+        "prompt_tokens_avg": 1196.0,
+        "requests_with_missed_restriction_share": 0.0328,
+        "restriction_recall": 0.9639,
+        "usd_per_1000_requests": 0.6997,
+        "valid_share": 1.0
       },
       "escalated_only": {
-        "exact_intent_share": 0.796,
+        "exact_intent_share": 0.7973,
         "field_accuracy": {
-          "cuisines": 0.9518,
-          "diets": 0.9603,
-          "exclude_allergens": 0.9518,
+          "cuisines": 0.9547,
+          "diets": 0.96,
+          "exclude_allergens": 0.952,
           "exclude_cuisines": 1.0,
           "max_price": 1.0,
-          "radius_km": 0.983,
+          "radius_km": 0.9813,
           "sort": 1.0,
-          "want": 0.9263
+          "want": 0.928
         },
         "missed_examples": [
           {
@@ -295,21 +295,21 @@
           }
         ],
         "n": 375,
-        "requests_with_missed_restriction_share": 0.0397,
-        "restriction_recall": 0.9619,
-        "valid_share": 0.9413
+        "requests_with_missed_restriction_share": 0.04,
+        "restriction_recall": 0.9617,
+        "valid_share": 1.0
       },
       "hybrid_rules_then_model": {
-        "exact_intent_share": 0.8631,
+        "exact_intent_share": 0.8613,
         "field_accuracy": {
-          "cuisines": 0.9677,
-          "diets": 0.9734,
-          "exclude_allergens": 0.9677,
+          "cuisines": 0.969,
+          "diets": 0.9726,
+          "exclude_allergens": 0.9672,
           "exclude_cuisines": 1.0,
           "max_price": 1.0,
-          "radius_km": 0.9886,
+          "radius_km": 0.9872,
           "sort": 1.0,
-          "want": 0.9506
+          "want": 0.9507
         },
         "missed_examples": [
           {
@@ -344,21 +344,21 @@
           }
         ],
         "n": 548,
-        "requests_with_missed_restriction_share": 0.0266,
-        "restriction_recall": 0.9704,
-        "valid_share": 0.9599
+        "requests_with_missed_restriction_share": 0.0274,
+        "restriction_recall": 0.9699,
+        "valid_share": 1.0
       },
       "paraphrases_only": {
-        "exact_intent_share": 0.8116,
+        "exact_intent_share": 0.8108,
         "field_accuracy": {
-          "cuisines": 0.9565,
-          "diets": 0.9565,
-          "exclude_allergens": 0.9493,
+          "cuisines": 0.9595,
+          "diets": 0.9595,
+          "exclude_allergens": 0.9459,
           "exclude_cuisines": 1.0,
           "max_price": 1.0,
-          "radius_km": 0.9783,
+          "radius_km": 0.973,
           "sort": 1.0,
-          "want": 0.9348
+          "want": 0.9392
         },
         "missed_examples": [
           {
@@ -393,27 +393,27 @@
           }
         ],
         "n": 148,
-        "requests_with_missed_restriction_share": 0.0435,
-        "restriction_recall": 0.9528,
-        "valid_share": 0.9324
+        "requests_with_missed_restriction_share": 0.0405,
+        "restriction_recall": 0.9565,
+        "valid_share": 1.0
       }
     },
     "gpt-4o-2024-11-20": {
       "all_requests": {
-        "completion_tokens_avg": 52.4,
-        "exact_intent_share": 0.8773,
+        "completion_tokens_avg": 53.0,
+        "exact_intent_share": 0.8768,
         "field_accuracy": {
-          "cuisines": 0.9498,
-          "diets": 0.9814,
-          "exclude_allergens": 0.9944,
-          "exclude_cuisines": 0.9981,
+          "cuisines": 0.9504,
+          "diets": 0.9816,
+          "exclude_allergens": 0.9945,
+          "exclude_cuisines": 0.9982,
           "max_price": 1.0,
           "radius_km": 1.0,
-          "sort": 0.9926,
-          "want": 0.9442
+          "sort": 0.9908,
+          "want": 0.9449
         },
-        "latency_ms_p50": 1316.85,
-        "latency_ms_p95": 1837.29,
+        "latency_ms_p50": 1317.0,
+        "latency_ms_p95": 1832.4,
         "missed_examples": [
           {
             "missed": [
@@ -447,23 +447,23 @@
           }
         ],
         "n": 548,
-        "prompt_tokens_avg": 1051.9,
-        "requests_with_missed_restriction_share": 0.0167,
-        "restriction_recall": 0.9814,
-        "usd_per_1000_requests": 3.154,
-        "valid_share": 0.9818
+        "prompt_tokens_avg": 1063.7,
+        "requests_with_missed_restriction_share": 0.0165,
+        "restriction_recall": 0.9818,
+        "usd_per_1000_requests": 3.1895,
+        "valid_share": 0.9927
       },
       "escalated_only": {
-        "exact_intent_share": 0.8315,
+        "exact_intent_share": 0.8306,
         "field_accuracy": {
-          "cuisines": 0.9375,
-          "diets": 0.9755,
-          "exclude_allergens": 0.9918,
+          "cuisines": 0.9382,
+          "diets": 0.9758,
+          "exclude_allergens": 0.9919,
           "exclude_cuisines": 0.9973,
           "max_price": 1.0,
           "radius_km": 1.0,
-          "sort": 0.9891,
-          "want": 0.9185
+          "sort": 0.9866,
+          "want": 0.9194
         },
         "missed_examples": [
           {
@@ -498,21 +498,21 @@
           }
         ],
         "n": 375,
-        "requests_with_missed_restriction_share": 0.0217,
-        "restriction_recall": 0.9791,
-        "valid_share": 0.9813
+        "requests_with_missed_restriction_share": 0.0215,
+        "restriction_recall": 0.9795,
+        "valid_share": 0.992
       },
       "hybrid_rules_then_model": {
-        "exact_intent_share": 0.8854,
+        "exact_intent_share": 0.8844,
         "field_accuracy": {
-          "cuisines": 0.9575,
-          "diets": 0.9834,
+          "cuisines": 0.9578,
+          "diets": 0.9835,
           "exclude_allergens": 0.9945,
           "exclude_cuisines": 0.9982,
           "max_price": 1.0,
           "radius_km": 1.0,
-          "sort": 0.9926,
-          "want": 0.9445
+          "sort": 0.9908,
+          "want": 0.945
         },
         "missed_examples": [
           {
@@ -547,21 +547,21 @@
           }
         ],
         "n": 548,
-        "requests_with_missed_restriction_share": 0.0148,
-        "restriction_recall": 0.9836,
-        "valid_share": 0.9872
+        "requests_with_missed_restriction_share": 0.0147,
+        "restriction_recall": 0.9839,
+        "valid_share": 0.9945
       },
       "paraphrases_only": {
-        "exact_intent_share": 0.8681,
+        "exact_intent_share": 0.8649,
         "field_accuracy": {
-          "cuisines": 0.9583,
-          "diets": 0.9792,
-          "exclude_allergens": 0.9931,
+          "cuisines": 0.9595,
+          "diets": 0.9797,
+          "exclude_allergens": 0.9932,
           "exclude_cuisines": 1.0,
           "max_price": 1.0,
           "radius_km": 1.0,
-          "sort": 0.9722,
-          "want": 0.9514
+          "sort": 0.9662,
+          "want": 0.9527
         },
         "missed_examples": [
           {
@@ -578,26 +578,26 @@
           }
         ],
         "n": 148,
-        "requests_with_missed_restriction_share": 0.0139,
-        "restriction_recall": 0.9847,
-        "valid_share": 0.973
+        "requests_with_missed_restriction_share": 0.0135,
+        "restriction_recall": 0.9855,
+        "valid_share": 1.0
       }
     },
     "gpt-5-mini": {
       "all_requests": {
-        "completion_tokens_avg": 60.0,
-        "exact_intent_share": 0.7417,
+        "completion_tokens_avg": 60.2,
+        "exact_intent_share": 0.7426,
         "field_accuracy": {
-          "cuisines": 0.9446,
-          "diets": 0.9649,
-          "exclude_allergens": 0.917,
+          "cuisines": 0.9449,
+          "diets": 0.9651,
+          "exclude_allergens": 0.9173,
           "exclude_cuisines": 0.9982,
           "max_price": 1.0,
           "radius_km": 1.0,
-          "sort": 0.9539,
-          "want": 0.9133
+          "sort": 0.954,
+          "want": 0.9136
         },
-        "latency_ms_p50": 1290.85,
+        "latency_ms_p50": 1289.9,
         "latency_ms_p95": 1848.33,
         "missed_examples": [
           {
@@ -632,11 +632,11 @@
           }
         ],
         "n": 548,
-        "prompt_tokens_avg": 1058.8,
-        "requests_with_missed_restriction_share": 0.0701,
+        "prompt_tokens_avg": 1062.7,
+        "requests_with_missed_restriction_share": 0.0699,
         "restriction_recall": 0.9192,
-        "usd_per_1000_requests": 0.3846,
-        "valid_share": 0.9891
+        "usd_per_1000_requests": 0.386,
+        "valid_share": 0.9927
       },
       "escalated_only": {
         "exact_intent_share": 0.6774,
@@ -1386,17 +1386,17 @@
     },
     "grok-4-1-fast-non-reasoning": {
       "all_requests": {
-        "completion_tokens_avg": 51.3,
-        "exact_intent_share": 0.8938,
+        "completion_tokens_avg": 51.5,
+        "exact_intent_share": 0.8942,
         "field_accuracy": {
-          "cuisines": 0.967,
-          "diets": 0.9725,
+          "cuisines": 0.9672,
+          "diets": 0.9726,
           "exclude_allergens": 1.0,
-          "exclude_cuisines": 0.9963,
+          "exclude_cuisines": 0.9964,
           "max_price": 1.0,
           "radius_km": 1.0,
-          "sort": 0.978,
-          "want": 0.9615
+          "sort": 0.9781,
+          "want": 0.9617
         },
         "latency_ms_p50": 1243.73,
         "latency_ms_p95": 2060.88,
@@ -1433,23 +1433,23 @@
           }
         ],
         "n": 548,
-        "prompt_tokens_avg": 1205.0,
-        "requests_with_missed_restriction_share": 0.0256,
-        "restriction_recall": 0.9718,
-        "usd_per_1000_requests": 0.2667,
-        "valid_share": 0.9964
+        "prompt_tokens_avg": 1209.4,
+        "requests_with_missed_restriction_share": 0.0255,
+        "restriction_recall": 0.9719,
+        "usd_per_1000_requests": 0.2676,
+        "valid_share": 1.0
       },
       "escalated_only": {
-        "exact_intent_share": 0.8503,
+        "exact_intent_share": 0.8507,
         "field_accuracy": {
-          "cuisines": 0.9572,
-          "diets": 0.9652,
+          "cuisines": 0.9573,
+          "diets": 0.9653,
           "exclude_allergens": 1.0,
           "exclude_cuisines": 0.9947,
           "max_price": 1.0,
           "radius_km": 1.0,
-          "sort": 0.9679,
-          "want": 0.9439
+          "sort": 0.968,
+          "want": 0.944
         },
         "missed_examples": [
           {
@@ -1484,21 +1484,21 @@
           }
         ],
         "n": 375,
-        "requests_with_missed_restriction_share": 0.0321,
+        "requests_with_missed_restriction_share": 0.032,
         "restriction_recall": 0.9694,
-        "valid_share": 0.9973
+        "valid_share": 1.0
       },
       "hybrid_rules_then_model": {
-        "exact_intent_share": 0.8976,
+        "exact_intent_share": 0.8978,
         "field_accuracy": {
-          "cuisines": 0.9707,
-          "diets": 0.9762,
+          "cuisines": 0.9708,
+          "diets": 0.9763,
           "exclude_allergens": 1.0,
-          "exclude_cuisines": 0.9963,
+          "exclude_cuisines": 0.9964,
           "max_price": 1.0,
           "radius_km": 1.0,
           "sort": 0.9781,
-          "want": 0.9616
+          "want": 0.9617
         },
         "missed_examples": [
           {
@@ -1535,19 +1535,19 @@
         "n": 548,
         "requests_with_missed_restriction_share": 0.0219,
         "restriction_recall": 0.9759,
-        "valid_share": 0.9982
+        "valid_share": 1.0
       },
       "paraphrases_only": {
-        "exact_intent_share": 0.8707,
+        "exact_intent_share": 0.8716,
         "field_accuracy": {
-          "cuisines": 0.9592,
-          "diets": 0.966,
+          "cuisines": 0.9595,
+          "diets": 0.9662,
           "exclude_allergens": 1.0,
           "exclude_cuisines": 1.0,
           "max_price": 1.0,
           "radius_km": 1.0,
-          "sort": 0.9456,
-          "want": 0.966
+          "sort": 0.9459,
+          "want": 0.9662
         },
         "missed_examples": [
           {
@@ -1576,26 +1576,26 @@
           }
         ],
         "n": 148,
-        "requests_with_missed_restriction_share": 0.0272,
-        "restriction_recall": 0.9708,
-        "valid_share": 0.9932
+        "requests_with_missed_restriction_share": 0.027,
+        "restriction_recall": 0.971,
+        "valid_share": 1.0
       }
     },
     "grok-4-20-non-reasoning": {
       "all_requests": {
-        "completion_tokens_avg": 51.7,
-        "exact_intent_share": 0.8537,
+        "completion_tokens_avg": 52.5,
+        "exact_intent_share": 0.854,
         "field_accuracy": {
-          "cuisines": 0.9704,
-          "diets": 0.9667,
-          "exclude_allergens": 0.9741,
-          "exclude_cuisines": 0.9944,
+          "cuisines": 0.969,
+          "diets": 0.9672,
+          "exclude_allergens": 0.9745,
+          "exclude_cuisines": 0.9945,
           "max_price": 1.0,
-          "radius_km": 0.9833,
-          "sort": 0.987,
-          "want": 0.95
+          "radius_km": 0.9836,
+          "sort": 0.9854,
+          "want": 0.9507
         },
-        "latency_ms_p50": 851.01,
+        "latency_ms_p50": 851.97,
         "latency_ms_p95": 1654.33,
         "missed_examples": [
           {
@@ -1630,23 +1630,23 @@
           }
         ],
         "n": 548,
-        "prompt_tokens_avg": 1043.9,
-        "requests_with_missed_restriction_share": 0.0389,
-        "restriction_recall": 0.9568,
-        "usd_per_1000_requests": 1.4341,
-        "valid_share": 0.9854
+        "prompt_tokens_avg": 1059.4,
+        "requests_with_missed_restriction_share": 0.0383,
+        "restriction_recall": 0.9578,
+        "usd_per_1000_requests": 1.4555,
+        "valid_share": 1.0
       },
       "escalated_only": {
-        "exact_intent_share": 0.8086,
+        "exact_intent_share": 0.808,
         "field_accuracy": {
-          "cuisines": 0.965,
-          "diets": 0.9569,
-          "exclude_allergens": 0.9704,
-          "exclude_cuisines": 0.9946,
+          "cuisines": 0.9627,
+          "diets": 0.9573,
+          "exclude_allergens": 0.9707,
+          "exclude_cuisines": 0.9947,
           "max_price": 1.0,
-          "radius_km": 0.9784,
-          "sort": 0.9838,
-          "want": 0.9272
+          "radius_km": 0.9787,
+          "sort": 0.9813,
+          "want": 0.928
         },
         "missed_examples": [
           {
@@ -1681,21 +1681,21 @@
           }
         ],
         "n": 375,
-        "requests_with_missed_restriction_share": 0.0485,
-        "restriction_recall": 0.9535,
-        "valid_share": 0.9893
+        "requests_with_missed_restriction_share": 0.048,
+        "restriction_recall": 0.9541,
+        "valid_share": 1.0
       },
       "hybrid_rules_then_model": {
-        "exact_intent_share": 0.8695,
+        "exact_intent_share": 0.8686,
         "field_accuracy": {
-          "cuisines": 0.9761,
-          "diets": 0.9706,
-          "exclude_allergens": 0.9798,
-          "exclude_cuisines": 0.9963,
+          "cuisines": 0.9745,
+          "diets": 0.9708,
+          "exclude_allergens": 0.9799,
+          "exclude_cuisines": 0.9964,
           "max_price": 1.0,
-          "radius_km": 0.9853,
-          "sort": 0.989,
-          "want": 0.9504
+          "radius_km": 0.9854,
+          "sort": 0.9872,
+          "want": 0.9507
         },
         "missed_examples": [
           {
@@ -1730,21 +1730,21 @@
           }
         ],
         "n": 548,
-        "requests_with_missed_restriction_share": 0.0331,
-        "restriction_recall": 0.9635,
-        "valid_share": 0.9927
+        "requests_with_missed_restriction_share": 0.0328,
+        "restriction_recall": 0.9639,
+        "valid_share": 1.0
       },
       "paraphrases_only": {
-        "exact_intent_share": 0.8414,
+        "exact_intent_share": 0.8378,
         "field_accuracy": {
-          "cuisines": 0.9724,
-          "diets": 0.9586,
-          "exclude_allergens": 0.9862,
-          "exclude_cuisines": 0.9931,
+          "cuisines": 0.9662,
+          "diets": 0.9595,
+          "exclude_allergens": 0.9865,
+          "exclude_cuisines": 0.9932,
           "max_price": 1.0,
-          "radius_km": 0.9724,
-          "sort": 0.9586,
-          "want": 0.9586
+          "radius_km": 0.973,
+          "sort": 0.9527,
+          "want": 0.9595
         },
         "missed_examples": [
           {
@@ -1779,188 +1779,9 @@
           }
         ],
         "n": 148,
-        "requests_with_missed_restriction_share": 0.0483,
-        "restriction_recall": 0.9478,
-        "valid_share": 0.9797
-      }
-    },
-    "grok-4.7": {
-      "all_requests": {
-        "completion_tokens_avg": 48.4,
-        "exact_intent_share": 0.9541,
-        "field_accuracy": {
-          "cuisines": 0.9749,
-          "diets": 0.9812,
-          "exclude_allergens": 1.0,
-          "exclude_cuisines": 1.0,
-          "max_price": 1.0,
-          "radius_km": 1.0,
-          "sort": 1.0,
-          "want": 0.977
-        },
-        "latency_ms_p50": 4088.01,
-        "latency_ms_p95": 13636.09,
-        "missed_examples": [
-          {
-            "missed": [
-              "vegan"
-            ],
-            "text": "Looking for japanese, vegan options"
-          },
-          {
-            "missed": [
-              "vegan"
-            ],
-            "text": "I want a place to eat, under $60, 2 km radius, vegan"
-          },
-          {
-            "missed": [
-              "vegan"
-            ],
-            "text": "I want a place to eat, thirty bucks a head tops, vegan"
-          },
-          {
-            "missed": [
-              "vegan"
-            ],
-            "text": "We need somewhere for dinner, vegan options, our budget is about twenty-five dollars each"
-          },
-          {
-            "missed": [
-              "vegan"
-            ],
-            "text": "We need a place to eat, vegan, within 1 miles, a dish with oysters"
-          }
-        ],
-        "n": 548,
-        "prompt_tokens_avg": 957.6,
-        "requests_with_missed_restriction_share": 0.0188,
-        "restriction_recall": 0.9796,
-        "usd_per_1000_requests": 2.2057,
-        "valid_share": 0.8741
-      },
-      "escalated_only": {
-        "exact_intent_share": 0.9431,
-        "field_accuracy": {
-          "cuisines": 0.9731,
-          "diets": 0.982,
-          "exclude_allergens": 1.0,
-          "exclude_cuisines": 1.0,
-          "max_price": 1.0,
-          "radius_km": 1.0,
-          "sort": 1.0,
-          "want": 0.9671
-        },
-        "missed_examples": [
-          {
-            "missed": [
-              "vegan"
-            ],
-            "text": "I want a place to eat, thirty bucks a head tops, vegan"
-          },
-          {
-            "missed": [
-              "vegan"
-            ],
-            "text": "We need somewhere for dinner, vegan options, our budget is about twenty-five dollars each"
-          },
-          {
-            "missed": [
-              "vegan"
-            ],
-            "text": "Any recommendations for chinese, vegan, 10 km radius, I'm celiac"
-          },
-          {
-            "missed": [
-              "vegetarian"
-            ],
-            "text": "I want mediterranean place, no shellfish, I could go for a good ribeye, vegetarian options, no more than half a mile away"
-          },
-          {
-            "missed": [
-              "vegetarian"
-            ],
-            "text": "Any recommendations for somewhere for dinner, vegetarian options, less than $40, fish is fine, milk is absolutely not"
-          }
-        ],
-        "n": 375,
-        "requests_with_missed_restriction_share": 0.018,
-        "restriction_recall": 0.9828,
-        "valid_share": 0.8907
-      },
-      "hybrid_rules_then_model": {
-        "exact_intent_share": 0.9625,
-        "field_accuracy": {
-          "cuisines": 0.9822,
-          "diets": 0.9882,
-          "exclude_allergens": 1.0,
-          "exclude_cuisines": 1.0,
-          "max_price": 1.0,
-          "radius_km": 1.0,
-          "sort": 1.0,
-          "want": 0.9783
-        },
-        "missed_examples": [
-          {
-            "missed": [
-              "vegan"
-            ],
-            "text": "I want a place to eat, thirty bucks a head tops, vegan"
-          },
-          {
-            "missed": [
-              "vegan"
-            ],
-            "text": "We need somewhere for dinner, vegan options, our budget is about twenty-five dollars each"
-          },
-          {
-            "missed": [
-              "vegan"
-            ],
-            "text": "Any recommendations for chinese, vegan, 10 km radius, I'm celiac"
-          },
-          {
-            "missed": [
-              "vegetarian"
-            ],
-            "text": "I want mediterranean place, no shellfish, I could go for a good ribeye, vegetarian options, no more than half a mile away"
-          },
-          {
-            "missed": [
-              "vegetarian"
-            ],
-            "text": "Any recommendations for somewhere for dinner, vegetarian options, less than $40, fish is fine, milk is absolutely not"
-          }
-        ],
-        "n": 548,
-        "requests_with_missed_restriction_share": 0.0118,
-        "restriction_recall": 0.9868,
-        "valid_share": 0.9252
-      },
-      "paraphrases_only": {
-        "exact_intent_share": 0.9764,
-        "field_accuracy": {
-          "cuisines": 0.9764,
-          "diets": 0.9921,
-          "exclude_allergens": 1.0,
-          "exclude_cuisines": 1.0,
-          "max_price": 1.0,
-          "radius_km": 1.0,
-          "sort": 1.0,
-          "want": 0.9921
-        },
-        "missed_examples": [
-          {
-            "missed": [
-              "vegan"
-            ],
-            "text": "Looking for a vegan restaurant within 2 miles, around $40 per person."
-          }
-        ],
-        "n": 148,
-        "requests_with_missed_restriction_share": 0.0079,
-        "restriction_recall": 0.9917,
-        "valid_share": 0.8581
+        "requests_with_missed_restriction_share": 0.0473,
+        "restriction_recall": 0.9493,
+        "valid_share": 1.0
       }
     }
   },

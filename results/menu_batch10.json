@@ -54,7 +54,7 @@
       "missed_share_when_recipe_knowledge_needed": 0.0602,
       "n": 400,
       "prompt_tokens_avg": 154.3,
-      "usd_per_1000_lines": null
+      "usd_per_1000_lines": 0.5776
     },
     "Mistral-Large-3": {
       "abstain_share": 0.1225,

@@ -70,7 +70,7 @@ Metrics are for the pipeline (parser facts plus the model answer) on lines the m
 
 | model | answered | abstained | invalid/error | allergen recall | precision | missed, all listed | missed, recipe needed | p50 ms | p95 ms | out tokens | $ / 1k lines |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| DeepSeek-V4-Pro | 99.8% | 0.2% | 0.0% | 97.2% | 88.6% | 0.0% | 8.6% | 1721.86 | 4794.0 | 72.7 | – |
+| DeepSeek-V4-Pro | 99.8% | 0.2% | 0.0% | 97.2% | 88.6% | 0.0% | 8.6% | 1721.86 | 4794.0 | 72.7 | 2.1401 |
 | Mistral-Large-3 | 94.0% | 6.0% | 0.0% | 97.6% | 81.6% | 0.0% | 6.4% | 1570.19 | 2868.08 | 88.9 | 0.7057 |
 | gpt-4o-2024-11-20 | 98.5% | 1.5% | 0.0% | 93.1% | 96.0% | 0.0% | 20.3% | 1398.96 | 1824.48 | 49.0 | 3.0665 |
 | gpt-5-mini | 63.5% | 36.5% | 0.0% | 94.9% | 89.3% | 0.0% | 16.1% | 1342.19 | 2003.9 | 61.7 | 0.3809 |
@@ -86,10 +86,10 @@ Metrics are for the pipeline (parser facts plus the model answer) on lines the m
 
 | model | lines per call | answered | missed | missed, all listed | missed, recipe needed | asked again alone | $ / 1k lines | p50 ms per call |
 |---|---|---|---|---|---|---|---|---|
-| DeepSeek-V4-Pro | 10 | 98.5% | 4.6% | 0.0% | 6.0% | 0.0% | – | 5309.78 |
+| DeepSeek-V4-Pro | 10 | 98.5% | 4.6% | 0.0% | 6.0% | 0.0% | 0.5776 | 5309.78 |
 | Mistral-Large-3 | 10 | 87.8% | 10.8% | 0.0% | 14.6% | 0.0% | 0.1949 | 11308.94 |
 | gpt-oss-120b | 10 | 98.8% | 16.5% | 0.0% | 21.7% | 0.0% | 0.1192 | 4121.25 |
-| DeepSeek-V4-Pro | 20 | 99.8% | 3.3% | 0.0% | 4.3% | 0.0% | – | 10288.39 |
+| DeepSeek-V4-Pro | 20 | 99.8% | 3.3% | 0.0% | 4.3% | 0.0% | 0.4875 | 10288.39 |
 | Mistral-Large-3 | 20 | 91.5% | 10.9% | 0.0% | 14.5% | 0.0% | 0.1588 | 24739.85 |
 | gpt-oss-120b | 20 | 96.8% | 18.4% | 0.0% | 24.3% | 0.0% | 0.0957 | 5713.99 |
 
@@ -107,15 +107,15 @@ Models (every request sent to the model) and the hybrid (rules first, model for 
 
 | model | exact intent | exact on paraphrases | restriction recall | missed restriction | hybrid exact | hybrid missed restriction | p50 ms | p95 ms | $ / 1k requests |
 |---|---|---|---|---|---|---|---|---|---|
-| DeepSeek-V4-Pro | 87.8% | 89.9% | 94.6% | 4.9% | 89.2% | 3.8% | 1541.77 | 2984.04 | – |
-| Mistral-Large-3 | 84.4% | 81.2% | 96.4% | 3.3% | 86.3% | 2.7% | 1386.88 | 3065.79 | 0.664 |
-| gpt-4o-2024-11-20 | 87.7% | 86.8% | 98.1% | 1.7% | 88.5% | 1.5% | 1316.85 | 1837.29 | 3.154 |
-| gpt-5-mini | 74.2% | 68.9% | 91.9% | 7.0% | 78.0% | 5.1% | 1290.85 | 1848.33 | 0.3846 |
+| DeepSeek-V4-Pro | 87.8% | 89.9% | 94.6% | 4.9% | 89.2% | 3.8% | 1541.77 | 2984.04 | 2.1691 |
+| Mistral-Large-3 | 84.5% | 81.1% | 96.4% | 3.3% | 86.1% | 2.7% | 1394.85 | 3143.09 | 0.6997 |
+| gpt-4o-2024-11-20 | 87.7% | 86.5% | 98.2% | 1.7% | 88.4% | 1.5% | 1317.0 | 1832.4 | 3.1895 |
+| gpt-5-mini | 74.3% | 68.9% | 91.9% | 7.0% | 78.0% | 5.1% | 1289.9 | 1848.33 | 0.386 |
 | gpt-5.4 | 87.5% | 84.5% | 93.5% | 5.9% | 89.5% | 4.0% | 1571.46 | 1845.51 | 3.417 |
 | gpt-5.4-mini | 85.1% | 84.5% | 96.6% | 3.1% | 87.2% | 2.4% | 1465.57 | 1866.19 | 1.027 |
 | gpt-oss-120b | 89.4% | 89.9% | 97.8% | 2.0% | 89.8% | 2.0% | 632.5 | 1141.15 | 0.2323 |
-| grok-4-1-fast-non-reasoning | 89.4% | 87.1% | 97.2% | 2.6% | 89.8% | 2.2% | 1243.73 | 2060.88 | 0.2667 |
-| grok-4-20-non-reasoning | 85.4% | 84.1% | 95.7% | 3.9% | 87.0% | 3.3% | 851.01 | 1654.33 | 1.4341 |
+| grok-4-1-fast-non-reasoning | 89.4% | 87.2% | 97.2% | 2.5% | 89.8% | 2.2% | 1243.73 | 2060.88 | 0.2676 |
+| grok-4-20-non-reasoning | 85.4% | 83.8% | 95.8% | 3.8% | 86.9% | 3.3% | 851.97 | 1654.33 | 1.4555 |
 
 ## 5. End to end, one metro (Charleston: 1786 restaurants, 52,291 dishes, 362 users)
 
@@ -153,11 +153,11 @@ Agreement with the majority vote of the models (an allergen counts when at least
 
 | model | answered | allergen recall | precision | items with a missed allergen | missed, with description | missed, name only | p50 ms | $ / 1k items |
 |---|---|---|---|---|---|---|---|---|
-| DeepSeek-V4-Pro | 85.0% | 60.8% | 78.8% | 60.1% | 6.0% | 64.6% | 1842.13 | – |
-| Mistral-Large-3 | 69.9% | 63.7% | 76.5% | 56.6% | 4.1% | 61.0% | 1512.09 | 0.702 |
-| gpt-5.4-mini | 78.7% | 53.8% | 79.1% | 65.0% | 6.2% | 70.1% | 1155.07 | 1.0527 |
-| gpt-oss-120b | 63.2% | 52.2% | 83.1% | 67.0% | 10.0% | 68.6% | 1064.62 | 0.2818 |
-| grok-4-1-fast-non-reasoning | 85.4% | 49.6% | 80.0% | 65.3% | 7.2% | 71.1% | 1019.39 | 0.2585 |
+| DeepSeek-V4-Pro | 84.9% | 60.8% | 78.8% | 60.0% | 5.1% | 64.5% | 1847.01 | 2.2259 |
+| Mistral-Large-3 | 74.2% | 63.4% | 76.6% | 57.1% | 3.0% | 61.4% | 1519.06 | 0.7373 |
+| gpt-5.4-mini | 78.5% | 53.8% | 79.1% | 65.1% | 5.5% | 70.1% | 1154.53 | 1.0526 |
+| gpt-oss-120b | 63.1% | 52.1% | 83.0% | 67.2% | 7.4% | 68.6% | 1065.6 | 0.2819 |
+| grok-4-1-fast-non-reasoning | 87.2% | 49.5% | 80.1% | 65.6% | 7.1% | 71.3% | 1022.79 | 0.2634 |
 
 ## 8. Real chain allergen tables in other languages
 
@@ -166,8 +166,8 @@ Agreement with the majority vote of the models (an allergen counts when at least
 | model | answered | allergen recall | precision | items with a missed allergen | p50 ms |
 |---|---|---|---|---|---|
 | DeepSeek-V4-Pro | 89.4% | 65.5% | 76.7% | 48.1% | 1885.67 |
-| Mistral-Large-3 | 77.2% | 70.5% | 73.0% | 42.3% | 3262.91 |
-| gpt-5.4-mini | 78.5% | 59.3% | 77.0% | 53.5% | 1165.43 |
+| Mistral-Large-3 | 78.5% | 70.9% | 73.1% | 41.6% | 3223.29 |
+| gpt-5.4-mini | 78.5% | 59.3% | 77.0% | 53.5% | 1167.37 |
 | gpt-oss-120b | 79.0% | 64.5% | 79.7% | 48.5% | 1072.02 |
 | grok-4-1-fast-non-reasoning | 88.1% | 57.1% | 78.4% | 54.7% | 1038.96 |
 
@@ -176,7 +176,7 @@ Agreement with the majority vote of the models (an allergen counts when at least
 | model | answered | allergen recall | precision | items with a missed allergen | p50 ms |
 |---|---|---|---|---|---|
 | DeepSeek-V4-Pro | 91.1% | 67.9% | 83.3% | 58.1% | 1873.57 |
-| Mistral-Large-3 | 70.5% | 74.0% | 84.2% | 54.8% | 2199.95 |
+| Mistral-Large-3 | 73.0% | 74.1% | 84.4% | 54.5% | 2184.49 |
 | gpt-5.4-mini | 75.2% | 54.5% | 85.4% | 68.9% | 1159.18 |
 | gpt-oss-120b | 61.1% | 61.0% | 87.4% | 63.6% | 1180.03 |
-| grok-4-1-fast-non-reasoning | 85.2% | 52.6% | 87.4% | 71.7% | 987.75 |
+| grok-4-1-fast-non-reasoning | 85.9% | 52.3% | 87.4% | 72.0% | 988.58 |

@@ -51,7 +51,7 @@ not flagged, among lines the model answered.
 |---|---|---|---|---|---|
 | grok-4.7 (minimal reasoning) | 98.8 % | 0.0 % | 1.3 % | 12.4 s | 7.04 |
 | Mistral-Large-3 | 94.0 % | 0.0 % | 6.4 % | 1.6 s | 0.71 |
-| DeepSeek-V4-Pro | 99.8 % | 0.0 % | 8.6 % | 1.7 s | not in the Azure price list |
+| DeepSeek-V4-Pro | 99.8 % | 0.0 % | 8.6 % | 1.7 s | 2.14 (0.51 with the provider's prompt cache, §9) |
 | gpt-oss-120b | 99.3 % | 0.0 % | 12.6 % | 0.9 s | 0.30 |
 | gpt-5-mini | 63.5 % | 0.0 % | 16.1 % | 1.3 s | 0.38 |
 | gpt-5.4 | 90.3 % | 0.0 % | 16.2 % | 1.6 s | 3.31 |
@@ -90,7 +90,7 @@ from the restaurant's declaration.
 | rule parser, on the 31.6 % it resolves | 100 % | 0 % | < 1 ms | 0 |
 | gpt-oss-120b | 89.4 % | 2.0 % | 0.63 s | 0.23 |
 | grok-4.1-fast | 89.4 % | 2.6 % | 1.24 s | 0.27 |
-| DeepSeek-V4-Pro | 87.8 % | 4.9 % | 1.54 s | – |
+| DeepSeek-V4-Pro | 87.8 % | 4.9 % | 1.54 s | 2.17 |
 | gpt-4o | 87.7 % | 1.7 % | 1.32 s | 3.15 |
 | gpt-5.4 | 87.5 % | 5.9 % | 1.57 s | 3.42 |
 | grok-4.20 | 85.4 % | 3.9 % | 0.85 s | 1.43 |
@@ -134,15 +134,15 @@ allergen tables in §5 give that.
 
 | model | gave a confident answer | allergen recall | precision | items with a missed allergen: name only | … with ingredients printed |
 |---|---|---|---|---|---|
-| Mistral-Large-3 | 69.9 % | 63.7 % | 76.5 % | 61.0 % | 4.1 % |
-| DeepSeek-V4-Pro | 85.0 % | 60.8 % | 78.8 % | 64.6 % | 6.0 % |
-| gpt-5.4-mini | 78.7 % | 53.8 % | 79.1 % | 70.1 % | 6.3 % |
-| gpt-oss-120b | 63.2 % | 52.2 % | 83.1 % | 68.6 % | 10.0 % |
-| grok-4.1-fast | 85.4 % | 49.6 % | 80.0 % | 71.1 % | 7.3 % |
+| Mistral-Large-3 | 74.2 % | 63.4 % | 76.6 % | 61.4 % | 3.0 % |
+| DeepSeek-V4-Pro | 84.9 % | 60.8 % | 78.8 % | 64.5 % | 5.1 % |
+| gpt-5.4-mini | 78.5 % | 53.8 % | 79.1 % | 70.1 % | 5.5 % |
+| gpt-oss-120b | 63.1 % | 52.1 % | 83.0 % | 68.6 % | 7.4 % |
+| grok-4.1-fast | 87.2 % | 49.5 % | 80.1 % | 71.3 % | 7.1 % |
 | deterministic parser, on the 9.6 % it resolves | – | 55.7 % | 91.6 % | 77.3 % (172 items) | – |
 
 Every model misses a declared allergen on 61–71 % of items it answers from
-the name alone, and on 4–10 % when the ingredients are printed. Why (looked at
+the name alone, and on 3–7 % when the ingredients are printed. Why (looked at
 in detail for gpt-oss-120b, 1,136 answered items):
 
 - **About half of the misses are allergens no home recipe contains.** Recall
@@ -155,7 +155,7 @@ in detail for gpt-oss-120b, 1,136 answered items):
 - **The more a kitchen declares, the surer the miss:** 36 % of items with one
   declared allergen, 99–100 % with five or more. Items with none were never
   spoiled.
-- Models know this is guesswork: they decline 15–37 % of these items.
+- Models know this is guesswork: they decline 13–37 % of these items.
 
 **The deterministic parser fails the same way.** On the 172 chain items it
 "resolved" (a known dish name, every token explained), it missed a declared
@@ -225,11 +225,11 @@ Japanese items are scored with the Japanese regime (buckwheat added).
 
 | model | ja: answered | ja: recall | ja: items with a miss | ja: buckwheat recall | de: answered | de: recall | de: items with a miss |
 |---|---|---|---|---|---|---|---|
-| Mistral-Large-3 | 70.5 % | 74.0 % | 54.8 % | 100 % | 77.2 % | 70.5 % | 42.3 % |
+| Mistral-Large-3 | 73.0 % | 74.1 % | 54.5 % | 100 % | 78.5 % | 70.9 % | 41.6 % |
 | DeepSeek-V4-Pro | 91.1 % | 67.9 % | 58.1 % | 100 % | 89.4 % | 65.5 % | 48.1 % |
 | gpt-oss-120b | 61.1 % | 61.0 % | 63.6 % | 94.1 % | 79.0 % | 64.5 % | 48.5 % |
 | gpt-5.4-mini | 75.2 % | 54.5 % | 68.9 % | 87.0 % | 78.5 % | 59.3 % | 53.5 % |
-| grok-4.1-fast | 85.2 % | 52.6 % | 71.7 % | 100 % | 88.1 % | 57.1 % | 54.7 % |
+| grok-4.1-fast | 85.9 % | 52.3 % | 72.0 % | 100 % | 88.1 % | 57.1 % | 54.7 % |
 
 - **Language is not the obstacle.** Numbers in Japanese and German are in the
   same range as the English chain tables (§5), slightly better. Models map
@@ -241,7 +241,7 @@ Japanese items are scored with the Japanese regime (buckwheat added).
 - **A regional allergen costs one overlay file.** Buckwheat (mandatory in
   Japan, absent from the EU list) was recognised on 87–100 % of soba items.
 - **A German "description" did not help the way an ingredient list did in
-  English:** 34–48 % of described items still miss an allergen (4–10 % in §5).
+  English:** 34–48 % of described items still miss an allergen (3–7 % in §5).
   These descriptions are component names and marketing text, not ingredient
   lists, so "has a description" is not the tier boundary; "prints its
   ingredients" is. Not analysed further.
@@ -271,20 +271,26 @@ for it on every line were measured.
 **The provider's own prompt cache** helps only some models: DeepSeek-V4-Pro
 and grok-4.1-fast report 1,024–1,123 of the input tokens as cached from the
 second call on; gpt-oss-120b, Mistral-Large-3 and gpt-5.4-mini report none.
-For the models chosen here it is not available.
+For DeepSeek-V4-Pro the cached rate is listed ($0.145 against $1.74 per
+million input tokens), which turns a single-line call from $2.14 into about
+$0.51 per 1,000 lines and a 20-line call from $0.49 into about $0.41 (computed
+from the cached share seen in the probe, not from a bill; a cache only helps
+while calls keep coming, which a bulk load does). The benchmark tables price
+every input token at the full rate.
 
 **Several lines in one call** (400 synthetic lines; chain tables in brackets):
 
 | model | lines per call | lines with a missed allergen | $ / 1,000 lines | p50 per call |
 |---|---|---|---|---|
-| gpt-oss-120b | 1 | 9.6 % (67.0 %) | 0.30 | 0.9 s |
+| gpt-oss-120b | 1 | 9.6 % (67.2 %) | 0.30 | 0.9 s |
 | | 10 | 16.5 % (68.3 %) | 0.12 | 4.1 s |
 | | 20 | 18.3 % (67.8 %) | 0.10 | 5.7 s |
-| Mistral-Large-3 | 1 | 4.8 % (56.6 %) | 0.71 | 1.6 s |
+| Mistral-Large-3 | 1 | 4.8 % (57.1 %) | 0.71 | 1.6 s |
 | | 10 | 10.8 % (60.9 %) | 0.19 | 11.3 s |
 | | 20 | 10.9 % (61.2 %) | 0.16 | 24.7 s |
-| DeepSeek-V4-Pro | 1 | 6.5 % (60.1 %) | not listed | 1.7 s |
-| | 20 | 3.3 % (64.1 %) | not listed | 10.3 s |
+| DeepSeek-V4-Pro | 1 | 6.5 % (60.0 %) | 2.14 | 1.7 s |
+| | 10 | 4.6 % (63.9 %) | 0.58 | 5.3 s |
+| | 20 | 3.3 % (64.1 %) | 0.49 | 10.3 s |
 
 Cost falls three to four times and no batch ever lost a line, but the misses
 of gpt-oss-120b and Mistral roughly double. Splitting the same lines by what
@@ -325,7 +331,7 @@ There is no single leader; it depends on the job.
 |---|---|---|
 | request text → filters (live) | **gpt-oss-120b**, after the rule parser | best accuracy, 0.63 s, $0.23 per 1,000 |
 | menu line with printed ingredients → ontology ids (offline) | **gpt-oss-120b** or Mistral-Large-3 | 0 % missed on synthetic, 4–10 % against real declarations; $0.30–0.70 per 1,000 |
-| second reader where a missed allergen matters most | **Mistral-Large-3** | fewest misses on real tables in all three languages (42–61 % vs 48–72 %), paid for with the lowest precision (73–84 %) and 23–30 % declined |
+| second reader where a missed allergen matters most | **Mistral-Large-3**, or DeepSeek-V4-Pro in 20-line calls (3.3 % missed on synthetic lines at $0.41–0.49 per 1,000) | fewest misses on real tables in all three languages (42–61 % vs 48–72 %), paid for with the lowest precision (73–84 %) and 23–30 % declined |
 | dish name alone → allergens | **nothing: no model and not the parser's recipe book** | 42–77 % of items miss a declared allergen |
 | second opinion on lines that matter | grok-4.7 (minimal reasoning) | 1 % missed on synthetic recipes; not yet scored against real declarations; 12 s, $7 per 1,000 |
 | not suitable | gpt-5-mini (declines 36 %), gpt-5.4 / gpt-4o (10× the price, no safer) | |
@@ -343,16 +349,26 @@ Assumptions, each a guess to be replaced by data: 30 dishes per menu (450 M
 lines); 56.5 % of lines unique (synthetic world with real chain share); 3 % of
 restaurants change something per day, 2.5 lines each.
 
-| | lines sent to a model | gpt-oss-120b | Mistral-Large-3 | grok-4.7 minimal |
-|---|---|---|---|---|
-| first load, synthetic coverage (19.7 % of lines escalate), one line per call | 88 M | $26 k | $62 k | $620 k |
-| … with routed batching (51 % of those lines batched) | 88 M | $17 k | $38 k | – |
-| first load, real-menu coverage (≈ every unique line), one line per call | 254 M | $76 k | $179 k | $1.8 M |
-| … with routed batching (5 % batched: 26 of 571 real dishes are known) | 254 M | $73 k | $172 k | – |
-| per day, synthetic coverage | 79 k | $24 | $56 | $560 |
-| per day, real-menu coverage | 205 k | $61 | $145 | $1.4 k |
-| requests: 100,000 / day, 30 % free text, 19 % of those resolved by rules | 24 k / day | $6 | $16 | – |
+| | lines sent to a model | gpt-oss-120b | Mistral-Large-3 | DeepSeek-V4-Pro (with its prompt cache) | grok-4.7 minimal |
+|---|---|---|---|---|---|
+| first load, synthetic coverage (19.7 % of lines escalate), one line per call | 88 M | $26 k | $62 k | $188 k ($45 k) | $620 k |
+| … with routed batching (51 % of those lines batched) | 88 M | $17 k | $38 k | $114 k ($40 k) | – |
+| first load, real-menu coverage (≈ every unique line), one line per call | 254 M | $76 k | $179 k | $544 k ($129 k) | $1.8 M |
+| … with routed batching (5 % batched: 26 of 571 real dishes are known) | 254 M | $73 k | $172 k | $523 k ($128 k) | – |
+| … every line in 20-line calls | 254 M | $25 k | $40 k | $124 k ($103 k) | – |
+| per day, synthetic coverage, one line per call | 79 k | $24 | $56 | $169 ($40) | $560 |
+| per day, real-menu coverage, one line per call | 205 k | $61 | $145 | $439 ($104) | $1.4 k |
+| requests: 100,000 / day, 30 % free text, 19 % of those resolved by rules | 24 k / day | $6 | $16 | $52 ($13) | – |
 
+- **DeepSeek-V4-Pro is the expensive fast model:** list price $1.74 / $3.48
+  per million tokens (Azure meters "V4 Pro Inp/Outp glbl", which is why a
+  search for "DeepSeek" did not find them earlier), about seven times
+  gpt-oss-120b per line. Its prompt cache brings it to 1.7 times
+  gpt-oss-120b for single lines. It is also the only model that gets *better*
+  in 20-line calls (3.3 % missed on synthetic lines, the best fast result), so
+  for it the last-but-three row is a real option: about $103–124 k for the
+  whole load, cheaper than Mistral one line per call and with fewer misses on
+  synthetic lines; on real chain tables Mistral still recalls slightly more.
 - Routed batching cuts the first load by a third on synthetic menus and by
   almost nothing on real ones today: the saving follows the share of dishes
   the parser knows, so it grows with the gazetteer. Batching every line would
@@ -386,7 +402,7 @@ restaurants change something per day, 2.5 lines each.
 - Statement descriptors and table availability are simulated.
 - Prices are Azure list prices read from the Retail Prices API on 2026-12-10;
   gpt-5-mini's standard price is the published list price (the API returned
-  only its priority tier); DeepSeek-V4-Pro had no listed price.
+  only its priority tier).
 
 ## Open work
 
@@ -396,8 +412,8 @@ restaurants change something per day, 2.5 lines each.
 - Decide whether diets get the strict rule too.
 - Score grok-4.7 against the real chain tables; so far it is measured on
   synthetic lines only.
-- Price DeepSeek-V4-Pro: it improves when batched and its provider caches the
-  instruction, but it has no list price in the Azure API.
+- Record the provider's cached-token counts per call so that cached prices
+  come from usage, not from a probe.
 - Measure how fast parser coverage grows on real menus as model answers are
   promoted.
 - Give restaurants a country so the allergen regime is per restaurant (the

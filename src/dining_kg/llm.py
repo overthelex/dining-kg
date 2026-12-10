@@ -39,7 +39,8 @@ MODELS = {
     "gpt-5-mini":       ("IVIA",  {"reasoning_effort": "minimal"}, 0.25, 2.00),
     "gpt-4o-2024-11-20": ("LEXAI", {"temperature": 0}, 2.50, 10.00),
     "gpt-oss-120b":     ("LEXAI", {"temperature": 0, "reasoning_effort": "low", "_no_json_mode": True}, 0.15, 0.60),
-    "DeepSeek-V4-Pro":  ("LEXAI", {"temperature": 0}, None, None),
+    # "Azure Deepseek Models", meters "V4 Pro Inp/Outp glbl Tokens" (the meter names do not contain "DeepSeek")
+    "DeepSeek-V4-Pro":  ("LEXAI", {"temperature": 0}, 1.74, 3.48),
     "Mistral-Large-3":  ("LEXAI", {"temperature": 0, "_max_tokens_key": "max_tokens"}, 0.50, 1.50),
     # grok-4.7 always reasons ("none" is rejected); "minimal" roughly halves the reasoning.
     # Too slow for requests, so it is measured on menu lines only (offline ingest, asked once per line).
@@ -398,11 +399,19 @@ def read_query_answer(onto: O.Ontology, content: str) -> dict | None:
     return out
 
 
-def cost_usd(model: str, prompt_tokens: int, completion_tokens: int) -> float | None:
+# USD per 1M input tokens the provider served from its own prompt cache (where it has one and
+# reports it). Benchmarks price every input token at the full rate, i.e. an upper bound.
+CACHED_INPUT_PRICE = {"DeepSeek-V4-Pro": 0.145}
+
+
+def cost_usd(model: str, prompt_tokens: int, completion_tokens: int, cached_tokens: int = 0) -> float | None:
+    """cached_tokens: the part of prompt_tokens billed at the provider's cached-input rate."""
     _, _, pin, pout = MODELS[model]
     if pin is None:
         return None
-    return (prompt_tokens * pin + completion_tokens * pout) / 1e6
+    cached_tokens = cached_tokens if model in CACHED_INPUT_PRICE else 0
+    return ((prompt_tokens - cached_tokens) * pin + cached_tokens * CACHED_INPUT_PRICE.get(model, 0)
+            + completion_tokens * pout) / 1e6
 
 
 REQUEST_MODELS = [m for m, cfg in MODELS.items() if not cfg[1].get("_menu_only")]

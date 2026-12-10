@@ -45,7 +45,7 @@
         "tree_nut": 0.26
       },
       "scored_items": 1548,
-      "usd_per_1000_lines": null,
+      "usd_per_1000_lines": 0.8903,
       "with_description": {
         "allergen_precision": 0.6977,
         "allergen_recall": 0.9719,
