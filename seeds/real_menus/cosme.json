@@ -1,0 +1,164 @@
+{
+ "name": "Cosme",
+ "city": "New York",
+ "state": "NY",
+ "cuisine": "Mexican",
+ "resy_url": "https://resy.com/cities/new-york-ny/venues/cosme",
+ "source_url": "https://cosmenyc.com/menu/",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "",
+   "name": "GUACAMOLE",
+   "description": "aux fine herbes, crudite, heirloom corn tostadas",
+   "price": "24",
+   "marks": "",
+   "raw": "GUACAMOLE aux fine herbes, crudite, heirloom corn tostadas, 24"
+  },
+  {
+   "section": "",
+   "name": "ENSALADA DE LA CASA",
+   "description": "market lettuce, roquefort, pepitas de calabaza",
+   "price": "23",
+   "marks": "",
+   "raw": "ENSALADA DE LA CASA market lettuce, roquefort, pepitas de calabaza, 23"
+  },
+  {
+   "section": "",
+   "name": "ENSALADA CAESAR",
+   "description": "boquerones blancos, sourdough",
+   "price": "24",
+   "marks": "",
+   "raw": "ENSALADA CAESAR boquerones blancos, sourdough, 24"
+  },
+  {
+   "section": "",
+   "name": "STRIPED BASS TOSTADA",
+   "description": "english cucumber, avocado",
+   "price": "30",
+   "marks": "",
+   "raw": "STRIPED BASS TOSTADA english cucumber, avocado, 30"
+  },
+  {
+   "section": "",
+   "name": "HIRAMASA TIRADITO",
+   "description": "habanero, citrus vinaigrette",
+   "price": "32",
+   "marks": "",
+   "raw": "HIRAMASA TIRADITO habanero, citrus vinaigrette, 32"
+  },
+  {
+   "section": "",
+   "name": "OCTOPUS",
+   "description": "daikon, chile morita",
+   "price": "34",
+   "marks": "",
+   "raw": "OCTOPUS daikon, chile morita, 34"
+  },
+  {
+   "section": "",
+   "name": "SEARED ATLANTIC SCALLOPS",
+   "description": "al pastor",
+   "price": "38",
+   "marks": "",
+   "raw": "SEARED ATLANTIC SCALLOPS al pastor, 38"
+  },
+  {
+   "section": "",
+   "name": "ROASTED VEGETABLES",
+   "description": "mole verde",
+   "price": "28",
+   "marks": "",
+   "raw": "ROASTED VEGETABLES mole verde, 28"
+  },
+  {
+   "section": "",
+   "name": "ROASTED CAULIFLOWER",
+   "description": "sikil pak, peanut salsa macha",
+   "price": "32",
+   "marks": "",
+   "raw": "ROASTED CAULIFLOWER sikil pak, peanut salsa macha, 32"
+  },
+  {
+   "section": "",
+   "name": "KING TRUMPET MUSHROOM TLAYUDA",
+   "description": "wild greens, gouda (to share)",
+   "price": "42",
+   "marks": "",
+   "raw": "KING TRUMPET MUSHROOM TLAYUDA wild greens, gouda (to share), 42"
+  },
+  {
+   "section": "",
+   "name": "MOLE DE LA CASA",
+   "description": "heirloom carrots",
+   "price": "36",
+   "marks": "",
+   "raw": "MOLE DE LA CASA heirloom carrots, 36"
+  },
+  {
+   "section": "",
+   "name": "GRILLED BRANZINO",
+   "description": "smoked serrano soubise, beurre monte, capers",
+   "price": "46",
+   "marks": "",
+   "raw": "GRILLED BRANZINO smoked serrano soubise, beurre monte, capers, 46"
+  },
+  {
+   "section": "",
+   "name": "ANGUS STRIP STEAK",
+   "description": "chicatana au poivre, market greens (to share)",
+   "price": "120",
+   "marks": "",
+   "raw": "ANGUS STRIP STEAK chicatana au poivre, market greens (to share), 120"
+  },
+  {
+   "section": "",
+   "name": "PEKIN DUCK CARNITAS",
+   "description": "radishes, onion, cilantro (to share)",
+   "price": "115",
+   "marks": "",
+   "raw": "PEKIN DUCK CARNITAS radishes, onion, cilantro (to share), 115"
+  },
+  {
+   "section": "",
+   "name": "Sorbet",
+   "description": "",
+   "price": "12",
+   "marks": "",
+   "raw": "Sorbet, 12"
+  },
+  {
+   "section": "",
+   "name": "Fresas con crema",
+   "description": "",
+   "price": "19",
+   "marks": "",
+   "raw": "Fresas con crema, 19"
+  },
+  {
+   "section": "",
+   "name": "Black sea hazelnut flan",
+   "description": "",
+   "price": "20",
+   "marks": "",
+   "raw": "Black sea hazelnut flan , 20"
+  },
+  {
+   "section": "",
+   "name": "Canela opera cake, coffee ice cream",
+   "description": "",
+   "price": "22",
+   "marks": "",
+   "raw": "Canela opera cake, coffee ice cream , 22"
+  },
+  {
+   "section": "",
+   "name": "Corn husk meringue",
+   "description": "",
+   "price": "22",
+   "marks": "",
+   "raw": "Corn husk meringue , 22"
+  }
+ ]
+}

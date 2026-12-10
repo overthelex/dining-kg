@@ -1,0 +1,236 @@
+{
+ "name": "St. Anselm",
+ "city": "Brooklyn",
+ "state": "NY",
+ "cuisine": "Steakhouse",
+ "resy_url": "https://resy.com/cities/new-york-ny/venues/st-anselm",
+ "source_url": "https://www.stanselm.net/menus",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "SALADS & LITTLE THINGS",
+   "name": "Iceberg & Blue",
+   "description": "warm bacon dressing",
+   "price": "",
+   "marks": "",
+   "raw": "Iceberg & Blue warm bacon dressing"
+  },
+  {
+   "section": "SALADS & LITTLE THINGS",
+   "name": "Little Gem & Frisée",
+   "description": "radish, fried shallot, artichoke vinaigrette",
+   "price": "",
+   "marks": "",
+   "raw": "Little Gem & Frisée radish, fried shallot, artichoke vinaigrette"
+  },
+  {
+   "section": "SALADS & LITTLE THINGS",
+   "name": "Grilled Halloumi Salad",
+   "description": "pea shoots, long beans, lemon vinaigrette",
+   "price": "",
+   "marks": "",
+   "raw": "Grilled Halloumi Salad pea shoots, long beans, lemon vinaigrette"
+  },
+  {
+   "section": "SALADS & LITTLE THINGS",
+   "name": "St Anselm Caesar",
+   "description": "watercress, castelfranco, breadcrumbs, parmesan, boquerones",
+   "price": "",
+   "marks": "",
+   "raw": "St Anselm Caesar watercress, castelfranco, breadcrumbs, parmesan, boquerones"
+  },
+  {
+   "section": "SALADS & LITTLE THINGS",
+   "name": "Starrlight Sourdough & Butter",
+   "description": "cultured butter, salt, radishes",
+   "price": "",
+   "marks": "",
+   "raw": "Starrlight Sourdough & Butter cultured butter, salt, radishes"
+  },
+  {
+   "section": "SALADS & LITTLE THINGS",
+   "name": "Beef Tartare",
+   "description": "endive, crostini",
+   "price": "",
+   "marks": "",
+   "raw": "Beef Tartare endive, crostini"
+  },
+  {
+   "section": "FROM THE GRILL ~ BEEF ~",
+   "name": "Butcher’s Steak (angus)",
+   "description": "hanger steak, garlic butter",
+   "price": "",
+   "marks": "",
+   "raw": "Butcher’s Steak (angus) hanger steak, garlic butter"
+  },
+  {
+   "section": "FROM THE GRILL ~ BEEF ~",
+   "name": "Flatiron Steak",
+   "description": "chermoula",
+   "price": "",
+   "marks": "",
+   "raw": "Flatiron Steak chermoula"
+  },
+  {
+   "section": "FROM THE GRILL ~ BEEF ~",
+   "name": "Denver Steak",
+   "description": "garlic butter",
+   "price": "",
+   "marks": "",
+   "raw": "Denver Steak garlic butter"
+  },
+  {
+   "section": "FROM THE GRILL ~ BEEF ~",
+   "name": "NY Strip Steak",
+   "description": "au poivre",
+   "price": "",
+   "marks": "",
+   "raw": "NY Strip Steak au poivre"
+  },
+  {
+   "section": "FROM THE GRILL ~ BEEF ~",
+   "name": "Ax Handle Rib Eye (to share) 50 - 70 oz, sold by the ounce",
+   "description": "Not available within 45 min. prior to closing",
+   "price": "",
+   "marks": "",
+   "raw": "Ax Handle Rib Eye (to share) 50 - 70 oz, sold by the ounce Not available within 45 min. prior to closing"
+  },
+  {
+   "section": "FROM THE GRILL ~ Veal ~",
+   "name": "Veal Chop",
+   "description": "charred scallion sauce",
+   "price": "chop ranges from 12 - 26 oz, sold by the ounce",
+   "marks": "",
+   "raw": "Veal Chop charred scallion sauce chop ranges from 12 - 26 oz, sold by the ounce"
+  },
+  {
+   "section": "FROM THE GRILL ~ PORK ~",
+   "name": "Spice-Crusted Pork Porterhouse",
+   "description": "mumbo sauce",
+   "price": "",
+   "marks": "",
+   "raw": "Spice-Crusted Pork Porterhouse mumbo sauce"
+  },
+  {
+   "section": "FROM THE GRILL ~ POULTRY ~",
+   "name": "Whole Bo Bo Poussin Young Chicken",
+   "description": "sweet tea brined",
+   "price": "",
+   "marks": "",
+   "raw": "Whole Bo Bo Poussin Young Chicken sweet tea brined"
+  },
+  {
+   "section": "FROM THE GRILL ~ LAMB ~",
+   "name": "Lamb Saddle (London Chop)",
+   "description": "mint yogurt",
+   "price": "Saddle ranges from 12-26 oz, sold by the ounce",
+   "marks": "",
+   "raw": "Lamb Saddle (London Chop) mint yogurt Saddle ranges from 12-26 oz, sold by the ounce"
+  },
+  {
+   "section": "FROM THE GRILL ~ FISH ~",
+   "name": "Atlantic Salmon Steak",
+   "description": "garlic butter, lemon",
+   "price": "",
+   "marks": "",
+   "raw": "Atlantic Salmon Steak garlic butter, lemon"
+  },
+  {
+   "section": "SMALLS FROM THE GRILL",
+   "name": "Countneck Clams",
+   "description": "garlic butter, toast",
+   "price": "",
+   "marks": "",
+   "raw": "Countneck Clams garlic butter, toast"
+  },
+  {
+   "section": "SMALLS FROM THE GRILL",
+   "name": "Artichoke Hearts",
+   "description": "aioli, lemon zest",
+   "price": "",
+   "marks": "",
+   "raw": "Artichoke Hearts aioli, lemon zest"
+  },
+  {
+   "section": "SMALLS FROM THE GRILL",
+   "name": "Berkshire Bacon",
+   "description": "sugar cured & smoked",
+   "price": "",
+   "marks": "",
+   "raw": "Berkshire Bacon sugar cured & smoked"
+  },
+  {
+   "section": "SMALLS FROM THE GRILL",
+   "name": "Whole Sardines",
+   "description": "house made pickles, toast",
+   "price": "",
+   "marks": "",
+   "raw": "Whole Sardines house made pickles, toast"
+  },
+  {
+   "section": "SMALLS FROM THE GRILL",
+   "name": "Monster Prawn",
+   "description": "garlic butter, lemon",
+   "price": "",
+   "marks": "",
+   "raw": "Monster Prawn garlic butter, lemon"
+  },
+  {
+   "section": "SIDES AND VEGETABLES FROM THE GRILL",
+   "name": "Scallions",
+   "description": "olive oil, lemon",
+   "price": "",
+   "marks": "",
+   "raw": "Scallions olive oil, lemon"
+  },
+  {
+   "section": "SIDES AND VEGETABLES FROM THE GRILL",
+   "name": "Spinach Gratin",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Spinach Gratin"
+  },
+  {
+   "section": "SIDES AND VEGETABLES FROM THE GRILL",
+   "name": "Pan-Fried Mashed Potatoes",
+   "description": "lard",
+   "price": "",
+   "marks": "",
+   "raw": "Pan-Fried Mashed Potatoes lard"
+  },
+  {
+   "section": "SIDES AND VEGETABLES FROM THE GRILL",
+   "name": "Long Beans",
+   "description": "garlic butter",
+   "price": "",
+   "marks": "",
+   "raw": "Long Beans garlic butter"
+  },
+  {
+   "section": "SIDES AND VEGETABLES FROM THE GRILL",
+   "name": "Shishito Peppers",
+   "description": "fresh lime juice, chili lime salt",
+   "price": "",
+   "marks": "",
+   "raw": "Shishito Peppers fresh lime juice, chili lime salt"
+  },
+  {
+   "section": "SIDES AND VEGETABLES FROM THE GRILL",
+   "name": "Fingerling Potatoes",
+   "description": "seasonal aioli",
+   "price": "",
+   "marks": "",
+   "raw": "Fingerling Potatoes seasonal aioli"
+  },
+  {
+   "section": "ADDITIONS",
+   "name": "Garlic Butter ~ Au Poivre ~ Chermoula",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Garlic Butter ~ Au Poivre ~ Chermoula"
+  }
+ ]
+}

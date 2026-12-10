@@ -1,0 +1,116 @@
+{
+ "name": "Atoboy",
+ "city": "New York",
+ "state": "NY",
+ "cuisine": "Korean",
+ "resy_url": "https://resy.com/cities/ny/atoboy",
+ "source_url": "https://www.atoboynyc.com/s/Atoboy-food-menus-Online-menu.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "$75 PRIX-FIXE",
+   "name": "EGG JJIM",
+   "description": "salmon roe*, shrimp, gim",
+   "price": "",
+   "marks": "*",
+   "raw": "EGG JJIM salmon roe*, shrimp, gim"
+  },
+  {
+   "section": "$75 PRIX-FIXE",
+   "name": "BURDOCK",
+   "description": "maitake mushroom, tofu, dashima",
+   "price": "",
+   "marks": "",
+   "raw": "BURDOCK maitake mushroom, tofu, dashima"
+  },
+  {
+   "section": "$75 PRIX-FIXE",
+   "name": "FLUKE HWE",
+   "description": "persimmon, winter radish, yuja",
+   "price": "",
+   "marks": "*",
+   "raw": "FLUKE HWE* persimmon, winter radish, yuja"
+  },
+  {
+   "section": "$75 PRIX-FIXE",
+   "name": "WAGYU YUKHWE",
+   "description": "gochujang, korean pear, egg yolk",
+   "price": "",
+   "marks": "*",
+   "raw": "WAGYU YUKHWE* gochujang, korean pear, egg yolk"
+  },
+  {
+   "section": "$75 PRIX-FIXE",
+   "name": "SUNCHOKE",
+   "description": "doenjang, perilla, grape",
+   "price": "",
+   "marks": "",
+   "raw": "SUNCHOKE doenjang, perilla, grape"
+  },
+  {
+   "section": "$75 PRIX-FIXE",
+   "name": "BAKED CLAMS",
+   "description": "chrysanthemum, buchu, breadcrumbs",
+   "price": "",
+   "marks": "",
+   "raw": "BAKED CLAMS chrysanthemum, buchu, breadcrumbs"
+  },
+  {
+   "section": "$75 PRIX-FIXE",
+   "name": "OCTOPUS",
+   "description": "romesco, ibérico lomo, kimchi potato chip",
+   "price": "",
+   "marks": "",
+   "raw": "OCTOPUS romesco, ibérico lomo, kimchi potato chip"
+  },
+  {
+   "section": "$75 PRIX-FIXE",
+   "name": "SALMON",
+   "description": "cauliflower, white kimchi, orange",
+   "price": "",
+   "marks": "",
+   "raw": "SALMON cauliflower, white kimchi, orange"
+  },
+  {
+   "section": "$75 PRIX-FIXE",
+   "name": "PORK JOWL",
+   "description": "ssamjang, freekeh, minari",
+   "price": "",
+   "marks": "",
+   "raw": "PORK JOWL ssamjang, freekeh, minari"
+  },
+  {
+   "section": "$75 PRIX-FIXE",
+   "name": "BEEF GALBI",
+   "description": "kohlrabi, fish sauce, cilantro",
+   "price": "",
+   "marks": "",
+   "raw": "BEEF GALBI kohlrabi, fish sauce, cilantro"
+  },
+  {
+   "section": "ADD-ONS",
+   "name": "FRIED CHICKEN",
+   "description": "spicy peanut sauce, yangyummy sauce",
+   "price": "",
+   "marks": "",
+   "raw": "FRIED CHICKEN spicy peanut sauce, yangyummy sauce"
+  },
+  {
+   "section": "DESSERTS",
+   "name": "SUJEONGGWA GRANITA",
+   "description": "lychee yogurt, walnut, burrata cheese",
+   "price": "16",
+   "marks": "",
+   "raw": "SUJEONGGWA GRANITA lychee yogurt, walnut, burrata cheese 16"
+  },
+  {
+   "section": "DESSERTS",
+   "name": "PERILLA OIL CAKE",
+   "description": "rice ice cream, quince, lime",
+   "price": "16",
+   "marks": "",
+   "raw": "PERILLA OIL CAKE rice ice cream, quince, lime 16"
+  }
+ ]
+}

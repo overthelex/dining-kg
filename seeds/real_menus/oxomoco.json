@@ -1,0 +1,156 @@
+{
+ "name": "Oxomoco",
+ "city": "Brooklyn",
+ "state": "NY",
+ "cuisine": "Mexican",
+ "resy_url": "https://resy.com/cities/ny/oxomoco",
+ "source_url": "https://media-cdn.getbento.com/accounts/b1e144cb3a171e600846a08692ffc709/media/sZy9JCvIRC6XHW2mHS9P_Dinner%20Menu.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "PARA LA MESA",
+   "name": "Popcorn",
+   "description": "mole negro oil, escabeche powder",
+   "price": "8",
+   "marks": "",
+   "raw": "Popcorn mole negro oil, escabeche powder 8"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Smoked Mango",
+   "description": "dried mango, chili, lime",
+   "price": "10",
+   "marks": "",
+   "raw": "Smoked Mango dried mango, chili, lime 10"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Chips and Salsas",
+   "description": "variety of salsas, heirloom corn tostadas",
+   "price": "19",
+   "marks": "",
+   "raw": "Chips and Salsas variety of salsas, heirloom corn tostadas 19"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Oxomoco Guacamole",
+   "description": "smoked cherry tomatoes, queso fresco",
+   "price": "23",
+   "marks": "",
+   "raw": "Oxomoco Guacamole smoked cherry tomatoes, queso fresco 23"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Flame Beet Tostada",
+   "description": "candied walnuts, feta cheese, grilled tomatillo",
+   "price": "24",
+   "marks": "",
+   "raw": "Flame Beet Tostada candied walnuts, feta cheese, grilled tomatillo 24"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Squash Aguachile",
+   "description": "catch of the day, sweet potato chips, pepitas",
+   "price": "32",
+   "marks": "",
+   "raw": "Squash Aguachile catch of the day, sweet potato chips, pepitas 32"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Soya Marinated Tuna Tostada",
+   "description": "avocado, salsa macha, radish",
+   "price": "28",
+   "marks": "",
+   "raw": "Soya Marinated Tuna Tostada avocado, salsa macha, radish 28"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Caviar Tuna Tartare Tostada",
+   "description": "kombu oil, achiote aioli, chile onza",
+   "price": "48",
+   "marks": "",
+   "raw": "Caviar Tuna Tartare Tostada kombu oil, achiote aioli, chile onza 48"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Beef Tartare",
+   "description": "shoestring potatoes, chicatana aioli, egg yolk jam",
+   "price": "28",
+   "marks": "",
+   "raw": "Beef Tartare shoestring potatoes, chicatana aioli, egg yolk jam 28"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Punta Verde Caesar",
+   "description": "wood fired romaine, cotija masa crunch",
+   "price": "25",
+   "marks": "",
+   "raw": "Punta Verde Caesar wood fired romaine, cotija masa crunch 25"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Mushroom Tlayuda",
+   "description": "wood ear, mole negro oil, cotija aioli",
+   "price": "34",
+   "marks": "",
+   "raw": "Mushroom Tlayuda wood ear, mole negro oil, cotija aioli 34"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Maitake Tacos",
+   "description": "herbs ricotta, morita-ancho salsa, black trumpet chips",
+   "price": "27",
+   "marks": "",
+   "raw": "Maitake Tacos herbs ricotta, morita-ancho salsa, black trumpet chips 27"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Suadero Tacos",
+   "description": "beef cheeks, roasted jalapeño, guacachile",
+   "price": "29",
+   "marks": "",
+   "raw": "Suadero Tacos beef cheeks, roasted jalapeño, guacachile 29"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Lamb Barbacoa Tacos",
+   "description": "squash blossom, watercress, salsa pipicha",
+   "price": "28",
+   "marks": "",
+   "raw": "Lamb Barbacoa Tacos squash blossom, watercress, salsa pipicha 28"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Swordfish Tacos",
+   "description": "labneh, salsa arabe, marinated onions",
+   "price": "31",
+   "marks": "",
+   "raw": "Swordfish Tacos labneh, salsa arabe, marinated onions 31"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Pescado a la Parrilla",
+   "description": "chiltepín salsa, roasted parsnip puree, carrot escabeche, tortillas",
+   "price": "75",
+   "marks": "",
+   "raw": "Pescado a la Parrilla chiltepín salsa, roasted parsnip puree, carrot escabeche, tortillas 75"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "Pollo a las Brasas",
+   "description": "chintextle, salsa pasilla, crispy red rice, tortillas",
+   "price": "59",
+   "marks": "",
+   "raw": "Pollo a las Brasas chintextle, salsa pasilla, crispy red rice, tortillas 59"
+  },
+  {
+   "section": "PARA LA MESA",
+   "name": "American Wagyu Bavette",
+   "description": "mole coloradito, crispy potatoes, squash, tortillas",
+   "price": "90",
+   "marks": "",
+   "raw": "American Wagyu Bavette mole coloradito, crispy potatoes, squash, tortillas 90"
+  }
+ ]
+}

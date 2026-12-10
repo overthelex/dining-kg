@@ -1,0 +1,132 @@
+{
+ "name": "Pizzeria Beddia",
+ "city": "Philadelphia",
+ "state": "PA",
+ "cuisine": "Pizza",
+ "resy_url": "https://resy.com/cities/philadelphia-pa/venues/pizzeria-beddia",
+ "source_url": "https://www.pizzeriabeddia.com/menu",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "PLATES",
+   "name": "cantabrian anchovies",
+   "description": "",
+   "price": "17",
+   "marks": "",
+   "raw": "cantabrian anchovies 17"
+  },
+  {
+   "section": "PLATES",
+   "name": "judion beans",
+   "description": "",
+   "price": "9",
+   "marks": "",
+   "raw": "judion beans 9"
+  },
+  {
+   "section": "PLATES",
+   "name": "tomato pie",
+   "description": "",
+   "price": "6",
+   "marks": "",
+   "raw": "tomato pie 6"
+  },
+  {
+   "section": "PLATES",
+   "name": "red cat cheese",
+   "description": "",
+   "price": "12",
+   "marks": "",
+   "raw": "red cat cheese 12"
+  },
+  {
+   "section": "PLATES",
+   "name": "calabrian chili salami",
+   "description": "",
+   "price": "10",
+   "marks": "",
+   "raw": "calabrian chili salami 10"
+  },
+  {
+   "section": "PLATES",
+   "name": "joe's pretty good meatballs",
+   "description": "",
+   "price": "18",
+   "marks": "",
+   "raw": "joe's pretty good meatballs 18"
+  },
+  {
+   "section": "PLATES",
+   "name": "lettuces, shaved veg, creamy oregano",
+   "description": "",
+   "price": "17",
+   "marks": "",
+   "raw": "lettuces, shaved veg, creamy oregano 17"
+  },
+  {
+   "section": "PLATES",
+   "name": "chicories, caesar, grana padano, breadcrumbs",
+   "description": "",
+   "price": "16",
+   "marks": "",
+   "raw": "chicories, caesar, grana padano, breadcrumbs 16"
+  },
+  {
+   "section": "PLATES",
+   "name": "badger flame beets, burrata, toasted fennel & pepita gremolata",
+   "description": "",
+   "price": "21",
+   "marks": "",
+   "raw": "badger flame beets, burrata, toasted fennel & pepita gremolata 21"
+  },
+  {
+   "section": "PIZZA",
+   "name": "1. tomato, whole milk mozzarella, finishing cheese",
+   "description": "Add: cremini mushrooms 5 | pepperoni 6 | sausage 6 | greens 5 Sicilian anchovies 5 | roasted onion 4 | pickled chiles 3",
+   "price": "25",
+   "marks": "",
+   "raw": "1. tomato, whole milk mozzarella, finishing cheese 25 | Add: cremini mushrooms 5 | pepperoni 6 | sausage 6 | greens 5 Sicilian anchovies 5 | roasted onion 4 | pickled chiles 3"
+  },
+  {
+   "section": "PIZZA",
+   "name": "2. greens, calabrian cream, mozzarella, finishing cheese",
+   "description": "",
+   "price": "27",
+   "marks": "",
+   "raw": "2. greens, calabrian cream, mozzarella, finishing cheese 27"
+  },
+  {
+   "section": "PIZZA",
+   "name": "3. pizza arrabbiata “angry,” mozzarella, finishing cheese",
+   "description": "",
+   "price": "27",
+   "marks": "",
+   "raw": "3. pizza arrabbiata “angry,” mozzarella, finishing cheese 27"
+  },
+  {
+   "section": "PIZZA",
+   "name": "4. tomato, anchovy, garlic, oregano, finishing cheese",
+   "description": "",
+   "price": "26",
+   "marks": "",
+   "raw": "4. tomato, anchovy, garlic, oregano, finishing cheese 26"
+  },
+  {
+   "section": "PIZZA",
+   "name": "5. delicata squash, lemon ricotta cream, roasted red onion",
+   "description": "",
+   "price": "29",
+   "marks": "",
+   "raw": "5. delicata squash, lemon ricotta cream, roasted red onion 29"
+  },
+  {
+   "section": "SOFT SERVE",
+   "name": "1-900-ICE-CREAM",
+   "description": "soft serve | sweet cream | espresso",
+   "price": "7",
+   "marks": "",
+   "raw": "1-900-ICE-CREAM soft serve | sweet cream | espresso 7"
+  }
+ ]
+}

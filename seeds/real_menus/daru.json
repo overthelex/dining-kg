@@ -1,0 +1,204 @@
+{
+ "name": "Daru",
+ "city": "Washington",
+ "state": "DC",
+ "cuisine": "Indian",
+ "resy_url": "https://resy.com/cities/washington-dc/venues/daru",
+ "source_url": "https://www.darudc.com/menu",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "Snacks",
+   "name": "pani puri",
+   "description": "potato, black chickpea, raw mango, mint, cilantro, black salt",
+   "price": "$11",
+   "marks": "",
+   "raw": "pani puri potato, black chickpea, raw mango, mint, cilantro, black salt $11"
+  },
+  {
+   "section": "Snacks",
+   "name": "ragda pattice",
+   "description": "beetroot, potato, ginger chili, sweet yogurt, yellow lentil",
+   "price": "$14",
+   "marks": "",
+   "raw": "ragda pattice beetroot, potato, ginger chili, sweet yogurt, yellow lentil $14"
+  },
+  {
+   "section": "Snacks",
+   "name": "avocado sev puri",
+   "description": "tamarind chutney, sweet yogurt, mint chutney, crispy chickpea, cumin cracker",
+   "price": "$14",
+   "marks": "",
+   "raw": "avocado sev puri tamarind chutney, sweet yogurt, mint chutney, crispy chickpea, cumin cracker $14"
+  },
+  {
+   "section": "Snacks",
+   "name": "sunchoke chaat",
+   "description": "mint chutney, date, black salt, yogurt, cumin",
+   "price": "$16",
+   "marks": "",
+   "raw": "sunchoke chaat mint chutney, date, black salt, yogurt, cumin $16"
+  },
+  {
+   "section": "Snacks",
+   "name": "grilled corn salad",
+   "description": "cucumber, tomato, mint, parsley, sesame, cotija Cheese, cilantro",
+   "price": "$12",
+   "marks": "",
+   "raw": "grilled corn salad cucumber, tomato, mint, parsley, sesame, cotija Cheese, cilantro $12"
+  },
+  {
+   "section": "Snacks",
+   "name": "scallops moilee",
+   "description": "coconut, curry leaf, gun powder Masala",
+   "price": "$18",
+   "marks": "",
+   "raw": "scallops moilee coconut, curry leaf, gun powder Masala $18"
+  },
+  {
+   "section": "Snacks",
+   "name": "mango shrimp bhel",
+   "description": "cashew, mustard seed, puffed rice",
+   "price": "$18",
+   "marks": "",
+   "raw": "mango shrimp bhel cashew, mustard seed, puffed rice $18"
+  },
+  {
+   "section": "Snacks",
+   "name": "maryland blue crab momo",
+   "description": "sesame, peanut, soy bean",
+   "price": "$20",
+   "marks": "",
+   "raw": "maryland blue crab momo sesame, peanut, soy bean $20"
+  },
+  {
+   "section": "Snacks",
+   "name": "bison momo",
+   "description": "tomato-szechuan chutney, chili crisp, sesame",
+   "price": "$18",
+   "marks": "",
+   "raw": "bison momo tomato-szechuan chutney, chili crisp, sesame $18"
+  },
+  {
+   "section": "Snacks",
+   "name": "blue cheese reshmi kebab",
+   "description": "tandoori chicken, cashew, sour cherry",
+   "price": "$16",
+   "marks": "",
+   "raw": "blue cheese reshmi kebab tandoori chicken, cashew, sour cherry $16"
+  },
+  {
+   "section": "Snacks",
+   "name": "keema pao",
+   "description": "ground goat meat, soft roll, onion, tomato, thai green chili",
+   "price": "$18",
+   "marks": "",
+   "raw": "keema pao ground goat meat, soft roll, onion, tomato, thai green chili $18"
+  },
+  {
+   "section": "Snacks",
+   "name": "spicy newabi duck kebab",
+   "description": "ground goat meat, soft roll, onion, tomato, thai green chili",
+   "price": "$18",
+   "marks": "",
+   "raw": "spicy newabi duck kebab ground goat meat, soft roll, onion, tomato, thai green chili $18"
+  },
+  {
+   "section": "Snacks",
+   "name": "chicken tikka tacos",
+   "description": "tandoori chicken, red chili, sour cream, red cabbage",
+   "price": "$15",
+   "marks": "",
+   "raw": "chicken tikka tacos tandoori chicken, red chili, sour cream, red cabbage $15"
+  },
+  {
+   "section": "Mains",
+   "name": "paneer pesto tikka",
+   "description": "basil, rhubarb, honey, bell pepper",
+   "price": "$22",
+   "marks": "",
+   "raw": "paneer pesto tikka basil, rhubarb, honey, bell pepper $22"
+  },
+  {
+   "section": "Mains",
+   "name": "malai paneer lasagna",
+   "description": "baby spinach, cream, white pepper, cardamom, cashew, ginger",
+   "price": "$24",
+   "marks": "",
+   "raw": "malai paneer lasagna baby spinach, cream, white pepper, cardamom, cashew, ginger $24"
+  },
+  {
+   "section": "Mains",
+   "name": "wild mushroom biriyani",
+   "description": "cremini, shiitake, mace, apricot, served with raita",
+   "price": "$24",
+   "marks": "",
+   "raw": "wild mushroom biriyani cremini, shiitake, mace, apricot, served with raita $24"
+  },
+  {
+   "section": "Mains",
+   "name": "roasted carrots & broccoli",
+   "description": "ajwain, honey, madras curry blend",
+   "price": "$22",
+   "marks": "",
+   "raw": "roasted carrots & broccoli ajwain, honey, madras curry blend $22"
+  },
+  {
+   "section": "Mains",
+   "name": "mirchi ka salaan",
+   "description": "roasted & stuffed poblano, sweet potato, asparagus, peanut-sesame sauce",
+   "price": "$24",
+   "marks": "",
+   "raw": "mirchi ka salaan roasted & stuffed poblano, sweet potato, asparagus, peanut-sesame sauce $24"
+  },
+  {
+   "section": "Mains",
+   "name": "branzino paturi",
+   "description": "banana leaf wrapped branzino, taomto, coriander, curry leaf w/ khichdi",
+   "price": "$32",
+   "marks": "",
+   "raw": "branzino paturi banana leaf wrapped branzino, taomto, coriander, curry leaf w/ khichdi $32"
+  },
+  {
+   "section": "Mains",
+   "name": "lasooni lambchop",
+   "description": "black garlic, pink peppercorn, cashew served with pomegranate aloo",
+   "price": "$19 / $38 / $57",
+   "marks": "",
+   "raw": "lasooni lambchop black garlic, pink peppercorn, cashew served with pomegranate aloo $19 / $38 / $57"
+  },
+  {
+   "section": "Mains",
+   "name": "murgh makhani",
+   "description": "tandoori chicken, tomato, white pepper, cashew, served with basmati rice",
+   "price": "$24",
+   "marks": "",
+   "raw": "murgh makhani tandoori chicken, tomato, white pepper, cashew, served with basmati rice $24"
+  },
+  {
+   "section": "Mains",
+   "name": "chicken tikka masala",
+   "description": "onion, tomato masala, fenugreek, served with basmati rice",
+   "price": "$24",
+   "marks": "",
+   "raw": "chicken tikka masala onion, tomato masala, fenugreek, served with basmati rice $24"
+  },
+  {
+   "section": "Mains",
+   "name": "roasted tandoori chicken",
+   "description": "choose between a half or whole chicken marinated in garam masala, kashmiri chili, mustard oil, mint yogurt",
+   "price": "$17 / $34",
+   "marks": "",
+   "raw": "roasted tandoori chicken choose between a half or whole chicken marinated in garam masala, kashmiri chili, mustard oil, mint yogurt $17 / $34"
+  },
+  {
+   "section": "Mains",
+   "name": "nariyal lamb shank",
+   "description": "saffron, kashmiri chili, coconut, served with basmati rice",
+   "price": "$34",
+   "marks": "",
+   "raw": "nariyal lamb shank saffron, kashmiri chili, coconut, served with basmati rice $34"
+  }
+ ]
+}

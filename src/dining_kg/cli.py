@@ -1,0 +1,65 @@
+"""Command line: dining-kg <command>.  Run from the repository root."""
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+
+from .llm import MODELS
+
+DEFAULT_MODELS = ",".join(MODELS)
+
+
+def main(argv=None) -> None:
+    ap = argparse.ArgumentParser(prog="dining-kg")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    g = sub.add_parser("generate", help="build the synthetic world")
+    g.add_argument("--out", default="data/world")
+    g.add_argument("--restaurants", type=int, default=50_000)
+    g.add_argument("--users", type=int, default=20_000)
+    g.add_argument("--requests", type=int, default=20_000)
+    g.add_argument("--seed", type=int, default=7)
+    for name, hlp in (("bench-parser", "deterministic parser on the whole world"),
+                      ("bench-delta", "incremental ingest of day-2 menu changes"),
+                      ("bench-menu", "models on escalated menu lines"),
+                      ("bench-query", "rule parser and models on free-text requests"),
+                      ("bench-e2e", "full pipeline on one metro"),
+                      ("bench-real", "real restaurant menus"),
+                      ("report", "write docs/benchmark-results.md from results/*.json"),
+                      ("demo", "one recommendation, end to end")):
+        p = sub.add_parser(name, help=hlp)
+        p.add_argument("--world", default="data/world")
+        p.add_argument("--models", default=DEFAULT_MODELS)
+        p.add_argument("--n", type=int, default=400)
+        p.add_argument("--metro", default="Charleston")
+        p.add_argument("--text", default="")
+    a = ap.parse_args(argv)
+
+    if a.cmd == "generate":
+        from .synth.generate import generate
+        print(json.dumps(generate(a.out, a.restaurants, a.users, a.requests, a.seed), indent=2))
+        return
+    from . import bench
+    world, models = Path(a.world), [m for m in a.models.split(",") if m]
+    if a.cmd == "bench-parser":
+        print(json.dumps(bench.bench_parser(world), indent=2))
+    elif a.cmd == "bench-delta":
+        print(json.dumps(bench.bench_delta(world), indent=2))
+    elif a.cmd == "bench-menu":
+        bench.bench_menu(world, models, a.n)
+    elif a.cmd == "bench-query":
+        bench.bench_query(world, models)
+    elif a.cmd == "bench-e2e":
+        bench.bench_e2e(world, models, a.metro)
+    elif a.cmd == "bench-real":
+        bench.bench_real(models)
+    elif a.cmd == "report":
+        from .report import write_report
+        print(write_report())
+    elif a.cmd == "demo":
+        from .demo import demo
+        demo(world, a.metro, a.text)
+
+
+if __name__ == "__main__":
+    main()

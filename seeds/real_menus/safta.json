@@ -1,0 +1,356 @@
+{
+ "name": "Safta",
+ "city": "Denver",
+ "state": "CO",
+ "cuisine": "Middle Eastern (Israeli)",
+ "resy_url": "https://resy.com/cities/denver-co/venues/safta",
+ "source_url": "https://www.eatwithsafta.com/safta-menu",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "HUMMUS",
+   "name": "tahini",
+   "description": "aleppo pepper, extra virgin olive oil",
+   "price": "16",
+   "marks": "gf",
+   "raw": "tahini aleppo pepper, extra virgin olive oil (gf) 16"
+  },
+  {
+   "section": "HUMMUS",
+   "name": "foraged mushroom",
+   "description": "sheba butter, chives",
+   "price": "20",
+   "marks": "gf",
+   "raw": "foraged mushroom sheba butter, chives (gf) 20"
+  },
+  {
+   "section": "HUMMUS",
+   "name": "lamb ragu",
+   "description": "crispy chickpeas, scallions",
+   "price": "20",
+   "marks": "gf",
+   "raw": "lamb ragu crispy chickpeas, scallions (gf) 20"
+  },
+  {
+   "section": "HUMMUS",
+   "name": "soft cooked egg",
+   "description": "harissa, red onions, pickles",
+   "price": "19",
+   "marks": "*, gf",
+   "raw": "soft cooked egg* harissa, red onions, pickles (gf) 19"
+  },
+  {
+   "section": "HUMMUS",
+   "name": "brussels sprouts",
+   "description": "shabazi onions, black garlic, pickled jalapenos",
+   "price": "18",
+   "marks": "",
+   "raw": "brussels sprouts shabazi onions, black garlic, pickled jalapenos 18"
+  },
+  {
+   "section": "SALATIM",
+   "name": "pickles",
+   "description": "cauliflower, cabbage, persian cucumbers",
+   "price": "10",
+   "marks": "gf",
+   "raw": "pickles cauliflower, cabbage, persian cucumbers (gf) 10"
+  },
+  {
+   "section": "SALATIM",
+   "name": "lutenitsa",
+   "description": "roasted eggplant, peppers, tomato, garlic",
+   "price": "9",
+   "marks": "gf",
+   "raw": "lutenitsa roasted eggplant, peppers, tomato, garlic (gf) 9"
+  },
+  {
+   "section": "SALATIM",
+   "name": "labneh",
+   "description": "pink peppercorns, olive oil, shallots",
+   "price": "10",
+   "marks": "gf",
+   "raw": "labneh pink peppercorns, olive oil, shallots (gf) 10"
+  },
+  {
+   "section": "SALATIM",
+   "name": "ikra",
+   "description": "smoked trout roe, baby herbs",
+   "price": "14",
+   "marks": "*, gf",
+   "raw": "ikra* smoked trout roe, baby herbs (gf) 14"
+  },
+  {
+   "section": "SALATIM",
+   "name": "tabbouleh",
+   "description": "pecans, bulgur, cherries, avocado",
+   "price": "10",
+   "marks": "",
+   "raw": "tabbouleh pecans, bulgur, cherries, avocado 10"
+  },
+  {
+   "section": "SALATIM",
+   "name": "babaganoush",
+   "description": "charred eggplant, lemon, sour cream",
+   "price": "9",
+   "marks": "gf",
+   "raw": "babaganoush charred eggplant, lemon, sour cream (gf) 9"
+  },
+  {
+   "section": "SALATIM",
+   "name": "whipped feta",
+   "description": "fig vinegar, aleppo, mint",
+   "price": "10",
+   "marks": "",
+   "raw": "whipped feta fig vinegar, aleppo, mint 10"
+  },
+  {
+   "section": "SALATIM",
+   "name": "muhammara",
+   "description": "roasted peppers, hazelnuts, cilantro, chili oil",
+   "price": "12",
+   "marks": "gf",
+   "raw": "muhammara roasted peppers, hazelnuts, cilantro, chili oil (gf) 12"
+  },
+  {
+   "section": "SALATIM",
+   "name": "citrus marinated olives",
+   "description": "garlic confit, herbs",
+   "price": "10",
+   "marks": "",
+   "raw": "citrus marinated olives garlic confit, herbs 10"
+  },
+  {
+   "section": "SALATIM",
+   "name": "crudite",
+   "description": "assortment of local vegetables",
+   "price": "10",
+   "marks": "gf",
+   "raw": "crudite assortment of local vegetables (gf) 10"
+  },
+  {
+   "section": "SMALL PLATES",
+   "name": "bright green falafel",
+   "description": "tahini, amba, zhoug",
+   "price": "19",
+   "marks": "gf",
+   "raw": "bright green falafel tahini, amba, zhoug (gf) 19"
+  },
+  {
+   "section": "SMALL PLATES",
+   "name": "borekas",
+   "description": "flakey pastry, everything duqqa, local honey, feta",
+   "price": "14",
+   "marks": "",
+   "raw": "borekas flakey pastry, everything duqqa, local honey, feta 14"
+  },
+  {
+   "section": "SMALL PLATES",
+   "name": "Bulgarian lamb kofte",
+   "description": "tahini, matbucha, spiced pine nuts",
+   "price": "22",
+   "marks": "",
+   "raw": "Bulgarian lamb kofte tahini, matbucha, spiced pine nuts 22"
+  },
+  {
+   "section": "SMALL PLATES",
+   "name": "green salad",
+   "description": "feta vinaigrette, sunflower seed, duqqa",
+   "price": "14",
+   "marks": "",
+   "raw": "green salad feta vinaigrette, sunflower seed, duqqa 14"
+  },
+  {
+   "section": "SMALL PLATES",
+   "name": "matzo ball soup",
+   "description": "duck confit, parsnip, celery, onion, dill",
+   "price": "11",
+   "marks": "",
+   "raw": "matzo ball soup duck confit, parsnip, celery, onion, dill 11"
+  },
+  {
+   "section": "SMALL PLATES",
+   "name": "roasted cabbage",
+   "description": "hazelnut muhammara, tahini, duqqa",
+   "price": "21",
+   "marks": "",
+   "raw": "roasted cabbage hazelnut muhammara, tahini, duqqa 21"
+  },
+  {
+   "section": "SMALL PLATES",
+   "name": "beet salad",
+   "description": "whipped ricotta, basil, preserved onion",
+   "price": "16",
+   "marks": "",
+   "raw": "beet salad whipped ricotta, basil, preserved onion 16"
+  },
+  {
+   "section": "SMALL PLATES",
+   "name": "Persian rice",
+   "description": "saffron, sunflower seeds, cherries",
+   "price": "18",
+   "marks": "gf",
+   "raw": "Persian rice saffron, sunflower seeds, cherries (gf) 18"
+  },
+  {
+   "section": "SMALL PLATES",
+   "name": "Polish style potato & grain soup",
+   "description": "slow cooked pastrami and sour cream",
+   "price": "12",
+   "marks": "",
+   "raw": "Polish style potato & grain soup slow cooked pastrami and sour cream 12"
+  },
+  {
+   "section": "ENTREES",
+   "name": "crispy eggplant",
+   "description": "caramelized tomato, herbed goat cheese",
+   "price": "22",
+   "marks": "",
+   "raw": "crispy eggplant caramelized tomato, herbed goat cheese 22"
+  },
+  {
+   "section": "ENTREES",
+   "name": "harissa roasted half chicken",
+   "description": "charred scallions, caramelized lemon",
+   "price": "36",
+   "marks": "gf",
+   "raw": "harissa roasted half chicken charred scallions, caramelized lemon (gf) 36"
+  },
+  {
+   "section": "ENTREES",
+   "name": "roasted salmon",
+   "description": "turmeric creamed spinach, pine nuts",
+   "price": "46",
+   "marks": "*",
+   "raw": "roasted salmon* turmeric creamed spinach, pine nuts 46"
+  },
+  {
+   "section": "ENTREES",
+   "name": "New York Strip",
+   "description": "whipped potato, creamy morels",
+   "price": "56",
+   "marks": "*, gf",
+   "raw": "New York Strip* whipped potato, creamy morels (gf) 56"
+  },
+  {
+   "section": "ENTREES",
+   "name": "branzino filet",
+   "description": "sheba potatoes, pomegranate ezme, persillade, capers",
+   "price": "52",
+   "marks": "",
+   "raw": "branzino filet sheba potatoes, pomegranate ezme, persillade, capers 52"
+  },
+  {
+   "section": "ENTREES",
+   "name": "duck confit tagine",
+   "description": "candied almonds, pickled apricots, couscous",
+   "price": "44",
+   "marks": "",
+   "raw": "duck confit tagine candied almonds, pickled apricots, couscous 44"
+  },
+  {
+   "section": "ENTREES",
+   "name": "chicken schnitzel",
+   "description": "fennel cabbage slaw, dill, charred lemon",
+   "price": "32",
+   "marks": "",
+   "raw": "chicken schnitzel fennel cabbage slaw, dill, charred lemon 32"
+  },
+  {
+   "section": "SIDES",
+   "name": "seasoned french fries",
+   "description": "harissa mayonnaise",
+   "price": "8",
+   "marks": "",
+   "raw": "seasoned french fries harissa mayonnaise 8"
+  },
+  {
+   "section": "SIDES",
+   "name": "Israeli salad",
+   "description": "tomato, cucumber, red onion, avocado",
+   "price": "14",
+   "marks": "gf",
+   "raw": "Israeli salad tomato, cucumber, red onion, avocado (gf) 14"
+  },
+  {
+   "section": "SIDES",
+   "name": "jeweled rice",
+   "description": "pomegranate seeds, spice crunch, pistachios",
+   "price": "12",
+   "marks": "",
+   "raw": "jeweled rice pomegranate seeds, spice crunch, pistachios 12"
+  },
+  {
+   "section": "SIDES",
+   "name": "whipped potatoes",
+   "description": "grated nutmeg",
+   "price": "10",
+   "marks": "",
+   "raw": "whipped potatoes grated nutmeg 10"
+  },
+  {
+   "section": "SIDES",
+   "name": "moroccan carrots",
+   "description": "chermoulah vinaigrette",
+   "price": "12",
+   "marks": "",
+   "raw": "moroccan carrots chermoulah vinaigrette 12"
+  },
+  {
+   "section": "SIDES",
+   "name": "wood roasted squash",
+   "description": "tahini, fig vinegar, pomegranate",
+   "price": "13",
+   "marks": "",
+   "raw": "wood roasted squash tahini, fig vinegar, pomegranate 13"
+  },
+  {
+   "section": "DESSERT",
+   "name": "Malabi",
+   "description": "orchid root, strawberry rose syrup",
+   "price": "11",
+   "marks": "",
+   "raw": "Malabi orchid root, strawberry rose syrup 11"
+  },
+  {
+   "section": "DESSERT",
+   "name": "Hibiscus Pavlova",
+   "description": "passionfruit curd, berries",
+   "price": "14",
+   "marks": "",
+   "raw": "Hibiscus Pavlova passionfruit curd, berries 14"
+  },
+  {
+   "section": "DESSERT",
+   "name": "pistachio baklava",
+   "description": "almond, pecan, orange blossom",
+   "price": "9",
+   "marks": "",
+   "raw": "pistachio baklava almond, pecan, orange blossom 9"
+  },
+  {
+   "section": "DESSERT",
+   "name": "tres leches",
+   "description": "chocolate sponge cake, apricot, sweet cream, chocolate frosting",
+   "price": "",
+   "marks": "",
+   "raw": "tres leches chocolate sponge cake, apricot, sweet cream, chocolate frosting"
+  },
+  {
+   "section": "DESSERT",
+   "name": "cinnamon sugar doughnuts",
+   "description": "sour cherry jam, pomegranate caramel",
+   "price": "15",
+   "marks": "",
+   "raw": "cinnamon sugar doughnuts sour cherry jam, pomegranate caramel 15"
+  },
+  {
+   "section": "DESSERT",
+   "name": "Gelato Boys",
+   "description": "coconut mango, pistachio, lavandar poppy, tahini",
+   "price": "9",
+   "marks": "",
+   "raw": "Gelato Boys coconut mango, pistachio, lavandar poppy, tahini 9"
+  }
+ ]
+}

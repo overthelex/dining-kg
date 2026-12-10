@@ -1,0 +1,196 @@
+{
+ "name": "Cochon",
+ "city": "New Orleans",
+ "state": "LA",
+ "cuisine": "Cajun / Southern",
+ "resy_url": "https://resy.com/cities/new-orleans-la/venues/cochon",
+ "source_url": "https://cochonrestaurant.com/menus/lunch-and-dinner/",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "SMALL PLATES",
+   "name": "shrimp stew, tasso, wilted greens, pecan rice calas",
+   "description": "",
+   "price": "$16",
+   "marks": "",
+   "raw": "shrimp stew, tasso, wilted greens, pecan rice calas $16"
+  },
+  {
+   "section": "SMALL PLATES",
+   "name": "fried alligator with chili garlic mayonnaise",
+   "description": "",
+   "price": "$15",
+   "marks": "",
+   "raw": "fried alligator with chili garlic mayonnaise $15"
+  },
+  {
+   "section": "SMALL PLATES",
+   "name": "wood fired oysters with chili garlic butter",
+   "description": "",
+   "price": "$24",
+   "marks": "",
+   "raw": "wood fired oysters with chili garlic butter $24"
+  },
+  {
+   "section": "SMALL PLATES",
+   "name": "fried chicken livers with pepper jelly & toast",
+   "description": "",
+   "price": "$12",
+   "marks": "",
+   "raw": "fried chicken livers with pepper jelly & toast $12"
+  },
+  {
+   "section": "SMALL PLATES",
+   "name": "fried crawfish pie, roasted chili relish",
+   "description": "",
+   "price": "$18",
+   "marks": "",
+   "raw": "fried crawfish pie, roasted chili relish $18"
+  },
+  {
+   "section": "BOUCHERIE",
+   "name": "fried boudin",
+   "description": "",
+   "price": "$12",
+   "marks": "",
+   "raw": "fried boudin $12"
+  },
+  {
+   "section": "BOUCHERIE",
+   "name": "chili dusted cracklins & steen's cane syrup",
+   "description": "",
+   "price": "$9",
+   "marks": "",
+   "raw": "chili dusted cracklins & steen's cane syrup $9"
+  },
+  {
+   "section": "BOUCHERIE",
+   "name": "house cured boucherie selection, pickles, mustard & crackers",
+   "description": "",
+   "price": "$25",
+   "marks": "",
+   "raw": "house cured boucherie selection, pickles, mustard & crackers $25"
+  },
+  {
+   "section": "SOUP AND SALAD",
+   "name": "chicken & andouille gumbo",
+   "description": "",
+   "price": "$12",
+   "marks": "",
+   "raw": "chicken & andouille gumbo $12"
+  },
+  {
+   "section": "SOUP AND SALAD",
+   "name": "cucumbers & herbs in vinegar",
+   "description": "",
+   "price": "$9",
+   "marks": "",
+   "raw": "cucumbers & herbs in vinegar $9"
+  },
+  {
+   "section": "SOUP AND SALAD",
+   "name": "salad greens w/jalapeno ranch & buttered croutons",
+   "description": "",
+   "price": "13",
+   "marks": "",
+   "raw": "salad greens w/jalapeno ranch & buttered croutons 13"
+  },
+  {
+   "section": "ENTREES & WOOD-BURNING OVEN",
+   "name": "catfish courtbouillon & popcorn rice",
+   "description": "",
+   "price": "$24",
+   "marks": "",
+   "raw": "catfish courtbouillon & popcorn rice $24"
+  },
+  {
+   "section": "ENTREES & WOOD-BURNING OVEN",
+   "name": "braised short rib, cajun bubble & squeak cake, creole tomatoes",
+   "description": "",
+   "price": "$33",
+   "marks": "",
+   "raw": "braised short rib, cajun bubble & squeak cake, creole tomatoes $33"
+  },
+  {
+   "section": "ENTREES & WOOD-BURNING OVEN",
+   "name": "oyster & bacon sandwich",
+   "description": "",
+   "price": "$29",
+   "marks": "",
+   "raw": "oyster & bacon sandwich $29"
+  },
+  {
+   "section": "ENTREES & WOOD-BURNING OVEN",
+   "name": "rabbit & dumplings",
+   "description": "",
+   "price": "$30",
+   "marks": "",
+   "raw": "rabbit & dumplings $30"
+  },
+  {
+   "section": "ENTREES & WOOD-BURNING OVEN",
+   "name": "louisiana cochon",
+   "description": "",
+   "price": "MP",
+   "marks": "",
+   "raw": "louisiana cochon MP"
+  },
+  {
+   "section": "ENTREES & WOOD-BURNING OVEN",
+   "name": "wood fired gulf fish “fisherman’s style”",
+   "description": "",
+   "price": "$39",
+   "marks": "",
+   "raw": "wood fired gulf fish “fisherman’s style” $39"
+  },
+  {
+   "section": "Large Format",
+   "name": "braised pork chop w/melon, pickled peppers, hers & jus, pork jus, local greens",
+   "description": "",
+   "price": "$58",
+   "marks": "",
+   "raw": "braised pork chop w/melon, pickled peppers, hers & jus, pork jus, local greens $58"
+  },
+  {
+   "section": "SIDES",
+   "name": "macaroni & cheese casserole",
+   "description": "",
+   "price": "$10",
+   "marks": "",
+   "raw": "macaroni & cheese casserole $10"
+  },
+  {
+   "section": "SIDES",
+   "name": "creamy grits",
+   "description": "",
+   "price": "$8",
+   "marks": "",
+   "raw": "creamy grits $8"
+  },
+  {
+   "section": "SIDES",
+   "name": "bacon braised peanuts",
+   "description": "",
+   "price": "$10",
+   "marks": "",
+   "raw": "bacon braised peanuts $10"
+  },
+  {
+   "section": "SIDES",
+   "name": "smothered lima beans w/ bacon",
+   "description": "",
+   "price": "$8",
+   "marks": "",
+   "raw": "smothered lima beans w/ bacon $8"
+  },
+  {
+   "section": "SIDES",
+   "name": "bacon braised collard greens",
+   "description": "",
+   "price": "$9",
+   "marks": "",
+   "raw": "bacon braised collard greens $9"
+  }
+ ]
+}

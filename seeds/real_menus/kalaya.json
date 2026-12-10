@@ -1,0 +1,276 @@
+{
+ "name": "Kalaya",
+ "city": "Philadelphia",
+ "state": "PA",
+ "cuisine": "Thai",
+ "resy_url": "https://resy.com/cities/philadelphia-pa/venues/kalaya",
+ "source_url": "https://www.kalayaphilly.com/s/Dinner-Menu-l3ej.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "DUMPLINGS",
+   "name": "kanom jeeb nok",
+   "description": "three bird-shaped dumplings with caramelized cod and preserved radish",
+   "price": "15",
+   "marks": "",
+   "raw": "kanom jeeb nok 15 three bird-shaped dumplings with caramelized cod and preserved radish"
+  },
+  {
+   "section": "DUMPLINGS",
+   "name": "shaw muang",
+   "description": "five flower-shaped dumplings with ground chicken, cucumber and thai chili",
+   "price": "20",
+   "marks": "",
+   "raw": "shaw muang 20 five flower-shaped dumplings with ground chicken, cucumber and thai chili"
+  },
+  {
+   "section": "DUMPLINGS",
+   "name": "jui guay",
+   "description": "five steamed rice cups with shiitake mushrooms, bamboo shoots and spicy sweet soy sauce",
+   "price": "18",
+   "marks": "",
+   "raw": "jui guay 18 five steamed rice cups with shiitake mushrooms, bamboo shoots and spicy sweet soy sauce"
+  },
+  {
+   "section": "APPETIZERS",
+   "name": "gui chai",
+   "description": "crispy garlic chive rice cakes with spicy sweet soy sauce",
+   "price": "16",
+   "marks": "",
+   "raw": "gui chai 16 crispy garlic chive rice cakes with spicy sweet soy sauce"
+  },
+  {
+   "section": "APPETIZERS",
+   "name": "khao niaw na goong",
+   "description": "coconut turmeric rice topped with caramelized fresh coconut, chopped river prawn, salted coconut cream and lime leaf",
+   "price": "16",
+   "marks": "",
+   "raw": "khao niaw na goong 16 coconut turmeric rice topped with caramelized fresh coconut, chopped river prawn, salted coconut cream and lime leaf"
+  },
+  {
+   "section": "APPETIZERS",
+   "name": "pla muk thod kreung",
+   "description": "fried curry squid with long hots, lime leaf and nam jim waan",
+   "price": "22",
+   "marks": "",
+   "raw": "pla muk thod kreung 22 fried curry squid with long hots, lime leaf and nam jim waan"
+  },
+  {
+   "section": "APPETIZERS",
+   "name": "sai ua",
+   "description": "grilled northern style heritage pork sausage with nam prik hed, crispy pork skin and steamed kabocha, served with sticky rice",
+   "price": "16",
+   "marks": "",
+   "raw": "sai ua 16 grilled northern style heritage pork sausage with nam prik hed, crispy pork skin and steamed kabocha, served with sticky rice"
+  },
+  {
+   "section": "APPETIZERS",
+   "name": "plah hoy nang rom",
+   "description": "grilled oysters with chili jam, crispy shallot, lemongrass and herbs",
+   "price": "21",
+   "marks": "",
+   "raw": "plah hoy nang rom 21 grilled oysters with chili jam, crispy shallot, lemongrass and herbs"
+  },
+  {
+   "section": "SALADS",
+   "name": "laab moo",
+   "description": "northern style dry-spiced pork salad with thai chili, herbs, pork skin and cracklings, served with sticky rice",
+   "price": "20",
+   "marks": "",
+   "raw": "laab moo 20 northern style dry-spiced pork salad with thai chili, herbs, pork skin and cracklings, served with sticky rice"
+  },
+  {
+   "section": "SALADS",
+   "name": "yum pla muk hed sod",
+   "description": "poached squid and marinated mushroom salad with chinese celery, tomato and scallion",
+   "price": "25",
+   "marks": "(vegan option available)",
+   "raw": "yum pla muk hed sod 25 poached squid and marinated mushroom salad with chinese celery, tomato and scallion (vegan option available)"
+  },
+  {
+   "section": "CURRY & NAM PRIK",
+   "name": "pad ped kwang",
+   "description": "wok-cooked dry curry with venison, stir fried chilis, lime leaf and green peppercorn, served with nam pla kai tom and jasmine rice",
+   "price": "36",
+   "marks": "",
+   "raw": "pad ped kwang 36 wok-cooked dry curry with venison, stir fried chilis, lime leaf and green peppercorn, served with nam pla kai tom and jasmine rice"
+  },
+  {
+   "section": "CURRY & NAM PRIK",
+   "name": "lohn tai pla",
+   "description": "Nok’s favorite curry- coconut milk and ground pork gravy with fresh turmeric root, galangal, and lime leaf, served with nam pla kai tom, crudité and jasmine rice",
+   "price": "28",
+   "marks": "",
+   "raw": "lohn tai pla 28 Nok’s favorite curry- coconut milk and ground pork gravy with fresh turmeric root, galangal, and lime leaf, served with nam pla kai tom, crudité and jasmine rice"
+  },
+  {
+   "section": "CURRY & NAM PRIK",
+   "name": "nam prik almond",
+   "description": "toasted almond and caramelized chili jam relish, served with yum makhua yao, crudité and jasmine rice",
+   "price": "22",
+   "marks": "",
+   "raw": "nam prik almond 22 toasted almond and caramelized chili jam relish, served with yum makhua yao, crudité and jasmine rice"
+  },
+  {
+   "section": "CURRY & NAM PRIK",
+   "name": "prik king jae",
+   "description": "wok-cooked dry red curry with crispy tofu, long beans and long hot peppers, served with jasmine rice",
+   "price": "28",
+   "marks": "",
+   "raw": "prik king jae 28 wok-cooked dry red curry with crispy tofu, long beans and long hot peppers, served with jasmine rice"
+  },
+  {
+   "section": "CURRY & NAM PRIK",
+   "name": "tumis pla",
+   "description": "fish curry with pan-seared barramundi, okra, banana peppers and curry leaves, served with jasmine rice",
+   "price": "38",
+   "marks": "",
+   "raw": "tumis pla 38 fish curry with pan-seared barramundi, okra, banana peppers and curry leaves, served with jasmine rice"
+  },
+  {
+   "section": "CURRY & NAM PRIK",
+   "name": "gaeng gai khao mun",
+   "description": "yellow curry with chicken, served with pickled cucumbers and coconut turmeric rice",
+   "price": "28",
+   "marks": "",
+   "raw": "gaeng gai khao mun 28 yellow curry with chicken, served with pickled cucumbers and coconut turmeric rice"
+  },
+  {
+   "section": "CURRY & NAM PRIK",
+   "name": "gaeng pae",
+   "description": "goat and lamb curry with Kalaya spice blend and toasted coconut, served with pickled cucumbers and coconut turmeric rice",
+   "price": "35",
+   "marks": "",
+   "raw": "gaeng pae 35 goat and lamb curry with Kalaya spice blend and toasted coconut, served with pickled cucumbers and coconut turmeric rice"
+  },
+  {
+   "section": "ENTRÉES",
+   "name": "goong thod kluae",
+   "description": "wok-fried river prawn in brown butter with shrimp paste and seafood nam jim, served with jasmine rice",
+   "price": "55",
+   "marks": "",
+   "raw": "goong thod kluae 55 wok-fried river prawn in brown butter with shrimp paste and seafood nam jim, served with jasmine rice"
+  },
+  {
+   "section": "ENTRÉES",
+   "name": "gai yaang naa por",
+   "description": "charcoal grilled half chicken glazed with coconut cream, turmeric, dark soy and fish sauce, served with sticky rice and crudité",
+   "price": "36",
+   "marks": "",
+   "raw": "gai yaang naa por 36 charcoal grilled half chicken glazed with coconut cream, turmeric, dark soy and fish sauce, served with sticky rice and crudité"
+  },
+  {
+   "section": "ENTRÉES",
+   "name": "sua rong hai",
+   "description": "grilled skirt steak with jaew pla ra, served with sticky rice and crudité",
+   "price": "43",
+   "marks": "",
+   "raw": "sua rong hai 43 grilled skirt steak with jaew pla ra, served with sticky rice and crudité"
+  },
+  {
+   "section": "ENTRÉES",
+   "name": "pla nung manao",
+   "description": "steamed whole branzino with lime, fish sauce, cilantro and seafood nam jim, served with jasmine rice",
+   "price": "57",
+   "marks": "",
+   "raw": "pla nung manao serves two 57 steamed whole branzino with lime, fish sauce, cilantro and seafood nam jim, served with jasmine rice"
+  },
+  {
+   "section": "ENTRÉES",
+   "name": "nua pad kamin",
+   "description": "beef tenderloin stir fry with turmeric, garlic, Trang peppercorn and banana peppers, served with jasmine rice",
+   "price": "42",
+   "marks": "",
+   "raw": "nua pad kamin 42 beef tenderloin stir fry with turmeric, garlic, Trang peppercorn and banana peppers, served with jasmine rice"
+  },
+  {
+   "section": "ENTRÉES",
+   "name": "goong ob woonsen",
+   "description": "baked shrimp and glass noodles with bacon, chinese celery, dark soy, ginger and peppercorn",
+   "price": "34",
+   "marks": "",
+   "raw": "goong ob woonsen 34 baked shrimp and glass noodles with bacon, chinese celery, dark soy, ginger and peppercorn"
+  },
+  {
+   "section": "ENTRÉES",
+   "name": "pu pad pong karee",
+   "description": "colossal crab stir fry with egg, nam prik pao, chinese celery and crab roe, served with jasmine rice",
+   "price": "40",
+   "marks": "",
+   "raw": "pu pad pong karee 40 colossal crab stir fry with egg, nam prik pao, chinese celery and crab roe, served with jasmine rice"
+  },
+  {
+   "section": "ENTRÉES",
+   "name": "pad med mamung",
+   "description": "cashew stir fry with lotus root, taro, shitake and peppers, with soy and tamarind glaze, served with jasmine rice",
+   "price": "28",
+   "marks": "",
+   "raw": "pad med mamung 28 cashew stir fry with lotus root, taro, shitake and peppers, with soy and tamarind glaze, served with jasmine rice"
+  },
+  {
+   "section": "ENTRÉES",
+   "name": "tom yum kalaya",
+   "description": "spicy and sour lemongrass soup with jumbo river prawns, barramundi, mushrooms, shallots, evaporated milk, chili jam and herbs",
+   "price": "98",
+   "marks": "",
+   "raw": "tom yum kalaya 98 serves up to 6 guests spicy and sour lemongrass soup with jumbo river prawns, barramundi, mushrooms, shallots, evaporated milk, chili jam and herbs"
+  },
+  {
+   "section": "SIDES",
+   "name": "kalum tod nam pla",
+   "description": "cabbage with fish sauce and palm sugar",
+   "price": "12",
+   "marks": "",
+   "raw": "kalum tod nam pla 12 cabbage with fish sauce and palm sugar"
+  },
+  {
+   "section": "SIDES",
+   "name": "pad pak kad dong",
+   "description": "stir fried pickled mustard greens with ground chicken, egg and thai chili",
+   "price": "16",
+   "marks": "",
+   "raw": "pad pak kad dong 16 stir fried pickled mustard greens with ground chicken, egg and thai chili"
+  },
+  {
+   "section": "SIDES",
+   "name": "yum makhua yao",
+   "description": "marinated eggplant with mint, galangal, fried shallots and prik nam pla",
+   "price": "15",
+   "marks": "",
+   "raw": "yum makhua yao 15 marinated eggplant with mint, galangal, fried shallots and prik nam pla"
+  },
+  {
+   "section": "SIDES",
+   "name": "moo tod nam pla",
+   "description": "crispy pork belly with fish sauce, served with jaew",
+   "price": "17",
+   "marks": "",
+   "raw": "moo tod nam pla 17 crispy pork belly with fish sauce, served with jaew"
+  },
+  {
+   "section": "Taste of Kalaya > DESSERT",
+   "name": "Durian Sticky Rice",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Durian Sticky Rice"
+  },
+  {
+   "section": "Taste of Kalaya > DESSERT",
+   "name": "Thai Tea Tiramisu",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Thai Tea Tiramisu"
+  },
+  {
+   "section": "Taste of Kalaya > DESSERT",
+   "name": "Shaved Ice",
+   "description": "(passionfruit coconut or black rice horchata)",
+   "price": "",
+   "marks": "",
+   "raw": "Shaved Ice (passionfruit coconut or black rice horchata)"
+  }
+ ]
+}

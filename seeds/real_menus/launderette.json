@@ -1,0 +1,204 @@
+{
+ "name": "Launderette",
+ "city": "Austin",
+ "state": "TX",
+ "cuisine": "New American",
+ "resy_url": "https://resy.com/cities/austin-tx/venues/launderette",
+ "source_url": "https://launderetteaustin.com/austin-launderette-food-menu",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "Dinner > Snacky Bits",
+   "name": "Striped Bass Crudo",
+   "description": "dashi, lemon, oregano, avocado",
+   "price": "$20",
+   "marks": "",
+   "raw": "Striped Bass Crudo $20 dashi, lemon, oregano, avocado"
+  },
+  {
+   "section": "Dinner > Snacky Bits",
+   "name": "Fried Shrimp",
+   "description": "ginger scallion hot oil, pickled jicama, fermented fresno hot sauce",
+   "price": "$22",
+   "marks": "",
+   "raw": "Fried Shrimp $22 ginger scallion hot oil, pickled jicama, fermented fresno hot sauce"
+  },
+  {
+   "section": "Dinner > Snacky Bits",
+   "name": "Burrata",
+   "description": "honey brown butter, candied pistachio, coriander, preserved lemon, poppy seed",
+   "price": "$22",
+   "marks": "",
+   "raw": "Burrata $22 honey brown butter, candied pistachio, coriander, preserved lemon, poppy seed"
+  },
+  {
+   "section": "Dinner > Snacky Bits",
+   "name": "LABNEH",
+   "description": "beet hummus, millet crunch, everything cracker",
+   "price": "$19",
+   "marks": "",
+   "raw": "LABNEH $19 beet hummus, millet crunch, everything cracker"
+  },
+  {
+   "section": "Dinner > Snacky Bits",
+   "name": "Potato Chips",
+   "description": "pimento cheese",
+   "price": "$10",
+   "marks": "",
+   "raw": "Potato Chips $10 pimento cheese"
+  },
+  {
+   "section": "Dinner > Wood-Grill",
+   "name": "CHICKEN THIGHS",
+   "description": "cacciatore, scotch bonnet-onion aioli",
+   "price": "$28",
+   "marks": "",
+   "raw": "CHICKEN THIGHS $28 cacciatore, scotch bonnet-onion aioli"
+  },
+  {
+   "section": "Dinner > Wood-Grill",
+   "name": "BISTRO FILET",
+   "description": "coulotte, preserved lemon yogurt, red chimichurri, quinoa fries",
+   "price": "$44",
+   "marks": "",
+   "raw": "BISTRO FILET $44 coulotte, preserved lemon yogurt, red chimichurri, quinoa fries"
+  },
+  {
+   "section": "Dinner > Wood-Grill",
+   "name": "STICKY PORK RIBS",
+   "description": "sweet chili sambal, herbs, lemon nam jim, pickled persian cucumbers",
+   "price": "$34",
+   "marks": "",
+   "raw": "STICKY PORK RIBS $34 sweet chili sambal, herbs, lemon nam jim, pickled persian cucumbers"
+  },
+  {
+   "section": "Dinner > Wood-Grill",
+   "name": "Whole Branzino",
+   "description": "sliced almond, preserved lemon, herbs",
+   "price": "$44",
+   "marks": "",
+   "raw": "Whole Branzino $44 sliced almond, preserved lemon, herbs"
+  },
+  {
+   "section": "Dinner > Vegetables",
+   "name": "SWEET POTATO",
+   "description": "spiced labneh, muhammara, almond, mint, pomegranate molasses",
+   "price": "$14",
+   "marks": "",
+   "raw": "SWEET POTATO $14 spiced labneh, muhammara, almond, mint, pomegranate molasses"
+  },
+  {
+   "section": "Dinner > Vegetables",
+   "name": "Zucchini Salad",
+   "description": "feta, pine nuts, cilantro, mint, carrot dressing",
+   "price": "$14",
+   "marks": "",
+   "raw": "Zucchini Salad $14 feta, pine nuts, cilantro, mint, carrot dressing"
+  },
+  {
+   "section": "Dinner > Vegetables",
+   "name": "GRILLED BROCCOLINI",
+   "description": "romesco, fresno, almonds",
+   "price": "$14",
+   "marks": "",
+   "raw": "GRILLED BROCCOLINI $14 romesco, fresno, almonds"
+  },
+  {
+   "section": "Dinner > Vegetables",
+   "name": "Sticky Brussels Sprouts",
+   "description": "apple bacon marmalade, pecorino, almond, pickled apple",
+   "price": "$13",
+   "marks": "",
+   "raw": "Sticky Brussels Sprouts $13 apple bacon marmalade, pecorino, almond, pickled apple"
+  },
+  {
+   "section": "Dinner > Vegetables",
+   "name": "SHAWARMA CAULIFLOWER",
+   "description": "pickled golden raisin, hummus, cabbage escabeche, arugula, herb tahini dressing",
+   "price": "$14",
+   "marks": "",
+   "raw": "SHAWARMA CAULIFLOWER $14 pickled golden raisin, hummus, cabbage escabeche, arugula, herb tahini dressing"
+  },
+  {
+   "section": "Dinner > Vegetables",
+   "name": "LETTUCES",
+   "description": "anchovy, barricato al pepe, crispy shallot, caesar dressing",
+   "price": "$12",
+   "marks": "",
+   "raw": "LETTUCES $12 anchovy, barricato al pepe, crispy shallot, caesar dressing"
+  },
+  {
+   "section": "Dinner > Vegetables",
+   "name": "Frites",
+   "description": "manzano sauce, garlic aioli",
+   "price": "$10",
+   "marks": "",
+   "raw": "Frites $10 manzano sauce, garlic aioli"
+  },
+  {
+   "section": "Dinner > Specialties",
+   "name": "PASTA SFOGLIA",
+   "description": "kale, ricotta, mornay, frisée, pecorino, crispy edges",
+   "price": "$28",
+   "marks": "",
+   "raw": "PASTA SFOGLIA $28 kale, ricotta, mornay, frisée, pecorino, crispy edges"
+  },
+  {
+   "section": "Dinner > Specialties",
+   "name": "REDFISH",
+   "description": "pickled chestnut mushroom, Brussels sprout leaves, farro, gremolata, herb oil",
+   "price": "$38",
+   "marks": "",
+   "raw": "REDFISH $38 pickled chestnut mushroom, Brussels sprout leaves, farro, gremolata, herb oil"
+  },
+  {
+   "section": "Dinner > Specialties",
+   "name": "Plancha Burger",
+   "description": "American cheese, special sauce, pickles, challah",
+   "price": "$18",
+   "marks": "",
+   "raw": "Plancha Burger $18 American cheese, special sauce, pickles, challah"
+  },
+  {
+   "section": "Dinner > Specialties",
+   "name": "Brick Chicken",
+   "description": "aligot, braised greens",
+   "price": "$32",
+   "marks": "",
+   "raw": "Brick Chicken $32 aligot, braised greens"
+  },
+  {
+   "section": "Dessert",
+   "name": "STRAWBERRY ICEBOX PIE",
+   "description": "biscoff cookie, cucumber, tarragon, matcha kisses, sour cream ice cream",
+   "price": "",
+   "marks": "",
+   "raw": "STRAWBERRY ICEBOX PIE biscoff cookie, cucumber, tarragon, matcha kisses, sour cream ice cream"
+  },
+  {
+   "section": "Dessert",
+   "name": "CARROT CAKE",
+   "description": "chèvre mousse, carrot curd, fennel, burnt honey ice cream",
+   "price": "",
+   "marks": "",
+   "raw": "CARROT CAKE chèvre mousse, carrot curd, fennel, burnt honey ice cream"
+  },
+  {
+   "section": "Dessert",
+   "name": "STICKY CAJETA PUDDING",
+   "description": "cornmeal, cajeta, bee pollen, goat milk gelato",
+   "price": "",
+   "marks": "",
+   "raw": "STICKY CAJETA PUDDING cornmeal, cajeta, bee pollen, goat milk gelato"
+  },
+  {
+   "section": "Dessert",
+   "name": "Birthday Cake Ice Cream Sandwich",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Birthday Cake Ice Cream Sandwich"
+  }
+ ]
+}

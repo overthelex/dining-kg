@@ -1,0 +1,195 @@
+{
+ "source": "resy.com public venue pages, read in a normal browser session on 2026-12-10",
+ "note": "Resy venue pages carry no menu. They give cuisine, price tier ($ count), rating, review count and neighbourhood. superkhana-international returned 'page not found'.",
+ "venues": [
+  {
+   "slug": "atoboy",
+   "name": "ATOBOY",
+   "rating": 4.7,
+   "reviews_approx": 24000,
+   "cuisine": "Korean",
+   "price_tier": 2,
+   "neighborhood": "NoMad"
+  },
+  {
+   "slug": "bonnies",
+   "name": "Bonnie's",
+   "rating": 4.7,
+   "reviews_approx": 6500,
+   "cuisine": "Chinese",
+   "price_tier": 2,
+   "neighborhood": "Williamsburg"
+  },
+  {
+   "slug": "cochon",
+   "name": "Cochon",
+   "rating": 4.7,
+   "reviews_approx": 20000,
+   "cuisine": "Cajun",
+   "price_tier": 2,
+   "neighborhood": "CBD"
+  },
+  {
+   "slug": "cosme",
+   "name": "Cosme",
+   "rating": 4.6,
+   "reviews_approx": 15000,
+   "cuisine": "Mexican",
+   "price_tier": 3,
+   "neighborhood": "Flatiron"
+  },
+  {
+   "slug": "daru",
+   "name": "Daru",
+   "rating": 4.7,
+   "reviews_approx": 2500,
+   "cuisine": "Indian",
+   "price_tier": 2,
+   "neighborhood": "H Street Corridor"
+  },
+  {
+   "slug": "husk-nashville",
+   "name": "Husk Nashville",
+   "rating": 4.7,
+   "reviews_approx": 26000,
+   "cuisine": "Southern",
+   "price_tier": 2,
+   "neighborhood": "Rutledge Hill"
+  },
+  {
+   "slug": "izakaya-rintaro",
+   "name": "Izakaya Rintaro",
+   "rating": 4.8,
+   "reviews_approx": 22000,
+   "cuisine": "Japanese",
+   "price_tier": 3,
+   "neighborhood": "The Mission"
+  },
+  {
+   "slug": "kalaya",
+   "name": "Kalaya",
+   "rating": 4.8,
+   "reviews_approx": 17000,
+   "cuisine": "Thai",
+   "price_tier": 3,
+   "neighborhood": "Fishtown"
+  },
+  {
+   "slug": "kismet",
+   "name": "Kismet",
+   "rating": 4.7,
+   "reviews_approx": 9600,
+   "cuisine": "Mediterranean",
+   "price_tier": 2,
+   "neighborhood": "Los Feliz"
+  },
+  {
+   "slug": "launderette",
+   "name": "Launderette",
+   "rating": 4.7,
+   "reviews_approx": 13000,
+   "cuisine": "American",
+   "price_tier": 2,
+   "neighborhood": "East Austin"
+  },
+  {
+   "slug": "le-coucou",
+   "name": "Le Coucou",
+   "rating": 4.8,
+   "reviews_approx": 8200,
+   "cuisine": "French",
+   "price_tier": 3,
+   "neighborhood": "SoHo"
+  },
+  {
+   "slug": "lilia",
+   "name": "Lilia",
+   "rating": 4.7,
+   "reviews_approx": 49000,
+   "cuisine": "Italian",
+   "price_tier": 3,
+   "neighborhood": "Williamsburg"
+  },
+  {
+   "slug": "madame-vo",
+   "name": "Madame Vo NYC",
+   "rating": 4.7,
+   "reviews_approx": 5800,
+   "cuisine": "Vietnamese",
+   "price_tier": 3,
+   "neighborhood": "East Village"
+  },
+  {
+   "slug": "oxomoco",
+   "name": "Oxomoco",
+   "rating": 4.8,
+   "reviews_approx": 23000,
+   "cuisine": "Mexican",
+   "price_tier": 2,
+   "neighborhood": "Greenpoint"
+  },
+  {
+   "slug": "pizzeria-beddia",
+   "name": "Pizzeria Beddia",
+   "rating": 4.8,
+   "reviews_approx": 16000,
+   "cuisine": "Pizza",
+   "price_tier": 2,
+   "neighborhood": "Fishtown"
+  },
+  {
+   "slug": "safta",
+   "name": "Safta",
+   "rating": 4.8,
+   "reviews_approx": 18000,
+   "cuisine": "Israeli",
+   "price_tier": 2,
+   "neighborhood": "River North Art District"
+  },
+  {
+   "slug": "st-anselm",
+   "name": "St. Anselm",
+   "rating": 4.7,
+   "reviews_approx": 7800,
+   "cuisine": "Steakhouse",
+   "price_tier": 2,
+   "neighborhood": "Williamsburg"
+  },
+  {
+   "slug": "sunday-in-brooklyn",
+   "name": "Sunday in Brooklyn",
+   "rating": 4.6,
+   "reviews_approx": 23000,
+   "cuisine": "American",
+   "price_tier": 2,
+   "neighborhood": "Williamsburg"
+  },
+  {
+   "slug": "the-grey",
+   "name": "The Grey Restaurant",
+   "rating": 4.6,
+   "reviews_approx": 21000,
+   "cuisine": "Southern",
+   "price_tier": 2,
+   "neighborhood": "Savannah Historic District"
+  },
+  {
+   "slug": "the-ordinary",
+   "name": "The Ordinary",
+   "rating": 4.8,
+   "reviews_approx": 23000,
+   "cuisine": "Seafood",
+   "price_tier": 3,
+   "neighborhood": "Cannonborough"
+  },
+  {
+   "slug": "vedge",
+   "name": "Vedge",
+   "rating": 4.9,
+   "reviews_approx": 12000,
+   "cuisine": "Vegan",
+   "price_tier": 2,
+   "neighborhood": "Center City"
+  }
+ ]
+}

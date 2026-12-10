@@ -1,0 +1,244 @@
+{
+ "name": "Lilia",
+ "city": "Brooklyn",
+ "state": "NY",
+ "cuisine": "Italian",
+ "resy_url": "https://resy.com/cities/new-york-ny/venues/lilia",
+ "source_url": "https://www.lilianewyork.com/menu/",
+ "source_format": "jsonld",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "Aperativi Salati",
+   "name": "Cacio e Pepe Frittelle",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Cacio e Pepe Frittelle"
+  },
+  {
+   "section": "Aperativi Salati",
+   "name": "Prosciutto, Balsamic Mustard, Parmigiano Butter",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Prosciutto, Balsamic Mustard, Parmigiano Butter"
+  },
+  {
+   "section": "Aperativi Salati",
+   "name": "Housemade Mozzarella, Toasted Garlic Bread, Lemon, Bottarga",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Housemade Mozzarella, Toasted Garlic Bread, Lemon, Bottarga"
+  },
+  {
+   "section": "Aperativi Salati",
+   "name": "Leek Focaccia, Green Garlic Butter",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Leek Focaccia, Green Garlic Butter"
+  },
+  {
+   "section": "Antipasti",
+   "name": "Little Gem, Italian Vinaigrette, Pecorino, Breadcrumbs",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Little Gem, Italian Vinaigrette, Pecorino, Breadcrumbs"
+  },
+  {
+   "section": "Antipasti",
+   "name": "Italian Broccoli, Parmigiano, Chili Oil, Lemon",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Italian Broccoli, Parmigiano, Chili Oil, Lemon"
+  },
+  {
+   "section": "Antipasti",
+   "name": "Grilled Artichoke, Garlic, Orange, Parmigiano, Breadcrumbs",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Grilled Artichoke, Garlic, Orange, Parmigiano, Breadcrumbs"
+  },
+  {
+   "section": "Antipasti",
+   "name": "Bagna Cauda, Roasted and Raw Vegetables, Warm Anchovy and Garlic",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Bagna Cauda, Roasted and Raw Vegetables, Warm Anchovy and Garlic"
+  },
+  {
+   "section": "Antipasti",
+   "name": "Salt Roasted Celery Root, Capers, Marjoram, Black Pepper",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Salt Roasted Celery Root, Capers, Marjoram, Black Pepper"
+  },
+  {
+   "section": "Antipasti",
+   "name": "Chicken Liver Crostini, Cipollini Onions, Balsamic, Capers",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Chicken Liver Crostini, Cipollini Onions, Balsamic, Capers"
+  },
+  {
+   "section": "Antipasti",
+   "name": "Roasted Kabocha Squash, Black Pepper Vinaigrette, Brown Butter",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Roasted Kabocha Squash, Black Pepper Vinaigrette, Brown Butter"
+  },
+  {
+   "section": "Antipasti",
+   "name": "Smoked Cabbage, Sugo D'Arrosto, Lemon",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Smoked Cabbage, Sugo D'Arrosto, Lemon"
+  },
+  {
+   "section": "Piccoli Pesci",
+   "name": "Grilled Scallops, Walnuts, Yoghurt, Marjoram, Anchovy",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Grilled Scallops, Walnuts, Yoghurt, Marjoram, Anchovy"
+  },
+  {
+   "section": "Piccoli Pesci",
+   "name": "Grilled Clams, Calabrian Chili, Breadcrumbs",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Grilled Clams, Calabrian Chili, Breadcrumbs"
+  },
+  {
+   "section": "Piccoli Pesci",
+   "name": "Mussels, Herb Butter, Sea Salt",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Mussels, Herb Butter, Sea Salt"
+  },
+  {
+   "section": "Piccoli Pesci",
+   "name": "Grilled Head On Prawns, Fennel Pollen, Lemon, Chili",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Grilled Head On Prawns, Fennel Pollen, Lemon, Chili"
+  },
+  {
+   "section": "Piccoli Pesci",
+   "name": "Grilled Blowfish Tails, Lemon Salmoriglio, Cracked Coriander",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Grilled Blowfish Tails, Lemon Salmoriglio, Cracked Coriander"
+  },
+  {
+   "section": "Grande Pesce",
+   "name": "Grilled Bass, Salsa Verde, Coal Roasted Yukon Gold Potatoes",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Grilled Bass, Salsa Verde, Coal Roasted Yukon Gold Potatoes"
+  },
+  {
+   "section": "Grande Pesce",
+   "name": "Grilled Whole Dover Sole, Lemon Salmorigilo",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Grilled Whole Dover Sole, Lemon Salmorigilo"
+  },
+  {
+   "section": "Primi",
+   "name": "Rigatoni Diavola, San Marzano Tomatoes, Chili, Marjoram, Pecorino",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Rigatoni Diavola, San Marzano Tomatoes, Chili, Marjoram, Pecorino"
+  },
+  {
+   "section": "Primi",
+   "name": "Mafaldini, Pink Peppercorn, Parmigiano",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Mafaldini, Pink Peppercorn, Parmigiano"
+  },
+  {
+   "section": "Primi",
+   "name": "Sheep's Milk Cheese Agnolotti, Saffron, Dried Tomato, Honey",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Sheep's Milk Cheese Agnolotti, Saffron, Dried Tomato, Honey"
+  },
+  {
+   "section": "Primi",
+   "name": "Ricotta Gnocchi, Broccoli Pesto, Pecorino, Pistachios",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Ricotta Gnocchi, Broccoli Pesto, Pecorino, Pistachios"
+  },
+  {
+   "section": "Primi",
+   "name": "Spaghetti, Pine Nuts, Lemon, Parmigiano Reggiano",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Spaghetti, Pine Nuts, Lemon, Parmigiano Reggiano"
+  },
+  {
+   "section": "Primi",
+   "name": "Fettuccine, Lamb Sausage, Tomato Passato, Lemon, Pecorino",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Fettuccine, Lamb Sausage, Tomato Passato, Lemon, Pecorino"
+  },
+  {
+   "section": "Primi",
+   "name": "Garganelli, Koginut Squash, Parmigiano Reggiano",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Garganelli, Koginut Squash, Parmigiano Reggiano"
+  },
+  {
+   "section": "Carne",
+   "name": "Grilled Chicken Thigh & Leg, Fingerling Potatoes, Grilled Lemon, Garlic",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Grilled Chicken Thigh & Leg, Fingerling Potatoes, Grilled Lemon, Garlic"
+  },
+  {
+   "section": "Carne",
+   "name": "Grilled Lamb Leg Steak, Roman Spices, Celery Heart, Pecorino",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Grilled Lamb Leg Steak, Roman Spices, Celery Heart, Pecorino"
+  },
+  {
+   "section": "Carne",
+   "name": "Grilled Pork Collar, Long Hot Pepper Vinaigrette, Fennel Pollen",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Grilled Pork Collar, Long Hot Pepper Vinaigrette, Fennel Pollen"
+  }
+ ]
+}

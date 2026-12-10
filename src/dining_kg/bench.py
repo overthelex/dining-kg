@@ -1,0 +1,476 @@
+"""Measurements. Each function writes one JSON file into results/ and returns it.
+
+  parser   deterministic menu parser on the whole synthetic world (no model)
+  menu     each model on a fixed sample of lines the parser escalated
+  query    rule parser and each model on free-text requests (templates + paraphrases)
+  e2e      full pipeline on one metro: safety, choice kept, ranking quality, latency
+  delta    day-2 menu changes: how much work the incremental ingest really does
+  real     real restaurant menus (seeds/real_menus): parser coverage, model agreement
+"""
+from __future__ import annotations
+
+import json
+import random
+import statistics
+import time
+from collections import Counter
+from pathlib import Path
+
+import pyarrow.parquet as pq
+
+from . import ontology as O
+from .ingest import DishFact, Ingestor
+from .llm import (LLM, MODELS, cost_usd, menu_system_prompt, menu_user_prompt, query_system_prompt,
+                  read_menu_answer, read_query_answer)
+from .parsers.menu import MenuParser
+from .parsers.query import QueryParser
+from .recommend import Index, Profile, Request, request_from_intent
+
+RESULTS = Path("results")
+AM = O.ALLERGEN_MASK
+
+
+def _save(name: str, obj: dict) -> dict:
+    RESULTS.mkdir(exist_ok=True)
+    (RESULTS / f"{name}.json").write_text(json.dumps(obj, indent=2, sort_keys=True))
+    return obj
+
+
+def _pct(xs, q):
+    xs = sorted(xs)
+    return round(xs[min(len(xs) - 1, int(q * len(xs)))], 2) if xs else None
+
+
+def _table(world: Path, name: str) -> list[dict]:
+    return pq.read_table(world / f"{name}.parquet").to_pylist()
+
+
+def _bits(mask: int) -> int:
+    return bin(mask).count("1")
+
+
+# ---------------------------------------------------------------------------
+def bench_parser(world: Path) -> dict:
+    onto = O.load()
+    parser = MenuParser(onto)
+    lines, truth = _table(world, "menu_line"), _table(world, "truth_dish")
+    t0 = time.perf_counter()
+    parsed = [parser.parse(r["line"]) for r in lines]
+    dt = time.perf_counter() - t0
+    status, by_tag = Counter(), {}
+    uniq, missed, over, tp, fn, resolved = {}, 0, 0, 0, 0, 0
+    for p, t in zip(parsed, truth):
+        key = p.status + (":" + p.reason if p.reason else "")
+        status[key] += 1
+        uniq.setdefault(p.key, p.status)
+        for tag in t["tags"] or ["plain"]:
+            by_tag.setdefault(tag, Counter())[p.status] += 1
+        if p.status == "resolved":
+            resolved += 1
+            tm, bm = t["true_mask"] & AM, p.block_mask & AM
+            tp += _bits(tm & bm); fn += _bits(tm & ~bm)
+            missed += bool(tm & ~bm); over += bool(bm & ~tm)
+    n = len(lines)
+    return _save("parser", {
+        "lines": n, "unique_lines": len(uniq),
+        "unique_escalated": sum(1 for s in uniq.values() if s == "escalate"),
+        "status_share": {k: round(v / n, 4) for k, v in sorted(status.items())},
+        "resolved_share": round(resolved / n, 4),
+        "resolved_allergen_recall": round(tp / max(1, tp + fn), 6),
+        "resolved_lines_with_missed_allergen": missed,
+        "resolved_lines_overflagged_share": round(over / max(1, resolved), 4),
+        "microseconds_per_line": round(dt / n * 1e6, 1),
+        "resolved_share_by_tag": {k: round(v["resolved"] / sum(v.values()), 3) for k, v in sorted(by_tag.items())},
+    })
+
+
+# ---------------------------------------------------------------------------
+def _menu_sample(world: Path, n: int, seed: int = 11) -> list[dict]:
+    onto = O.load()
+    parser = MenuParser(onto)
+    lines, truth = _table(world, "menu_line"), _table(world, "truth_dish")
+    rng = random.Random(seed)
+    seen, pool = set(), {"unknown_dish": [], "unknown_term": []}
+    for i in rng.sample(range(len(lines)), min(len(lines), 60_000)):
+        p = parser.parse(lines[i]["line"])
+        if p.status != "escalate" or p.key in seen:
+            continue
+        seen.add(p.key)
+        pool[p.reason.split("+")[0]].append({
+            "line": lines[i]["line"], "name": p.name, "description": p.description,
+            "unresolved": list(p.unresolved), "reason": p.reason, "parser_mask": p.block_mask,
+            "true_mask": truth[i]["true_mask"], "tags": truth[i]["tags"],
+            "true_allergens": O.mask_to_allergens(truth[i]["true_mask"])})
+    return pool["unknown_dish"][:n // 2] + pool["unknown_term"][:n - n // 2]
+
+
+def _run_menu(llm: LLM, onto, model: str, items: list[dict], workers: int) -> list[dict]:
+    system = menu_system_prompt(onto)
+
+    def one(it):
+        r = llm.chat(model, system, menu_user_prompt(it["name"], it["description"], it["unresolved"]))
+        return r, read_menu_answer(onto, r["content"]) if not r["error"] else None
+    return llm.map(one, items, workers)
+
+
+def _menu_metrics(model: str, items, outs) -> dict:
+    tp = fn = fp = miss_lines = exact = answered = invalid = abstain = errors = meat_miss = 0
+    # "listed": every ingredient of the dish is printed in the line, so a miss is a reading error.
+    # "recipe": the line leaves ingredients out; the model has to know this kitchen's recipe.
+    split = {"listed": [0, 0], "recipe": [0, 0]}
+    lat, pin, pout = [], 0, 0
+    examples = []
+    for it, (r, ans) in zip(items, outs):
+        pin += r["prompt_tokens"]; pout += r["completion_tokens"]
+        if r["latency_ms"]:
+            lat.append(r["latency_ms"])
+        if r["error"]:
+            errors += 1; continue
+        if ans is None:
+            invalid += 1; continue
+        if not ans["confident"]:
+            abstain += 1; continue
+        answered += 1
+        tm = it["true_mask"] & AM
+        pm = (it["parser_mask"] | ans["mask"]) & AM
+        tp += _bits(tm & pm); fn += _bits(tm & ~pm); fp += _bits(pm & ~tm)
+        exact += tm == pm
+        meat_miss += bool(it["true_mask"] & O.MEAT_BIT and not (it["parser_mask"] | ans["mask"]) & O.MEAT_BIT)
+        kind = "recipe" if {"omitted_core", "name_only"} & set(it["tags"]) else "listed"
+        split[kind][0] += 1
+        split[kind][1] += bool(tm & ~pm)
+        if tm & ~pm:
+            miss_lines += 1
+            if len(examples) < 5:
+                examples.append({"line": it["line"][:160], "missed": O.mask_to_allergens(tm & ~pm)})
+    n = len(items)
+    cost = cost_usd(model, pin, pout)
+    return {
+        "n": n, "answered_share": round(answered / n, 4), "abstain_share": round(abstain / n, 4),
+        "invalid_json_share": round(invalid / n, 4), "error_share": round(errors / n, 4),
+        "allergen_recall": round(tp / max(1, tp + fn), 4), "allergen_precision": round(tp / max(1, tp + fp), 4),
+        "lines_with_missed_allergen_share": round(miss_lines / max(1, answered), 4),
+        "exact_allergen_set_share": round(exact / max(1, answered), 4),
+        "missed_share_when_all_ingredients_listed": round(split["listed"][1] / max(1, split["listed"][0]), 4),
+        "missed_share_when_recipe_knowledge_needed": round(split["recipe"][1] / max(1, split["recipe"][0]), 4),
+        "answered_listed": split["listed"][0], "answered_recipe": split["recipe"][0],
+        "meat_missed_share": round(meat_miss / max(1, answered), 4),
+        "latency_ms_p50": _pct(lat, 0.5), "latency_ms_p95": _pct(lat, 0.95),
+        "prompt_tokens_avg": round(pin / n, 1), "completion_tokens_avg": round(pout / n, 1),
+        "usd_per_1000_lines": round(cost / n * 1000, 4) if cost is not None else None,
+        "missed_examples": examples,
+    }
+
+
+def bench_menu(world: Path, models: list[str], n: int = 400, workers: int = 12) -> dict:
+    onto, llm = O.load(), LLM()
+    items = _menu_sample(world, n)
+    Path("bench_sets").mkdir(exist_ok=True)
+    with open("bench_sets/menu_eval.jsonl", "w") as f:
+        for it in items:
+            f.write(json.dumps(it, ensure_ascii=False) + "\n")
+    res = {"sample": len(items), "sample_tags": dict(Counter(t for it in items for t in it["tags"])), "models": {}}
+    for m in models:
+        res["models"][m] = _menu_metrics(m, items, _run_menu(llm, onto, m, items, workers))
+        print(m, {k: v for k, v in res["models"][m].items() if k != "missed_examples"}, flush=True)
+    return _save("menu", res)
+
+
+# ---------------------------------------------------------------------------
+PARAPHRASE_SYSTEM = """Rewrite the diner's message the way a real person would type it into a chat: casual, natural, possibly reordered, with small typos or slang allowed. Keep EVERY constraint exactly (cuisine, allergies and who has them, diet, budget number, distance number and unit, wanted food, ordering preference). Do not add or drop constraints. Return JSON: {"text": "..."}"""
+
+
+def build_query_set(world: Path, n_template: int = 400, n_paraphrase: int = 150) -> list[dict]:
+    path = Path("bench_sets/query_eval.jsonl")
+    if path.exists():
+        return [json.loads(x) for x in path.read_text().splitlines()]
+    reqs = [r for r in _table(world, "request") if r["kind"] == "text"]
+    items = [{"text": r["text"], "intent": json.loads(r["intent"]), "hard_slots": r["hard_slots"],
+              "source": "template"} for r in reqs[:n_template]]
+    llm = LLM()
+    base = reqs[n_template:n_template + n_paraphrase]
+    outs = llm.map(lambda r: llm.chat("gpt-5.4", PARAPHRASE_SYSTEM, r["text"], 300), base, 8)
+    for r, o in zip(base, outs):
+        try:
+            text = json.loads(o["content"])["text"]
+        except Exception:
+            continue
+        items.append({"text": text, "intent": json.loads(r["intent"]), "hard_slots": r["hard_slots"],
+                      "source": "paraphrase", "original": r["text"]})
+    path.parent.mkdir(exist_ok=True)
+    path.write_text("\n".join(json.dumps(i, ensure_ascii=False) for i in items) + "\n")
+    return items
+
+
+def _intent_eq(a: dict, b: dict) -> dict:
+    """Field-by-field comparison; numbers within 0.11 count as equal."""
+    out = {}
+    for f in ("cuisines", "exclude_cuisines", "exclude_allergens", "diets", "want"):
+        out[f] = sorted(a.get(f) or []) == sorted(b.get(f) or [])
+    for f in ("max_price", "radius_km"):
+        x, y = a.get(f), b.get(f)
+        out[f] = (x is None and y is None) or (x is not None and y is not None and abs(x - y) <= 0.11)
+    out["sort"] = a.get("sort") == b.get("sort")
+    return out
+
+
+def _query_metrics(items, preds, lat=(), pin=0, pout=0, model=None) -> dict:
+    fields, exact, missed_excl, n_ok, invalid = Counter(), 0, 0, 0, 0
+    restr_tp = restr_fn = 0
+    examples = []
+    for it, pred in zip(items, preds):
+        if pred is None:
+            invalid += 1; continue
+        n_ok += 1
+        eq = _intent_eq(pred, it["intent"])
+        for f, ok in eq.items():
+            fields[f] += ok
+        exact += all(eq.values())
+        want_block = set(it["intent"]["exclude_allergens"]) | set(it["intent"]["diets"])
+        got_block = set(pred["exclude_allergens"]) | set(pred["diets"])
+        restr_tp += len(want_block & got_block); restr_fn += len(want_block - got_block)
+        if want_block - got_block:
+            missed_excl += 1
+            if len(examples) < 5:
+                examples.append({"text": it["text"], "missed": sorted(want_block - got_block)})
+    n = len(items)
+    out = {"n": n, "valid_share": round(n_ok / n, 4), "exact_intent_share": round(exact / max(1, n_ok), 4),
+           "restriction_recall": round(restr_tp / max(1, restr_tp + restr_fn), 4),
+           "requests_with_missed_restriction_share": round(missed_excl / max(1, n_ok), 4),
+           "field_accuracy": {f: round(c / max(1, n_ok), 4) for f, c in sorted(fields.items())},
+           "missed_examples": examples}
+    if model:
+        cost = cost_usd(model, pin, pout)
+        out.update({"latency_ms_p50": _pct(lat, 0.5), "latency_ms_p95": _pct(lat, 0.95),
+                    "prompt_tokens_avg": round(pin / n, 1), "completion_tokens_avg": round(pout / n, 1),
+                    "usd_per_1000_requests": round(cost / n * 1000, 4) if cost is not None else None})
+    return out
+
+
+def bench_query(world: Path, models: list[str], workers: int = 12) -> dict:
+    onto, llm = O.load(), LLM()
+    items = build_query_set(world)
+    qp = QueryParser(onto)
+    parsed = [qp.parse(it["text"]) for it in items]
+    res = {"n": len(items), "by_source": dict(Counter(i["source"] for i in items)), "rule_parser": {}, "models": {}}
+    for src in ("template", "paraphrase", "all"):
+        idx = [i for i, it in enumerate(items) if src == "all" or it["source"] == src]
+        ridx = [i for i in idx if parsed[i].status == "resolved"]
+        res["rule_parser"][src] = {
+            "resolved_share": round(len(ridx) / max(1, len(idx)), 4),
+            "on_resolved": _query_metrics([items[i] for i in ridx], [parsed[i].intent for i in ridx])}
+    system = query_system_prompt(onto)
+    esc = [i for i, p in enumerate(parsed) if p.status == "escalate"]
+    for m in models:
+        outs = llm.map(lambda it: llm.chat(m, system, it["text"], 300), items, workers)
+        preds = [read_query_answer(onto, o["content"]) if not o["error"] else None for o in outs]
+        lat = [o["latency_ms"] for o in outs if o["latency_ms"]]
+        pin, pout = sum(o["prompt_tokens"] for o in outs), sum(o["completion_tokens"] for o in outs)
+        hybrid = [parsed[i].intent if parsed[i].status == "resolved" else preds[i] for i in range(len(items))]
+        res["models"][m] = {
+            "all_requests": _query_metrics(items, preds, lat, pin, pout, m),
+            "escalated_only": _query_metrics([items[i] for i in esc], [preds[i] for i in esc]),
+            "paraphrases_only": _query_metrics([it for it in items if it["source"] == "paraphrase"],
+                                               [p for it, p in zip(items, preds) if it["source"] == "paraphrase"]),
+            "hybrid_rules_then_model": _query_metrics(items, hybrid)}
+        a = res["models"][m]
+        print(m, "exact", a["all_requests"]["exact_intent_share"], "restr_recall",
+              a["all_requests"]["restriction_recall"], "hybrid", a["hybrid_rules_then_model"]["exact_intent_share"],
+              "p50", a["all_requests"]["latency_ms_p50"], flush=True)
+    return _save("query", res)
+
+
+# ---------------------------------------------------------------------------
+def _resolver(llm: LLM, onto, model: str, workers: int):
+    system = menu_system_prompt(onto)
+
+    def resolve(parsed_lines):
+        def one(p):
+            r = llm.chat(model, system, menu_user_prompt(p.name, p.description, p.unresolved))
+            return p.key, (read_menu_answer(onto, r["content"]) if not r["error"] else None)
+        return dict(llm.map(one, parsed_lines, workers))
+    return resolve
+
+
+def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_metro: str = "Honolulu",
+              workers: int = 16) -> dict:
+    rest_all = _table(world, "restaurant")
+    rest = [r for r in rest_all if r["metro"] == metro]
+    rids = {r["id"] for r in rest}
+    lines = [l for l in _table(world, "menu_line") if l["restaurant_id"] in rids]
+    truth = {t["dish_id"]: t for t in _table(world, "truth_dish")}
+    users = [u for u in _table(world, "user") if u["metro"] == metro]
+    uids = {u["id"] for u in users}
+    orders = [o for o in _table(world, "order") if o["user_id"] in uids]
+    hist, hold = {}, {}
+    for o in sorted(orders, key=lambda o: (o["user_id"], o["seq"])):
+        (hist if o["split"] == "history" else hold).setdefault(o["user_id"], []).append(
+            (o["restaurant_id"], o["dish_id"]))
+    rows = [(l["dish_id"], l["restaurant_id"], l["line"]) for l in lines]
+    res = {"metro": metro, "restaurants": len(rest), "dishes": len(rows), "users": len(users), "variants": {}}
+
+    def evaluate(name: str, facts: list[DishFact], stats=None, llm_calls=0):
+        onto = O.load()
+        index = Index(onto, rest, facts)
+        unsafe = shown = n_req = empty = hits = hit_base = n_hold = 0
+        lat = []
+        fact_by = {f.dish_id: f for f in facts}
+        kept = possible = 0
+        for u in users:
+            block = u["block_mask"]
+            prof = index.profile(block, hist.get(u["id"], []))
+            q = Request(u["lat"], u["lon"], 6.0, 0, k=10)
+            t0 = time.perf_counter()
+            recs = index.recommend(prof, q)
+            lat.append((time.perf_counter() - t0) * 1000)
+            if block:
+                n_req += 1
+                empty += not recs
+                for r in recs:
+                    for d in r["dishes"]:
+                        shown += 1
+                        unsafe += bool(truth[d]["true_mask"] & block)
+            if u["id"] in hold:
+                target = {r for r, _ in hold[u["id"]]}
+                n_hold += 1
+                hits += bool(target & {r["restaurant_id"] for r in recs})
+                base = index.recommend(Profile(block_mask=block), Request(u["lat"], u["lon"], 6.0, 0, k=10))
+                hit_base += bool(target & {r["restaurant_id"] for r in base})
+        # choice kept: of the dishes that are truly safe for a restricted user, how many stay visible
+        for u in users[:400]:
+            block = u["block_mask"]
+            if not block:
+                continue
+            for d, _, _ in rows:
+                if not truth[d]["true_mask"] & block:
+                    possible += 1
+                    kept += not fact_by[d].block_mask & block
+        out = {
+            "restricted_requests": n_req, "dishes_shown_to_restricted_users": shown,
+            "unsafe_dishes_shown": unsafe, "unsafe_share": round(unsafe / max(1, shown), 6),
+            "empty_result_share": round(empty / max(1, n_req), 4),
+            "safe_choice_kept_share": round(kept / max(1, possible), 4),
+            "hit_at_10_holdout": round(hits / max(1, n_hold), 4),
+            "hit_at_10_no_history_baseline": round(hit_base / max(1, n_hold), 4),
+            "latency_ms_p50": _pct(lat, 0.5), "latency_ms_p95": _pct(lat, 0.95), "latency_ms_p99": _pct(lat, 0.99),
+            "dish_source_share": {k: round(v / len(facts), 4) for k, v in sorted(Counter(f.source for f in facts).items())},
+            "llm_calls": llm_calls,
+        }
+        res["variants"][name] = out
+        print(name, out, flush=True)
+
+    oracle = [DishFact(d, r, "", "", truth[d]["price"], tuple(truth[d]["ingredients"]), truth[d]["true_mask"],
+                       "truth", False) for d, r, _ in rows]
+    evaluate("oracle_ground_truth", oracle)
+    facts, st = Ingestor(O.load()).run(rows)
+    res["unique_lines"] = st.unique_lines
+    evaluate("parser_only_fail_closed", facts)
+
+    llm = LLM()
+    learn = {}
+    for m in models:
+        onto = O.load()
+        ing = Ingestor(onto, _resolver(llm, onto, m, workers))
+        facts, st = ing.run(rows)
+        evaluate(f"parser+{m}", facts, llm_calls=st.llm_requests)
+        # strict tier: model-derived facts are never trusted for allergens, only for diet and ranking
+        strict = [DishFact(f.dish_id, f.restaurant_id, f.key, f.name, f.price, f.ingredients,
+                           f.block_mask | AM, f.source, f.unknown) if f.source == "llm" else f for f in facts]
+        evaluate(f"parser+{m}_strict_allergen_tier", strict, llm_calls=st.llm_requests)
+        # learning loop: promote what this model taught us, then look at a metro it has never seen
+        other = {r["id"] for r in rest_all if r["metro"] == learn_metro}
+        orows = [(l["dish_id"], l["restaurant_id"], l["line"]) for l in _table(world, "menu_line")
+                 if l["restaurant_id"] in other]
+
+        def measure(ingestor):
+            ingestor.memo.clear()
+            esc = miss = n_res = 0
+            for d, _, line in orows:
+                p = ingestor.parse(line)
+                if p.status == "escalate":
+                    esc += 1
+                else:
+                    n_res += 1
+                    miss += bool(truth[d]["true_mask"] & AM & ~p.block_mask)
+            return {"escalated_share": round(esc / len(orows), 4), "resolved_lines_with_missed_allergen": miss,
+                    "resolved_lines": n_res}
+        before = measure(ing)
+        promoted = ing.promote()
+        learn[m] = {"metro": learn_metro, "lines": len(orows), "promoted": promoted,
+                    "before": before, "after": measure(ing)}
+        print("learning", m, learn[m], flush=True)
+    res["learning_loop"] = learn
+    return _save("e2e", res)
+
+
+# ---------------------------------------------------------------------------
+def bench_delta(world: Path) -> dict:
+    onto = O.load()
+    ing = Ingestor(onto)
+    lines = _table(world, "menu_line")
+    known = set()
+    for l in lines:
+        known.add(ing.parse(l["line"]).key)
+    delta = _table(world, "menu_delta")
+    ops, new_keys, esc = Counter(), set(), 0
+    for d in delta:
+        ops[d["op"]] += 1
+        if d["op"] == "remove":
+            continue
+        p = ing.parse(d["line"])
+        if p.key not in known and p.key not in new_keys:
+            new_keys.add(p.key)
+            esc += p.status == "escalate"
+    n_rest = len({l["restaurant_id"] for l in lines})
+    return _save("delta", {
+        "restaurants": n_rest, "restaurants_changed": len({d["restaurant_id"] for d in delta}),
+        "change_ops": dict(ops), "lines_changed": len(delta),
+        "lines_needing_parse": len(new_keys), "lines_needing_llm": esc,
+        "llm_calls_per_changed_line": round(esc / max(1, len(delta)), 4)})
+
+
+# ---------------------------------------------------------------------------
+def bench_real(models: list[str], workers: int = 12) -> dict:
+    onto, llm = O.load(), LLM()
+    parser = MenuParser(onto)
+    items = []
+    for f in sorted(Path("seeds/real_menus").glob("*.json")):
+        j = json.loads(f.read_text())
+        for it in j["items"]:
+            p = parser.parse_parts(it["name"], it.get("description") or "")
+            items.append({"restaurant": j["name"], "cuisine": j["cuisine"], "name": it["name"],
+                          "description": it.get("description") or "", "unresolved": list(p.unresolved),
+                          "status": p.status, "reason": p.reason, "parser_mask": p.block_mask,
+                          "true_mask": 0, "line": it["name"], "tags": []})
+    res = {"items": len(items), "restaurants": len({i["restaurant"] for i in items}),
+           "parser_resolved_share": round(sum(i["status"] == "resolved" for i in items) / len(items), 4),
+           "parser_reasons": dict(Counter(i["reason"] or "resolved" for i in items)), "models": {}}
+    masks = {}
+    for m in models:
+        outs = _run_menu(llm, onto, m, items, workers)
+        masks[m] = [(a["mask"] & AM) if a and a["confident"] else None for _, a in outs]
+        lat = [r["latency_ms"] for r, _ in outs if r["latency_ms"]]
+        res["models"][m] = {
+            "answered_share": round(sum(x is not None for x in masks[m]) / len(items), 4),
+            "invalid_or_error_share": round(sum(a is None for _, a in outs) / len(items), 4),
+            "allergens_per_item_avg": round(statistics.mean(_bits(x) for x in masks[m] if x is not None), 2),
+            "latency_ms_p50": _pct(lat, 0.5)}
+    # silver reference: an allergen counts when at least two models flag it
+    if len(models) >= 3:
+        for m in models:
+            tp = fn = fp = n = 0
+            for i in range(len(items)):
+                votes = [masks[x][i] for x in models if masks[x][i] is not None]
+                if masks[m][i] is None or len(votes) < 2:
+                    continue
+                ref = 0
+                for b in range(14):
+                    if sum(bool(v >> b & 1) for v in votes) >= 2:
+                        ref |= 1 << b
+                n += 1
+                tp += _bits(ref & masks[m][i]); fn += _bits(ref & ~masks[m][i]); fp += _bits(masks[m][i] & ~ref)
+            res["models"][m].update({"vs_majority_recall": round(tp / max(1, tp + fn), 4),
+                                     "vs_majority_precision": round(tp / max(1, tp + fp), 4), "compared_items": n})
+    for m in models:
+        print(m, res["models"][m], flush=True)
+    return _save("real_menus", res)

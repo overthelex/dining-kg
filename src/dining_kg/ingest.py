@@ -1,0 +1,129 @@
+"""Menu ingest: raw lines -> dish facts.
+
+Stages, cheapest first; a line stops at the first stage that explains it:
+  1. content hash  - an unchanged line (ignoring price) is never looked at again
+  2. deterministic parser (lexicon + gazetteer + "Contains:" declarations)
+  3. LLM extractor, once per unique unexplained line, answer stored forever
+  4. nothing worked -> the dish is marked ``unknown`` and is invisible to any
+     diner who has a restriction (fail closed)
+"""
+from __future__ import annotations
+
+from collections import Counter
+from dataclasses import dataclass, field
+
+from . import ontology as O
+from .parsers.menu import MenuParser, ParsedLine
+
+UNKNOWN_BLOCK = 0xFFFF           # blocks every restriction bit
+DIET_BITS = O.MEAT_BIT | O.ANIMAL_BIT
+
+
+@dataclass
+class DishFact:
+    dish_id: int
+    restaurant_id: int
+    key: str
+    name: str
+    price: float | None
+    ingredients: tuple[str, ...]
+    block_mask: int              # contains | may contain | (all bits if unknown)
+    source: str                  # parser | declared | llm | unknown
+    unknown: bool
+
+
+@dataclass
+class IngestStats:
+    lines: int = 0
+    unique_lines: int = 0
+    by_source: Counter = field(default_factory=Counter)        # per dish
+    unique_by_status: Counter = field(default_factory=Counter)  # per unique line
+    llm_requests: int = 0
+
+
+class Ingestor:
+    """``resolver(parsed_lines) -> {key: read_menu_answer dict | None}`` is the LLM stage."""
+
+    def __init__(self, onto: O.Ontology, resolver=None):
+        self.onto = onto
+        self.parser = MenuParser(onto)
+        self.resolver = resolver
+        self.memo: dict[str, ParsedLine] = {}      # raw line -> parse
+        self.answers: dict[str, dict | None] = {}  # line key -> LLM answer
+
+    def parse(self, line: str) -> ParsedLine:
+        p = self.memo.get(line)
+        if p is None:
+            p = self.memo[line] = self.parser.parse(line)
+        return p
+
+    def fact(self, dish_id: int, restaurant_id: int, p: ParsedLine) -> DishFact:
+        gaz = self.onto.gazetteer.get(O.normalize(p.gazetteer)) if p.gazetteer else None
+        ings = tuple(dict.fromkeys([*p.ingredients, *(gaz.core if gaz else ())]))
+        if p.status == "resolved":
+            src = "declared" if p.declared_mask is not None else "parser"
+            return DishFact(dish_id, restaurant_id, p.key, p.name, p.price, ings, p.block_mask, src, False)
+        ans = self.answers.get(p.key)
+        if ans and ans["confident"]:
+            ings = tuple(dict.fromkeys([*ings, *ans["ingredients"]]))
+            return DishFact(dish_id, restaurant_id, p.key, p.name, p.price, ings,
+                            p.block_mask | ans["mask"], "llm", False)
+        if p.declared_mask is not None and (p.ingredients or p.gazetteer):
+            # allergens are settled by the restaurant's own declaration; only the
+            # diet bits (meat / animal product) stay unknown, so block those
+            return DishFact(dish_id, restaurant_id, p.key, p.name, p.price, ings,
+                            p.block_mask | DIET_BITS, "declared", False)
+        return DishFact(dish_id, restaurant_id, p.key, p.name, p.price, ings, UNKNOWN_BLOCK, "unknown", True)
+
+    def run(self, rows) -> tuple[list[DishFact], IngestStats]:
+        """rows: iterable of (dish_id, restaurant_id, line)."""
+        rows = list(rows)
+        stats = IngestStats(lines=len(rows))
+        parsed = [self.parse(line) for _, _, line in rows]
+        uniq: dict[str, ParsedLine] = {}
+        for p in parsed:
+            uniq.setdefault(p.key, p)
+        stats.unique_lines = len(uniq)
+        for p in uniq.values():
+            stats.unique_by_status[p.status + (":" + p.reason if p.reason else "")] += 1
+        todo = [p for p in uniq.values() if p.status == "escalate" and p.key not in self.answers]
+        if self.resolver and todo:
+            stats.llm_requests = len(todo)
+            self.answers.update(self.resolver(todo))
+        facts = [self.fact(d, r, p) for (d, r, _), p in zip(rows, parsed)]
+        for f in facts:
+            stats.by_source[f.source] += 1
+        return facts, stats
+
+    # ---- learning loop -------------------------------------------------------
+    def promote(self, min_votes: int = 2) -> dict:
+        """Turn stored LLM answers into lexicon/gazetteer entries.
+
+        A surface form is promoted when at least ``min_votes`` distinct lines
+        agree on its ingredient and none disagree. A dish name is promoted when
+        at least ``min_votes`` lines agree; its core is the union of what the
+        answers said (a superset is the safe direction for an allergen prior).
+        """
+        term_votes: dict[str, Counter] = {}
+        dish_votes: dict[str, list] = {}
+        by_key = {p.key: p for p in self.memo.values()}
+        for key, ans in self.answers.items():
+            p = by_key.get(key)
+            if not ans or not ans["confident"] or p is None:
+                continue
+            for surface, ing in ans["terms"].items():
+                term_votes.setdefault(O.normalize(surface), Counter())[ing] += 1
+            if p.gazetteer is None:
+                dish_votes.setdefault(O.normalize(p.name), []).append((p.name, ans["ingredients"]))
+        added_terms = added_dishes = 0
+        for surface, votes in sorted(term_votes.items()):
+            if len(votes) == 1 and next(iter(votes.values())) >= min_votes:
+                added_terms += self.onto.add_surface(surface, next(iter(votes)))
+        for norm, items in sorted(dish_votes.items()):
+            if len(items) >= min_votes and norm not in self.onto.gazetteer and len(norm.split()) <= 5:
+                core = sorted({i for _, ings in items for i in ings})
+                self.onto.add_dish(O.Dish("learned", items[0][0], [], core, [], 0.0))
+                added_dishes += 1
+        self.parser.refresh()
+        self.memo.clear()
+        return {"terms": added_terms, "dishes": added_dishes}

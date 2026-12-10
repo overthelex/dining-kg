@@ -1,0 +1,124 @@
+# Dish gazetteer: canonical dishes the deterministic parser knows.
+# Columns: cuisine | name (aliases after ';') | core ingredients | optional ingredients | base price USD
+# Core ingredients are what the dish contains by definition; they become the
+# "may contain" prior for a menu line that names the dish but omits ingredients.
+
+italian | Spaghetti Carbonara; Carbonara | pasta, egg, pecorino, bacon, spices | parmesan | 19
+italian | Margherita Pizza; Pizza Margherita | pizza_dough, tomato, mozzarella, basil, olive_oil | burrata, prosciutto | 17
+italian | Lasagna Bolognese; Lasagna | pasta, beef, tomato, bechamel, parmesan | pork | 21
+italian | Pesto Pasta; Trofie al Pesto | pasta, pesto | potato, green_bean | 18
+italian | Mushroom Risotto; Risotto ai Funghi | rice, mushroom, butter, parmesan, wine_white, onion | truffle | 22
+italian | Caprese Salad; Caprese | tomato, mozzarella, basil, olive_oil | vinegar | 13
+italian | Tiramisu | mascarpone, egg, sponge, coffee, chocolate | marsala | 10
+italian | Chicken Parmesan; Chicken Parmigiana | chicken, breadcrumbs, egg, tomato, mozzarella, parmesan | pasta | 23
+italian | Minestrone | tomato, carrot, celery, onion, black_bean, pasta | parmesan | 11
+italian | Bruschetta | bread, tomato, garlic, basil, olive_oil | mozzarella | 10
+
+japanese | Tonkotsu Ramen | wheat_noodle, pork, egg, scallion, seaweed, soy_sauce | sesame_seed, corn | 17
+japanese | Chicken Katsu Curry | chicken, breadcrumbs, egg, flour, rice, carrot, potato | pickle | 18
+japanese | Salmon Nigiri | salmon, rice | soy_sauce | 9
+japanese | Spicy Tuna Roll | tuna, rice, seaweed, mayonnaise, chili, sesame_seed | avocado, cucumber | 12
+japanese | Shrimp Tempura | shrimp, tempura_batter | dashi, soy_sauce | 14
+japanese | Miso Soup | miso, tofu, dashi, scallion, seaweed | mushroom | 5
+japanese | Edamame | edamame, spices | chili | 6
+japanese | Chicken Teriyaki; Teriyaki Chicken | chicken, teriyaki, rice | sesame_seed, broccoli | 17
+japanese | Gyoza; Pork Gyoza | dumpling_wrapper, pork, cabbage, garlic, ginger, soy_sauce, sesame_oil | chili | 9
+japanese | California Roll | crab, avocado, cucumber, rice, seaweed, mayonnaise | sesame_seed | 10
+
+mexican | Tacos al Pastor | corn_tortilla, pork, pineapple, onion, cilantro | salsa | 13
+mexican | Chicken Quesadilla | flour_tortilla, chicken, cheddar | sour_cream, guacamole | 13
+mexican | Guacamole and Chips; Chips and Guacamole | guacamole, corn_tortilla | cotija | 11
+mexican | Shrimp Ceviche | shrimp, lime, onion, cilantro, chili, tomato | avocado | 16
+mexican | Carne Asada Burrito | flour_tortilla, beef, rice, black_bean, salsa | cheese, sour_cream, guacamole | 14
+mexican | Enchiladas Verdes | corn_tortilla, chicken, salsa, cotija, sour_cream | onion | 16
+mexican | Elote; Mexican Street Corn | corn, mayonnaise, cotija, chili, lime | cilantro | 7
+mexican | Baja Fish Tacos; Fish Tacos | corn_tortilla, cod, flour, cabbage, mayonnaise, lime | avocado | 15
+mexican | Churros | flour, sugar, cinnamon | chocolate | 8
+mexican | Chicken Tortilla Soup; Tortilla Soup | chicken, tomato, corn_tortilla, chili, avocado | cotija, sour_cream | 10
+
+indian | Butter Chicken; Murgh Makhani | chicken, butter, cream, tomato, ginger, garlic, spices | cashew | 19
+indian | Palak Paneer; Saag Paneer | paneer, spinach, cream, onion, garlic, ginger | spices | 17
+indian | Chana Masala | chickpea, tomato, onion, ginger, garlic, spices | cilantro | 15
+indian | Garlic Naan | naan, garlic, butter | cilantro | 5
+indian | Chicken Tikka Masala | chicken, yogurt, tomato, cream, onion, spices | cilantro | 19
+indian | Lamb Rogan Josh; Rogan Josh | lamb, yogurt, onion, tomato, spices | ginger | 22
+indian | Vegetable Samosa; Samosa | flour, potato, peas, spices | tamarind | 7
+indian | Yellow Dal; Dal Tadka | lentil, ghee, garlic, tomato, spices | cilantro | 13
+indian | Chicken Biryani | chicken, rice, yogurt, onion, saffron, ghee | cashew, egg | 19
+indian | Mango Lassi | yogurt, mango, sugar | pistachio | 6
+
+thai | Pad Thai | rice_noodle, shrimp, egg, peanut, bean_sprout, tofu, fish_sauce, tamarind, lime | chicken | 16
+thai | Green Curry; Thai Green Curry | chicken, coconut_milk, curry_paste, eggplant, basil, fish_sauce | rice | 17
+thai | Tom Yum Soup; Tom Yum Goong | shrimp, lemongrass, mushroom, chili, lime, fish_sauce | cilantro | 12
+thai | Chicken Satay | chicken, peanut_sauce, coconut_milk, cucumber | rice | 11
+thai | Papaya Salad; Som Tum | papaya, peanut, fish_sauce, lime, chili, tomato, shrimp | green_bean | 12
+thai | Massaman Curry | beef, coconut_milk, potato, peanut, onion, curry_paste, fish_sauce | rice | 18
+thai | Pho; Pho Bo; Beef Pho | rice_noodle, beef, onion, basil, bean_sprout, lime, fish_sauce | chili | 15
+thai | Banh Mi | bread, pork, mayonnaise, carrot, cucumber, cilantro, chili, soy_sauce | egg | 12
+thai | Summer Rolls; Fresh Spring Rolls | rice, shrimp, rice_noodle, lettuce, mint, peanut_sauce | basil | 10
+thai | Mango Sticky Rice | rice, mango, coconut_milk, sugar | sesame_seed | 9
+
+chinese | Kung Pao Chicken | chicken, peanut, chili, soy_sauce, scallion, garlic, ginger | bell_pepper | 16
+chinese | Mapo Tofu | tofu, pork, bean_paste, chili, scallion, garlic | rice | 15
+chinese | Pork Soup Dumplings; Soup Dumplings | dumpling_wrapper, pork, ginger, scallion, soy_sauce | vinegar | 12
+chinese | Beef Chow Fun | rice_noodle, beef, bean_sprout, scallion, soy_sauce, oyster_sauce | onion | 17
+chinese | Peking Duck | duck, hoisin, scallion, cucumber, flour | sugar | 38
+chinese | Egg Fried Rice; Fried Rice | rice, egg, scallion, soy_sauce, peas | shrimp, pork | 12
+chinese | Hot and Sour Soup | tofu, mushroom, egg, vinegar, soy_sauce, pork | scallion | 8
+chinese | Sesame Noodles; Cold Sesame Noodles | wheat_noodle, tahini, soy_sauce, chili, scallion, peanut | cucumber | 12
+chinese | Bibimbap | rice, beef, egg, spinach, carrot, bean_sprout, gochujang, sesame_oil | mushroom, kimchi | 17
+chinese | Kimchi Stew; Kimchi Jjigae | kimchi, pork, tofu, scallion, gochujang | rice | 15
+chinese | Korean Fried Chicken | chicken, flour, gochujang, soy_sauce, garlic, sesame_seed | peanut | 16
+chinese | Bulgogi; Beef Bulgogi | beef, soy_sauce, sesame_oil, garlic, sugar, scallion | rice, lettuce | 21
+
+french | French Onion Soup | onion, beef, bread, gruyere, butter, wine_white | thyme | 12
+french | Steak Frites | beef, potato, butter | bearnaise | 32
+french | Croque Monsieur | bread, pork, gruyere, bechamel | dijon, egg | 15
+french | Duck Confit | duck, potato, garlic, thyme | lettuce | 29
+french | Moules Frites; Moules Mariniere | mussel, wine_white, butter, onion, parsley, potato | cream | 24
+french | Nicoise Salad; Salade Nicoise | tuna, egg, potato, green_bean, olive, anchovy, tomato, dijon | lettuce | 19
+french | Quiche Lorraine | pastry, egg, cream, bacon, gruyere | lettuce | 14
+french | Creme Brulee | cream, egg, sugar, vanilla | berries | 10
+french | Coq au Vin | chicken, wine_red, bacon, mushroom, onion, butter | flour, potato | 27
+french | Ratatouille | eggplant, zucchini, tomato, bell_pepper, onion, olive_oil | basil | 17
+
+american | Cheeseburger; Classic Cheeseburger | beef, bread, cheddar, lettuce, tomato, onion, pickle | bacon, mayonnaise, sesame_seed | 16
+american | Caesar Salad | lettuce, caesar_dressing, croutons, parmesan | chicken, anchovy | 13
+american | Buffalo Wings; Buffalo Chicken Wings | chicken, butter, chili, celery, blue_cheese | ranch | 14
+american | Mac and Cheese; Mac & Cheese | pasta, cheddar, milk, butter, flour | breadcrumbs, bacon | 13
+american | Lobster Roll | lobster, brioche, mayonnaise, celery, lemon | butter | 29
+american | New England Clam Chowder; Clam Chowder | clam, cream, potato, bacon, onion, celery, flour, butter | croutons | 11
+american | Pulled Pork Sandwich; BBQ Pulled Pork Sandwich | pork, bread, bbq_sauce, coleslaw | pickle | 15
+american | Cobb Salad | lettuce, chicken, bacon, egg, avocado, blue_cheese, tomato | ranch | 16
+american | Chicken and Waffles; Fried Chicken and Waffles | chicken, flour, buttermilk, egg, butter, sugar | chili | 18
+american | Avocado Toast | bread, avocado, lemon, chili | egg, feta | 13
+american | Buttermilk Pancakes; Pancakes | flour, buttermilk, egg, butter, sugar | berries, banana | 12
+american | Eggs Benedict | egg, bread, pork, hollandaise | spinach | 16
+american | Crab Cakes | crab, breadcrumbs, egg, mayonnaise, dijon | tartar_sauce | 19
+american | New York Cheesecake; Cheesecake | cream_cheese, egg, sugar, graham | berries | 10
+american | Pecan Pie | pecan, egg, butter, pastry, sugar | ice_cream | 9
+
+mediterranean | Hummus; Hummus and Pita | hummus, olive_oil, pita | spices, pine_nut | 9
+mediterranean | Falafel Wrap; Falafel | chickpea, pita, tahini, cucumber, tomato, parsley | pickle | 12
+mediterranean | Greek Salad | tomato, cucumber, feta, olive, onion, olive_oil, oregano | bell_pepper | 13
+mediterranean | Chicken Shawarma | chicken, pita, garlic, pickle, tomato | tahini | 14
+mediterranean | Lamb Kebab; Lamb Kebabs | lamb, onion, parsley, spices, rice | yogurt | 22
+mediterranean | Baba Ghanoush | eggplant, tahini, garlic, lemon, olive_oil | pita | 9
+mediterranean | Tabbouleh | bulgur, parsley, tomato, mint, lemon, olive_oil | cucumber | 10
+mediterranean | Spanakopita | phyllo, spinach, feta, egg, onion | dill | 11
+mediterranean | Baklava | phyllo, walnut, pistachio, butter, honey | cinnamon | 8
+mediterranean | Shakshuka | egg, tomato, bell_pepper, onion, spices | feta, bread | 15
+mediterranean | Moussaka | eggplant, lamb, tomato, bechamel, potato | cinnamon | 19
+mediterranean | Grilled Octopus | octopus, olive_oil, lemon, oregano, potato | pickle | 24
+
+seafood | Grilled Salmon | salmon, lemon, butter, potato | dill, spinach | 27
+seafood | Fish and Chips; Fish & Chips | cod, flour, beer, potato, tartar_sauce | peas | 19
+seafood | Tuna Poke Bowl; Ahi Poke Bowl | tuna, rice, soy_sauce, sesame_oil, sesame_seed, avocado, scallion, seaweed | edamame | 18
+seafood | Oysters on the Half Shell; Raw Oysters | oyster, lemon, vinegar | chili | 21
+seafood | Seared Scallops | scallop, butter, cauliflower, pickle | bacon | 31
+
+vegan | Buddha Bowl; Vegan Buddha Bowl | quinoa, chickpea, kale, sweet_potato, avocado, tahini | sesame_seed | 15
+vegan | Plant-Based Burger; Veggie Burger | plant_patty, bread, lettuce, tomato, pickle | avocado | 16
+vegan | Tofu Stir-Fry | tofu, broccoli, bell_pepper, soy_sauce, garlic, ginger, rice | cashew, sesame_seed | 15
+vegan | Vegan Mac and Cheese | pasta, cashew, garlic, lemon | breadcrumbs | 14
+vegan | Acai Bowl | berries, banana, granola | peanut_butter | 12

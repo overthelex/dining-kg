@@ -1,0 +1,25 @@
+[project]
+name = "dining-kg"
+version = "0.1.0"
+description = "Deterministic-first restaurant recommendation on a knowledge graph: parsers do the work, LLMs handle only what parsers cannot explain"
+requires-python = ">=3.11"
+dependencies = ["h3>=4", "numpy", "pyarrow", "certifi"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+dining-kg = "dining_kg.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dining_kg = ["ontology/*.txt", "synth/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

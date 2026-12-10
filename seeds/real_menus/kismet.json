@@ -1,0 +1,244 @@
+{
+ "name": "Kismet",
+ "city": "Los Angeles",
+ "state": "CA",
+ "cuisine": "Middle Eastern / Californian",
+ "resy_url": "https://resy.com/cities/la/kismet",
+ "source_url": "https://www.kismetla.com/menu",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "snacks",
+   "name": "castelvetrano olives",
+   "description": "",
+   "price": "$9",
+   "marks": "",
+   "raw": "castelvetrano olives $9"
+  },
+  {
+   "section": "snacks",
+   "name": "lime leaf pistachios",
+   "description": "",
+   "price": "$10",
+   "marks": "",
+   "raw": "lime leaf pistachios $10"
+  },
+  {
+   "section": "apps",
+   "name": "asparagus",
+   "description": "almond aioli + horseradish",
+   "price": "$16",
+   "marks": "",
+   "raw": "asparagus $16 almond aioli + horseradish"
+  },
+  {
+   "section": "apps",
+   "name": "artichoke",
+   "description": "with kumquat bagna cauda",
+   "price": "$24",
+   "marks": "",
+   "raw": "artichoke $24 with kumquat bagna cauda"
+  },
+  {
+   "section": "apps",
+   "name": "marinated butter beans",
+   "description": "maitake, hoja santa, coriander",
+   "price": "$19",
+   "marks": "",
+   "raw": "marinated butter beans $19 maitake, hoja santa, coriander"
+  },
+  {
+   "section": "apps",
+   "name": "cucumbers",
+   "description": "brilliant melon, sesame, rosewater labneh",
+   "price": "$19",
+   "marks": "",
+   "raw": "cucumbers $19 brilliant melon, sesame, rosewater labneh"
+  },
+  {
+   "section": "apps",
+   "name": "little gem lettuce",
+   "description": "pistachios, sugar snap peas, grape leaf vinaigrette",
+   "price": "$22",
+   "marks": "",
+   "raw": "little gem lettuce $22 pistachios, sugar snap peas, grape leaf vinaigrette"
+  },
+  {
+   "section": "apps",
+   "name": "heirloom tomatoes",
+   "description": "shallot-infused crème fraîche, fig leaf",
+   "price": "$20",
+   "marks": "",
+   "raw": "heirloom tomatoes $20 shallot-infused crème fraîche, fig leaf"
+  },
+  {
+   "section": "apps",
+   "name": "fried cauliflower",
+   "description": "with caper yogurt",
+   "price": "$22",
+   "marks": "",
+   "raw": "fried cauliflower $22 with caper yogurt"
+  },
+  {
+   "section": "apps",
+   "name": "phyllo pies",
+   "description": "lemony chicken + pine nuts",
+   "price": "$18",
+   "marks": "",
+   "raw": "phyllo pies $18 lemony chicken + pine nuts"
+  },
+  {
+   "section": "mains",
+   "name": "eggplant",
+   "description": "charred onion, roasted grapes + sunflower seed",
+   "price": "$28",
+   "marks": "",
+   "raw": "eggplant $28 charred onion, roasted grapes + sunflower seed"
+  },
+  {
+   "section": "mains",
+   "name": "cabbage \"steak\"",
+   "description": "layered with greens, herbs + preserved lemon",
+   "price": "$36",
+   "marks": "",
+   "raw": "cabbage \"steak\" $36 layered with greens, herbs + preserved lemon"
+  },
+  {
+   "section": "mains",
+   "name": "shrimp",
+   "description": "whey-braised sweet corn + tarragon",
+   "price": "$32",
+   "marks": "",
+   "raw": "shrimp $32 whey-braised sweet corn + tarragon"
+  },
+  {
+   "section": "mains",
+   "name": "pan-roasted salmon",
+   "description": "black lentils with tomato, sumac + dried mint",
+   "price": "$46",
+   "marks": "",
+   "raw": "pan-roasted salmon $46 black lentils with tomato, sumac + dried mint"
+  },
+  {
+   "section": "mains",
+   "name": "braised chicken leg",
+   "description": "roasted summer squash, frisée, hawaij jus",
+   "price": "$33",
+   "marks": "",
+   "raw": "braised chicken leg $33 roasted summer squash, frisée, hawaij jus"
+  },
+  {
+   "section": "mains",
+   "name": "autonomy farms steak",
+   "description": "jimmy nardellos, salsa verde, anchovy",
+   "price": "$62",
+   "marks": "",
+   "raw": "autonomy farms steak $62 jimmy nardellos, salsa verde, anchovy"
+  },
+  {
+   "section": "bread",
+   "name": "malawach flaky bread",
+   "description": "",
+   "price": "$15",
+   "marks": "",
+   "raw": "malawach flaky bread $15"
+  },
+  {
+   "section": "bread",
+   "name": "seeded barbari bread",
+   "description": "bub + grandma's",
+   "price": "$7",
+   "marks": "",
+   "raw": "seeded barbari bread $7 bub + grandma's"
+  },
+  {
+   "section": "spreads",
+   "name": "house labneh",
+   "description": "",
+   "price": "$9",
+   "marks": "",
+   "raw": "house labneh $9"
+  },
+  {
+   "section": "spreads",
+   "name": "tahini",
+   "description": "",
+   "price": "$8",
+   "marks": "",
+   "raw": "tahini $8"
+  },
+  {
+   "section": "spreads",
+   "name": "green olive tahini",
+   "description": "with calabrian chile",
+   "price": "$13",
+   "marks": "",
+   "raw": "green olive tahini $13 with calabrian chile"
+  },
+  {
+   "section": "spreads",
+   "name": "marinated feta",
+   "description": "dates, white onion, perilla leaf",
+   "price": "$18",
+   "marks": "",
+   "raw": "marinated feta $18 dates, white onion, perilla leaf"
+  },
+  {
+   "section": "spreads",
+   "name": "green zhoug",
+   "description": "",
+   "price": "$4",
+   "marks": "",
+   "raw": "green zhoug $4"
+  },
+  {
+   "section": "spreads",
+   "name": "red zhoug",
+   "description": "",
+   "price": "$4",
+   "marks": "",
+   "raw": "red zhoug $4"
+  },
+  {
+   "section": "crispy rice",
+   "name": "tahdig",
+   "description": "persian-style rice with currants, pumpkin seeds + egg yolk",
+   "price": "$25",
+   "marks": "",
+   "raw": "tahdig $25 persian-style rice with currants, pumpkin seeds + egg yolk"
+  },
+  {
+   "section": "sides",
+   "name": "crispy potatoes",
+   "description": "kashmiri chile, green garlic + dill",
+   "price": "$16",
+   "marks": "",
+   "raw": "crispy potatoes $16 kashmiri chile, green garlic + dill"
+  },
+  {
+   "section": "sides",
+   "name": "moroccan-spiced carrots",
+   "description": "cilantro + ginger",
+   "price": "$16",
+   "marks": "",
+   "raw": "moroccan-spiced carrots $16 cilantro + ginger"
+  },
+  {
+   "section": "sides",
+   "name": "stewed cranberry beans",
+   "description": "toasted chile",
+   "price": "$13",
+   "marks": "",
+   "raw": "stewed cranberry beans $13 toasted chile"
+  },
+  {
+   "section": "sides",
+   "name": "broccolini",
+   "description": "roasted tomato-sesame romesco",
+   "price": "$16",
+   "marks": "",
+   "raw": "broccolini $16 roasted tomato-sesame romesco"
+  }
+ ]
+}

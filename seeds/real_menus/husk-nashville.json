@@ -1,0 +1,172 @@
+{
+ "name": "Husk Nashville",
+ "city": "Nashville",
+ "state": "TN",
+ "cuisine": "Southern",
+ "resy_url": "https://resy.com/cities/bna/husk-nashville",
+ "source_url": "https://husknashville.com/wp-content/uploads/2026/12/Supper-12.08.26.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "Chilled",
+   "name": "ALABAMA SHRIMP",
+   "description": "Tumeric, Coconut, Radish, Orange",
+   "price": "21",
+   "marks": "",
+   "raw": "A L A B A M A S H R I M P, Tumeric, Coconut, Radish, Orange - 21"
+  },
+  {
+   "section": "Chilled",
+   "name": "BEEF TARTARE",
+   "description": "Savoy Cabbage, Chili, Burnt Garlic, Oregano",
+   "price": "19",
+   "marks": "*",
+   "raw": "B E E F TA R TA R E *, Savoy Cabbage, Chili, Burnt Garlic, Oregano - 19"
+  },
+  {
+   "section": "Chilled",
+   "name": "MURDER POINT OYSTERS",
+   "description": "Butternut Squash Nuoc Cham",
+   "price": "28",
+   "marks": "*",
+   "raw": "M U R D E R P O I N T OY S T E R S *, Butternut Squash Nuoc Cham - 28"
+  },
+  {
+   "section": "First",
+   "name": "PIMENTO CHEESE",
+   "description": "Candied Collard Greens, Benne Seed Wafer, Lemon",
+   "price": "17",
+   "marks": "",
+   "raw": "PIMENTO CHEE S E , Candied Collard Greens, Benne Seed Wafer, Lemon - 17"
+  },
+  {
+   "section": "First",
+   "name": "AUTUMN LETTUCES",
+   "description": "Black Walnut, Honeycrisp Apple, Blue Cheese, Toasted Rye",
+   "price": "19",
+   "marks": "",
+   "raw": "AUTUMN LETTU C E S, Black Walnut, Honeycrisp Apple, Blue Cheese, Toasted Rye - 19"
+  },
+  {
+   "section": "First",
+   "name": "BENTON’S COUNTRY HAM",
+   "description": "Bay Leaf Mayo, Salt & Vinegar Potato",
+   "price": "23",
+   "marks": "",
+   "raw": "BENTON’S COU N T R Y H A M, Bay Leaf Mayo, Salt & Vinegar Potato- 23"
+  },
+  {
+   "section": "First",
+   "name": "FRIED CAROLINA GOLD RICE",
+   "description": "Pork Belly, Pepper Jelly, Carolina BBQ",
+   "price": "20",
+   "marks": "",
+   "raw": "FRIED CAROLIN A G O L D R I C E , Pork Belly, Pepper Jelly, Carolina BBQ - 20"
+  },
+  {
+   "section": "First",
+   "name": "NEW POTATO",
+   "description": "Fermented Chili Ranch, Bread & Butter Green Tomato, Trout Roe, Dill",
+   "price": "21",
+   "marks": "",
+   "raw": "NEW POTATO, Fermented Chili Ranch, Bread & Butter Green Tomato, Trout Roe, Dill - 21"
+  },
+  {
+   "section": "First",
+   "name": "MURDER POINT OYSTERS",
+   "description": "‘Nduja Butter, Lime",
+   "price": "29",
+   "marks": "",
+   "raw": "M U RDER P O INT OY S T E RS, ‘Nduja Butter, Lime - 29"
+  },
+  {
+   "section": "Supper",
+   "name": "SHRIMP & GRITS",
+   "description": "Green Gumbo, Jalapeño, Kale, Benne",
+   "price": "38",
+   "marks": "",
+   "raw": "S H R I M P & G R I T S, Green Gumbo, Jalapeño, Kale, Benne - 38"
+  },
+  {
+   "section": "Supper",
+   "name": "MISSISSIPPI CATFISH",
+   "description": "Carolina Gold Rice, Spaghetti Squash, Peanut, Green Tomato Harissa",
+   "price": "44",
+   "marks": "",
+   "raw": "MISSISSIPPI CAT F I S H, Carolina Gold Rice, Spaghetti Squash, Peanut, Green Tomato Harissa - 44"
+  },
+  {
+   "section": "Supper",
+   "name": "JOYCE FARMS CHICKEN BREAST",
+   "description": "Cabbage, Conch Peas, Hazelnut, Miso",
+   "price": "40",
+   "marks": "",
+   "raw": "J OYC E FA R M S C H I C K E N B R E A S T, Cabbage, Conch Peas, Hazelnut, Miso - 40"
+  },
+  {
+   "section": "Supper",
+   "name": "HERITAGE PORK",
+   "description": "Sweet Potato, Shitake, Sarsaparilla",
+   "price": "43",
+   "marks": "*",
+   "raw": "H E R I TA G E P O R K*, Sweet Potato, Shitake, Sarsaparilla - 43"
+  },
+  {
+   "section": "Supper",
+   "name": "BEAR CREEK STRIP STEAK",
+   "description": "Delicata, Salsa Macha, Smoked Pumpkin",
+   "price": "55",
+   "marks": "*",
+   "raw": "B E A R C R E E K S T R I P S T E A K*, Delicata, Salsa Macha, Smoked Pumpkin - 55"
+  },
+  {
+   "section": "Supper",
+   "name": "BEAR CREEK DRY-AGED RIBEYE",
+   "description": "Party Butter",
+   "price": "MKT",
+   "marks": "*",
+   "raw": "B E A R C R E E K D R Y-A G E D R I B E Y E *, Party Butter - MKT"
+  },
+  {
+   "section": "Share",
+   "name": "BUTTERMILK CHEDDAR BISCUITS",
+   "description": "",
+   "price": "8",
+   "marks": "",
+   "raw": "BUTTERMILK CHEDDAR BISCUITS - 8"
+  },
+  {
+   "section": "Share",
+   "name": "HERITAGE CORNBREAD",
+   "description": "",
+   "price": "12",
+   "marks": "",
+   "raw": "H E R I TA G E C O R N B R E A D - 12"
+  },
+  {
+   "section": "Share",
+   "name": "A PLATE OF SOUTHERN VEGETABLES",
+   "description": "",
+   "price": "30",
+   "marks": "",
+   "raw": "A P L AT E O F S O U T H E R N V E G E TA B L E S - 3 0"
+  },
+  {
+   "section": "Share",
+   "name": "BUTTERBEANS, CHOW CHOW",
+   "description": "",
+   "price": "12",
+   "marks": "",
+   "raw": "B U T T E R B E A N S, C H O W C H O W - 12"
+  },
+  {
+   "section": "Chef Tasting Menu",
+   "name": "SEVEN COURSES",
+   "description": "Full Table Participation Required, No Substitutions",
+   "price": "125",
+   "marks": "*",
+   "raw": "S E V E N C O U R S E S, Full Table Participation Required, No Substitutions - 1 2 5"
+  }
+ ]
+}

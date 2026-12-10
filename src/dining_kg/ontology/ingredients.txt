@@ -1,0 +1,252 @@
+# Ingredient knowledge graph (source of truth for the deterministic layer).
+# Columns:  id | is_a (parent ids) | allergens | made_of (component ids) | diet tag | surface forms
+# - allergens are inherited through is_a and made_of edges (transitive closure, see ontology.py)
+# - diet tag: M = meat, H = other animal product that is not an allergen (honey); seafood,
+#   dairy and egg are derived from allergens
+# - first surface form is the display name
+# Allergen set = EU-14 (superset of the US "Big 9").
+
+# ---- abstract classes -------------------------------------------------------
+dairy | | milk | | | dairy
+cheese | dairy | | | | cheese, queso
+tree_nut_any | | tree_nut | | | nuts, tree nuts, mixed nuts
+gluten_grain | | gluten | | | wheat, gluten
+fish_any | | fish | | | fish, white fish
+shellfish_any | | crustacean | | | shellfish
+soy_product | | soy | | | soy, soya, soy protein
+meat_any | | | | M | meat
+
+# ---- dairy -------------------------------------------------------------------
+milk | dairy | | | | milk, whole milk
+cream | dairy | | | | cream, heavy cream, whipped cream, crema
+butter | dairy | | | | butter, brown butter
+ghee | butter | | | | ghee, clarified butter
+buttermilk | dairy | | | | buttermilk
+yogurt | dairy | | | | yogurt, yoghurt, greek yogurt
+labneh | yogurt | | | | labneh
+sour_cream | dairy | | | | sour cream
+creme_fraiche | dairy | | | | creme fraiche
+cream_cheese | cheese | | | | cream cheese
+parmesan | cheese | | | | parmesan, parmigiano
+pecorino | cheese | | | | pecorino, pecorino romano
+mozzarella | cheese | | | | mozzarella, fresh mozzarella
+burrata | cheese | | | | burrata
+ricotta | cheese | | | | ricotta
+mascarpone | cheese | | | | mascarpone
+feta | cheese | | | | feta, feta cheese
+cheddar | cheese | | | | cheddar, cheddar cheese
+gruyere | cheese | | | | gruyere, swiss cheese
+goat_cheese | cheese | | | | goat cheese, chevre
+blue_cheese | cheese | | | | blue cheese, gorgonzola
+paneer | cheese | | | | paneer
+cotija | cheese | | | | cotija, queso fresco
+halloumi | cheese | | | | halloumi
+milk_chocolate | dairy | | chocolate | | milk chocolate
+ice_cream | | | milk, cream, egg | | ice cream, gelato
+custard | | | egg, milk | | custard, pastry cream
+
+# ---- egg ---------------------------------------------------------------------
+egg | | egg | | | egg, eggs, fried egg, poached egg, egg yolk, soft egg
+
+# ---- gluten ------------------------------------------------------------------
+flour | gluten_grain | | | | flour, wheat flour, batter
+bread | gluten_grain | | | | bread, toast, baguette, sourdough, bun, english muffin, rye bread
+croutons | bread | | | | croutons
+brioche | bread | | egg, butter | | brioche, brioche bun
+breadcrumbs | bread | | | | breadcrumbs, panko, bread crumbs
+pasta | gluten_grain | | | | pasta, spaghetti, linguine, penne, rigatoni, fettuccine, macaroni, lasagna sheets
+egg_noodle | gluten_grain | | egg | | egg noodles
+wheat_noodle | gluten_grain | | | | wheat noodles, ramen noodles, udon, noodles
+flour_tortilla | gluten_grain | | | | flour tortilla
+pita | bread | | | | pita, pita bread, flatbread
+naan | bread | | yogurt | | naan
+pizza_dough | gluten_grain | | | | pizza dough, pizza crust
+dumpling_wrapper | gluten_grain | | | | dumpling wrapper, wonton wrapper
+phyllo | gluten_grain | | | | phyllo, filo, phyllo pastry
+pastry | gluten_grain | | butter | | pastry, puff pastry, pie crust, shortcrust
+sponge | gluten_grain | | egg | | sponge cake, ladyfingers
+graham | gluten_grain | | butter | | graham cracker crust, graham cracker
+bulgur | gluten_grain | | | | bulgur, cracked wheat
+couscous | gluten_grain | | | | couscous
+seitan | gluten_grain | | | | seitan
+barley | gluten_grain | | | | barley
+beer | gluten_grain | | | | beer, beer batter
+granola | gluten_grain | | almond, honey | | granola
+
+# ---- tree nuts / peanut ------------------------------------------------------
+almond | tree_nut_any | | | | almond, almonds
+walnut | tree_nut_any | | | | walnut, walnuts
+pecan | tree_nut_any | | | | pecan, pecans
+cashew | tree_nut_any | | | | cashew, cashews
+pistachio | tree_nut_any | | | | pistachio, pistachios
+hazelnut | tree_nut_any | | | | hazelnut, hazelnuts
+pine_nut | tree_nut_any | | | | pine nuts, pine nut
+macadamia | tree_nut_any | | | | macadamia
+peanut | | peanut | | | peanut, peanuts, crushed peanuts
+peanut_butter | peanut | | | | peanut butter
+
+# ---- soy ---------------------------------------------------------------------
+tofu | soy_product | | | | tofu, bean curd
+tempeh | soy_product | | | | tempeh
+edamame | soy_product | | | | edamame
+miso | soy_product | | | | miso, miso paste
+soy_sauce | soy_product, gluten_grain | | | | soy sauce, shoyu
+tamari | soy_product | | | | tamari
+bean_paste | soy_product, gluten_grain | | | | fermented bean paste, chili bean paste
+plant_patty | soy_product | | | | plant-based patty, veggie patty
+
+# ---- fish --------------------------------------------------------------------
+salmon | fish_any | | | | salmon, smoked salmon
+tuna | fish_any | | | | tuna, ahi tuna, ahi
+cod | fish_any | | | | cod
+sea_bass | fish_any | | | | sea bass, branzino
+halibut | fish_any | | | | halibut
+sole | fish_any | | | | sole
+trout | fish_any | | | | trout
+mackerel | fish_any | | | | mackerel
+sardine | fish_any | | | | sardines, sardine
+eel | fish_any | | | | eel, unagi
+anchovy | fish_any | | | | anchovy, anchovies
+bonito | fish_any | | | | bonito flakes, bonito, katsuobushi
+caviar | fish_any | | | | caviar, roe
+fish_sauce | fish_any | | | | fish sauce
+worcestershire | | | anchovy | | worcestershire, worcestershire sauce
+
+# ---- crustaceans / molluscs --------------------------------------------------
+shrimp | shellfish_any | | | | shrimp, prawns, prawn
+crab | shellfish_any | | | | crab, crab meat, lump crab
+lobster | shellfish_any | | | | lobster
+crawfish | shellfish_any | | | | crawfish, crayfish
+shrimp_paste | shrimp | | | | shrimp paste
+clam | | mollusc | | | clams, clam
+mussel | | mollusc | | | mussels, mussel
+oyster | | mollusc | | | oysters, oyster
+scallop | | mollusc | | | scallops, scallop
+squid | | mollusc | | | squid, calamari
+octopus | | mollusc | | | octopus
+oyster_sauce | | | oyster | | oyster sauce
+
+# ---- sesame / celery / mustard / lupin / sulfite -----------------------------
+sesame_seed | | sesame | | | sesame seeds, sesame
+sesame_oil | | sesame | | | sesame oil
+tahini | | sesame | | | tahini, sesame paste
+celery | | celery | | | celery
+celeriac | | celery | | | celeriac, celery root
+mustard | | mustard | | | mustard
+dijon | mustard | | | | dijon, dijon mustard
+lupin | | lupin | | | lupin flour, lupin
+wine_white | | sulfite | | | white wine
+wine_red | | sulfite | | | red wine
+marsala | | sulfite | | | marsala
+vinegar | | sulfite | | | vinegar, balsamic, balsamic vinegar, mignonette
+dried_fruit | | sulfite | | | dried apricots, raisins, dried fruit
+
+# ---- compound sauces and preparations (allergens come from made_of) ----------
+pesto | | | basil, pine_nut, parmesan, olive_oil, garlic | | pesto, basil pesto
+mayonnaise | | | egg | | mayonnaise, mayo
+aioli | mayonnaise | | garlic | | aioli, garlic aioli
+caesar_dressing | | | anchovy, egg, parmesan, garlic, lemon | | caesar dressing
+bechamel | | | butter, flour, milk | | bechamel, white sauce
+hollandaise | | | egg, butter, lemon | | hollandaise
+bearnaise | | | egg, butter | | bearnaise
+hummus | | | chickpea, tahini, lemon, garlic | | hummus
+tzatziki | | | yogurt, cucumber, garlic | | tzatziki
+tartar_sauce | mayonnaise | | pickle | | tartar sauce
+coleslaw | | | cabbage, mayonnaise | | coleslaw, slaw
+bbq_sauce | | | tomato, vinegar, worcestershire, mustard | | bbq sauce, barbecue sauce
+ranch | | | buttermilk, mayonnaise | | ranch, ranch dressing
+kimchi | | | cabbage, fish_sauce, chili | | kimchi
+gochujang | soy_product, gluten_grain | | chili | | gochujang
+hoisin | soy_product, gluten_grain | | | | hoisin, hoisin sauce
+teriyaki | | | soy_sauce, sugar | | teriyaki, teriyaki sauce, teriyaki glaze
+ponzu | | | soy_sauce, bonito, lemon | | ponzu
+peanut_sauce | | | peanut, soy_sauce, coconut_milk | | peanut sauce, satay sauce
+mole | | | chili, almond, sesame_seed, chocolate | | mole, mole sauce
+romesco | | | almond, bell_pepper, bread | | romesco
+curry_paste | | | shrimp_paste, lemongrass, chili | | curry paste, thai curry paste
+dashi | | | bonito, seaweed | | dashi, dashi broth
+tempura_batter | | | flour, egg | | tempura batter, tempura
+frangipane | | | almond, butter, egg, flour | | frangipane
+gianduja | | | hazelnut, milk_chocolate | | gianduja, chocolate hazelnut spread
+
+# ---- meat --------------------------------------------------------------------
+chicken | meat_any | | | | chicken, chicken breast, chicken thigh
+beef | meat_any | | | | beef, steak, ground beef, short rib, brisket, beef patty
+veal | meat_any | | | | veal
+pork | meat_any | | | | pork, pork belly, pulled pork, ham, ground pork
+bacon | pork | | | | bacon, smoked bacon
+prosciutto | pork | | | | prosciutto
+chorizo | pork | | | | chorizo
+sausage | pork | | | | sausage
+lamb | meat_any | | | | lamb, ground lamb
+duck | meat_any | | | | duck, duck leg
+turkey | meat_any | | | | turkey
+
+# ---- neutral plants and pantry -----------------------------------------------
+honey | | | | H | honey
+rice | | | | | rice, steamed rice, jasmine rice, sushi rice, basmati rice, rice paper, toasted rice
+rice_noodle | | | | | rice noodles, rice noodle, glass noodles
+corn_tortilla | | | | | corn tortilla, corn tortillas, tortilla chips, chips
+corn | | | | | corn, sweet corn, grits, hominy
+potato | | | | | potato, potatoes, fries, french fries, mashed potatoes
+sweet_potato | | | | | sweet potato
+quinoa | | | | | quinoa
+chickpea | | | | | chickpeas, chickpea, garbanzo
+lentil | | | | | lentils, lentil
+black_bean | | | | | black beans, beans, white beans
+peas | | | | | peas, green peas
+green_bean | | | | | green beans
+tomato | | | | | tomato, tomatoes, tomato sauce, marinara, san marzano tomatoes
+salsa | | | tomato, onion, chili | | salsa, salsa verde, pico de gallo
+guacamole | | | avocado, lime, onion, cilantro | | guacamole
+onion | | | | | onion, onions, red onion, shallot, shallots, caramelized onions
+garlic | | | | | garlic, roasted garlic, garlic sauce
+ginger | | | | | ginger
+scallion | | | | | scallions, scallion, green onion
+basil | | | | | basil, thai basil
+cilantro | | | | | cilantro, coriander
+parsley | | | | | parsley
+mint | | | | | mint
+dill | | | | | dill
+thyme | | | | | thyme
+sage | | | | | sage
+oregano | | | | | oregano
+lemongrass | | | | | lemongrass
+lime | | | | | lime
+lemon | | | | | lemon, lemon juice
+avocado | | | | | avocado
+chili | | | | | chili, chile, chilies, jalapeno, hot sauce, chili oil, poblano
+bell_pepper | | | | | bell pepper, peppers, red pepper, roasted peppers
+mushroom | | | | | mushrooms, mushroom, shiitake
+truffle | | | | | truffle, black truffle
+spinach | | | | | spinach
+kale | | | | | kale
+lettuce | | | | | lettuce, romaine, mixed greens, frisee
+arugula | | | | | arugula
+cabbage | | | | | cabbage, napa cabbage, sauerkraut
+eggplant | | | | | eggplant, aubergine
+zucchini | | | | | zucchini
+cauliflower | | | | | cauliflower
+broccoli | | | | | broccoli
+carrot | | | | | carrot, carrots, pickled carrot
+cucumber | | | | | cucumber
+bean_sprout | | | | | bean sprouts
+pickle | | | | | pickles, pickle, capers, pickled vegetables
+olive | | | | | olives, kalamata olives
+olive_oil | | | | | olive oil, extra virgin olive oil
+coconut_milk | | | | | coconut milk, coconut cream
+tamarind | | | | | tamarind
+seaweed | | | | | seaweed, nori, wakame, kombu
+papaya | | | | | green papaya, papaya
+pineapple | | | | | pineapple
+mango | | | | | mango
+apple | | | | | apple, apples
+banana | | | | | banana
+berries | | | | | berries, strawberries, blueberries, acai
+sugar | | | | | sugar, caramel, maple syrup, syrup
+chocolate | | | | | dark chocolate, chocolate, cocoa
+coffee | | | | | coffee, espresso
+vanilla | | | | | vanilla
+cinnamon | | | | | cinnamon
+saffron | | | | | saffron
+spices | | | | | spices, garam masala, cumin, black pepper, sea salt, sumac, paprika

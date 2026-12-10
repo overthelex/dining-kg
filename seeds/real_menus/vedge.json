@@ -1,0 +1,140 @@
+{
+ "name": "Vedge",
+ "city": "Philadelphia",
+ "state": "PA",
+ "cuisine": "Vegan",
+ "resy_url": "https://resy.com/cities/philadelphia-pa/venues/vedge",
+ "source_url": "https://www.vedgerestaurant.com/dinner",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "AUTUMN 2026",
+   "name": "smoked mushroom carpaccio",
+   "description": "fennel piperade, burnt rosemary, long hot mustard",
+   "price": "16",
+   "marks": "",
+   "raw": "smoked mushroom carpaccio, fennel piperade, burnt rosemary, long hot mustard 16"
+  },
+  {
+   "section": "AUTUMN 2026",
+   "name": "stuffed avocado",
+   "description": "pickled cauliflower, crispy rice, pecan romesco, black salt",
+   "price": "17",
+   "marks": "",
+   "raw": "stuffed avocado , pickled cauliflower, crispy rice, pecan romesco, black salt 17"
+  },
+  {
+   "section": "AUTUMN 2026",
+   "name": "rutabaga fondue",
+   "description": "today’s soft pretzel, yesterday’s pickles",
+   "price": "18",
+   "marks": "",
+   "raw": "rutabaga fondue, today’s soft pretzel, yesterday’s pickles 18"
+  },
+  {
+   "section": "AUTUMN 2026",
+   "name": "applewood smoked tofu",
+   "description": "smørrebrød, house rugbrød, cucumber, dill, pickled mustard",
+   "price": "18",
+   "marks": "",
+   "raw": "applewood smoked tofu , smørrebrød, house rugbrød, cucumber, dill, pickled mustard 18"
+  },
+  {
+   "section": "AUTUMN 2026",
+   "name": "charred delicata squash",
+   "description": "crisp hominy fritters, poblano, refried quinoa, roasted chile broth",
+   "price": "22",
+   "marks": "",
+   "raw": "charred delicata squash , crisp hominy fritters, poblano, refried quinoa, roasted chile broth 22"
+  },
+  {
+   "section": "AUTUMN 2026",
+   "name": "spicy dan dan noodles",
+   "description": "black vinegar glazed trumpet mushrooms, pickled chile, mala pepper",
+   "price": "23",
+   "marks": "",
+   "raw": "spicy dan dan noodles , black vinegar glazed trumpet mushrooms, pickled chile, mala pepper 23"
+  },
+  {
+   "section": "AUTUMN 2026",
+   "name": "campfire carrot",
+   "description": "bbq black lentils, smoked carrot mustard, carrot kraut",
+   "price": "24",
+   "marks": "",
+   "raw": "campfire carrot , bbq black lentils, smoked carrot mustard, carrot kraut 24"
+  },
+  {
+   "section": "AUTUMN 2026",
+   "name": "glazed maitake mushroom",
+   "description": "fregola, sunchoke cream, melted leeks, grilled celery, sunflower crunch",
+   "price": "25",
+   "marks": "",
+   "raw": "glazed maitake mushroom, fregola, sunchoke cream, melted leeks, grilled celery, sunflower crunch 25"
+  },
+  {
+   "section": "AUTUMN 2026",
+   "name": "eggplant braciole",
+   "description": "spinach salsa verde, piquillo pepper, black olive bagna cauda",
+   "price": "26",
+   "marks": "",
+   "raw": "eggplant braciole , spinach salsa verde, piquillo pepper, black olive bagna cauda 26"
+  },
+  {
+   "section": "AUTUMN 2026",
+   "name": "grilled tofu",
+   "description": "charred broccoli, dirty rice, grilled celery, horseradish, broccoli stem chow chow, tabasco",
+   "price": "26",
+   "marks": "",
+   "raw": "grilled tofu , charred broccoli, dirty rice, grilled celery, horseradish, broccoli stem chow chow, tabasco 26"
+  },
+  {
+   "section": "Dessert",
+   "name": "CRANBERRY POSSET",
+   "description": "rosemary-whiskey whipped caramel,",
+   "price": "14",
+   "marks": "",
+   "raw": "14 CRANBERRY POSSET rosemary-whiskey whipped caramel,"
+  },
+  {
+   "section": "Dessert",
+   "name": "PINK LADY CHEESECAKE",
+   "description": "cider apples, black walnut, sarsaparilla whip",
+   "price": "15",
+   "marks": "",
+   "raw": "15 PINK LADY CHEESECAKE cider apples, black walnut, sarsaparilla whip"
+  },
+  {
+   "section": "Dessert",
+   "name": "PECAN NASHI PEAR TART",
+   "description": "mulled wine, pomander ice cream",
+   "price": "14",
+   "marks": "",
+   "raw": "14 PECAN NASHI PEAR TART mulled wine, pomander ice cream"
+  },
+  {
+   "section": "Dessert",
+   "name": "STICKY TOFFEE PUDDING",
+   "description": "golden milk ice cream, hobnob bits",
+   "price": "14",
+   "marks": "",
+   "raw": "14 STICKY TOFFEE PUDDING golden milk ice cream, hobnob bits"
+  },
+  {
+   "section": "Dessert",
+   "name": "HOUSE MADE ICE CREAM & SORBET",
+   "description": "assorted flavors",
+   "price": "9",
+   "marks": "",
+   "raw": "9 HOUSE MADE ICE CREAM & SORBET assorted flavors"
+  },
+  {
+   "section": "Dessert",
+   "name": "FLIGHT OF DARK CHOCOLATES",
+   "description": "curated small-batch bean-to-bar dark chocolates",
+   "price": "12",
+   "marks": "",
+   "raw": "12 FLIGHT OF DARK CHOCOLATES curated small-batch bean-to-bar dark chocolates"
+  }
+ ]
+}

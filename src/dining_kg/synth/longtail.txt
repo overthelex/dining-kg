@@ -1,0 +1,151 @@
+# GENERATOR-ONLY long tail. The deterministic parser must never read this file:
+# it simulates what the lexicon and gazetteer do not know yet, so that the
+# benchmark measures the escalation path (LLM) honestly.
+
+[surface]
+# held-out surface form | ingredient id
+parmigiano reggiano | parmesan
+grana padano | parmesan
+reggiano | parmesan
+fior di latte | mozzarella
+stracciatella | burrata
+queso oaxaca | cheese
+manchego | cheese
+comte | gruyere
+emmental | gruyere
+roquefort | blue_cheese
+chèvre frais | goat_cheese
+crème anglaise | custard
+beurre noisette | butter
+dulce de leche | milk
+kefir | yogurt
+guanciale | bacon
+pancetta | bacon
+lardons | bacon
+jamón serrano | prosciutto
+nduja | sausage
+wagyu | beef
+ribeye | beef
+carnitas | pork
+char siu | pork
+gambas | shrimp
+camarones | shrimp
+ebi | shrimp
+langoustine | lobster
+dungeness | crab
+vongole | clam
+cozze | mussel
+hotate | scallop
+pulpo | octopus
+polpo | octopus
+hamachi | fish_any
+yellowtail | fish_any
+branzino al forno | sea_bass
+loup de mer | sea_bass
+boquerones | anchovy
+bottarga | caviar
+ikura | caviar
+tobiko | caviar
+nam pla | fish_sauce
+colatura | fish_sauce
+garum | fish_sauce
+belacan | shrimp_paste
+marcona almonds | almond
+pignoli | pine_nut
+pepitas & walnuts | walnut
+filberts | hazelnut
+pistachio dukkah | pistachio
+praline | hazelnut
+marzipan | almond
+goobers | peanut
+cacahuates | peanut
+gomasio | sesame_seed
+furikake | sesame_seed
+za'atar | sesame_seed
+tahina | tahini
+goma dare | tahini
+tamago | egg
+oeuf mollet | egg
+meringue | egg
+shoyu tare | soy_sauce
+kecap manis | soy_sauce
+doenjang | bean_paste
+yuba | tofu
+natto | soy_product
+focaccia | bread
+ciabatta | bread
+challah | brioche
+orecchiette | pasta
+pappardelle | pasta
+bucatini | pasta
+gnocchi | pasta
+soba | wheat_noodle
+farro | gluten_grain
+freekeh | gluten_grain
+semolina | flour
+roux | flour
+whole grain mustard | mustard
+moutarde | mustard
+celery salt | celery
+verjus | vinegar
+sherry reduction | wine_white
+vin jaune | wine_white
+miel | honey
+aubergine caviar | eggplant
+courgette | zucchini
+rocket | arugula
+maitake | mushroom
+ají amarillo | chili
+gochugaru | chili
+
+[dishes]
+# cuisine | name | core ingredients | optional | base price   (unknown to the gazetteer)
+italian | Vitello Tonnato | veal, tuna, mayonnaise, pickle, anchovy | arugula | 18
+italian | Cacio e Pepe | pasta, pecorino, spices | butter | 18
+italian | Linguine alle Vongole | pasta, clam, garlic, wine_white, parsley, chili | butter | 24
+italian | Panna Cotta | cream, sugar, vanilla | berries | 10
+italian | Saltimbocca | veal, prosciutto, sage, butter, wine_white | spinach | 28
+japanese | Okonomiyaki | flour, egg, cabbage, pork, mayonnaise, bonito | seaweed | 15
+japanese | Agedashi Tofu | tofu, dashi, soy_sauce, scallion | ginger | 9
+japanese | Chawanmushi | egg, dashi, shrimp, mushroom, soy_sauce | scallion | 11
+japanese | Unagi Don | eel, rice, soy_sauce, sugar | sesame_seed | 26
+japanese | Takoyaki | octopus, flour, egg, bonito, mayonnaise | scallion | 10
+mexican | Mole Poblano | chicken, mole, rice | sesame_seed | 21
+mexican | Chiles en Nogada | chili, pork, walnut, cream | parsley | 22
+mexican | Pozole Rojo | pork, corn, chili, cabbage, lime | avocado | 15
+mexican | Aguachile | shrimp, lime, chili, cucumber, onion | avocado | 18
+mexican | Tres Leches | flour, egg, milk, cream, sugar | berries | 9
+indian | Malai Kofta | paneer, potato, cashew, cream, tomato | spices | 17
+indian | Navratan Korma | cashew, cream, paneer, peas, carrot | dried_fruit | 17
+indian | Shahi Tukda | bread, milk, ghee, pistachio, saffron, sugar | almond | 9
+indian | Gulab Jamun | milk, flour, sugar, ghee | pistachio | 7
+indian | Prawn Balchao | shrimp, vinegar, chili, garlic | onion | 21
+thai | Larb Gai | chicken, fish_sauce, lime, mint, chili, rice | lettuce | 14
+thai | Pad See Ew | rice_noodle, beef, egg, soy_sauce, oyster_sauce, broccoli | chili | 16
+thai | Khao Soi | egg_noodle, chicken, coconut_milk, curry_paste, lime | pickle | 17
+thai | Bun Cha | pork, rice_noodle, fish_sauce, lettuce, mint | chili | 15
+thai | Tom Kha Gai | chicken, coconut_milk, mushroom, lemongrass, fish_sauce, lime | cilantro | 12
+chinese | Dan Dan Mian | wheat_noodle, pork, tahini, peanut, chili, soy_sauce | scallion | 13
+chinese | Japchae | rice_noodle, beef, spinach, carrot, soy_sauce, sesame_oil, sesame_seed | mushroom | 16
+chinese | Har Gow | shrimp, dumpling_wrapper | ginger | 9
+chinese | Haemul Pajeon | flour, egg, scallion, squid, shrimp, soy_sauce | chili | 17
+chinese | Zha Jiang Mian | wheat_noodle, pork, bean_paste, cucumber | scallion | 14
+french | Bouillabaisse | sea_bass, mussel, shrimp, tomato, saffron, aioli, bread | potato | 36
+french | Sole Meuniere | sole, butter, flour, lemon, parsley | potato | 38
+french | Blanquette de Veau | veal, cream, butter, flour, mushroom, carrot, egg | rice | 29
+french | Tarte Tatin | apple, butter, sugar, pastry | ice_cream | 11
+french | Salade Lyonnaise | lettuce, bacon, egg, dijon, croutons | vinegar | 15
+american | Shrimp and Grits | shrimp, corn, butter, cheddar, bacon | scallion | 21
+american | Reuben | bread, beef, gruyere, cabbage, mayonnaise | pickle | 16
+american | Waldorf Salad | apple, celery, walnut, mayonnaise, lettuce | dried_fruit | 13
+american | Oysters Rockefeller | oyster, butter, spinach, breadcrumbs, parmesan | bacon | 22
+american | Shrimp Po' Boy | shrimp, bread, flour, mayonnaise, lettuce, tomato, pickle | chili | 16
+mediterranean | Muhammara | bell_pepper, walnut, breadcrumbs, olive_oil | pita | 10
+mediterranean | Fattoush | lettuce, tomato, cucumber, pita, spices, olive_oil | mint | 12
+mediterranean | Kibbeh | bulgur, lamb, onion, pine_nut | yogurt | 13
+mediterranean | Knafeh | phyllo, cheese, butter, pistachio, sugar | cream | 10
+mediterranean | Avgolemono | chicken, egg, lemon, rice | dill | 9
+seafood | Cioppino | crab, clam, mussel, shrimp, cod, tomato, wine_white | bread | 34
+seafood | Paella de Mariscos | rice, shrimp, mussel, squid, saffron, bell_pepper, peas | lemon | 32
+seafood | Brandade | cod, potato, olive_oil, garlic, milk | bread | 15
+seafood | Lobster Thermidor | lobster, cream, egg, mustard, gruyere, butter | rice | 46

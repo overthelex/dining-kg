@@ -1,0 +1,172 @@
+{
+ "name": "The Grey",
+ "city": "Savannah",
+ "state": "GA",
+ "cuisine": "Southern",
+ "resy_url": "https://resy.com/cities/sav/the-grey-restaurant",
+ "source_url": "https://thegreyrestaurant.com/dinner/",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "SNACKS & SIDES",
+   "name": "Smoked Olives",
+   "description": "chili de arbol, orange zest",
+   "price": "8",
+   "marks": "",
+   "raw": "Smoked Olives; chili de arbol, orange zest 8"
+  },
+  {
+   "section": "SNACKS & SIDES",
+   "name": "Spiced Pecans",
+   "description": "cayenne, thyme, brown sugar",
+   "price": "8",
+   "marks": "",
+   "raw": "Spiced Pecans; cayenne, thyme, brown sugar 8"
+  },
+  {
+   "section": "SNACKS & SIDES",
+   "name": "Parker House Rolls",
+   "description": "butter, maldon",
+   "price": "8",
+   "marks": "",
+   "raw": "Parker House Rolls; butter, maldon 8"
+  },
+  {
+   "section": "SNACKS & SIDES",
+   "name": "Cornbread",
+   "description": "buttermilk, pickled habanero, maldon",
+   "price": "12",
+   "marks": "",
+   "raw": "Cornbread; buttermilk, pickled habanero, maldon 12"
+  },
+  {
+   "section": "SNACKS & SIDES",
+   "name": "Mashed Potatoes",
+   "description": "butter, garlic, thyme",
+   "price": "12",
+   "marks": "",
+   "raw": "Mashed Potatoes; butter, garlic, thyme 12"
+  },
+  {
+   "section": "SNACKS & SIDES",
+   "name": "Collard Greens",
+   "description": "potlikker, pepper vinegar",
+   "price": "8",
+   "marks": "",
+   "raw": "Collard Greens; potlikker, pepper vinegar 8"
+  },
+  {
+   "section": "SNACKS & SIDES",
+   "name": "Baked Mac & Cheese",
+   "description": "breadcrumbs, tomme, cheddar",
+   "price": "14",
+   "marks": "",
+   "raw": "Baked Mac & Cheese; breadcrumbs, tomme, cheddar 14"
+  },
+  {
+   "section": "FIRST",
+   "name": "Oysters",
+   "description": "mignonette, lemon",
+   "price": "MKT",
+   "marks": "",
+   "raw": "Oysters; mignonette, lemon MKT"
+  },
+  {
+   "section": "FIRST",
+   "name": "Tempura Cauliflower",
+   "description": "mushroom conserva, cumin and lime yogurt, chili",
+   "price": "18",
+   "marks": "",
+   "raw": "Tempura Cauliflower; mushroom conserva, cumin and lime yogurt, chili 18"
+  },
+  {
+   "section": "FIRST",
+   "name": "Lettuces",
+   "description": "arugula, anchovy vinaigrette, parmesan, fennel",
+   "price": "16",
+   "marks": "",
+   "raw": "Lettuces; arugula, anchovy vinaigrette, parmesan, fennel 16"
+  },
+  {
+   "section": "FIRST",
+   "name": "Roasted Oysters",
+   "description": "maitre d’ butter, lemon",
+   "price": "22",
+   "marks": "",
+   "raw": "Roasted Oysters; maitre d’ butter, lemon 22"
+  },
+  {
+   "section": "FIRST",
+   "name": "Tuna Crudo",
+   "description": "satsuma, persimmon, ginger",
+   "price": "22",
+   "marks": "",
+   "raw": "Tuna Crudo; satsuma, persimmon, ginger 22"
+  },
+  {
+   "section": "FIRST",
+   "name": "Wagyu Tartare",
+   "description": "ginger mustard dressing, grilled sourdough",
+   "price": "23",
+   "marks": "",
+   "raw": "Wagyu Tartare; ginger mustard dressing, grilled sourdough 23"
+  },
+  {
+   "section": "FIRST",
+   "name": "Pork Pate",
+   "description": "chow chow, spicy mayo, grilled sourdough",
+   "price": "22",
+   "marks": "",
+   "raw": "Pork Pate; chow chow, spicy mayo, grilled sourdough 22"
+  },
+  {
+   "section": "FIRST",
+   "name": "Grilled Quail",
+   "description": "kabocha squash, pine nuts, orange sauce",
+   "price": "26",
+   "marks": "",
+   "raw": "Grilled Quail; kabocha squash, pine nuts, orange sauce 26"
+  },
+  {
+   "section": "SECOND",
+   "name": "Dayboat Catch",
+   "description": "poached grouper, fumet, bok choy, potatoes",
+   "price": "38",
+   "marks": "",
+   "raw": "Dayboat Catch; poached grouper, fumet, bok choy, potatoes 38"
+  },
+  {
+   "section": "SECOND",
+   "name": "Chicken Country Captain",
+   "description": "currants, almonds, trencher",
+   "price": "40",
+   "marks": "",
+   "raw": "Chicken Country Captain; currants, almonds, trencher 40"
+  },
+  {
+   "section": "SECOND",
+   "name": "Sweet Potato",
+   "description": "pomegranate molasses, mustard greens, coconut curry",
+   "price": "38",
+   "marks": "",
+   "raw": "Sweet Potato; pomegranate molasses, mustard greens, coconut curry 38"
+  },
+  {
+   "section": "SECOND",
+   "name": "Braised Lamb Shoulder",
+   "description": "kanni sauce, mashed potatoes, mint",
+   "price": "52",
+   "marks": "",
+   "raw": "Braised Lamb Shoulder; kanni sauce, mashed potatoes, mint 52"
+  },
+  {
+   "section": "SECOND",
+   "name": "Whole Grilled Fish",
+   "description": "salsa verde, charred citrus",
+   "price": "MKT",
+   "marks": "",
+   "raw": "Whole Grilled Fish; salsa verde, charred citrus MKT"
+  }
+ ]
+}

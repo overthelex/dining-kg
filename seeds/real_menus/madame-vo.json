@@ -1,0 +1,236 @@
+{
+ "name": "Madame Vo",
+ "city": "New York",
+ "state": "NY",
+ "cuisine": "Vietnamese",
+ "resy_url": "https://resy.com/cities/ny/madame-vo-nyc",
+ "source_url": "https://www.madamevo.com/menu",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "Appetizers",
+   "name": "CHA GIO",
+   "description": "Golden fried spring rolls stuffed with a savory mix of shrimp, crab, and pork. Served with fish sauce for dipping.",
+   "price": "$15",
+   "marks": "",
+   "raw": "CHA GIO Golden fried spring rolls stuffed with a savory mix of shrimp, crab, and pork. Served with fish sauce for dipping. $15"
+  },
+  {
+   "section": "Appetizers",
+   "name": "NEM NUONG CUON",
+   "description": "Grilled pork rolls wrapped in soft rice paper with vermicelli, crisp lettuce, fresh mint, and crispy rice paper.",
+   "price": "$13",
+   "marks": "",
+   "raw": "NEM NUONG CUON Grilled pork rolls wrapped in soft rice paper with vermicelli, crisp lettuce, fresh mint, and crispy rice paper. $13"
+  },
+  {
+   "section": "Appetizers",
+   "name": "GOI CUON",
+   "description": "Summer rolls w. shrimp, vermicelli, cucumbers, lettuce and mint served with a creamy dipping sauce.",
+   "price": "$13",
+   "marks": "GF",
+   "raw": "GOI CUON *GF Summer rolls w. shrimp, vermicelli, cucumbers, lettuce and mint served with a creamy dipping sauce. $13"
+  },
+  {
+   "section": "Appetizers",
+   "name": "MADAME WINGS",
+   "description": "chicken wings glazed in a bold caramelized garlic fish sauce",
+   "price": "$18",
+   "marks": "GF",
+   "raw": "MADAME WINGS *GF chicken wings glazed in a bold caramelized garlic fish sauce $18"
+  },
+  {
+   "section": "Appetizers",
+   "name": "BANH XEO",
+   "description": "Vietnamese savory crepe with sautéed shrimp & pork belly. Served with fish sauce. Vegetarian option available upon request.",
+   "price": "$18",
+   "marks": "",
+   "raw": "BANH XEO Vietnamese savory crepe with sautéed shrimp & pork belly. Served with fish sauce. Vegetarian option available upon request. $18"
+  },
+  {
+   "section": "Appetizers",
+   "name": "BANH KHOT",
+   "description": "Crispy mini coconut-turmeric rice pancakes topped with shrimp, scallion, & crispy shallots",
+   "price": "$16",
+   "marks": "",
+   "raw": "BANH KHOT Crispy mini coconut-turmeric rice pancakes topped with shrimp, scallion, & crispy shallots $16"
+  },
+  {
+   "section": "Appetizers",
+   "name": "BANH BOT CHIEN",
+   "description": "Pan fried rice cakes with eggs & scallions topped with fried garlic, diced sausage, cilantro & Fresno chilis. Served with fish sauce.",
+   "price": "$19",
+   "marks": "",
+   "raw": "BANH BOT CHIEN Pan fried rice cakes with eggs & scallions topped with fried garlic, diced sausage, cilantro & Fresno chilis. Served with fish sauce. $19"
+  },
+  {
+   "section": "Appetizers",
+   "name": "GOI BUOI",
+   "description": "A vibrant and spicy pomelo salad tossed with shrimp, green papaya, carrots, daikon, Thai basil, mint, crispy shallots, and roasted peanuts.",
+   "price": "$18",
+   "marks": "GF",
+   "raw": "GOI BUOI*GF A vibrant and spicy pomelo salad tossed with shrimp, green papaya, carrots, daikon, Thai basil, mint, crispy shallots, and roasted peanuts. $18"
+  },
+  {
+   "section": "Appetizers",
+   "name": "GOI NGO BO",
+   "description": "Spicy Vietnamese beef and cilantro salad topped with crushed peanuts, served with sesame rice paper for scooping and sharing.",
+   "price": "$26",
+   "marks": "",
+   "raw": "GOI NGO BO Spicy Vietnamese beef and cilantro salad topped with crushed peanuts, served with sesame rice paper for scooping and sharing. $26"
+  },
+  {
+   "section": "Appetizers",
+   "name": "MUC RANG MUOI",
+   "description": "Salt toasted fried squid served with avocado sauce.",
+   "price": "$22",
+   "marks": "",
+   "raw": "MUC RANG MUOI Salt toasted fried squid served with avocado sauce. $22"
+  },
+  {
+   "section": "Appetizers",
+   "name": "CUA LOT RANG MUOI",
+   "description": "Salt toasted soft-shell crab served with avocado sauce.",
+   "price": "$28",
+   "marks": "",
+   "raw": "CUA LOT RANG MUOI Salt toasted soft-shell crab served with avocado sauce. $28"
+  },
+  {
+   "section": "Appetizers",
+   "name": "MADAME PLATTER",
+   "description": "A feast for the senses: grilled chicken, shrimp, and pork, honey-glazed pork, and crispy fried spring rolls over delicate bánh hỏi noodles. Served with rice paper for wrapping, topped with crushed peanuts, and accompanied by fish sauce.",
+   "price": "$68",
+   "marks": "",
+   "raw": "MADAME PLATTER A feast for the senses: grilled chicken, shrimp, and pork, honey-glazed pork, and crispy fried spring rolls over delicate bánh hỏi noodles. Served with rice paper for wrapping, topped with crushed peanuts, and accompanied by fish sauce. $68"
+  },
+  {
+   "section": "Noodle Dishes",
+   "name": "THE MADAME PHO",
+   "description": "Aromatic beef broth simmered for 24 hours, served w. rice noodles, sliced eye round, brisket, and beef meatballs. Garnished with fresh cilantro and onions",
+   "price": "$21",
+   "marks": "GF",
+   "raw": "THE MADAME PHO *GF Aromatic beef broth simmered for 24 hours, served w. rice noodles, sliced eye round, brisket, and beef meatballs. Garnished with fresh cilantro and onions $21"
+  },
+  {
+   "section": "Noodle Dishes",
+   "name": "PHO CHAY",
+   "description": "Savory mushroom-based broth infused with classic pho spices, served w. rice noodles and topped w. shiitake mushrooms,tofu, fresh cilantro, and scallions.",
+   "price": "$19",
+   "marks": "V",
+   "raw": "PHO CHAY *V Savory mushroom-based broth infused with classic pho spices, served w. rice noodles and topped w. shiitake mushrooms,tofu, fresh cilantro, and scallions. $19"
+  },
+  {
+   "section": "Noodle Dishes",
+   "name": "BUN BO HUE",
+   "description": "Spicy lemongrass broth served with vermicelli noodles, brisket & Vietnamese pork roll.",
+   "price": "$22",
+   "marks": "GF",
+   "raw": "BUN BO HUE *GF Spicy lemongrass broth served with vermicelli noodles, brisket & Vietnamese pork roll. $22"
+  },
+  {
+   "section": "Noodle Dishes",
+   "name": "TET NOODLES",
+   "description": "Egg noodles wok-tossed in a decadent garlic butter fish sauce, topped with succulent lump crab meat and juicy prawns. Finished with crispy fried garlic",
+   "price": "$32",
+   "marks": "",
+   "raw": "TET NOODLES Egg noodles wok-tossed in a decadent garlic butter fish sauce, topped with succulent lump crab meat and juicy prawns. Finished with crispy fried garlic $32"
+  },
+  {
+   "section": "Noodle Dishes",
+   "name": "GARLIC NOODLES",
+   "description": "Rice noodles stir fried with eggs, shrimp, scallions, and garlic.",
+   "price": "$20",
+   "marks": "",
+   "raw": "GARLIC NOODLES Rice noodles stir fried with eggs, shrimp, scallions, and garlic. $20"
+  },
+  {
+   "section": "Noodle Dishes",
+   "name": "HU TIEU CHAY",
+   "description": "Rice noodles stir fried with eggs, tofu, peppers & cilantro.",
+   "price": "$19",
+   "marks": "",
+   "raw": "HU TIEU CHAY Rice noodles stir fried with eggs, tofu, peppers & cilantro. $19"
+  },
+  {
+   "section": "Noodle Dishes",
+   "name": "VERMICELLI BOWL",
+   "description": "Vermicelli noodles, mint, cucumbers, crushed peanuts & fried shallot with choice of: grilled chicken, spicy tofu, honey glazed pork, spicy lemongrass beef, shrimp, cha gio.",
+   "price": "$20",
+   "marks": "V",
+   "raw": "VERMICELLI BOWL *V Vermicelli noodles, mint, cucumbers, crushed peanuts & fried shallot with choice of: grilled chicken, spicy tofu, honey glazed pork, spicy lemongrass beef, shrimp, cha gio. $20"
+  },
+  {
+   "section": "Rice Dishes",
+   "name": "Oxtail Fried Rice",
+   "description": "Fragrant five-spice braised oxtail, rich bone marrow, and sautéed onions, stir-fried with rice and topped with a crispy fried egg, golden shallots, and fresh cilantro",
+   "price": "$34",
+   "marks": "",
+   "raw": "Oxtail Fried Rice Fragrant five-spice braised oxtail, rich bone marrow, and sautéed onions, stir-fried with rice and topped with a crispy fried egg, golden shallots, and fresh cilantro $34"
+  },
+  {
+   "section": "Rice Dishes",
+   "name": "COM SUON NUONG",
+   "description": "Grilled pork chops served with rice, fried egg,& pickled veggies.",
+   "price": "$24",
+   "marks": "GF",
+   "raw": "COM SUON NUONG *GF Grilled pork chops served with rice, fried egg,& pickled veggies. $24"
+  },
+  {
+   "section": "Rice Dishes",
+   "name": "BO LUC LAC",
+   "description": "Sizzling seared ribeye cubes wok-tossed with scallions and served with a fried egg.",
+   "price": "$36",
+   "marks": "",
+   "raw": "BO LUC LAC Sizzling seared ribeye cubes wok-tossed with scallions and served with a fried egg. $36"
+  },
+  {
+   "section": "Rice Dishes",
+   "name": "CA TIM XAO XA OT",
+   "description": "Eggplant stir fried with lemongrass, scallions & chili sauce.",
+   "price": "$18",
+   "marks": "V",
+   "raw": "CA TIM XAO XA OT *V Eggplant stir fried with lemongrass, scallions & chili sauce. $18"
+  },
+  {
+   "section": "Rice Dishes",
+   "name": "GA XAO XA OT",
+   "description": "Chicken stir fried with lemongrass, peppers, onions, and chili sauce.",
+   "price": "$20",
+   "marks": "",
+   "raw": "GA XAO XA OT Chicken stir fried with lemongrass, peppers, onions, and chili sauce. $20"
+  },
+  {
+   "section": "Rice Dishes",
+   "name": "MAMA LY'S FRIED RICE",
+   "description": "Fried rice with shrimp, sausage, eggs, scallions & fried garlic. Vegetarian option available upon request.",
+   "price": "$19",
+   "marks": "GF",
+   "raw": "MAMA LY'S FRIED RICE *GF Fried rice with shrimp, sausage, eggs, scallions & fried garlic. Vegetarian option available upon request. $19"
+  },
+  {
+   "section": "Sides",
+   "name": "STRING BEANS IN GARLIC SAUCE",
+   "description": "",
+   "price": "$17",
+   "marks": "",
+   "raw": "STRING BEANS IN GARLIC SAUCE $17"
+  },
+  {
+   "section": "Sides",
+   "name": "FRIED EGG",
+   "description": "",
+   "price": "$5",
+   "marks": "",
+   "raw": "FRIED EGG $5"
+  },
+  {
+   "section": "Sides",
+   "name": "JASMINE RICE",
+   "description": "",
+   "price": "$4",
+   "marks": "",
+   "raw": "JASMINE RICE $4"
+  }
+ ]
+}

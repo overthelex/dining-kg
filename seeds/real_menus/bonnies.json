@@ -1,0 +1,180 @@
+{
+ "name": "Bonnie's",
+ "city": "Brooklyn",
+ "state": "NY",
+ "cuisine": "Chinese (Cantonese American)",
+ "resy_url": "https://resy.com/cities/new-york-ny/venues/bonnies",
+ "source_url": "https://www.bonniesbrooklyn.com/menu",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "一",
+   "name": "sang ho",
+   "description": "east coast oyster, ginger white peppercorn mignonette + apple",
+   "price": "$4ea",
+   "marks": "",
+   "raw": "$4ea sang ho east coast oyster, ginger white peppercorn mignonette + apple"
+  },
+  {
+   "section": "一",
+   "name": "chrysanthemum green salad",
+   "description": "chrysanthemum leaves, greens, creamy soy sesame + shallots",
+   "price": "$17",
+   "marks": "V",
+   "raw": "$17 chrysanthemum green salad (V) chrysanthemum leaves, greens, creamy soy sesame + shallots"
+  },
+  {
+   "section": "一",
+   "name": "tinned dace dip",
+   "description": "tinned dace fish, fermented black beans + ritz",
+   "price": "$9",
+   "marks": "",
+   "raw": "$9 tinned dace dip tinned dace fish, fermented black beans + ritz"
+  },
+  {
+   "section": "二",
+   "name": "dao gok",
+   "description": "chinese long beans, fermented bean curd garlic butter + yauh ja gwai",
+   "price": "$17",
+   "marks": "VT, V*",
+   "raw": "$17 dao gok (VT, V*) chinese long beans, fermented bean curd garlic butter + yauh ja gwai"
+  },
+  {
+   "section": "二",
+   "name": "lo bak go",
+   "description": "caramelized onion daikon radish cake, preserved radish + shrimp chili oil",
+   "price": "$14",
+   "marks": "VT*",
+   "raw": "$14 lo bak go (VT*) caramelized onion daikon radish cake, preserved radish + shrimp chili oil"
+  },
+  {
+   "section": "二",
+   "name": "hup to ha",
+   "description": "shrimp, candied walnuts, apple + honey kewpie mayo",
+   "price": "$21",
+   "marks": "",
+   "raw": "$21 hup to ha shrimp, candied walnuts, apple + honey kewpie mayo"
+  },
+  {
+   "section": "二",
+   "name": "jiew yeem yao yu",
+   "description": "wok salt & pepper crispy rhode island squid + chinese ranch",
+   "price": "$21",
+   "marks": "",
+   "raw": "$21 jiew yeem yao yu wok salt & pepper crispy rhode island squid + chinese ranch"
+  },
+  {
+   "section": "二",
+   "name": "wun tun",
+   "description": "shrimp + pork wontons, shacha peanut sauce + herbs",
+   "price": "$23",
+   "marks": "",
+   "raw": "$23 wun tun shrimp + pork wontons, shacha peanut sauce + herbs"
+  },
+  {
+   "section": "二",
+   "name": "cheng hao",
+   "description": "mussels, lap cheong shaoxing butter, fermented black soybeans + shoestring fries",
+   "price": "$25",
+   "marks": "",
+   "raw": "$25 cheng hao mussels, lap cheong shaoxing butter, fermented black soybeans + shoestring fries"
+  },
+  {
+   "section": "三",
+   "name": "gerng jook",
+   "description": "jasmine rice congee, soy egg, ginger, pork floss + peanut crumble",
+   "price": "$21",
+   "marks": "V*",
+   "raw": "$21 gerng jook (V*) jasmine rice congee, soy egg, ginger, pork floss + peanut crumble"
+  },
+  {
+   "section": "三",
+   "name": "naw mai fan",
+   "description": "buttered crispy sticky rice, charred eggplant, sesame + pickled veg",
+   "price": "$23",
+   "marks": "VT, V*",
+   "raw": "$23 naw mai fan (VT, V*) buttered crispy sticky rice, charred eggplant, sesame + pickled veg"
+  },
+  {
+   "section": "三",
+   "name": "italian combo fried rice",
+   "description": "fried bologna + hot capicola fried rice, lettuce, tomato, chips + peperoncini mayo",
+   "price": "$23",
+   "marks": "",
+   "raw": "$23 italian combo fried rice fried bologna + hot capicola fried rice, lettuce, tomato, chips + peperoncini mayo"
+  },
+  {
+   "section": "三",
+   "name": "x.o cheung fun",
+   "description": "seared rolled rice noodles, dried scallop-shrimp x.o sauce, cured pork, bean sprouts + chives",
+   "price": "$31",
+   "marks": "V*",
+   "raw": "$31 x.o cheung fun (V*) seared rolled rice noodles, dried scallop-shrimp x.o sauce, cured pork, bean sprouts + chives"
+  },
+  {
+   "section": "三",
+   "name": "fuyu cacio e pepe mein",
+   "description": "cacio e pepe, fermented beancurd, pecorino, black + white pepper",
+   "price": "$22",
+   "marks": "VT",
+   "raw": "$22 fuyu cacio e pepe mein (VT) cacio e pepe, fermented beancurd, pecorino, black + white pepper"
+  },
+  {
+   "section": "四",
+   "name": "cha siu bkrib sandwich",
+   "description": "cha siu glaze, steamed ribs, chinese hot mustard, b&b pickles + milk bun",
+   "price": "$29",
+   "marks": "",
+   "raw": "$29 cha siu bkrib sandwich cha siu glaze, steamed ribs, chinese hot mustard, b&b pickles + milk bun"
+  },
+  {
+   "section": "四",
+   "name": "jing yu",
+   "description": "cured and steamed local skate wing, sand ginger beurre blanc, preserved radish + savory clams",
+   "price": "$37",
+   "marks": "",
+   "raw": "$37 jing yu cured and steamed local skate wing, sand ginger beurre blanc, preserved radish + savory clams"
+  },
+  {
+   "section": "四",
+   "name": "bak cheet gai (served chilled)",
+   "description": "cold poached chicken, golden broth, jasmine rice + green chili ginger scallion",
+   "price": "$21",
+   "marks": "",
+   "raw": "$21 bak cheet gai (served chilled) cold poached chicken, golden broth, jasmine rice + green chili ginger scallion"
+  },
+  {
+   "section": "五",
+   "name": "lang jai",
+   "description": "jasmine rice",
+   "price": "$4",
+   "marks": "V",
+   "raw": "$4 lang jai (V) jasmine rice"
+  },
+  {
+   "section": "五",
+   "name": "gai tong (bowl / pot)",
+   "description": "golden chicken broth, ginger + herbs",
+   "price": "$5 / $12",
+   "marks": "",
+   "raw": "$5 / $12 gai tong (bowl / pot) golden chicken broth, ginger + herbs"
+  },
+  {
+   "section": "六",
+   "name": "chow nai sundae",
+   "description": "malted fried milk, ovaltine hot fudge, vanilla ice cream + buttered peanuts",
+   "price": "$14",
+   "marks": "VT",
+   "raw": "$14 chow nai sundae (VT) malted fried milk, ovaltine hot fudge, vanilla ice cream + buttered peanuts"
+  },
+  {
+   "section": "六",
+   "name": "fruit plate + wah mui chamoy",
+   "description": "health is wealth !!",
+   "price": "$14",
+   "marks": "V",
+   "raw": "$14 fruit plate + wah mui chamoy (V) health is wealth !!"
+  }
+ ]
+}

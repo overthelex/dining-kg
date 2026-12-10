@@ -1,0 +1,67 @@
+{
+  "models": {
+    "Mistral-Large-3": {
+      "abstain_share": 0.0,
+      "allergen_precision": 0.0,
+      "allergen_recall": 0.0,
+      "answered_share": 0.0,
+      "completion_tokens_avg": 0.0,
+      "error_share": 1.0,
+      "exact_allergen_set_share": 0.0,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "lines_with_missed_allergen_share": 0.0,
+      "meat_missed_share": 0.0,
+      "missed_examples": [],
+      "n": 24,
+      "prompt_tokens_avg": 0.0,
+      "usd_per_1000_lines": 0.0
+    },
+    "gpt-5.4-mini": {
+      "abstain_share": 0.0,
+      "allergen_precision": 0.0,
+      "allergen_recall": 0.0,
+      "answered_share": 0.0,
+      "completion_tokens_avg": 0.0,
+      "error_share": 1.0,
+      "exact_allergen_set_share": 0.0,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "lines_with_missed_allergen_share": 0.0,
+      "meat_missed_share": 0.0,
+      "missed_examples": [],
+      "n": 24,
+      "prompt_tokens_avg": 0.0,
+      "usd_per_1000_lines": 0.0
+    },
+    "gpt-oss-120b": {
+      "abstain_share": 0.0,
+      "allergen_precision": 0.0,
+      "allergen_recall": 0.0,
+      "answered_share": 0.0,
+      "completion_tokens_avg": 0.0,
+      "error_share": 1.0,
+      "exact_allergen_set_share": 0.0,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "lines_with_missed_allergen_share": 0.0,
+      "meat_missed_share": 0.0,
+      "missed_examples": [],
+      "n": 24,
+      "prompt_tokens_avg": 0.0,
+      "usd_per_1000_lines": 0.0
+    }
+  },
+  "sample": 24,
+  "sample_tags": {
+    "declared": 3,
+    "heldout_dish": 13,
+    "heldout_term": 9,
+    "name_only": 2,
+    "omitted_core": 17,
+    "typo": 3
+  }
+}

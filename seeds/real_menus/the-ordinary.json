@@ -1,0 +1,236 @@
+{
+ "name": "The Ordinary",
+ "city": "Charleston",
+ "state": "SC",
+ "cuisine": "Seafood",
+ "resy_url": "https://resy.com/cities/chs/the-ordinary",
+ "source_url": "https://eattheordinary.com/wp-content/uploads/2026/12/TO-Dinner-12926-5.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "raw bar",
+   "name": "oysters",
+   "description": "",
+   "price": "$4 ea",
+   "marks": "",
+   "raw": "oysters......$4 ea"
+  },
+  {
+   "section": "raw bar",
+   "name": "flying points, ME",
+   "description": "",
+   "price": "",
+   "marks": "*",
+   "raw": "flying points, ME*"
+  },
+  {
+   "section": "raw bar",
+   "name": "bird island blades, SC",
+   "description": "",
+   "price": "",
+   "marks": "*",
+   "raw": "bird island blades, SC*"
+  },
+  {
+   "section": "raw bar",
+   "name": "bombazines, ME",
+   "description": "",
+   "price": "",
+   "marks": "*",
+   "raw": "bombazines, ME*"
+  },
+  {
+   "section": "raw bar",
+   "name": "dressed bombazines, ME",
+   "description": "ají dulce + calamansi mignonette, trout roe",
+   "price": "$6 ea",
+   "marks": "*",
+   "raw": "dressed bombazines, ME* ají dulce + calamansi mignonette, trout roe.....$6 ea"
+  },
+  {
+   "section": "raw bar",
+   "name": "love point petite’s + caviar",
+   "description": "regiis ova “classic,” crème fraîche, lemon",
+   "price": "$9 ea",
+   "marks": "*",
+   "raw": "love point petite’s + caviar* regiis ova “classic,” crème fraîche, lemon.....$9 ea"
+  },
+  {
+   "section": "raw bar",
+   "name": "peel & eat tarvin shrimp, SC",
+   "description": "(1/2 lb)",
+   "price": "$22",
+   "marks": "",
+   "raw": "peel & eat tarvin shrimp, SC (1/2 lb).....$22"
+  },
+  {
+   "section": "raw bar",
+   "name": "stone crab claws, SC",
+   "description": "(1/2 lb)",
+   "price": "$33",
+   "marks": "",
+   "raw": "stone crab claws, SC (1/2 lb).....$33"
+  },
+  {
+   "section": "raw bar",
+   "name": "clammer dave’s littleneck clams, SC",
+   "description": "",
+   "price": "$3 ea",
+   "marks": "*",
+   "raw": "clammer dave’s littleneck clams, SC*.....$3 ea"
+  },
+  {
+   "section": "fancy seafood",
+   "name": "caviar service",
+   "description": "jimmy red corn hoe cakes, traditional accompaniments",
+   "price": "",
+   "marks": "",
+   "raw": "caviar service jimmy red corn hoe cakes, traditional accompaniments"
+  },
+  {
+   "section": "fancy seafood",
+   "name": "regiis ova \"royal,\" CA",
+   "description": "",
+   "price": "$70/30g",
+   "marks": "",
+   "raw": "regiis ova \"royal,\" CA......$70/30g"
+  },
+  {
+   "section": "fancy seafood",
+   "name": "regiis ova \"supreme,\" CA",
+   "description": "",
+   "price": "$95/30g",
+   "marks": "",
+   "raw": "regiis ova \"supreme,\" CA......$95/30g"
+  },
+  {
+   "section": "fancy seafood",
+   "name": "seafood towers",
+   "description": "a premium selection of chilled seafood & shellfish",
+   "price": "tier 1.....$85 tier 2.....$150 tier 3.....$225",
+   "marks": "",
+   "raw": "seafood towers a premium selection of chilled seafood & shellfish tier 1.....$85 tier 2.....$150 tier 3.....$225"
+  },
+  {
+   "section": "appetizers + salads + vegetables",
+   "name": "fresh baked hawaiian rolls",
+   "description": "sea salt, soft butter",
+   "price": "$8",
+   "marks": "",
+   "raw": "fresh baked hawaiian rolls sea salt, soft butter.....$8"
+  },
+  {
+   "section": "appetizers + salads + vegetables",
+   "name": "crispy oyster slider",
+   "description": "napa cabbage, jalapeño, cilantro, hawaiian roll",
+   "price": "$9",
+   "marks": "",
+   "raw": "crispy oyster slider napa cabbage, jalapeño, cilantro, hawaiian roll.....$9"
+  },
+  {
+   "section": "appetizers + salads + vegetables",
+   "name": "smoked bird island oysters",
+   "description": "old bay saltines, fresno hot sauce, crème fraîche",
+   "price": "$25",
+   "marks": "*",
+   "raw": "smoked bird island oysters* old bay saltines, fresno hot sauce, crème fraîche.....$25"
+  },
+  {
+   "section": "appetizers + salads + vegetables",
+   "name": "american red snapper tartare",
+   "description": "regiis ova “classic” caviar, fresh horseradish",
+   "price": "$29",
+   "marks": "*",
+   "raw": "american red snapper tartare* regiis ova “classic” caviar, fresh horseradish.....$29"
+  },
+  {
+   "section": "appetizers + salads + vegetables",
+   "name": "wahoo crudo",
+   "description": "tangerine, yuzu kosho, hakurei turnip",
+   "price": "$25",
+   "marks": "*",
+   "raw": "wahoo crudo* tangerine, yuzu kosho, hakurei turnip.....$25"
+  },
+  {
+   "section": "appetizers + salads + vegetables",
+   "name": "smoked swordfish pâté",
+   "description": "trout roe, dill, buttermilk-benne crackers",
+   "price": "$18",
+   "marks": "*",
+   "raw": "smoked swordfish pâté* trout roe, dill, buttermilk-benne crackers.....$18"
+  },
+  {
+   "section": "appetizers + salads + vegetables",
+   "name": "chicory salad",
+   "description": "benne seed vinaigrette, french breakfast radish, dill",
+   "price": "$20",
+   "marks": "",
+   "raw": "chicory salad benne seed vinaigrette, french breakfast radish, dill.....$20"
+  },
+  {
+   "section": "appetizers + salads + vegetables",
+   "name": "brasstown beef steak tartare",
+   "description": "fresh dug potato crisps, half sour pickles",
+   "price": "$20",
+   "marks": "*",
+   "raw": "brasstown beef steak tartare* fresh dug potato crisps, half sour pickles.....$20"
+  },
+  {
+   "section": "appetizers + salads + vegetables",
+   "name": "roasted shin kuroda carrots",
+   "description": "greek yogurt, tahini, fennel pollen",
+   "price": "$19",
+   "marks": "",
+   "raw": "roasted shin kuroda carrots greek yogurt, tahini, fennel pollen.....$19"
+  },
+  {
+   "section": "entrees",
+   "name": "maine lobster roll",
+   "description": "split top bun, frites",
+   "price": "$40",
+   "marks": "",
+   "raw": "maine lobster roll split top bun, frites.....$40"
+  },
+  {
+   "section": "entrees",
+   "name": "slow baked snowy grouper",
+   "description": "sauce beurre rouge, snow peas, crispy garlic",
+   "price": "$49",
+   "marks": "",
+   "raw": "slow baked snowy grouper sauce beurre rouge, snow peas, crispy garlic.....$49"
+  },
+  {
+   "section": "entrees",
+   "name": "roasted flounder",
+   "description": "red kuri squash, mustard greens, hazelnut butter",
+   "price": "$47",
+   "marks": "",
+   "raw": "roasted flounder red kuri squash, mustard greens, hazelnut butter.....$47"
+  },
+  {
+   "section": "entrees",
+   "name": "new england style fish chowder",
+   "description": "appalachian gold potato, croutons",
+   "price": "$38",
+   "marks": "",
+   "raw": "new england style fish chowder appalachian gold potato, croutons.....$38"
+  },
+  {
+   "section": "entrees",
+   "name": "fresh tagliatelle + white bolognese",
+   "description": "pancetta, parmesan, mint",
+   "price": "$32",
+   "marks": "",
+   "raw": "fresh tagliatelle + white bolognese pancetta, parmesan, mint.....$32"
+  },
+  {
+   "section": "entrees",
+   "name": "crispy pork schnitzel",
+   "description": "rock shrimp, pickled peppers, frisée, cider sauce",
+   "price": "$44",
+   "marks": "",
+   "raw": "crispy pork schnitzel rock shrimp, pickled peppers, frisée, cider sauce.....$44"
+  }
+ ]
+}

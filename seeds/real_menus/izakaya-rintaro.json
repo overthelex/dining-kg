@@ -1,0 +1,228 @@
+{
+ "name": "Rintaro",
+ "city": "San Francisco",
+ "state": "CA",
+ "cuisine": "Japanese (izakaya)",
+ "resy_url": "https://resy.com/cities/san-francisco-ca/venues/izakaya-rintaro",
+ "source_url": "https://izakayarintaro.com/",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "刺身 / Sashimi",
+   "name": "Hirame no Kobujime",
+   "description": "Konbu-cured San Francisco hook and line halibut with Half Moon Bay wasabi",
+   "price": "$27",
+   "marks": "",
+   "raw": "Hirame no Kobujime, $27 Konbu-cured San Francisco hook and line halibut with Half Moon Bay wasabi"
+  },
+  {
+   "section": "刺身 / Sashimi",
+   "name": "Kanpachi no Sashimi",
+   "description": "Baja yellowtail amberjack with yuzu kosho and Half Moon Bay wasabi",
+   "price": "$27",
+   "marks": "",
+   "raw": "Kanpachi no Sashimi, $27 Baja yellowtail amberjack with yuzu kosho and Half Moon Bay wasabi"
+  },
+  {
+   "section": "刺身 / Sashimi",
+   "name": "Honmaguro Ni Shu no Sashimi",
+   "description": "San Diego bluefin tuna and Baja bluefin tuna chutoro with wasabi leaf pickle and Half Moon Bay wasabi",
+   "price": "$40",
+   "marks": "",
+   "raw": "Honmaguro Ni Shu no Sashimi, $40 San Diego bluefin tuna and Baja bluefin tuna chutoro with wasabi leaf pickle and Half Moon Bay wasabi"
+  },
+  {
+   "section": "刺身 / Sashimi",
+   "name": "San Ten Mori",
+   "description": "Sashimi plate with San Diego honmaguro, Baja kanpachi, konbu-cured hirame and Half Moon Bay wasabi",
+   "price": "$45",
+   "marks": "",
+   "raw": "San Ten Mori, $45 Sashimi plate with San Diego honmaguro, Baja kanpachi, konbu-cured hirame and Half Moon Bay wasabi"
+  },
+  {
+   "section": "和え物とサラダ / Dressed Dish",
+   "name": "Ika no Nuta",
+   "description": "Hikari Farm mizuna, tokyo turnip, fuji apple, scallion and Monterey Bay squid with mustardy sweet white miso",
+   "price": "$17",
+   "marks": "",
+   "raw": "Ika no Nuta, $17 Hikari Farm mizuna, tokyo turnip, fuji apple, scallion and Monterey Bay squid with mustardy sweet white miso"
+  },
+  {
+   "section": "和え物とサラダ / Dressed Dish",
+   "name": "Shungiku Kamo Sarada",
+   "description": "Hikari Farm chrysanthemum greens with charcoal-grilled Sonoma Liberty duck breast and kumquat",
+   "price": "$24",
+   "marks": "",
+   "raw": "Shungiku Kamo Sarada, $24 Hikari Farm chrysanthemum greens with charcoal-grilled Sonoma Liberty duck breast and kumquat"
+  },
+  {
+   "section": "和え物とサラダ / Dressed Dish",
+   "name": "Gindara no Sunomono",
+   "description": "Saikyo miso-cured Ft. Bragg black cod with Hikari Farm cucumbers in sweet vinegar",
+   "price": "$25",
+   "marks": "",
+   "raw": "Gindara no Sunomono, $25 Saikyo miso-cured Ft. Bragg black cod with Hikari Farm cucumbers in sweet vinegar"
+  },
+  {
+   "section": "林太朗特製 / House Dish",
+   "name": "Yosedofu",
+   "description": "Housemade silken tofu with Meiji soy milk, freshly shaved katsuobushi, ginger, scallion and shiitake shoyu",
+   "price": "$15",
+   "marks": "",
+   "raw": "Yosedofu, $15 Housemade silken tofu with Meiji soy milk, freshly shaved katsuobushi, ginger, scallion and shiitake shoyu"
+  },
+  {
+   "section": "林太朗特製 / House Dish",
+   "name": "Dashimaki Tamago",
+   "description": "Fancy folded omelet with Riverdog Farm eggs and freshly shaved katsuobushi dashi",
+   "price": "$15",
+   "marks": "",
+   "raw": "Dashimaki Tamago, $15 Fancy folded omelet with Riverdog Farm eggs and freshly shaved katsuobushi dashi"
+  },
+  {
+   "section": "林太朗特製 / House Dish",
+   "name": "Hanetsuki Gyoza",
+   "description": "Becker Lane Berkshire pork gyoza with chicken foot jelly and \"wings\"",
+   "price": "$22",
+   "marks": "",
+   "raw": "Hanetsuki Gyoza, $22 Becker Lane Berkshire pork gyoza with chicken foot jelly and \"wings\""
+  },
+  {
+   "section": "揚げ物 / Fried Dish",
+   "name": "Teba no Karaage",
+   "description": "Japanese fried chicken wings with smoky tare and sansho pepper",
+   "price": "$18",
+   "marks": "",
+   "raw": "Teba no Karaage, $18 Japanese fried chicken wings with smoky tare and sansho pepper"
+  },
+  {
+   "section": "揚げ物 / Fried Dish",
+   "name": "Kabocha Korokke",
+   "description": "Kabocha squash and potato croquettes with fresh Acme panko, snowy cabbage and curry salt",
+   "price": "$18",
+   "marks": "",
+   "raw": "Kabocha Korokke, $18 Kabocha squash and potato croquettes with fresh Acme panko, snowy cabbage and curry salt"
+  },
+  {
+   "section": "揚げ物 / Fried Dish",
+   "name": "Chiizu Tori Katsu",
+   "description": "Chicken and Cowgirl Creamery Wagon Wheel cheese katsu with Acme panko and snowy cabbage",
+   "price": "$24",
+   "marks": "",
+   "raw": "Chiizu Tori Katsu, $24 Chicken and Cowgirl Creamery Wagon Wheel cheese katsu with Acme panko and snowy cabbage"
+  },
+  {
+   "section": "揚げ物 / Fried Dish",
+   "name": "Kurobuta Tonkatsu",
+   "description": "Becker Lane Berkshire pork loin katsu with Acme panko, black Hatcho miso sauce and snowy cabbage",
+   "price": "$28",
+   "marks": "",
+   "raw": "Kurobuta Tonkatsu, $28 Becker Lane Berkshire pork loin katsu with Acme panko, black Hatcho miso sauce and snowy cabbage"
+  },
+  {
+   "section": "焼き物 / Charcoal-grilled",
+   "name": "Eringi",
+   "description": "(2 skewers) King trumpet mushrooms",
+   "price": "$12",
+   "marks": "",
+   "raw": "Eringi, $12 (2 skewers) King trumpet mushrooms"
+  },
+  {
+   "section": "焼き物 / Charcoal-grilled",
+   "name": "Negima",
+   "description": "(2) Chicken thigh + onion",
+   "price": "$15",
+   "marks": "",
+   "raw": "Negima, $15 (2) Chicken thigh + onion"
+  },
+  {
+   "section": "焼き物 / Charcoal-grilled",
+   "name": "Sasami",
+   "description": "(2) Chicken tender with ume-mayo",
+   "price": "$15",
+   "marks": "",
+   "raw": "Sasami, $15 (2) Chicken tender with ume-mayo"
+  },
+  {
+   "section": "焼き物 / Charcoal-grilled",
+   "name": "Momo Sansho",
+   "description": "(2) Chicken thigh + sansho",
+   "price": "$15",
+   "marks": "",
+   "raw": "Momo Sansho, $15 (2) Chicken thigh + sansho"
+  },
+  {
+   "section": "焼き物 / Charcoal-grilled",
+   "name": "Tsukune",
+   "description": "(2) Minced chicken",
+   "price": "$15",
+   "marks": "",
+   "raw": "Tsukune, $15 (2) Minced chicken"
+  },
+  {
+   "section": "焼き物 / Charcoal-grilled",
+   "name": "Kanpachi Kama",
+   "description": "Yellowtail amberjack collar",
+   "price": "$25",
+   "marks": "",
+   "raw": "Kanpachi Kama, $25 Yellowtail amberjack collar"
+  },
+  {
+   "section": "おでん / Oden",
+   "name": "Hitokuchi Oden",
+   "description": "Choice of three oden pieces",
+   "price": "$19",
+   "marks": "",
+   "raw": "Hitokuchi Oden, $19 Choice of three oden pieces"
+  },
+  {
+   "section": "おでん / Oden",
+   "name": "Irodori Oden",
+   "description": "Choice of five oden pieces",
+   "price": "$30",
+   "marks": "",
+   "raw": "Irodori Oden, $30 Choice of five oden pieces"
+  },
+  {
+   "section": "おでん / Oden",
+   "name": "Moriawase Oden",
+   "description": "Choice of eight oden pieces",
+   "price": "$45",
+   "marks": "",
+   "raw": "Moriawase Oden, $45 Choice of eight oden pieces"
+  },
+  {
+   "section": "〆 / Final Dish",
+   "name": "Mabodofu Don",
+   "description": "Rice and Becker Lane pork, Meiji tofu, Yamaki barley miso, ginger, hot chili and sansho pepper",
+   "price": "$20",
+   "marks": "",
+   "raw": "Mabodofu Don, $20 Rice and Becker Lane pork, Meiji tofu, Yamaki barley miso, ginger, hot chili and sansho pepper"
+  },
+  {
+   "section": "〆 / Final Dish",
+   "name": "Maguro no Yukke",
+   "description": "Garlicky shoyu-marinated chopped San Diego bluefin tuna over rice with a raw egg yolk, ume sesame and Ariake nori",
+   "price": "$28",
+   "marks": "",
+   "raw": "Maguro no Yukke, $28 Garlicky shoyu-marinated chopped San Diego bluefin tuna over rice with a raw egg yolk, ume sesame and Ariake nori"
+  },
+  {
+   "section": "〆 / Final Dish",
+   "name": "Kake Udon",
+   "description": "Rintaro hand-rolled udon with two fishes dashi broth and scallion",
+   "price": "$15",
+   "marks": "",
+   "raw": "Kake Udon, $15 Rintaro hand-rolled udon with two fishes dashi broth and scallion"
+  },
+  {
+   "section": "〆 / Final Dish",
+   "name": "Kama Tama Udon",
+   "description": "Rintaro hand-rolled udon “carbonara” with a raw egg yolk, butter, ginger, scallion and freshly-shaved katsuobushi",
+   "price": "$16",
+   "marks": "",
+   "raw": "Kama Tama Udon, $16 Rintaro hand-rolled udon “carbonara” with a raw egg yolk, butter, ginger, scallion and freshly-shaved katsuobushi"
+  }
+ ]
+}

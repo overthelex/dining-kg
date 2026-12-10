@@ -1,0 +1,468 @@
+{
+ "name": "Sunday in Brooklyn",
+ "city": "Brooklyn",
+ "state": "NY",
+ "cuisine": "Brunch / American",
+ "resy_url": "https://resy.com/cities/ny/sunday-in-brooklyn",
+ "source_url": "https://www.sundayinbrooklyn.com/menus/",
+ "source_format": "jsonld",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "SNOWDAY DINNER > SNACKS",
+   "name": "PIGS IN A BLANKET",
+   "description": "Sabrett Beef Franks, Puff Pastry, Poppy Seeds, Gold's Mustard",
+   "price": "14",
+   "marks": "",
+   "raw": "PIGS IN A BLANKET / 14 Sabrett Beef Franks, Puff Pastry, Poppy Seeds, Gold's Mustard"
+  },
+  {
+   "section": "SNOWDAY DINNER > SNACKS",
+   "name": "CHEESE FONDUE",
+   "description": "Gruyere, Cheddar, Salami, Crudite, Sourdough",
+   "price": "28",
+   "marks": "",
+   "raw": "CHEESE FONDUE / 28 Gruyere, Cheddar, Salami, Crudite, Sourdough"
+  },
+  {
+   "section": "SNOWDAY DINNER > SNACKS",
+   "name": "CHEESE FRIES",
+   "description": "Frank’s Hot Sauce, White Cheddar",
+   "price": "14",
+   "marks": "",
+   "raw": "CHEESE FRIES / 14 Frank’s Hot Sauce, White Cheddar"
+  },
+  {
+   "section": "SNOWDAY DINNER > SNACKS",
+   "name": "COCONUT SHRIMP",
+   "description": "Sweet Chili, Lime Zest",
+   "price": "20",
+   "marks": "",
+   "raw": "COCONUT SHRIMP / 20 Sweet Chili, Lime Zest"
+  },
+  {
+   "section": "SNOWDAY DINNER > SNACKS",
+   "name": "CHICKEN YUMMOS",
+   "description": "Cobanero Buffalo, Fancy Ranch",
+   "price": "15",
+   "marks": "",
+   "raw": "CHICKEN YUMMOS / 15 Cobanero Buffalo, Fancy Ranch"
+  },
+  {
+   "section": "SNOWDAY DINNER > SNACKS",
+   "name": "RACLETTE FOR THE TABLE",
+   "description": "Alpine Raclette, Charcuterie, Butterball Potatoes, Grilled Sourdough Tableside Presentation | Serves Four",
+   "price": "75",
+   "marks": "",
+   "raw": "RACLETTE FOR THE TABLE / 75 Alpine Raclette, Charcuterie, Butterball Potatoes, Grilled Sourdough Tableside Presentation | Serves Four"
+  },
+  {
+   "section": "SNOWDAY DINNER > WOOD FIRED PITA",
+   "name": "HERB BUTTER",
+   "description": "Ofira's Original Pita",
+   "price": "14",
+   "marks": "",
+   "raw": "HERB BUTTER / 14 Ofira's Original Pita"
+  },
+  {
+   "section": "SNOWDAY DINNER > WOOD FIRED PITA",
+   "name": "HUMMUS",
+   "description": "Pistachio Tahini, Sumac Yogurt",
+   "price": "20",
+   "marks": "",
+   "raw": "HUMMUS / 20 Pistachio Tahini, Sumac Yogurt"
+  },
+  {
+   "section": "SNOWDAY DINNER > WOOD FIRED PITA",
+   "name": "SPINACH & ARTICHOKE",
+   "description": "White Cheddar, Bechamel",
+   "price": "19",
+   "marks": "",
+   "raw": "SPINACH & ARTICHOKE / 19 White Cheddar, Bechamel"
+  },
+  {
+   "section": "SNOWDAY DINNER > APPETIZERS",
+   "name": "FRENCH ONION SOUP",
+   "description": "Gruyere, Cheddar, Sourdough Crouton",
+   "price": "17",
+   "marks": "",
+   "raw": "FRENCH ONION SOUP / 17 Gruyere, Cheddar, Sourdough Crouton"
+  },
+  {
+   "section": "SNOWDAY DINNER > APPETIZERS",
+   "name": "CAESAR SALAD",
+   "description": "Romaine, Focaccia Croutons, Locatelli",
+   "price": "18",
+   "marks": "",
+   "raw": "CAESAR SALAD / 18 Romaine, Focaccia Croutons, Locatelli"
+  },
+  {
+   "section": "SNOWDAY DINNER > APPETIZERS",
+   "name": "WOOD ROASTED BRUSSELS SPROUTS / 18",
+   "description": "Toasted Pistachios, Golden Raisins, Lemon Gremolata",
+   "price": "18.00",
+   "marks": "",
+   "raw": "WOOD ROASTED BRUSSELS SPROUTS / 18 Toasted Pistachios, Golden Raisins, Lemon Gremolata 18.00"
+  },
+  {
+   "section": "SNOWDAY DINNER > APPETIZERS",
+   "name": "WOOD ROASTED SUNCHOKES / 19",
+   "description": "Bacon Lardons, Mandarin, Sunchoke Chips",
+   "price": "19.00",
+   "marks": "",
+   "raw": "WOOD ROASTED SUNCHOKES / 19 Bacon Lardons, Mandarin, Sunchoke Chips 19.00"
+  },
+  {
+   "section": "SNOWDAY DINNER > MAINS",
+   "name": "TOGARASHI RIBS",
+   "description": "St. Louis Ribs, Hot Honey, Charred Scallions, Coleslaw, Potato Salad",
+   "price": "34",
+   "marks": "",
+   "raw": "TOGARASHI RIBS / 34 St. Louis Ribs, Hot Honey, Charred Scallions, Coleslaw, Potato Salad"
+  },
+  {
+   "section": "SNOWDAY DINNER > MAINS",
+   "name": "CHICKEN POT PIE / 26",
+   "description": "Buttery Puff Pastry, English Peas, Napa Cabbage",
+   "price": "26.00",
+   "marks": "",
+   "raw": "CHICKEN POT PIE / 26 Buttery Puff Pastry, English Peas, Napa Cabbage 26.00"
+  },
+  {
+   "section": "SNOWDAY DINNER > MAINS",
+   "name": "WOOD FIRED LASAGNA",
+   "description": "Pistachio Pesto, Sautéed Spinach, Red Sauce, Pecorino",
+   "price": "29",
+   "marks": "",
+   "raw": "WOOD FIRED LASAGNA / 29 Pistachio Pesto, Sautéed Spinach, Red Sauce, Pecorino"
+  },
+  {
+   "section": "SNOWDAY DINNER > MAINS",
+   "name": "BLACKENED SALMON STEAK / 39",
+   "description": "Lemon Dill Aioli, Grilled Broccolini",
+   "price": "39.00",
+   "marks": "",
+   "raw": "BLACKENED SALMON STEAK / 39 Lemon Dill Aioli, Grilled Broccolini 39.00"
+  },
+  {
+   "section": "SNOWDAY DINNER > MAINS",
+   "name": "WOOD ROASTED HALF CHICKEN",
+   "description": "Herb De Provence, Roasted Garlic Jus, Choice of Fries or Salad",
+   "price": "34",
+   "marks": "",
+   "raw": "WOOD ROASTED HALF CHICKEN / 34 Herb De Provence, Roasted Garlic Jus, Choice of Fries or Salad"
+  },
+  {
+   "section": "SNOWDAY DINNER > MAINS",
+   "name": "GRILLED BAVETTE STEAK",
+   "description": "Herb Butter, Sunday Fries",
+   "price": "46",
+   "marks": "",
+   "raw": "GRILLED BAVETTE STEAK / 46 Herb Butter, Sunday Fries"
+  },
+  {
+   "section": "SNOWDAY DINNER > MAINS",
+   "name": "SUNDAY BURGER",
+   "description": "Two Patties, Cheddar Cheese, Special Sauce, Pickles, Sesame Potato Bun, Choice of Fries or Salad",
+   "price": "25",
+   "marks": "",
+   "raw": "SUNDAY BURGER / 25 Two Patties, Cheddar Cheese, Special Sauce, Pickles, Sesame Potato Bun, Choice of Fries or Salad"
+  },
+  {
+   "section": "SNOWDAY DINNER > MAINS",
+   "name": "HOT CHICKEN SANDWICH",
+   "description": "Crispy Chicken Thigh, Chipotle, Lime Crema, Pickles, Cilantro, Sesame Potato Bun. Choice of Fries or Salad",
+   "price": "25",
+   "marks": "",
+   "raw": "HOT CHICKEN SANDWICH / 25 Crispy Chicken Thigh, Chipotle, Lime Crema, Pickles, Cilantro, Sesame Potato Bun. Choice of Fries or Salad"
+  },
+  {
+   "section": "SNOWDAY DINNER > SIDES",
+   "name": "POTATO SALAD",
+   "description": "",
+   "price": "7",
+   "marks": "",
+   "raw": "POTATO SALAD / 7"
+  },
+  {
+   "section": "SNOWDAY DINNER > SIDES",
+   "name": "GRILLED BROCCOLINI",
+   "description": "",
+   "price": "9",
+   "marks": "",
+   "raw": "GRILLED BROCCOLINI / 9"
+  },
+  {
+   "section": "SNOWDAY DINNER > SIDES",
+   "name": "SUNDAY FRIES",
+   "description": "",
+   "price": "10",
+   "marks": "",
+   "raw": "SUNDAY FRIES / 10"
+  },
+  {
+   "section": "BRUNCH > Pastries",
+   "name": "MAPLE CHEDDAR BISCUIT",
+   "description": "",
+   "price": "7",
+   "marks": "",
+   "raw": "MAPLE CHEDDAR BISCUIT / 7"
+  },
+  {
+   "section": "BRUNCH > Pastries",
+   "name": "CINNAMON ROLL",
+   "description": "",
+   "price": "8",
+   "marks": "",
+   "raw": "CINNAMON ROLL / 8"
+  },
+  {
+   "section": "BRUNCH > Pastries",
+   "name": "CHOCOLATE CHIP COOKIE",
+   "description": "",
+   "price": "5",
+   "marks": "",
+   "raw": "CHOCOLATE CHIP COOKIE / 5"
+  },
+  {
+   "section": "BRUNCH > Pastries",
+   "name": "SUNDAY PANCAKES™",
+   "description": "Hazelnut Maple Praline, Brown Butter",
+   "price": "",
+   "marks": "",
+   "raw": "SUNDAY PANCAKES™ Hazelnut Maple Praline, Brown Butter"
+  },
+  {
+   "section": "BRUNCH > Starters",
+   "name": "ROASTED PEAR TOAST",
+   "description": "Lemon Mascarpone, Toasted Almonds",
+   "price": "18",
+   "marks": "",
+   "raw": "ROASTED PEAR TOAST / 18 Lemon Mascarpone, Toasted Almonds"
+  },
+  {
+   "section": "BRUNCH > Starters",
+   "name": "AVOCADO TOAST",
+   "description": "Calabrian Chili, Banana Peppers, Watercress, Toasted Sourdough",
+   "price": "19",
+   "marks": "",
+   "raw": "AVOCADO TOAST / 19 Calabrian Chili, Banana Peppers, Watercress, Toasted Sourdough"
+  },
+  {
+   "section": "BRUNCH > Starters",
+   "name": "BERRY PARFAIT",
+   "description": "Greek Yogurt, Roasted Berries, Granola",
+   "price": "12",
+   "marks": "",
+   "raw": "BERRY PARFAIT / 12 Greek Yogurt, Roasted Berries, Granola"
+  },
+  {
+   "section": "BRUNCH > Starters",
+   "name": "CHICKEN YUMMOS",
+   "description": "Cobanero Buffalo, Fancy Ranch",
+   "price": "15",
+   "marks": "",
+   "raw": "CHICKEN YUMMOS / 15 Cobanero Buffalo, Fancy Ranch"
+  },
+  {
+   "section": "BRUNCH > Starters",
+   "name": "FRENCH TOAST BITES",
+   "description": "Brioche, Cinnamon, Wood Roasted Apple Butter",
+   "price": "15",
+   "marks": "",
+   "raw": "FRENCH TOAST BITES / 15 Brioche, Cinnamon, Wood Roasted Apple Butter"
+  },
+  {
+   "section": "BRUNCH > Starters",
+   "name": "FRENCH ONION SOUP",
+   "description": "Gruyere, Cheddar, Sourdough Crouton",
+   "price": "17",
+   "marks": "",
+   "raw": "FRENCH ONION SOUP / 17 Gruyere, Cheddar, Sourdough Crouton"
+  },
+  {
+   "section": "BRUNCH > Brunch",
+   "name": "CROQUE MADAME PITA",
+   "description": "Sauce Mornay, Ham, Sunny Side Up Egg,",
+   "price": "20",
+   "marks": "",
+   "raw": "CROQUE MADAME PITA / 20 Sauce Mornay, Ham, Sunny Side Up Egg,"
+  },
+  {
+   "section": "BRUNCH > Brunch",
+   "name": "CHEDDAR SCRAMBLE",
+   "description": "Scrambled Eggs, Long Island Home Fries, Multigrain Toast. Choice of Bacon, Breakfast Sausage, Chicken Sausage or Avocado",
+   "price": "23",
+   "marks": "",
+   "raw": "CHEDDAR SCRAMBLE / 23 Scrambled Eggs, Long Island Home Fries, Multigrain Toast. Choice of Bacon, Breakfast Sausage, Chicken Sausage or Avocado"
+  },
+  {
+   "section": "BRUNCH > Brunch",
+   "name": "SHAKSHUKA",
+   "description": "Stewed Peppers & Tomatoes, Poached Eggs, Feta, Focaccia",
+   "price": "19",
+   "marks": "",
+   "raw": "SHAKSHUKA / 19 Stewed Peppers & Tomatoes, Poached Eggs, Feta, Focaccia"
+  },
+  {
+   "section": "BRUNCH > Brunch",
+   "name": "BREAKFAST BURRITO",
+   "description": "Wood Roasted Chorizo, Potatoes, Onions, Red Peppers, Cheddar Cheese, Salsa Rogelio",
+   "price": "19",
+   "marks": "",
+   "raw": "BREAKFAST BURRITO / 19 Wood Roasted Chorizo, Potatoes, Onions, Red Peppers, Cheddar Cheese, Salsa Rogelio"
+  },
+  {
+   "section": "BRUNCH > Brunch",
+   "name": "BISCUITS & GRAVY",
+   "description": "Cheddar Biscuits, Poached Eggs, Breakfast Sausage Gravy, Hot Sauce",
+   "price": "21",
+   "marks": "",
+   "raw": "BISCUITS & GRAVY / 21 Cheddar Biscuits, Poached Eggs, Breakfast Sausage Gravy, Hot Sauce"
+  },
+  {
+   "section": "BRUNCH > Brunch",
+   "name": "STEAK & EGGS",
+   "description": "7oz Bavette Steak, Lemon Gremolata, Scrambled Eggs, Cheddar,Long Island Home Fries, Multigrain Toast",
+   "price": "49",
+   "marks": "",
+   "raw": "STEAK & EGGS / 49 7oz Bavette Steak, Lemon Gremolata, Scrambled Eggs, Cheddar,Long Island Home Fries, Multigrain Toast"
+  },
+  {
+   "section": "BRUNCH > Salads & Vegetables",
+   "name": "CAESAR SALAD",
+   "description": "Romaine, Focaccia Croutons, Locatelli",
+   "price": "18",
+   "marks": "",
+   "raw": "CAESAR SALAD / 18 Romaine, Focaccia Croutons, Locatelli"
+  },
+  {
+   "section": "BRUNCH > Salads & Vegetables",
+   "name": "MEDITERRANEAN  SALAD",
+   "description": "Chopped Romaine, Feta, Focaccia Croutons, Tomatoes, Olives, Artichokes, Grilled Peppers, Red Onion",
+   "price": "18",
+   "marks": "",
+   "raw": "MEDITERRANEAN SALAD / 18 Chopped Romaine, Feta, Focaccia Croutons, Tomatoes, Olives, Artichokes, Grilled Peppers, Red Onion"
+  },
+  {
+   "section": "BRUNCH > Salads & Vegetables",
+   "name": "WARM GRAIN BOWL",
+   "description": "Brown & Wild Rice, Radishes, Cucumbers, Roasted Broccolini, Pepita Romesco, Avocado, 6 Minute Egg",
+   "price": "19",
+   "marks": "",
+   "raw": "WARM GRAIN BOWL / 19 Brown & Wild Rice, Radishes, Cucumbers, Roasted Broccolini, Pepita Romesco, Avocado, 6 Minute Egg"
+  },
+  {
+   "section": "BRUNCH > Sandwiches",
+   "name": "EGG & CHEESE SANDWICH",
+   "description": "Gochujang Aioli, Hash Brown, Cheddar, Sesame Potato Bun",
+   "price": "15",
+   "marks": "",
+   "raw": "EGG & CHEESE SANDWICH / 15 Gochujang Aioli, Hash Brown, Cheddar, Sesame Potato Bun"
+  },
+  {
+   "section": "BRUNCH > Sandwiches",
+   "name": "HOT CHICKEN SANDWICH",
+   "description": "Crispy Chicken Thigh, Chipotle, Lime Crema, B&B Pickles, Cilantro, Sesame Potato Bun. Choice of Fries or Salad",
+   "price": "25",
+   "marks": "",
+   "raw": "HOT CHICKEN SANDWICH / 25 Crispy Chicken Thigh, Chipotle, Lime Crema, B&B Pickles, Cilantro, Sesame Potato Bun. Choice of Fries or Salad"
+  },
+  {
+   "section": "BRUNCH > Sandwiches",
+   "name": "SUNDAY BURGER",
+   "description": "Two Patties, Cheddar Cheese, Special Sauce, B&B Pickles, Sesame Potato Bun, Choice of salad or fries.",
+   "price": "25",
+   "marks": "",
+   "raw": "SUNDAY BURGER / 25 Two Patties, Cheddar Cheese, Special Sauce, B&B Pickles, Sesame Potato Bun, Choice of salad or fries."
+  },
+  {
+   "section": "BRUNCH > Sandwiches",
+   "name": "BLT",
+   "description": "Beefsteak tomatoes, Calabrian Aioli, House Focaccia. Choice of Fries or Salad",
+   "price": "25",
+   "marks": "",
+   "raw": "BLT / 25 Beefsteak tomatoes, Calabrian Aioli, House Focaccia. Choice of Fries or Salad"
+  },
+  {
+   "section": "BRUNCH > Sides",
+   "name": "BREAKFAST SAUSAGE",
+   "description": "",
+   "price": "10",
+   "marks": "",
+   "raw": "BREAKFAST SAUSAGE / 10"
+  },
+  {
+   "section": "BRUNCH > Sides",
+   "name": "CHICKEN SAUSAGE",
+   "description": "",
+   "price": "9",
+   "marks": "",
+   "raw": "CHICKEN SAUSAGE / 9"
+  },
+  {
+   "section": "BRUNCH > Sides",
+   "name": "BACON",
+   "description": "",
+   "price": "10",
+   "marks": "",
+   "raw": "BACON / 10"
+  },
+  {
+   "section": "BRUNCH > Sides",
+   "name": "AVOCADO",
+   "description": "",
+   "price": "8",
+   "marks": "",
+   "raw": "AVOCADO / 8"
+  },
+  {
+   "section": "BRUNCH > Sides",
+   "name": "SUNDAY FRIES",
+   "description": "Oregano, Tarragon, Garlic, Dijonnaise",
+   "price": "10",
+   "marks": "",
+   "raw": "SUNDAY FRIES / 10 Oregano, Tarragon, Garlic, Dijonnaise"
+  },
+  {
+   "section": "BRUNCH > Sides",
+   "name": "LONG ISLAND HOME FRIES",
+   "description": "",
+   "price": "9",
+   "marks": "",
+   "raw": "LONG ISLAND HOME FRIES / 9"
+  },
+  {
+   "section": "BRUNCH > Sides",
+   "name": "HASH BROWNS",
+   "description": "",
+   "price": "9",
+   "marks": "",
+   "raw": "HASH BROWNS / 9"
+  },
+  {
+   "section": "BRUNCH > Sides",
+   "name": "FRESH FRUIT",
+   "description": "",
+   "price": "9",
+   "marks": "",
+   "raw": "FRESH FRUIT / 9"
+  },
+  {
+   "section": "BRUNCH > Sweets",
+   "name": "S'MORES SOFT SERVE",
+   "description": "Chocolate, Graham Crackers, Toasted Meringue",
+   "price": "10",
+   "marks": "",
+   "raw": "S'MORES SOFT SERVE / 10 Chocolate, Graham Crackers, Toasted Meringue"
+  },
+  {
+   "section": "BRUNCH > Sweets",
+   "name": "EGGNOG SOFT SERVE",
+   "description": "Whiskey Syrup, Fresh Nutmeg",
+   "price": "8",
+   "marks": "",
+   "raw": "EGGNOG SOFT SERVE / 8 Whiskey Syrup, Fresh Nutmeg"
+  }
+ ]
+}

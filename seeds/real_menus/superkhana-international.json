@@ -1,0 +1,252 @@
+{
+ "name": "Superkhana International",
+ "city": "Chicago",
+ "state": "IL",
+ "cuisine": "Indian (Indian-American)",
+ "resy_url": "https://resy.com/cities/chi/superkhana-international",
+ "source_url": "https://www.superkhanachicago.com/s/Dinner-Website-nf74.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "CHAAT",
+   "name": "Chana Chaat",
+   "description": "Tamarind, Yogurt, Herbs, Sev, Jalapeño",
+   "price": "$15",
+   "marks": "veg. GF",
+   "raw": "Chana Chaat veg. GF $15 Tamarind, Yogurt, Herbs, Sev, Jalapeño"
+  },
+  {
+   "section": "CHAAT",
+   "name": "Kale Salad",
+   "description": "Dates, Sweet Potatoes, Onion Pakora, Garlic Chutney Vinaigrette",
+   "price": "$15",
+   "marks": "V. GF",
+   "raw": "Kale Salad V. GF $15 Dates, Sweet Potatoes, Onion Pakora, Garlic Chutney Vinaigrette"
+  },
+  {
+   "section": "CHAAT",
+   "name": "Smoked Caesar",
+   "description": "Toasted Garlic, Endive, Nylon Sev",
+   "price": "$15",
+   "marks": "GF, *Contains Anchovy",
+   "raw": "Smoked Caesar GF $15 Toasted Garlic, Endive, Nylon Sev *Contains Anchovy"
+  },
+  {
+   "section": "CHAAT",
+   "name": "Sambar Squash & Ricotta",
+   "description": "Superkhana Sambar Masala, Pepitas, Pomegranate Chutney",
+   "price": "$16",
+   "marks": "veg. GF",
+   "raw": "Sambar Squash & Ricotta veg. GF Superkhana Sambar Masala, Pepitas, Pomegranate Chutney $16"
+  },
+  {
+   "section": "CHAAT",
+   "name": "Manchurian Potatoes",
+   "description": "Crispy Potato, Manchurian Sauce, Aioli, Scallions, Sesame",
+   "price": "$15",
+   "marks": "veg. GF",
+   "raw": "Manchurian Potatoes veg. GF $15 Crispy Potato, Manchurian Sauce, Aioli, Scallions, Sesame"
+  },
+  {
+   "section": "CHAAT",
+   "name": "Eggplant Bao",
+   "description": "Smoked Cauliflower, Methi, Aioli",
+   "price": "(2 pieces) $15 (4 pieces) $28",
+   "marks": "veg",
+   "raw": "Eggplant Bao veg (2 pieces) $15 Smoked Cauliflower, Methi, Aioli (4 pieces) $28"
+  },
+  {
+   "section": "CHAAT",
+   "name": "Achari Pork Bao",
+   "description": "Pulled Pork, Herb Salad, Tamarind Chutney",
+   "price": "(2 pieces) $16 (4 pieces) $29",
+   "marks": "",
+   "raw": "Achari Pork Bao (2 pieces) $16 Pulled Pork, Herb Salad, Tamarind Chutney (4 pieces) $29"
+  },
+  {
+   "section": "IN SEASON",
+   "name": "Brussels Sprouts",
+   "description": "Dried Fruit Chutney, Puffed Wild Rice, Smoked Paprika",
+   "price": "$16",
+   "marks": "V. GF",
+   "raw": "Brussels Sprouts V. GF $16 Dried Fruit Chutney, Puffed Wild Rice, Smoked Paprika"
+  },
+  {
+   "section": "IN SEASON",
+   "name": "Kaju Noodles",
+   "description": "Cashew Sauce, Coriander, Parmesan, Fried Shallots",
+   "price": "$25",
+   "marks": "veg.",
+   "raw": "Kaju Noodles veg. $25 Cashew Sauce, Coriander, Parmesan, Fried Shallots"
+  },
+  {
+   "section": "IN SEASON",
+   "name": "Maggi Noodle Bolognese",
+   "description": "Lamb & Beef, Achar Masala, Parmigiana",
+   "price": "$25",
+   "marks": "",
+   "raw": "Maggi Noodle Bolognese $25 Lamb & Beef, Achar Masala, Parmigiana"
+  },
+  {
+   "section": "IN SEASON",
+   "name": "Lamb Kefta Kebob",
+   "description": "Yogurt, Chile Oil, Herb Salad",
+   "price": "$24",
+   "marks": "GF, H",
+   "raw": "Lamb Kefta Kebob GF, H $24 Yogurt, Chile Oil, Herb Salad"
+  },
+  {
+   "section": "IN SEASON",
+   "name": "Mushroom Masala Fry",
+   "description": "Lotus Root, Mixed Peppers, Rice Cakes",
+   "price": "$21",
+   "marks": "V. GF",
+   "raw": "Mushroom Masala Fry V. GF $21 Lotus Root, Mixed Peppers, Rice Cakes"
+  },
+  {
+   "section": "IN SEASON",
+   "name": "Pork or Paneer???",
+   "description": "Honey Crisp Apples, Pea Tendrils, Fennel, Indian Pickle Vinaigrette",
+   "price": "Pork Loin $31 Paneer $25",
+   "marks": "GF",
+   "raw": "Pork or Paneer??? GF Honey Crisp Apples, Pea Tendrils, Fennel, Indian Pickle Vinaigrette Pork Loin $31 Paneer $25"
+  },
+  {
+   "section": "NAAN",
+   "name": "Traditional Naan",
+   "description": "Ghee, Maldon, 3-Day Fermentation",
+   "price": "$9",
+   "marks": "veg",
+   "raw": "Traditional Naan veg $9 Ghee, Maldon, 3-Day Fermentation"
+  },
+  {
+   "section": "NAAN",
+   "name": "Cheese Naan",
+   "description": "Mozzarella, Amul Cheese, Ghee",
+   "price": "$16",
+   "marks": "veg",
+   "raw": "Cheese Naan veg $16 Mozzarella, Amul Cheese, Ghee"
+  },
+  {
+   "section": "NAAN",
+   "name": "Chile Cheese Naan",
+   "description": "Jalapeño, Green Chile Achar, Mozzarella, Amul Cheese",
+   "price": "$19",
+   "marks": "veg",
+   "raw": "Chile Cheese Naan veg $19 Jalapeño, Green Chile Achar, Mozzarella, Amul Cheese"
+  },
+  {
+   "section": "CALZONES + PIZZA",
+   "name": "Butter Chicken Calzone",
+   "description": "Slow Cooked Chicken Thighs, Mozzarella, Amul",
+   "price": "$19",
+   "marks": "",
+   "raw": "Butter Chicken Calzone $19 Slow Cooked Chicken Thighs, Mozzarella, Amul"
+  },
+  {
+   "section": "CALZONES + PIZZA",
+   "name": "Aloo Gobi Calzone",
+   "description": "Roasted Cauliflower, Serranos, Mozzarella",
+   "price": "$19",
+   "marks": "veg",
+   "raw": "Aloo Gobi Calzone veg $19 Roasted Cauliflower, Serranos, Mozzarella"
+  },
+  {
+   "section": "CALZONES + PIZZA",
+   "name": "Palak “Paneer” Pizza",
+   "description": "Mozzarella, Creamed Spinach, Crisp Shallots, Chile Oil",
+   "price": "$23",
+   "marks": "veg",
+   "raw": "Palak “Paneer” Pizza veg $23 Mozzarella, Creamed Spinach, Crisp Shallots, Chile Oil"
+  },
+  {
+   "section": "CALZONES + PIZZA",
+   "name": "Margherita Pizza",
+   "description": "Thai Basil, Mozzarella, Tomato Achar Tomato Sauce",
+   "price": "$21",
+   "marks": "veg",
+   "raw": "Margherita Pizza veg $21 Thai Basil, Mozzarella, Tomato Achar Tomato Sauce"
+  },
+  {
+   "section": "CALZONES + PIZZA",
+   "name": "Beef Keema & Gruyere Pizza",
+   "description": "Housemade Pickles, Dill, Mozzarella, Amchur Ranch Dressing",
+   "price": "$24",
+   "marks": "H",
+   "raw": "Beef Keema & Gruyere Pizza H $24 Housemade Pickles, Dill, Mozzarella, Amchur Ranch Dressing"
+  },
+  {
+   "section": "CALZONES + PIZZA",
+   "name": "Lamb & Ricotta Pizza",
+   "description": "Achar Honey, Chile Flake, Tamatar",
+   "price": "$25",
+   "marks": "H, *Contains Anchovy",
+   "raw": "Lamb & Ricotta Pizza H $25 Achar Honey, Chile Flake, Tamatar *Contains Anchovy"
+  },
+  {
+   "section": "SAUCES 4/$10 6/$15 ALL/$20",
+   "name": "Amchur Ranch",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Amchur Ranch"
+  },
+  {
+   "section": "SAUCES 4/$10 6/$15 ALL/$20",
+   "name": "Chile Crisp",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Chile Crisp"
+  },
+  {
+   "section": "SAUCES 4/$10 6/$15 ALL/$20",
+   "name": "Special Sauce",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Special Sauce"
+  },
+  {
+   "section": "SAUCES 4/$10 6/$15 ALL/$20",
+   "name": "Mango Achar",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Mango Achar"
+  },
+  {
+   "section": "SAUCES 4/$10 6/$15 ALL/$20",
+   "name": "Tamarind Chutney",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Tamarind Chutney"
+  },
+  {
+   "section": "SAUCES 4/$10 6/$15 ALL/$20",
+   "name": "Green Chile Achar",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Green Chile Achar"
+  },
+  {
+   "section": "SAUCES 4/$10 6/$15 ALL/$20",
+   "name": "Bombay Ketchup",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Bombay Ketchup"
+  },
+  {
+   "section": "SAUCES 4/$10 6/$15 ALL/$20",
+   "name": "Salt fermented Jalapenos",
+   "description": "",
+   "price": "",
+   "marks": "",
+   "raw": "Salt fermented Jalapenos"
+  }
+ ]
+}

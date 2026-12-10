@@ -1,0 +1,220 @@
+{
+ "name": "Le Coucou",
+ "city": "New York",
+ "state": "NY",
+ "cuisine": "French",
+ "resy_url": "https://resy.com/cities/ny/le-coucou",
+ "source_url": "https://lecoucou.com/",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "items": [
+  {
+   "section": "HORS D'OEUVRES",
+   "name": "Poireaux vinaigrette",
+   "description": "leeks, hazelnuts",
+   "price": "$21",
+   "marks": "",
+   "raw": "Poireaux vinaigrette $21 leeks, hazelnuts"
+  },
+  {
+   "section": "HORS D'OEUVRES",
+   "name": "Thon à l'espelette",
+   "description": "yellowfin tuna, espelette oil",
+   "price": "$28",
+   "marks": "*",
+   "raw": "Thon à l'espelette* $28 yellowfin tuna, espelette oil"
+  },
+  {
+   "section": "HORS D'OEUVRES",
+   "name": "Lotte frite au sarrasin",
+   "description": "buckwheat fried monkfish, cucumbers and curry vinaigrette",
+   "price": "$26",
+   "marks": "",
+   "raw": "Lotte frite au sarrasin $26 buckwheat fried monkfish, cucumbers and curry vinaigrette"
+  },
+  {
+   "section": "HORS D'OEUVRES",
+   "name": "Tartare de bœuf",
+   "description": "hand chopped prime filet, traditional condiments, caviar",
+   "price": "$98",
+   "marks": "*",
+   "raw": "Tartare de bœuf* $98 hand chopped prime filet, traditional condiments, caviar"
+  },
+  {
+   "section": "HORS D'OEUVRES",
+   "name": "Aubergine voyageuse",
+   "description": "glazed eggplant, sauce tonnato",
+   "price": "$26",
+   "marks": "",
+   "raw": "Aubergine voyageuse $26 glazed eggplant, sauce tonnato"
+  },
+  {
+   "section": "HORS D'OEUVRES",
+   "name": "Pâté en croûte",
+   "description": "chartreuse mustard, turnip",
+   "price": "$24",
+   "marks": "",
+   "raw": "Pâté en croûte $24 chartreuse mustard, turnip"
+  },
+  {
+   "section": "HORS D'OEUVRES",
+   "name": "Spot prawns grillées",
+   "description": "grilled spot prawns, sauce paloise",
+   "price": "$48",
+   "marks": "",
+   "raw": "Spot prawns grillées $48 grilled spot prawns, sauce paloise"
+  },
+  {
+   "section": "GOURMANDISES",
+   "name": "Quenelle de brochet, sauce américaine",
+   "description": "pike mousse, lobster sauce",
+   "price": "$35",
+   "marks": "",
+   "raw": "Quenelle de brochet, sauce américaine $35 pike mousse, lobster sauce"
+  },
+  {
+   "section": "GOURMANDISES",
+   "name": "Morilles farcies",
+   "description": "stuffed morel mushrooms, jamón",
+   "price": "$40",
+   "marks": "",
+   "raw": "Morilles farcies $40 stuffed morel mushrooms, jamón"
+  },
+  {
+   "section": "GOURMANDISES",
+   "name": "Ris de veau à l'estragon",
+   "description": "veal sweetbreads, cream, tarragon, maitake mushrooms",
+   "price": "$49",
+   "marks": "",
+   "raw": "Ris de veau à l'estragon $49 veal sweetbreads, cream, tarragon, maitake mushrooms"
+  },
+  {
+   "section": "GOURMANDISES",
+   "name": "Foie gras grillé",
+   "description": "grilled foie gras, moscatel vinegar, sunchoke",
+   "price": "$49",
+   "marks": "",
+   "raw": "Foie gras grillé $49 grilled foie gras, moscatel vinegar, sunchoke"
+  },
+  {
+   "section": "PLATS",
+   "name": "Bar aux coquillages, bouillon précieux",
+   "description": "black bass and shellfish, golden curry consommé",
+   "price": "$52",
+   "marks": "",
+   "raw": "Bar aux coquillages, bouillon précieux $52 black bass and shellfish, golden curry consommé"
+  },
+  {
+   "section": "PLATS",
+   "name": "Halibut beurre blanc",
+   "description": "fermented daikon +$60 caviar",
+   "price": "$51",
+   "marks": "",
+   "raw": "Halibut beurre blanc $51 fermented daikon +$60 caviar"
+  },
+  {
+   "section": "PLATS",
+   "name": "Filet de sole meunière \"Tradition\"",
+   "description": "dover sole, golden butter, spinach",
+   "price": "$92",
+   "marks": "",
+   "raw": "Filet de sole meunière \"Tradition\" $92 dover sole, golden butter, spinach"
+  },
+  {
+   "section": "PLATS",
+   "name": "Homard « bourse et la vie »",
+   "description": "Maine lobster, sauce au poivre, pommes dauphine",
+   "price": "$95",
+   "marks": "",
+   "raw": "Homard « bourse et la vie » $95 Maine lobster, sauce au poivre, pommes dauphine"
+  },
+  {
+   "section": "PLATS",
+   "name": "Tout le lapin",
+   "description": "all of the rabbit",
+   "price": "$69",
+   "marks": "",
+   "raw": "Tout le lapin $69 all of the rabbit"
+  },
+  {
+   "section": "PLATS",
+   "name": "Canette à l’orange",
+   "description": "roasted duckling, endives braised with orange",
+   "price": "$70",
+   "marks": "",
+   "raw": "Canette à l’orange $70 roasted duckling, endives braised with orange"
+  },
+  {
+   "section": "PLATS",
+   "name": "Côte de veau gratinée aux cèpes",
+   "description": "veal chop with porcini and old comté, porcini cream",
+   "price": "$110",
+   "marks": "",
+   "raw": "Côte de veau gratinée aux cèpes $110 veal chop with porcini and old comté, porcini cream"
+  },
+  {
+   "section": "PLATS",
+   "name": "Filet de bœuf",
+   "description": "prime filet, marrow bone, pommes purée, sauce chateaubriand",
+   "price": "$83",
+   "marks": "",
+   "raw": "Filet de bœuf $83 prime filet, marrow bone, pommes purée, sauce chateaubriand"
+  },
+  {
+   "section": "Les Desserts Coucou",
+   "name": "Coupe Oberst",
+   "description": "lemon sorbet, ginger eau-de-vie",
+   "price": "$16",
+   "marks": "",
+   "raw": "Coupe Oberst $16 lemon sorbet, ginger eau-de-vie"
+  },
+  {
+   "section": "Les Desserts Coucou",
+   "name": "Vacherin au pomme verte",
+   "description": "green apple ice cream, meringue, calvados gelée",
+   "price": "$21",
+   "marks": "",
+   "raw": "Vacherin au pomme verte $21 green apple ice cream, meringue, calvados gelée"
+  },
+  {
+   "section": "Les Desserts Coucou",
+   "name": "Île flottante",
+   "description": "candied almonds, grand marnier",
+   "price": "$21",
+   "marks": "",
+   "raw": "Île flottante $21 candied almonds, grand marnier"
+  },
+  {
+   "section": "Les Desserts Coucou",
+   "name": "Baba au rhum",
+   "description": "dark rums, vanilla cream, fresh pineapple",
+   "price": "$18",
+   "marks": "",
+   "raw": "Baba au rhum $18 dark rums, vanilla cream, fresh pineapple"
+  },
+  {
+   "section": "Les Desserts Coucou",
+   "name": "Tarte au chocolate",
+   "description": "vanilla ice cream, amer",
+   "price": "$23",
+   "marks": "",
+   "raw": "Tarte au chocolate $23 vanilla ice cream, amer"
+  },
+  {
+   "section": "Les Desserts Coucou",
+   "name": "Marjolaine",
+   "description": "hazelnut dacquoise and cream, chocolate ganache",
+   "price": "$18",
+   "marks": "",
+   "raw": "Marjolaine $18 hazelnut dacquoise and cream, chocolate ganache"
+  },
+  {
+   "section": "Les Desserts Coucou",
+   "name": "Service du fromage",
+   "description": "comté, brillat-savarin, fourme d’ambert",
+   "price": "$39",
+   "marks": "",
+   "raw": "Service du fromage $39 comté, brillat-savarin, fourme d’ambert"
+  }
+ ]
+}
