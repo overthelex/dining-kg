@@ -366,7 +366,7 @@ restaurants change something per day, 2.5 lines each.
   gpt-oss-120b per line. Its prompt cache brings it to 1.7 times
   gpt-oss-120b for single lines. It is also the only model that gets *better*
   in 20-line calls (3.3 % missed on synthetic lines, the best fast result), so
-  for it the last-but-three row is a real option: about $103–124 k for the
+  for it the "every line in 20-line calls" row is a real option: about $103–124 k for the
   whole load, cheaper than Mistral one line per call and with fewer misses on
   synthetic lines; on real chain tables Mistral still recalls slightly more.
 - Routed batching cuts the first load by a third on synthetic menus and by
