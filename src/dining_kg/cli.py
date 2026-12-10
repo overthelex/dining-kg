@@ -47,6 +47,7 @@ def main(argv=None) -> None:
         p.add_argument("--text", default="")
         p.add_argument("--menus", default="data/real/allmenus/food_menu_items.csv")
         p.add_argument("--agent-models", default="gpt-oss-120b,gpt-5.4")
+        p.add_argument("--ab-workers", type=int, default=8)
         p.add_argument("--batch", type=int, default=1, help="menu lines per model call (bench-menu, bench-gold)")
     a = ap.parse_args(argv)
 
@@ -82,7 +83,7 @@ def main(argv=None) -> None:
         bench.bench_coverage(Path(a.menus), models[0] if a.models != ",".join(REQUEST_MODELS) else "gpt-oss-120b")
     elif a.cmd == "ab-metro":
         from . import abtest
-        abtest.ab_metro(world, a.metro, models, [m for m in a.agent_models.split(",") if m])
+        abtest.ab_metro(world, a.metro, models, [m for m in a.agent_models.split(",") if m], workers=a.ab_workers)
     elif a.cmd == "charts":
         from . import charts
         made = charts.build_bench()
@@ -92,7 +93,7 @@ def main(argv=None) -> None:
             print(p)
     elif a.cmd == "ab-chains":
         from . import abtest
-        abtest.ab_chains(models)
+        abtest.ab_chains(models, workers=a.ab_workers)
     elif a.cmd == "bench-real":
         bench.bench_real(models)
     elif a.cmd == "report":

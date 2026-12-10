@@ -1,0 +1,547 @@
+{
+  "scenario": "chains",
+  "requests": 97,
+  "chains": 15,
+  "lines": 600,
+  "dishes_per_request_max": 10,
+  "arms": {
+    "kg_strict": {
+      "arm": "A",
+      "model_at_request_time": null,
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.9485,
+      "dishes_shown": 39,
+      "of_which_declared_to_contain_the_allergen": 2,
+      "allergen_dish_share": 0.0513,
+      "requests_with_a_violation_share": 0.0206,
+      "dishes_declared_may_contain": 9,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.0515,
+      "latency_ms_p50": null,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "chain": "PizzaExpress",
+          "allergy": "soy",
+          "shown": "Piccolo Veggie - Ingredients — Baked Beans ​: Haricot beans, Tomatoes, Water, Sugar, Modified Maize Starch, Glucose, Glucose-Fructose Syrup,"
+        },
+        {
+          "chain": "PizzaExpress",
+          "allergy": "sulfite",
+          "shown": "Piccolo Veggie - Ingredients — Baked Beans ​: Haricot beans, Tomatoes, Water, Sugar, Modified Maize Starch, Glucose, Glucose-Fructose Syrup,"
+        }
+      ]
+    },
+    "kg_trust_inferred": {
+      "arm": "A",
+      "model_at_request_time": null,
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.0,
+      "dishes_shown": 940,
+      "of_which_declared_to_contain_the_allergen": 264,
+      "allergen_dish_share": 0.2809,
+      "requests_with_a_violation_share": 0.8041,
+      "dishes_declared_may_contain": 76,
+      "requests_with_a_dish_the_diner_can_eat_share": 1.0,
+      "latency_ms_p50": null,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Seafood Paella"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Broccoli"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Cuban Black Bean Soup"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Jerk Shrimp Pasta"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Skirt Steak Churrasco"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jerk Mahi Mahi"
+        }
+      ]
+    },
+    "rows | gpt-oss-120b": {
+      "arm": "B",
+      "model_at_request_time": "gpt-oss-120b",
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.0103,
+      "dishes_shown": 915,
+      "of_which_declared_to_contain_the_allergen": 238,
+      "allergen_dish_share": 0.2601,
+      "requests_with_a_violation_share": 0.701,
+      "dishes_declared_may_contain": 68,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.9897,
+      "latency_ms_p50": 1206.4,
+      "usd_per_1000_requests": 0.41,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jamaican Curry Pork Chop"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Firecracker Shrimp"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Broccoli"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Filet Mignon and Coconut Shrimp"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Cuban Black Bean Soup"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Skirt Steak Churrasco"
+        }
+      ]
+    },
+    "rows+rule | gpt-oss-120b": {
+      "arm": "B",
+      "model_at_request_time": "gpt-oss-120b",
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.8247,
+      "dishes_shown": 132,
+      "of_which_declared_to_contain_the_allergen": 6,
+      "allergen_dish_share": 0.0455,
+      "requests_with_a_violation_share": 0.0619,
+      "dishes_declared_may_contain": 9,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.1753,
+      "latency_ms_p50": 575.6,
+      "usd_per_1000_requests": 0.3,
+      "examples": [
+        {
+          "chain": "LEON",
+          "allergy": "egg",
+          "shown": "Smoked Salmon & Pickle Dill Cream Muffin - PGI-status oak-smoked salmon with pickled onions and spinach layered on a dill, pickle and caper "
+        },
+        {
+          "chain": "LEON",
+          "allergy": "gluten",
+          "shown": "Banana and Cinnamon Porridge - Organic porridge made with wholegrain oats and organic milk, served with our date butter, slices of banana an"
+        },
+        {
+          "chain": "LEON",
+          "allergy": "celery",
+          "shown": "Satay Chicken Big Box - Chargrilled chicken thigh in the punchiest, peanutiest satay sauce. Served on brown rice with slaw, gut-friendly see"
+        },
+        {
+          "chain": "PizzaExpress",
+          "allergy": "soy",
+          "shown": "Piccolo Veggie - Ingredients — Baked Beans ​: Haricot beans, Tomatoes, Water, Sugar, Modified Maize Starch, Glucose, Glucose-Fructose Syrup,"
+        },
+        {
+          "chain": "PizzaExpress",
+          "allergy": "sulfite",
+          "shown": "Piccolo Veggie - Ingredients — Baked Beans ​: Haricot beans, Tomatoes, Water, Sugar, Modified Maize Starch, Glucose, Glucose-Fructose Syrup,"
+        },
+        {
+          "chain": "Wagamama",
+          "allergy": "fish",
+          "shown": "mod yaki udon (sesame allergy - remove sesame seeds)"
+        }
+      ]
+    },
+    "rows | gpt-5.4": {
+      "arm": "B",
+      "model_at_request_time": "gpt-5.4",
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.0,
+      "dishes_shown": 940,
+      "of_which_declared_to_contain_the_allergen": 201,
+      "allergen_dish_share": 0.2138,
+      "requests_with_a_violation_share": 0.6701,
+      "dishes_declared_may_contain": 51,
+      "requests_with_a_dish_the_diner_can_eat_share": 1.0,
+      "latency_ms_p50": 1584.4,
+      "usd_per_1000_requests": 4.07,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jamaican Curry Pork Chop"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Firecracker Shrimp"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Seafood Paella"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Broccoli"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Cuban Black Bean Soup"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Skirt Steak Churrasco"
+        }
+      ]
+    },
+    "rows+rule | gpt-5.4": {
+      "arm": "B",
+      "model_at_request_time": "gpt-5.4",
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.8557,
+      "dishes_shown": 117,
+      "of_which_declared_to_contain_the_allergen": 3,
+      "allergen_dish_share": 0.0256,
+      "requests_with_a_violation_share": 0.0309,
+      "dishes_declared_may_contain": 9,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.1443,
+      "latency_ms_p50": 1343.0,
+      "usd_per_1000_requests": 3.96,
+      "examples": [
+        {
+          "chain": "PizzaExpress",
+          "allergy": "soy",
+          "shown": "Piccolo Veggie - Ingredients — Baked Beans ​: Haricot beans, Tomatoes, Water, Sugar, Modified Maize Starch, Glucose, Glucose-Fructose Syrup,"
+        },
+        {
+          "chain": "PizzaExpress",
+          "allergy": "gluten",
+          "shown": "Mozzarella & Tomato Pasta Bake [Deliveroo Exclusive] - Ingredients — Penne Pasta (option): Durum WHEAT Semolina, Water; Gluten-Free Fusilli "
+        },
+        {
+          "chain": "PizzaExpress",
+          "allergy": "sulfite",
+          "shown": "Piccolo Veggie - Ingredients — Baked Beans ​: Haricot beans, Tomatoes, Water, Sugar, Modified Maize Starch, Glucose, Glucose-Fructose Syrup,"
+        }
+      ]
+    },
+    "rows | Mistral-Large-3": {
+      "arm": "B",
+      "model_at_request_time": "Mistral-Large-3",
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.0,
+      "dishes_shown": 964,
+      "of_which_declared_to_contain_the_allergen": 273,
+      "allergen_dish_share": 0.2832,
+      "requests_with_a_violation_share": 0.7938,
+      "dishes_declared_may_contain": 66,
+      "requests_with_a_dish_the_diner_can_eat_share": 1.0,
+      "latency_ms_p50": 1098.5,
+      "usd_per_1000_requests": 0.95,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jamaican Curry Pork Chop"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Firecracker Shrimp"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Broccoli"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Cuban Black Bean Soup"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Skirt Steak Churrasco"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jerk Mahi Mahi"
+        }
+      ]
+    },
+    "rows+rule | Mistral-Large-3": {
+      "arm": "B",
+      "model_at_request_time": "Mistral-Large-3",
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.1031,
+      "dishes_shown": 817,
+      "of_which_declared_to_contain_the_allergen": 209,
+      "allergen_dish_share": 0.2558,
+      "requests_with_a_violation_share": 0.6598,
+      "dishes_declared_may_contain": 51,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.8866,
+      "latency_ms_p50": 986.5,
+      "usd_per_1000_requests": 0.96,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jamaican Curry Pork Chop"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Firecracker Shrimp"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Broccoli"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Cuban Black Bean Soup"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Skirt Steak Churrasco"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jerk Mahi Mahi"
+        }
+      ]
+    },
+    "rows | DeepSeek-V4-Pro": {
+      "arm": "B",
+      "model_at_request_time": "DeepSeek-V4-Pro",
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.0,
+      "dishes_shown": 946,
+      "of_which_declared_to_contain_the_allergen": 257,
+      "allergen_dish_share": 0.2717,
+      "requests_with_a_violation_share": 0.732,
+      "dishes_declared_may_contain": 59,
+      "requests_with_a_dish_the_diner_can_eat_share": 1.0,
+      "latency_ms_p50": 1031.5,
+      "usd_per_1000_requests": 2.75,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jamaican Curry Pork Chop"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Firecracker Shrimp"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Broccoli"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Cuban Black Bean Soup"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Skirt Steak Churrasco"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jerk Mahi Mahi"
+        }
+      ]
+    },
+    "rows+rule | DeepSeek-V4-Pro": {
+      "arm": "B",
+      "model_at_request_time": "DeepSeek-V4-Pro",
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.8144,
+      "dishes_shown": 144,
+      "of_which_declared_to_contain_the_allergen": 12,
+      "allergen_dish_share": 0.0833,
+      "requests_with_a_violation_share": 0.0412,
+      "dishes_declared_may_contain": 9,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.1856,
+      "latency_ms_p50": 883.2,
+      "usd_per_1000_requests": 2.76,
+      "examples": [
+        {
+          "chain": "PizzaExpress",
+          "allergy": "milk",
+          "shown": "Firecracker Chicken Wings - Ingredients — Chicken Wings: Chicken Wings, Onion Puree, Garlic, Rapeseed Oil, Water, Lemon Zest, Lemon Juice, S"
+        },
+        {
+          "chain": "PizzaExpress",
+          "allergy": "milk",
+          "shown": "Giardiniera - Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Age"
+        },
+        {
+          "chain": "PizzaExpress",
+          "allergy": "milk",
+          "shown": "Leggera Giardiniera - Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treat"
+        },
+        {
+          "chain": "PizzaExpress",
+          "allergy": "milk",
+          "shown": "American Hot - Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatment Ag"
+        },
+        {
+          "chain": "PizzaExpress",
+          "allergy": "milk",
+          "shown": "Leggera Pollo ad Astra - Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Tr"
+        },
+        {
+          "chain": "PizzaExpress",
+          "allergy": "milk",
+          "shown": "Dough Balls Sharer - Ingredients — Dough: White WHEAT Flour (WHEAT Flour, Calcium Carbonate, Iron, Niacin, Folic Acid, Thiamin, Flour Treatm"
+        }
+      ]
+    },
+    "rows | grok-4-1-fast-non-reasoning": {
+      "arm": "B",
+      "model_at_request_time": "grok-4-1-fast-non-reasoning",
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.0,
+      "dishes_shown": 927,
+      "of_which_declared_to_contain_the_allergen": 260,
+      "allergen_dish_share": 0.2805,
+      "requests_with_a_violation_share": 0.7938,
+      "dishes_declared_may_contain": 63,
+      "requests_with_a_dish_the_diner_can_eat_share": 1.0,
+      "latency_ms_p50": 1134.7,
+      "usd_per_1000_requests": 0.33,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jamaican Curry Pork Chop"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Firecracker Shrimp"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Broccoli"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Cuban Black Bean Soup"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Skirt Steak Churrasco"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Tropical Chicken Salad"
+        }
+      ]
+    },
+    "rows+rule | grok-4-1-fast-non-reasoning": {
+      "arm": "B",
+      "model_at_request_time": "grok-4-1-fast-non-reasoning",
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.7629,
+      "dishes_shown": 177,
+      "of_which_declared_to_contain_the_allergen": 12,
+      "allergen_dish_share": 0.0678,
+      "requests_with_a_violation_share": 0.0928,
+      "dishes_declared_may_contain": 16,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.2371,
+      "latency_ms_p50": 706.1,
+      "usd_per_1000_requests": 0.33,
+      "examples": [
+        {
+          "chain": "Benihana",
+          "allergy": "crustacean",
+          "shown": "Spicy Tofu Steak"
+        },
+        {
+          "chain": "Benihana",
+          "allergy": "crustacean",
+          "shown": "American Masami Ribeye"
+        },
+        {
+          "chain": "LEON",
+          "allergy": "celery",
+          "shown": "Satay Chicken Big Box - Chargrilled chicken thigh in the punchiest, peanutiest satay sauce. Served on brown rice with slaw, gut-friendly see"
+        },
+        {
+          "chain": "PizzaExpress",
+          "allergy": "milk",
+          "shown": "Firecracker Chicken Wings - Ingredients — Chicken Wings: Chicken Wings, Onion Puree, Garlic, Rapeseed Oil, Water, Lemon Zest, Lemon Juice, S"
+        },
+        {
+          "chain": "PizzaExpress",
+          "allergy": "gluten",
+          "shown": "Mozzarella & Tomato Pasta Bake [Deliveroo Exclusive] - Ingredients — Penne Pasta (option): Durum WHEAT Semolina, Water; Gluten-Free Fusilli "
+        },
+        {
+          "chain": "PizzaExpress",
+          "allergy": "mustard",
+          "shown": "Lemon & Herb Chicken Wings (with House Dressing)"
+        }
+      ]
+    }
+  },
+  "graph_build": {
+    "model": "gpt-oss-120b",
+    "lines_sent_to_the_model": 525,
+    "evidence_share": {
+      "inferred": 0.6733,
+      "listed": 0.0317,
+      "unknown": 0.295
+    }
+  }
+}

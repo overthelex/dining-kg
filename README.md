@@ -10,6 +10,8 @@ opening hours and table availability (the American Express dining scenario).
 
 - [docs/architecture.md](docs/architecture.md) — the design
 - [docs/results.md](docs/results.md) — what was measured and which models are sufficient
+- [docs/ab-test.md](docs/ab-test.md) — **A/B test: the same requests answered with the graph and by a model
+  reading the database directly** (allergens, diets, closed restaurants, invented dishes, stability, price)
 - [docs/charts.md](docs/charts.md) — the same in charts: what the graph buys, how the models compare
 - [docs/benchmark-tables.md](docs/benchmark-tables.md) — generated tables
 - [docs/synthetic-data.md](docs/synthetic-data.md) — how the test world is built
@@ -24,6 +26,12 @@ opening hours and table availability (the American Express dining scenario).
    preferences → check live table availability for the best few. No model.
 
 ## Headline numbers so far
+
+![Requests from allergic diners answered with a dish that contains their allergen](docs/img/ab_metro_allergen.svg)
+
+With the graph in strict mode no allergic diner was shown a dish with their allergen; a model
+answering from the raw menu rows showed one in 42–61 % of such requests on a synthetic city and in
+67–79 % on real chain menus. Full comparison: [docs/ab-test.md](docs/ab-test.md).
 
 ![Dishes shown to restricted diners that break the restriction](docs/img/kg_e2e_violations.svg)
 
@@ -110,7 +118,9 @@ dining-kg bench-real  --models gpt-5.4,gpt-5.4-mini,gpt-oss-120b
 dining-kg bench-gold  --models gpt-oss-120b,Mistral-Large-3    # real chain allergen tables
 dining-kg bench-gold-intl --models gpt-oss-120b,Mistral-Large-3   # the same in Japanese and German
 dining-kg report                          # → docs/benchmark-tables.md
-dining-kg charts                          # → docs/img/*.svg (docs/charts.md)
+dining-kg ab-metro  --metro Charleston --models gpt-oss-120b,gpt-5.4    # A/B: graph vs a model reading rows
+dining-kg ab-chains --models gpt-oss-120b,gpt-5.4                       # the same on real chains
+dining-kg charts                          # → docs/img/*.svg (docs/charts.md, docs/ab-test.md)
 ```
 
 Or in a container (this is how the published numbers were produced):

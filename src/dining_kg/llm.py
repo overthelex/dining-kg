@@ -124,7 +124,7 @@ class LLM:
         req = urllib.request.Request(url, payload.encode(), {
             "api-key": os.environ[f"AZURE_{resource}_KEY"], "content-type": "application/json"})
         out = {"content": "", "prompt_tokens": 0, "completion_tokens": 0, "latency_ms": 0.0, "error": None}
-        for attempt in range(5):
+        for attempt in range(8):
             t0 = time.perf_counter()
             try:
                 with urllib.request.urlopen(req, timeout=self.timeout, context=self.ssl) as r:
@@ -144,10 +144,11 @@ class LLM:
                 out["error"] = f"http {e.code}: {e.read()[:200].decode(errors='replace')}"
                 if e.code not in (408, 429, 500, 502, 503, 504):
                     break
-                time.sleep(2 ** attempt)
+                # a rate limit is per minute: waiting a few seconds is not enough for long prompts
+                time.sleep(min(60, 10 * (attempt + 1)) if e.code == 429 else 2 ** attempt)
             except Exception as e:  # timeouts, resets
                 out["error"] = f"{type(e).__name__}: {e}"
-                time.sleep(2 ** attempt)
+                time.sleep(min(30, 2 ** attempt))
         with self.lock:
             self.db.execute("insert or replace into call values (?,?,?,?,?,?,?)",
                             (key, model, out["content"], out["prompt_tokens"], out["completion_tokens"],

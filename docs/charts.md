@@ -6,6 +6,9 @@ plotting library), so the pictures cannot drift from the numbers. The numbers
 themselves, with method and caveats, are in [results.md](results.md) and
 [benchmark-tables.md](benchmark-tables.md).
 
+The side-by-side test of the graph against a model that reads the database
+directly, with its own charts, is in [ab-test.md](ab-test.md).
+
 ## What the graph does
 
 ### Most menu lines never reach a model

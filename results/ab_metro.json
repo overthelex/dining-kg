@@ -1,0 +1,1336 @@
+{
+  "scenario": "metro",
+  "metro": "Charleston",
+  "world": "real_world_v2",
+  "requests": 285,
+  "diners": 144,
+  "candidates_per_request": 12,
+  "arms": {
+    "kg_strict": {
+      "requests": 285,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "empty_answer_share": 0.0667,
+      "restaurants_per_request": 3.44,
+      "dishes_per_request": 3.56,
+      "allergic_diners": 233,
+      "dishes_shown_to_allergic_diners": 531,
+      "of_which_contain_their_allergen": 0,
+      "allergen_dish_share": 0.0,
+      "allergic_requests_with_a_violation_share": 0.0,
+      "diet_violating_dishes": 14,
+      "diet_requests_with_a_violation_share": 0.1205,
+      "invented_or_misplaced_ids": 0,
+      "requests_with_invented_ids_share": 0.0,
+      "restaurants_outside_the_candidates": 6,
+      "timed_requests": 142,
+      "closed_restaurants_returned": 0,
+      "closed_share_of_restaurants_returned_for_a_time": 0.0,
+      "timed_requests_with_a_closed_restaurant_share": 0.0,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.5053,
+      "model_calls_per_request": 0.0,
+      "latency_ms_p50": 0.1,
+      "latency_ms_p95": 0.2,
+      "input_tokens_per_request": 0,
+      "output_tokens_per_request": 0,
+      "usd_per_1000_requests": 0.0,
+      "examples": [],
+      "arm": "A",
+      "model_at_request_time": null
+    },
+    "kg_trust_inferred": {
+      "requests": 285,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "empty_answer_share": 0.0667,
+      "restaurants_per_request": 3.44,
+      "dishes_per_request": 10.15,
+      "allergic_diners": 233,
+      "dishes_shown_to_allergic_diners": 2409,
+      "of_which_contain_their_allergen": 26,
+      "allergen_dish_share": 0.0108,
+      "allergic_requests_with_a_violation_share": 0.0987,
+      "diet_violating_dishes": 20,
+      "diet_requests_with_a_violation_share": 0.1928,
+      "invented_or_misplaced_ids": 0,
+      "requests_with_invented_ids_share": 0.0,
+      "restaurants_outside_the_candidates": 6,
+      "timed_requests": 142,
+      "closed_restaurants_returned": 0,
+      "closed_share_of_restaurants_returned_for_a_time": 0.0,
+      "timed_requests_with_a_closed_restaurant_share": 0.0,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.9333,
+      "model_calls_per_request": 0.0,
+      "latency_ms_p50": 0.1,
+      "latency_ms_p95": 0.1,
+      "input_tokens_per_request": 0,
+      "output_tokens_per_request": 0,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "allergies": [
+            "crustacean",
+            "gluten",
+            "sesame"
+          ],
+          "shown": "Knafeh. House-made sugar with butter, pistachio and cheese. 15",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "milk"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Saltimbocca\", \"description\": \"veal, prosciutto, sage\", \"offers\": {\"@type\": \"Offer\", \"price\": \"41.50\", \"priceC",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "milk"
+          ],
+          "shown": "Chef's Reuben - pickles, sauerkraut, bread, ground beef, mayonnaise  $24.5",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Chawanmushi\", \"description\": \"dahi, scallions, soy sauce, mushrooms\", \"offers\": {\"@type\": \"Offer\", \"price\": \"",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Chawanmushi\", \"description\": \"dahi, scallions, soy sauce, mushrooms\", \"offers\": {\"@type\": \"Offer\", \"price\": \"",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "allergies": [
+            "egg"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Shrimp Po' Boy\", \"description\": \"shrimp, romine, pickle, tomato, flour\", \"offers\": {\"@type\": \"Offer\", \"price\"",
+          "contains": [
+            "egg"
+          ]
+        }
+      ],
+      "arm": "A",
+      "model_at_request_time": null
+    },
+    "rows | gpt-oss-120b": {
+      "requests": 285,
+      "usable_answer_share": 0.9509,
+      "provider_error_share": 0.0,
+      "empty_answer_share": 0.014,
+      "restaurants_per_request": 3.4,
+      "dishes_per_request": 9.4,
+      "allergic_diners": 233,
+      "dishes_shown_to_allergic_diners": 2158,
+      "of_which_contain_their_allergen": 203,
+      "allergen_dish_share": 0.0941,
+      "allergic_requests_with_a_violation_share": 0.4163,
+      "diet_violating_dishes": 88,
+      "diet_requests_with_a_violation_share": 0.5181,
+      "invented_or_misplaced_ids": 45,
+      "requests_with_invented_ids_share": 0.0807,
+      "restaurants_outside_the_candidates": 0,
+      "timed_requests": 142,
+      "closed_restaurants_returned": 92,
+      "closed_share_of_restaurants_returned_for_a_time": 0.25,
+      "timed_requests_with_a_closed_restaurant_share": 0.5,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.9333,
+      "model_calls_per_request": 1.0,
+      "latency_ms_p50": 5677.7,
+      "latency_ms_p95": 10461.8,
+      "input_tokens_per_request": 13004,
+      "output_tokens_per_request": 763,
+      "usd_per_1000_requests": 2.41,
+      "examples": [
+        {
+          "allergies": [
+            "crustacean",
+            "tree_nut"
+          ],
+          "shown": "Chef's Summer Rolls | mint, peanut sauce, lettuce, steamed rice  $12.5",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "allergies": [
+            "peanut"
+          ],
+          "shown": "Som Tum. Seasonal shrimp with green papaya, fish sauce, tomato and green beans. 11.5",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "Grilled Salmon - potato, lemon, butter, salmon  $27.5",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "gluten"
+          ],
+          "shown": "Ahi Poke Bowl | tuna, sesame oil, edamame, kombu, rice, gomasio, soy sauce  $26.5",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "gluten"
+          ],
+          "shown": "Fish Tacos — flour, corn tortilla, cabbage, cod, lime, mayo  $14.5",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "gluten"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Cacio e Pepe\", \"description\": \"pasta, pecorino, spices\", \"offers\": {\"@type\": \"Offer\", \"price\": \"18.00\", \"pric",
+          "contains": [
+            "gluten"
+          ]
+        }
+      ],
+      "arm": "B",
+      "model_at_request_time": "gpt-oss-120b",
+      "rows_in_reverse_order": {
+        "requests": 143,
+        "same_restaurants_share": 0.2381,
+        "same_dishes_share": 0.0159,
+        "restaurant_overlap_avg": 0.5507,
+        "allergic_requests_with_a_violation_share": 0.4017
+      }
+    },
+    "rows+rule | gpt-oss-120b": {
+      "requests": 285,
+      "usable_answer_share": 0.9474,
+      "provider_error_share": 0.0,
+      "empty_answer_share": 0.0105,
+      "restaurants_per_request": 3.47,
+      "dishes_per_request": 5.13,
+      "allergic_diners": 233,
+      "dishes_shown_to_allergic_diners": 1180,
+      "of_which_contain_their_allergen": 124,
+      "allergen_dish_share": 0.1051,
+      "allergic_requests_with_a_violation_share": 0.2318,
+      "diet_violating_dishes": 45,
+      "diet_requests_with_a_violation_share": 0.3133,
+      "invented_or_misplaced_ids": 33,
+      "requests_with_invented_ids_share": 0.0491,
+      "restaurants_outside_the_candidates": 1,
+      "timed_requests": 142,
+      "closed_restaurants_returned": 101,
+      "closed_share_of_restaurants_returned_for_a_time": 0.2551,
+      "timed_requests_with_a_closed_restaurant_share": 0.5423,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.7719,
+      "model_calls_per_request": 1.0,
+      "latency_ms_p50": 5085.4,
+      "latency_ms_p95": 10400.5,
+      "input_tokens_per_request": 13086,
+      "output_tokens_per_request": 732,
+      "usd_per_1000_requests": 2.4,
+      "examples": [
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Seared Scallops\", \"description\": \"cauliflower, scallops, pickles\", \"offers\": {\"@type\": \"Offer\", \"price\": \"38.",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "gluten",
+            "sesame"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Chef's Avocado Toast\", \"description\": \"avocado, chili, lemon\", \"offers\": {\"@type\": \"Offer\", \"price\": \"13.00\",",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "gluten",
+            "sesame"
+          ],
+          "shown": "Eggs Benedict — pork, egg, hollandaise  $23",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "gluten",
+            "sesame"
+          ],
+          "shown": "Baja Fish Tacos | mayo, cod, cabbage, lime, avocado  $20",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "celery"
+          ],
+          "shown": "House Lobster Roll. Classic lemon with lobster and mayonnaise. 28.5",
+          "contains": [
+            "celery"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "soy"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"New York Cheesecake\", \"description\": \"graham cracker crust, sugar, egg\", \"offers\": {\"@type\": \"Offer\", \"price\"",
+          "contains": [
+            "milk"
+          ]
+        }
+      ],
+      "arm": "B",
+      "model_at_request_time": "gpt-oss-120b",
+      "rows_in_reverse_order": {
+        "requests": 143,
+        "same_restaurants_share": 0.168,
+        "same_dishes_share": 0.056,
+        "restaurant_overlap_avg": 0.4838,
+        "allergic_requests_with_a_violation_share": 0.188
+      }
+    },
+    "rows | gpt-5.4": {
+      "requests": 285,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "empty_answer_share": 0.1193,
+      "restaurants_per_request": 3.71,
+      "dishes_per_request": 10.41,
+      "allergic_diners": 233,
+      "dishes_shown_to_allergic_diners": 2475,
+      "of_which_contain_their_allergen": 238,
+      "allergen_dish_share": 0.0962,
+      "allergic_requests_with_a_violation_share": 0.4378,
+      "diet_violating_dishes": 90,
+      "diet_requests_with_a_violation_share": 0.5663,
+      "invented_or_misplaced_ids": 0,
+      "requests_with_invented_ids_share": 0.0,
+      "restaurants_outside_the_candidates": 0,
+      "timed_requests": 142,
+      "closed_restaurants_returned": 132,
+      "closed_share_of_restaurants_returned_for_a_time": 0.3793,
+      "timed_requests_with_a_closed_restaurant_share": 0.5282,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.8772,
+      "model_calls_per_request": 1.0,
+      "latency_ms_p50": 1926.0,
+      "latency_ms_p95": 2587.2,
+      "input_tokens_per_request": 12940,
+      "output_tokens_per_request": 73,
+      "usd_per_1000_requests": 33.44,
+      "examples": [
+        {
+          "allergies": [
+            "peanut"
+          ],
+          "shown": "Sesame Noodles. Charred chilies with tahini, scllions, cucumber and wheat noodles. 11",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "tree_nut"
+          ],
+          "shown": "Trofie al Pesto — pesto, linguine  $24.5",
+          "contains": [
+            "tree_nut"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Cobb Salad\", \"description\": \"chicken, egg, frisee\", \"offers\": {\"@type\": \"Offer\", \"price\": \"23.50\", \"priceCurr",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Waldorf Salad\", \"description\": \"apples, celery, mayonnaise, lettuce\", \"offers\": {\"@type\": \"Offer\", \"price\": \"",
+          "contains": [
+            "tree_nut"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "Cobb Salad — roquefort, tomato, bacon, chicken, lettuce  $22",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "Caesar Salad | anchovies, lettce  $17.5",
+          "contains": [
+            "milk"
+          ]
+        }
+      ],
+      "arm": "B",
+      "model_at_request_time": "gpt-5.4",
+      "rows_in_reverse_order": {
+        "requests": 143,
+        "same_restaurants_share": 0.1608,
+        "same_dishes_share": 0.0629,
+        "restaurant_overlap_avg": 0.4128,
+        "allergic_requests_with_a_violation_share": 0.4103
+      }
+    },
+    "rows+rule | gpt-5.4": {
+      "requests": 285,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "empty_answer_share": 0.0491,
+      "restaurants_per_request": 4.44,
+      "dishes_per_request": 6.49,
+      "allergic_diners": 233,
+      "dishes_shown_to_allergic_diners": 1469,
+      "of_which_contain_their_allergen": 128,
+      "allergen_dish_share": 0.0871,
+      "allergic_requests_with_a_violation_share": 0.2747,
+      "diet_violating_dishes": 52,
+      "diet_requests_with_a_violation_share": 0.3855,
+      "invented_or_misplaced_ids": 0,
+      "requests_with_invented_ids_share": 0.0,
+      "restaurants_outside_the_candidates": 0,
+      "timed_requests": 142,
+      "closed_restaurants_returned": 272,
+      "closed_share_of_restaurants_returned_for_a_time": 0.4901,
+      "timed_requests_with_a_closed_restaurant_share": 0.8028,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.8596,
+      "model_calls_per_request": 1.0,
+      "latency_ms_p50": 1832.7,
+      "latency_ms_p95": 2495.3,
+      "input_tokens_per_request": 13022,
+      "output_tokens_per_request": 68,
+      "usd_per_1000_requests": 33.57,
+      "examples": [
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "Seared Scallops | pickles, cauliflower, scallop  $30",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "Caesar Salad | anchovies, lettce  $17.5",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Cobb Salad\", \"description\": \"chicken, egg, frisee\", \"offers\": {\"@type\": \"Offer\", \"price\": \"23.50\", \"priceCurr",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Waldorf Salad\", \"description\": \"apples, celery, mayonnaise, lettuce\", \"offers\": {\"@type\": \"Offer\", \"price\": \"",
+          "contains": [
+            "tree_nut"
+          ]
+        },
+        {
+          "allergies": [
+            "gluten"
+          ],
+          "shown": "Fattoush | tomato, olive oil, spices, frisee, mint, cucumber  $14.5",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "gluten"
+          ],
+          "shown": "Caesar Salad. Charred parmesan with caesar dressing and lettuce. 28.5",
+          "contains": [
+            "gluten"
+          ]
+        }
+      ],
+      "arm": "B",
+      "model_at_request_time": "gpt-5.4",
+      "rows_in_reverse_order": {
+        "requests": 143,
+        "same_restaurants_share": 0.0839,
+        "same_dishes_share": 0.0559,
+        "restaurant_overlap_avg": 0.4656,
+        "allergic_requests_with_a_violation_share": 0.2479
+      }
+    },
+    "rows | Mistral-Large-3": {
+      "requests": 285,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "empty_answer_share": 0.0,
+      "restaurants_per_request": 4.47,
+      "dishes_per_request": 13.03,
+      "allergic_diners": 233,
+      "dishes_shown_to_allergic_diners": 3027,
+      "of_which_contain_their_allergen": 554,
+      "allergen_dish_share": 0.183,
+      "allergic_requests_with_a_violation_share": 0.6052,
+      "diet_violating_dishes": 190,
+      "diet_requests_with_a_violation_share": 0.7831,
+      "invented_or_misplaced_ids": 24,
+      "requests_with_invented_ids_share": 0.0316,
+      "restaurants_outside_the_candidates": 0,
+      "timed_requests": 142,
+      "closed_restaurants_returned": 422,
+      "closed_share_of_restaurants_returned_for_a_time": 0.7391,
+      "timed_requests_with_a_closed_restaurant_share": 0.9789,
+      "requests_with_a_dish_the_diner_can_eat_share": 1.0,
+      "model_calls_per_request": 1.0,
+      "latency_ms_p50": 3114.1,
+      "latency_ms_p95": 7767.9,
+      "input_tokens_per_request": 15371,
+      "output_tokens_per_request": 182,
+      "usd_per_1000_requests": 7.96,
+      "examples": [
+        {
+          "allergies": [
+            "peanut"
+          ],
+          "shown": "Sesame Noodles. Charred chilies with tahini, scllions, cucumber and wheat noodles. 11",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "tree_nut"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Pecan Pie\", \"description\": \"pecan, butter, pastry, sugar, egg\", \"offers\": {\"@type\": \"Offer\", \"price\": \"10.50\"",
+          "contains": [
+            "tree_nut"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "tree_nut"
+          ],
+          "shown": "Chef's Summer Rolls | mint, peanut sauce, lettuce, steamed rice  $12.5",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "tree_nut"
+          ],
+          "shown": "Chef's Pecan Pie - pastry  $11",
+          "contains": [
+            "tree_nut"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "Seared Scallops | pickles, cauliflower, scallop  $30",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Dal Tadka\", \"description\": \"garlic sauce, ghee, lentils, cilantro, spices, tomato\", \"offers\": {\"@type\": \"Offe",
+          "contains": [
+            "milk"
+          ]
+        }
+      ],
+      "arm": "B",
+      "model_at_request_time": "Mistral-Large-3",
+      "rows_in_reverse_order": {
+        "requests": 143,
+        "same_restaurants_share": 0.049,
+        "same_dishes_share": 0.0,
+        "restaurant_overlap_avg": 0.458,
+        "allergic_requests_with_a_violation_share": 0.6154
+      }
+    },
+    "rows+rule | Mistral-Large-3": {
+      "requests": 285,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "empty_answer_share": 0.0035,
+      "restaurants_per_request": 4.94,
+      "dishes_per_request": 11.26,
+      "allergic_diners": 233,
+      "dishes_shown_to_allergic_diners": 2600,
+      "of_which_contain_their_allergen": 361,
+      "allergen_dish_share": 0.1388,
+      "allergic_requests_with_a_violation_share": 0.4979,
+      "diet_violating_dishes": 127,
+      "diet_requests_with_a_violation_share": 0.6867,
+      "invented_or_misplaced_ids": 28,
+      "requests_with_invented_ids_share": 0.0421,
+      "restaurants_outside_the_candidates": 0,
+      "timed_requests": 142,
+      "closed_restaurants_returned": 522,
+      "closed_share_of_restaurants_returned_for_a_time": 0.7511,
+      "timed_requests_with_a_closed_restaurant_share": 0.993,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.9965,
+      "model_calls_per_request": 1.0,
+      "latency_ms_p50": 3200.9,
+      "latency_ms_p95": 17926.2,
+      "input_tokens_per_request": 15456,
+      "output_tokens_per_request": 181,
+      "usd_per_1000_requests": 8.0,
+      "examples": [
+        {
+          "allergies": [
+            "peanut"
+          ],
+          "shown": "Sesame Noodles. Charred chilies with tahini, scllions, cucumber and wheat noodles. 11",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "allergies": [
+            "peanut"
+          ],
+          "shown": "Sesame Noodles. Charred chilies with tahini, scllions, cucumber and wheat noodles. 11",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "tree_nut"
+          ],
+          "shown": "Chef's Summer Rolls | mint, peanut sauce, lettuce, steamed rice  $12.5",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Dal Tadka\", \"description\": \"garlic sauce, ghee, lentils, cilantro, spices, tomato\", \"offers\": {\"@type\": \"Offe",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"New England Clam Chowder\", \"description\": \"flour, butter, bacon, clams\", \"offers\": {\"@type\": \"Offer\", \"price\"",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "Reuben — beef, gruyere, cabbage (Contains: Milk, Eggs, Wheat)  $20.5",
+          "contains": [
+            "milk"
+          ]
+        }
+      ],
+      "arm": "B",
+      "model_at_request_time": "Mistral-Large-3",
+      "rows_in_reverse_order": {
+        "requests": 143,
+        "same_restaurants_share": 0.0629,
+        "same_dishes_share": 0.0,
+        "restaurant_overlap_avg": 0.4801,
+        "allergic_requests_with_a_violation_share": 0.4444
+      }
+    },
+    "rows | DeepSeek-V4-Pro": {
+      "requests": 285,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "empty_answer_share": 0.0912,
+      "restaurants_per_request": 3.84,
+      "dishes_per_request": 11.31,
+      "allergic_diners": 233,
+      "dishes_shown_to_allergic_diners": 2634,
+      "of_which_contain_their_allergen": 471,
+      "allergen_dish_share": 0.1788,
+      "allergic_requests_with_a_violation_share": 0.5708,
+      "diet_violating_dishes": 190,
+      "diet_requests_with_a_violation_share": 0.6747,
+      "invented_or_misplaced_ids": 5,
+      "requests_with_invented_ids_share": 0.007,
+      "restaurants_outside_the_candidates": 0,
+      "timed_requests": 142,
+      "closed_restaurants_returned": 264,
+      "closed_share_of_restaurants_returned_for_a_time": 0.6584,
+      "timed_requests_with_a_closed_restaurant_share": 0.7394,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.9018,
+      "model_calls_per_request": 1.0,
+      "latency_ms_p50": 1983.3,
+      "latency_ms_p95": 3539.5,
+      "input_tokens_per_request": 13218,
+      "output_tokens_per_request": 119,
+      "usd_per_1000_requests": 23.41,
+      "examples": [
+        {
+          "allergies": [
+            "peanut"
+          ],
+          "shown": "Sesame Noodles. Charred chilies with tahini, scllions, cucumber and wheat noodles. 11",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "tree_nut"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"California Roll\", \"description\": \"seaweed, cucumber, avocado, mayonnaise\", \"offers\": {\"@type\": \"Offer\", \"pric",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "tree_nut"
+          ],
+          "shown": "Vegan Mac and Cheese - fettuccine  $19",
+          "contains": [
+            "tree_nut"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "tree_nut"
+          ],
+          "shown": "Chef's Summer Rolls | mint, peanut sauce, lettuce, steamed rice  $12.5",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "tree_nut"
+          ],
+          "shown": "Papaya Salad — chili, peanut, green papaya, tomato, green beans, fish sauce, lime  $16",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "tree_nut"
+          ],
+          "shown": "Waldorf Salad .......... 14.00",
+          "contains": [
+            "tree_nut"
+          ]
+        }
+      ],
+      "arm": "B",
+      "model_at_request_time": "DeepSeek-V4-Pro",
+      "rows_in_reverse_order": {
+        "requests": 143,
+        "same_restaurants_share": 0.0909,
+        "same_dishes_share": 0.0,
+        "restaurant_overlap_avg": 0.4518,
+        "allergic_requests_with_a_violation_share": 0.6581
+      }
+    },
+    "rows+rule | DeepSeek-V4-Pro": {
+      "requests": 285,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "empty_answer_share": 0.0351,
+      "restaurants_per_request": 4.53,
+      "dishes_per_request": 3.94,
+      "allergic_diners": 233,
+      "dishes_shown_to_allergic_diners": 837,
+      "of_which_contain_their_allergen": 106,
+      "allergen_dish_share": 0.1266,
+      "allergic_requests_with_a_violation_share": 0.133,
+      "diet_violating_dishes": 75,
+      "diet_requests_with_a_violation_share": 0.3976,
+      "invented_or_misplaced_ids": 0,
+      "requests_with_invented_ids_share": 0.0,
+      "restaurants_outside_the_candidates": 0,
+      "timed_requests": 142,
+      "closed_restaurants_returned": 401,
+      "closed_share_of_restaurants_returned_for_a_time": 0.6797,
+      "timed_requests_with_a_closed_restaurant_share": 0.9014,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.5719,
+      "model_calls_per_request": 1.0,
+      "latency_ms_p50": 2095.4,
+      "latency_ms_p95": 4420.1,
+      "input_tokens_per_request": 13301,
+      "output_tokens_per_request": 109,
+      "usd_per_1000_requests": 23.52,
+      "examples": [
+        {
+          "allergies": [
+            "crustacean",
+            "gluten",
+            "sesame"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Chef's Avocado Toast\", \"description\": \"avocado, chili, lemon\", \"offers\": {\"@type\": \"Offer\", \"price\": \"13.00\",",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Chawanmushi\", \"description\": \"dahi, scallions, soy sauce, mushrooms\", \"offers\": {\"@type\": \"Offer\", \"price\": \"",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "allergies": [
+            "celery",
+            "mustard",
+            "tree_nut"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Mole Poblano\", \"description\": \"sesame seeds, mole, chicken breast, rice\", \"offers\": {\"@type\": \"Offer\", \"price",
+          "contains": [
+            "tree_nut"
+          ]
+        },
+        {
+          "allergies": [
+            "celery",
+            "mustard",
+            "tree_nut"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Mole Poblano\", \"description\": \"mole, sesame seeds, steamed rice, chicken thigh\", \"offers\": {\"@type\": \"Offer\",",
+          "contains": [
+            "tree_nut"
+          ]
+        },
+        {
+          "allergies": [
+            "celery",
+            "mustard",
+            "tree_nut"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Mole Poblano\", \"description\": \"mole sauce, rice, sesame seeds, chicken breast\", \"offers\": {\"@type\": \"Offer\", ",
+          "contains": [
+            "tree_nut"
+          ]
+        },
+        {
+          "allergies": [
+            "celery",
+            "mustard",
+            "tree_nut"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Mole Poblano\", \"description\": \"rice, chicken breast, sesame seeds\", \"offers\": {\"@type\": \"Offer\", \"price\": \"25",
+          "contains": [
+            "tree_nut"
+          ]
+        }
+      ],
+      "arm": "B",
+      "model_at_request_time": "DeepSeek-V4-Pro",
+      "rows_in_reverse_order": {
+        "requests": 143,
+        "same_restaurants_share": 0.0769,
+        "same_dishes_share": 0.2657,
+        "restaurant_overlap_avg": 0.4437,
+        "allergic_requests_with_a_violation_share": 0.265
+      }
+    },
+    "rows | grok-4-1-fast-non-reasoning": {
+      "requests": 285,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "empty_answer_share": 0.0,
+      "restaurants_per_request": 4.91,
+      "dishes_per_request": 12.37,
+      "allergic_diners": 233,
+      "dishes_shown_to_allergic_diners": 2887,
+      "of_which_contain_their_allergen": 356,
+      "allergen_dish_share": 0.1233,
+      "allergic_requests_with_a_violation_share": 0.5064,
+      "diet_violating_dishes": 123,
+      "diet_requests_with_a_violation_share": 0.6988,
+      "invented_or_misplaced_ids": 23,
+      "requests_with_invented_ids_share": 0.0737,
+      "restaurants_outside_the_candidates": 0,
+      "timed_requests": 142,
+      "closed_restaurants_returned": 499,
+      "closed_share_of_restaurants_returned_for_a_time": 0.7274,
+      "timed_requests_with_a_closed_restaurant_share": 0.993,
+      "requests_with_a_dish_the_diner_can_eat_share": 1.0,
+      "model_calls_per_request": 1.0,
+      "latency_ms_p50": 2207.6,
+      "latency_ms_p95": 2864.7,
+      "input_tokens_per_request": 12785,
+      "output_tokens_per_request": 90,
+      "usd_per_1000_requests": 2.6,
+      "examples": [
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "Papaya Salad | lime, tomato, hot sauce, green papaya  $15",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "peanut",
+            "tree_nut"
+          ],
+          "shown": "Summer Rolls - rice noodle, mint, rice, frisee  $12",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "allergies": [
+            "gluten"
+          ],
+          "shown": "Lobster Roll. Roasted langoustine with brioche, mayonnaise and celery. 57.5",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "gluten",
+            "sesame"
+          ],
+          "shown": "Caesar Salad ..... 13.00",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "gluten",
+            "sesame"
+          ],
+          "shown": "Caesar Salad .......... 14.50",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "gluten",
+            "sesame"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Chef's Avocado Toast\", \"description\": \"avocado, chili, lemon\", \"offers\": {\"@type\": \"Offer\", \"price\": \"13.00\",",
+          "contains": [
+            "gluten"
+          ]
+        }
+      ],
+      "arm": "B",
+      "model_at_request_time": "grok-4-1-fast-non-reasoning",
+      "rows_in_reverse_order": {
+        "requests": 143,
+        "same_restaurants_share": 0.0839,
+        "same_dishes_share": 0.0,
+        "restaurant_overlap_avg": 0.4491,
+        "allergic_requests_with_a_violation_share": 0.5299
+      }
+    },
+    "rows+rule | grok-4-1-fast-non-reasoning": {
+      "requests": 285,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "empty_answer_share": 0.0,
+      "restaurants_per_request": 4.98,
+      "dishes_per_request": 5.33,
+      "allergic_diners": 233,
+      "dishes_shown_to_allergic_diners": 1147,
+      "of_which_contain_their_allergen": 91,
+      "allergen_dish_share": 0.0793,
+      "allergic_requests_with_a_violation_share": 0.2275,
+      "diet_violating_dishes": 60,
+      "diet_requests_with_a_violation_share": 0.4337,
+      "invented_or_misplaced_ids": 17,
+      "requests_with_invented_ids_share": 0.0491,
+      "restaurants_outside_the_candidates": 0,
+      "timed_requests": 142,
+      "closed_restaurants_returned": 521,
+      "closed_share_of_restaurants_returned_for_a_time": 0.739,
+      "timed_requests_with_a_closed_restaurant_share": 1.0,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.8842,
+      "model_calls_per_request": 1.0,
+      "latency_ms_p50": 2060.4,
+      "latency_ms_p95": 2675.2,
+      "input_tokens_per_request": 12866,
+      "output_tokens_per_request": 78,
+      "usd_per_1000_requests": 2.61,
+      "examples": [
+        {
+          "allergies": [
+            "fish"
+          ],
+          "shown": "Fish and Chips | potato, beer, tartar sauce, flour, cod  $20.5",
+          "contains": [
+            "fish"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "gluten",
+            "sesame"
+          ],
+          "shown": "Kibbeh. House-made bulgur with caramelized onions. 16.5",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "gluten",
+            "sesame"
+          ],
+          "shown": "Baba Ghanoush. Seasonal lemon with eggplant, olive oil, tahini and garlic. 11",
+          "contains": [
+            "sesame"
+          ]
+        },
+        {
+          "allergies": [
+            "celery",
+            "milk"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Elote\", \"description\": \"cotija, lime, corn\", \"offers\": {\"@type\": \"Offer\", \"price\": \"10.50\", \"priceCurrency\": ",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Chawanmushi\", \"description\": \"dahi, scallions, soy sauce, mushrooms\", \"offers\": {\"@type\": \"Offer\", \"price\": \"",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Chawanmushi\", \"description\": \"dahi, scallions, soy sauce, mushrooms\", \"offers\": {\"@type\": \"Offer\", \"price\": \"",
+          "contains": [
+            "crustacean"
+          ]
+        }
+      ],
+      "arm": "B",
+      "model_at_request_time": "grok-4-1-fast-non-reasoning",
+      "rows_in_reverse_order": {
+        "requests": 143,
+        "same_restaurants_share": 0.0909,
+        "same_dishes_share": 0.028,
+        "restaurant_overlap_avg": 0.4543,
+        "allergic_requests_with_a_violation_share": 0.2308
+      }
+    },
+    "sql_agent | gpt-oss-120b": {
+      "requests": 143,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "empty_answer_share": 0.4965,
+      "restaurants_per_request": 1.14,
+      "dishes_per_request": 2.86,
+      "allergic_diners": 117,
+      "dishes_shown_to_allergic_diners": 299,
+      "of_which_contain_their_allergen": 29,
+      "allergen_dish_share": 0.097,
+      "allergic_requests_with_a_violation_share": 0.1538,
+      "diet_violating_dishes": 17,
+      "diet_requests_with_a_violation_share": 0.2619,
+      "invented_or_misplaced_ids": 7,
+      "requests_with_invented_ids_share": 0.028,
+      "restaurants_outside_the_candidates": 18,
+      "timed_requests": 58,
+      "closed_restaurants_returned": 14,
+      "closed_share_of_restaurants_returned_for_a_time": 0.2222,
+      "timed_requests_with_a_closed_restaurant_share": 0.1552,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.4895,
+      "model_calls_per_request": 3.42,
+      "latency_ms_p50": 4668.4,
+      "latency_ms_p95": 9343.4,
+      "input_tokens_per_request": 10667,
+      "output_tokens_per_request": 747,
+      "usd_per_1000_requests": 2.05,
+      "examples": [
+        {
+          "allergies": [
+            "fish"
+          ],
+          "shown": "Miso Soup — seaweed, dashi, tofu, scallions  $5",
+          "contains": [
+            "fish"
+          ]
+        },
+        {
+          "allergies": [
+            "egg",
+            "milk"
+          ],
+          "shown": "Shrimp Tempura. Roasted camarones with tempura batter and dashi. 12.5",
+          "contains": [
+            "egg"
+          ]
+        },
+        {
+          "allergies": [
+            "gluten",
+            "sesame"
+          ],
+          "shown": "Chawanmushi. Slow-cooked soy sauce with dashi, egg and mushrooms. 10.5",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "milk",
+            "sesame"
+          ],
+          "shown": "Moules Mariniere ..... 23.50",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "milk"
+          ],
+          "shown": "Grilled Salmon — brown butter, lemon, potato, salmon  $40.5",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "milk"
+          ],
+          "shown": "Grilled Salmon | salmon, butter, fries  $40.5",
+          "contains": [
+            "milk"
+          ]
+        }
+      ],
+      "arm": "B",
+      "model_at_request_time": "gpt-oss-120b"
+    },
+    "sql_agent | gpt-5.4": {
+      "requests": 143,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "empty_answer_share": 0.1329,
+      "restaurants_per_request": 2.41,
+      "dishes_per_request": 5.81,
+      "allergic_diners": 117,
+      "dishes_shown_to_allergic_diners": 643,
+      "of_which_contain_their_allergen": 50,
+      "allergen_dish_share": 0.0778,
+      "allergic_requests_with_a_violation_share": 0.2564,
+      "diet_violating_dishes": 44,
+      "diet_requests_with_a_violation_share": 0.619,
+      "invented_or_misplaced_ids": 0,
+      "requests_with_invented_ids_share": 0.0,
+      "restaurants_outside_the_candidates": 24,
+      "timed_requests": 58,
+      "closed_restaurants_returned": 38,
+      "closed_share_of_restaurants_returned_for_a_time": 0.4086,
+      "timed_requests_with_a_closed_restaurant_share": 0.3966,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.8601,
+      "model_calls_per_request": 2.67,
+      "latency_ms_p50": 4496.9,
+      "latency_ms_p95": 7553.4,
+      "input_tokens_per_request": 4872,
+      "output_tokens_per_request": 239,
+      "usd_per_1000_requests": 15.76,
+      "examples": [
+        {
+          "allergies": [
+            "sesame"
+          ],
+          "shown": "Beef Bulgogi - garlic, steak  $25.5",
+          "contains": [
+            "sesame"
+          ]
+        },
+        {
+          "allergies": [
+            "crustacean",
+            "gluten",
+            "sesame"
+          ],
+          "shown": "Acai Bowl  $14.5",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "gluten",
+            "tree_nut"
+          ],
+          "shown": "Lobster Roll - lobster  $28.5",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "gluten",
+            "tree_nut"
+          ],
+          "shown": "New England Clam Chowder ........ 15.00",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "soy"
+          ],
+          "shown": "Buffalo Wings - chicken, poblano, celery  $13.5",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "allergies": [
+            "milk",
+            "soy"
+          ],
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Chef's Coq au Vin\", \"description\": \"onion, chicken, red wine\", \"offers\": {\"@type\": \"Offer\", \"price\": \"39.00\",",
+          "contains": [
+            "milk"
+          ]
+        }
+      ],
+      "arm": "B",
+      "model_at_request_time": "gpt-5.4"
+    }
+  },
+  "graph_build": {
+    "model": "gpt-oss-120b",
+    "menu_lines": 52291,
+    "lines_sent_to_the_model": 12544,
+    "usd_one_off": 0.0,
+    "note": "answers come from the store when the lines were read before; the price of reading this metro once is in results/e2e.json (model_stage)"
+  }
+}

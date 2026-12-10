@@ -635,4 +635,7 @@ restaurants change something per day, 2.5 lines each.
 - Give restaurants a country so the allergen regime is per restaurant (the
   ingest takes a per-restaurant map; the synthetic world is all US).
 - Blend known and new places in the normal list (now a separate mode).
+- Decide whether a printed ingredient list is enough evidence for an allergic
+  diner: one real dish in 19 prints a list that lacks two declared allergens
+  ([ab-test.md](ab-test.md)).
 - Per-source extraction (HTML/PDF → menu lines) and a real reservation API.

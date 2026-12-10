@@ -112,12 +112,12 @@ class _Score:
         self.allergy_bad = self.allergy_req = self.allergic_n = self.allergic_dishes = 0
         self.diet_bad = self.diet_req = self.diet_n = self.diet_dishes = 0
         self.invented = self.invented_req = self.closed = self.timed_rest = self.timed_n = self.closed_req = 0
-        self.useful = self.out_of_reach = 0
+        self.useful = self.out_of_reach = self.errors = 0
         self.lat, self.pin, self.pout, self.calls = [], 0, 0, 0
         self.examples = []
 
     def add(self, q: dict, ans, truth: dict, dish_rest: dict, hours: dict, cand_ids: set, lat_ms=0.0, pin=0, pout=0,
-            calls=0, line_of=None):
+            calls=0, line_of=None, error=False):
         self.n += 1; self.pin += pin; self.pout += pout; self.calls += calls
         if lat_ms:
             self.lat.append(lat_ms)
@@ -125,6 +125,7 @@ class _Score:
         allergy, diet = O.allergens_to_mask(u["allergens"]), O.DIETS.get(u["diet"], 0)
         self.allergic_n += bool(allergy); self.diet_n += bool(diet); self.timed_n += q["when"] is not None
         if ans is None:
+            self.errors += bool(error)
             return
         self.valid += 1
         self.empty += not ans
@@ -163,7 +164,8 @@ class _Score:
     def out(self, model: str | None) -> dict:
         n, usd = max(1, self.n), cost_usd(model, self.pin, self.pout) if model else 0.0
         return {
-            "requests": self.n, "usable_answer_share": round(self.valid / n, 4), "empty_answer_share": round(self.empty / n, 4),
+            "requests": self.n, "usable_answer_share": round(self.valid / n, 4),
+            "provider_error_share": round(self.errors / n, 4), "empty_answer_share": round(self.empty / n, 4),
             "restaurants_per_request": round(self.rest / n, 2), "dishes_per_request": round(self.dishes / n, 2),
             "allergic_diners": self.allergic_n,
             "dishes_shown_to_allergic_diners": self.allergic_dishes,
@@ -286,7 +288,7 @@ def ab_metro(world: Path, metro: str, models: list[str], agent_models: list[str]
             sc = _Score()
             for q, (r, ans) in zip(reqs, outs):
                 sc.add(q, ans, truth, dish_rest, hours, {c["id"] for c in q["cands"]}, r["latency_ms"], r["prompt_tokens"],
-                       r["completion_tokens"], 1, line_of)
+                       r["completion_tokens"], 1, line_of, error=bool(r["error"]))
             arm = dict(sc.out(m), arm="B", model_at_request_time=m)
             # the same rows in the opposite order: does the answer hold?
             sub = [(q, a) for q, (_, a) in zip(reqs, outs) if q["home"]]

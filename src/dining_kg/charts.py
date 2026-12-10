@@ -281,7 +281,7 @@ def _label(name: str) -> str:
         return "graph, trusting inferred facts"
     kind, model = name.split(" | ")
     kind = {"rows": "rows", "rows+rule": "rows + evidence rule", "sql_agent": "SQL agent"}[kind]
-    return f"{model.replace('-non-reasoning', '')}: {kind}"
+    return f"{_m(model)}: {kind}"
 
 
 def _order(arms: dict) -> list[str]:
