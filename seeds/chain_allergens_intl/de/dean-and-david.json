@@ -1,0 +1,1697 @@
+{
+ "chain": "dean&david",
+ "country": "DE",
+ "language": "de",
+ "cuisine": "Salads, bowls, wraps, sandwiches",
+ "source_url": "https://deananddavid.com/wp-content/uploads/2026/09/2026-09-dd-Allergenliste-DE-gueltig-bis-Dezember-2026.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "gültig bis Dezember 2026 (gültig für Deutschland - Österreich - Luxemburg - Schweiz)",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "celery",
+  "mustard",
+  "lupin",
+  "sulfite"
+ ],
+ "legend": "PDF 'dean&david Allergen-Liste / Allergen-OVERVIEW' linked from https://deananddavid.com/. Grid with one tick column per EU-14 allergen; Gluten and Schalenfrüchte/Nüsse have a tick column ('Hinweis') plus a code column ('Kürzel': A1 Weizen, A2 Roggen, A3 Gerste, A4 Hafer, A5 Dinkel, A6 Kamut; H1 Mandeln, H2 Haselnüsse, H3 Walnüsse, H4 Kaschunüsse, H5 Pecannüsse, H6 Paranüsse, H7 Pistazien, H8 Macadamianüsse). The ticks are text glyphs (Wingdings check mark), read with their x-position and colour. Mapping: black tick -> contains. Light-grey tick (only in the 'Ei' column) -> may_contain egg: the red note printed on the table says 'Gilt nur für Teststores, die Frühstück anbieten: Auf dem Grill wird testweise auch Ei verarbeitet. Für die auf dem Grill zubereitete Zutaten können Spuren daher nicht vollkommen ausgeschlossen werden.' Rows printed 'Keine Allergene enthalten' have contains = []. Printed general note: 'Kreuzkontaminationen ... werden nicht separat ausgewiesen. Auch Hinweise zu eventuellen enthaltenen Spuren seitens unserer Vorlieferanten werden nicht berücksichtigt.' (cross-contamination and supplier trace statements are NOT in the table). Extra columns 'evtl. unerwünscht' (Knoblauch, Zwiebel, Alkohol, Rind) go to other; Schärfegrad / Vegetarier / Veganer / Schwangere are kept in raw only. A seeded spread of 110 out of 142 food rows; drinks (Kaffee, Matcha, Lemonade, Smoothies, Wein und Secco, seasonal lattes) left out. Dropped as not reliably readable: the 8 curry rows (grey ticks in the Sesam column tied to a note box 'Unsere Currys werden mit Sesam serviert. Auf Wunsch kann darauf verzichtet werden'), 'Basic Smashed Avo Egg Toast' (stray glyphs in the row).",
+ "column_names": {
+  "Gluten Hinweis": "gluten",
+  "Krebstiere": "crustacean",
+  "Ei": "egg",
+  "Fisch": "fish",
+  "Erdnüsse": "peanut",
+  "Soja": "soy",
+  "Milch": "milk",
+  "Schalenfrüchte/ Nüsse Hinweis": "tree_nut",
+  "Sellerie": "celery",
+  "Senf": "mustard",
+  "Sesam": "sesame",
+  "Lupinen": "lupin",
+  "Weichtiere": "mollusc",
+  "Schwefel- dioxid": "sulfite",
+  "Knoblauch": "other:garlic",
+  "Zwiebel": "other:onion",
+  "Alkohol": "other:alcohol",
+  "Rind": "other:beef",
+  "Gluten Kürzel": "gluten (cereal codes A1 Weizen, A2 Roggen, A3 Gerste, A4 Hafer, A5 Dinkel, A6 Kamut; kept in raw)",
+  "Schalenfrüchte/ Nüsse Kürzel": "tree_nut (nut codes H1 Mandeln ... H8 Macadamianüsse; kept in raw)"
+ },
+ "items": [
+  {
+   "category": "Salads ohne Brot",
+   "name": "Side Salad mit Dressing",
+   "name_en": "Side Salad with dressing",
+   "description": "",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Side Salad mit Dressing | Senf; Knoblauch; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Salads ohne Brot",
+   "name": "Salmon Spring ohne Dressing",
+   "name_en": "Salmon Spring without dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "fish"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "Salmon Spring ohne Dressing | Ei=(✓ grey); Fisch; Milch"
+  },
+  {
+   "category": "Salads ohne Brot",
+   "name": "Big Easy Beef ohne Dressing",
+   "name_en": "Big Easy Beef without dressing",
+   "description": "",
+   "contains": [
+    "peanut",
+    "soy"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "garlic",
+    "onion",
+    "beef"
+   ],
+   "raw": "Big Easy Beef ohne Dressing | Ei=(✓ grey); Erdnüsse; Soja; Knoblauch; Zwiebel; Rind; Schwangere"
+  },
+  {
+   "category": "Salads ohne Brot",
+   "name": "Big Easy Beef mit Dressing",
+   "name_en": "Big Easy Beef with dressing",
+   "description": "",
+   "contains": [
+    "peanut",
+    "soy",
+    "mustard"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "garlic",
+    "onion",
+    "beef"
+   ],
+   "raw": "Big Easy Beef mit Dressing | Ei=(✓ grey); Erdnüsse; Soja; Senf; Knoblauch; Zwiebel; Rind; Schwangere"
+  },
+  {
+   "category": "Salads ohne Brot",
+   "name": "Caesar Chicken ohne Dressing",
+   "name_en": "Caesar Chicken without dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Caesar Chicken ohne Dressing | Gluten Hinweis; Gluten Kürzel=A1; Ei; Milch; Knoblauch; Schwangere"
+  },
+  {
+   "category": "Salads ohne Brot",
+   "name": "Caesar Chicken mit Dressing",
+   "name_en": "Caesar Chicken with dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Caesar Chicken mit Dressing | Gluten Hinweis; Gluten Kürzel=A1; Ei; Soja; Milch; Senf; Knoblauch; Alkohol=(✓ colour (0.5, 0.5, 0.5))"
+  },
+  {
+   "category": "Salads ohne Brot",
+   "name": "Planted.chicken Caesar mit Dressing",
+   "name_en": "Planted.chicken Caesar with dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Planted.chicken Caesar mit Dressing | Gluten Hinweis; Gluten Kürzel=A1; Ei; Soja; Milch; Senf; Knoblauch; Alkohol=(✓ colour (0.5, 0.5, 0.5)); Vegetarier"
+  },
+  {
+   "category": "Salads ohne Brot",
+   "name": "Chicken Vitality ohne Dressing",
+   "name_en": "Chicken Vitality without dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Chicken Vitality ohne Dressing | Ei; Milch; Schwangere"
+  },
+  {
+   "category": "Salads ohne Brot",
+   "name": "Chicken Vitality mit Dressing",
+   "name_en": "Chicken Vitality with dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Chicken Vitality mit Dressing | Ei; Milch; Senf; Schwangere"
+  },
+  {
+   "category": "Salads ohne Brot",
+   "name": "Planted.chicken Vitality mit Dressing",
+   "name_en": "Planted.chicken Vitality with dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Planted.chicken Vitality mit Dressing | Ei; Milch; Senf; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Salads ohne Brot",
+   "name": "Avocado Halloumi ohne Dressing",
+   "name_en": "Avocado Halloumi without dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Avocado Halloumi ohne Dressing | Gluten Hinweis; Gluten Kürzel=A1; Ei=(✓ grey); Milch; Knoblauch; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Salads ohne Brot",
+   "name": "Avocado Halloumi mit Dressing",
+   "name_en": "Avocado Halloumi with dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Avocado Halloumi mit Dressing | Gluten Hinweis; Gluten Kürzel=A1; Ei=(✓ grey); Milch; Senf; Knoblauch; Zwiebel; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Salads ohne Brot",
+   "name": "Falafel Tahini mit Dressing",
+   "name_en": "Falafel Tahini with dressing",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Falafel Tahini mit Dressing | Gluten Hinweis; Gluten Kürzel=A1; Ei=(✓ grey); Soja; Sesam; Knoblauch; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Salads ohne Brot",
+   "name": "Good Greens mit Dressing",
+   "name_en": "Good Greens with dressing",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "mustard"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Good Greens mit Dressing | Ei=(✓ grey); Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H3; Senf; Knoblauch; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Salads ohne Brot",
+   "name": "Paris ohne Dressing",
+   "name_en": "Paris without dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Paris ohne Dressing | Milch; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H3; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Salads ohne Brot",
+   "name": "Paris mit Dressing",
+   "name_en": "Paris with dressing",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "onion"
+   ],
+   "raw": "Paris mit Dressing | Milch; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H3; Senf; Zwiebel; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Dressings",
+   "name": "Honey Mustard",
+   "name_en": "Honey mustard (dressing)",
+   "description": "",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "onion"
+   ],
+   "raw": "Honey Mustard | Senf; Zwiebel; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Dressings",
+   "name": "Caesar",
+   "name_en": "Caesar (dressing)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Caesar | Ei; Soja; Milch; Senf; Knoblauch; Alkohol=(✓ colour (0.5, 0.5, 0.5)); Vegetarier; Veganer"
+  },
+  {
+   "category": "Dressings",
+   "name": "Rucola",
+   "name_en": "Rocket (dressing)",
+   "description": "",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Rucola | Senf; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Dressings",
+   "name": "Balsamico-Ahorn",
+   "name_en": "Balsamic-maple (dressing)",
+   "description": "",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Balsamico-Ahorn | Senf; Knoblauch; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Dressings",
+   "name": "Tahini Lemon",
+   "name_en": "Tahini lemon (dressing)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Tahini Lemon | Gluten Hinweis; Gluten Kürzel=A1; Soja; Sesam; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Brot",
+   "name": "Landbrot",
+   "name_en": "Country bread",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Landbrot | Gluten Hinweis; Gluten Kürzel=A1, A2, A3; Sesam; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Basis - Blattsalatmix",
+   "name_en": "Base: mixed leaf salad",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Basis - Blattsalatmix | Keine Allergene enthalten; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Bowl Basis - Quinoa Vollkornreis",
+   "name_en": "Bowl base: quinoa and wholegrain rice",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Bowl Basis - Quinoa Vollkornreis | Keine Allergene enthalten; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Basic - Edamame",
+   "name_en": "Basic: Edamame",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Basic - Edamame | Soja; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Basic - Ei",
+   "name_en": "Basic: egg",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Basic - Ei | Ei; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Basic - Granatapfelkerne",
+   "name_en": "Basic: pomegranate seeds",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Basic - Granatapfelkerne | Keine Allergene enthalten; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Basic - Gurken",
+   "name_en": "Basic: cucumber",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Basic - Gurken | Keine Allergene enthalten; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Basic - Karotten",
+   "name_en": "Basic: carrots",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Basic - Karotten | Keine Allergene enthalten; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Basic - Kirschtomaten",
+   "name_en": "Basic: cherry tomatoes",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Basic - Kirschtomaten | Keine Allergene enthalten; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Basic - Oliventapenade",
+   "name_en": "Basic: olive tapenade",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Basic - Oliventapenade | Keine Allergene enthalten; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Basic - Preiselbeeren",
+   "name_en": "Basic: lingonberries",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Basic - Preiselbeeren | Keine Allergene enthalten; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Basic - Rotkohl mariniert",
+   "name_en": "Basic: marinated red cabbage",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Basic - Rotkohl mariniert | Keine Allergene enthalten; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Basic - Weintrauben",
+   "name_en": "Basic: grapes",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Basic - Weintrauben | Keine Allergene enthalten; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Extra - Halloumi",
+   "name_en": "Extra: Halloumi",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Extra - Halloumi | Milch; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Extra - planted.chicken classic",
+   "name_en": "Extra: planted.chicken classic",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Extra - planted.chicken classic | Keine Allergene enthalten; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Extra - gegrillte Rinderstreifen",
+   "name_en": "Extra: grilled beef strips",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion",
+    "beef"
+   ],
+   "raw": "Extra - gegrillte Rinderstreifen | Keine Allergene enthalten; Knoblauch; Zwiebel; Rind; Schwangere"
+  },
+  {
+   "category": "Mix Your Own",
+   "name": "Extra - Schafskäse",
+   "name_en": "Extra: sheep's cheese",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Extra - Schafskäse | Milch; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Bowls",
+   "name": "California Poke Bowl mit Sauce",
+   "name_en": "California Poke Bowl with sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "onion"
+   ],
+   "raw": "California Poke Bowl mit Sauce | Gluten Hinweis; Gluten Kürzel=A1; Fisch; Soja; Senf; Sesam; Zwiebel"
+  },
+  {
+   "category": "Bowls",
+   "name": "California Poke Bowl ohne Sauce",
+   "name_en": "California Poke Bowl without sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "onion"
+   ],
+   "raw": "California Poke Bowl ohne Sauce | Gluten Hinweis; Gluten Kürzel=A1; Fisch; Soja; Senf; Sesam; Zwiebel"
+  },
+  {
+   "category": "Bowls",
+   "name": "Salmon Avocado ohne Sauce",
+   "name_en": "Salmon Avocado without sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "onion"
+   ],
+   "raw": "Salmon Avocado ohne Sauce | Gluten Hinweis; Gluten Kürzel=A1; Fisch; Soja; Sesam; Zwiebel"
+  },
+  {
+   "category": "Bowls",
+   "name": "Japanese Beef Bowl mit Sauce",
+   "name_en": "Japanese Beef Bowl with sauce",
+   "description": "",
+   "contains": [
+    "peanut",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "garlic",
+    "onion",
+    "beef"
+   ],
+   "raw": "Japanese Beef Bowl mit Sauce | Gluten Hinweis; Gluten Kürzel=A1; Ei=(✓ grey); Erdnüsse; Soja; Senf; Knoblauch; Zwiebel; Rind; Schwangere"
+  },
+  {
+   "category": "Bowls",
+   "name": "Japanese Beef Bowl ohne Sauce",
+   "name_en": "Japanese Beef Bowl without sauce",
+   "description": "",
+   "contains": [
+    "peanut",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "garlic",
+    "onion",
+    "beef"
+   ],
+   "raw": "Japanese Beef Bowl ohne Sauce | Gluten Hinweis; Gluten Kürzel=A1; Ei=(✓ grey); Erdnüsse; Soja; Senf; Knoblauch; Zwiebel; Rind; Schwangere"
+  },
+  {
+   "category": "Bowls",
+   "name": "Crunchy Chicken Bowl mit Sauce",
+   "name_en": "Crunchy Chicken Bowl with sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "onion"
+   ],
+   "raw": "Crunchy Chicken Bowl mit Sauce | Gluten Hinweis; Gluten Kürzel=A1; Ei=(✓ grey); Soja; Milch; Senf; Sesam; Zwiebel; Schwangere"
+  },
+  {
+   "category": "Bowls",
+   "name": "Crunchy Chicken Bowl ohne Sauce",
+   "name_en": "Crunchy Chicken Bowl without sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "onion"
+   ],
+   "raw": "Crunchy Chicken Bowl ohne Sauce | Gluten Hinweis; Gluten Kürzel=A1; Ei=(✓ grey); Soja; Zwiebel; Schwangere"
+  },
+  {
+   "category": "Bowls",
+   "name": "Crunchy planted.chicken Bowl mit Sauce",
+   "name_en": "Crunchy planted.chicken Bowl with sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "onion"
+   ],
+   "raw": "Crunchy planted.chicken Bowl mit Sauce | Gluten Hinweis; Gluten Kürzel=A1; Ei=(✓ grey); Soja; Milch; Senf; Sesam; Zwiebel; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Bowls",
+   "name": "Planted.chicken Teriyaki Bowl mit Sauce",
+   "name_en": "Planted.chicken Teriyaki Bowl with sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "onion"
+   ],
+   "raw": "Planted.chicken Teriyaki Bowl mit Sauce | Gluten Hinweis; Gluten Kürzel=A1; Ei=(✓ grey); Soja; Sesam; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Bowls",
+   "name": "Avocado Chicken Bowl mit Sauce",
+   "name_en": "Avocado Chicken Bowl with sauce",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "onion"
+   ],
+   "raw": "Avocado Chicken Bowl mit Sauce | Ei=(✓ grey); Sesam; Zwiebel; Schwangere"
+  },
+  {
+   "category": "Bowls",
+   "name": "Avocado Chicken Bowl ohne Sauce",
+   "name_en": "Avocado Chicken Bowl without sauce",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "onion"
+   ],
+   "raw": "Avocado Chicken Bowl ohne Sauce | Keine Allergene enthalten; Ei=(✓ grey); Zwiebel; Schwangere"
+  },
+  {
+   "category": "Bowls",
+   "name": "Vegan Falafel Bowl mit Sauce",
+   "name_en": "Vegan Falafel Bowl with sauce",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Vegan Falafel Bowl mit Sauce | Ei=(✓ grey); Sesam; Knoblauch; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Bowls",
+   "name": "Vegan Falafel Bowl ohne Sauce",
+   "name_en": "Vegan Falafel Bowl without sauce",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Vegan Falafel Bowl ohne Sauce | Ei=(✓ grey); Sesam; Knoblauch; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Bowls",
+   "name": "Veggie Buddha Bowl ohne Sauce",
+   "name_en": "Veggie Buddha Bowl without sauce",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "soy"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "onion"
+   ],
+   "raw": "Veggie Buddha Bowl ohne Sauce | Ei=(✓ grey); Soja; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H3; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Bowls",
+   "name": "Quinoa Vollkornreis Basis",
+   "name_en": "Quinoa and wholegrain rice base",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "Quinoa Vollkornreis Basis | Keine Allergene enthalten; Ei=(✓ grey); Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Cold Bowls",
+   "name": "Black Rice Crunchy Chicken Bowl",
+   "name_en": "Black Rice Crunchy Chicken Bowl",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "onion"
+   ],
+   "raw": "Black Rice Crunchy Chicken Bowl | Gluten Hinweis; Gluten Kürzel=A1; Soja; Milch; Senf; Sesam; Zwiebel; Schwangere"
+  },
+  {
+   "category": "Cold Bowls",
+   "name": "Black Rice Salmon Avocado Bowl",
+   "name_en": "Black Rice Salmon Avocado Bowl",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Black Rice Salmon Avocado Bowl | Gluten Hinweis; Gluten Kürzel=A1; Fisch; Soja; Milch; Senf; Sesam"
+  },
+  {
+   "category": "Cold Bowls",
+   "name": "Black Rice Avocado Chicken Bowl",
+   "name_en": "Black Rice Avocado Chicken Bowl",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Black Rice Avocado Chicken Bowl | Sesam"
+  },
+  {
+   "category": "Cold Bowls",
+   "name": "Vegan Falafel Bulgur Bowl",
+   "name_en": "Vegan Falafel Bulgur Bowl",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Vegan Falafel Bulgur Bowl | Gluten Hinweis; Gluten Kürzel=A1; Sesam; Knoblauch; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Cold Bowls",
+   "name": "Veggie Buddha Bulgur Bowl",
+   "name_en": "Veggie Buddha Bulgur Bowl",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "onion"
+   ],
+   "raw": "Veggie Buddha Bulgur Bowl | Gluten Hinweis; Gluten Kürzel=A1; Soja; Milch; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H3; Senf; Sesam; Zwiebel; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Bowl Saucen",
+   "name": "Spicy Ginger Sauce",
+   "name_en": "Spicy Ginger Sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Spicy Ginger Sauce | Gluten Hinweis; Gluten Kürzel=A1; Soja; Alkohol=(✓ colour (0.5, 0.5, 0.5)); Schärfegrad=(✓ colour (0.93, 0.41, 0.33)); Vegetarier; Veganer"
+  },
+  {
+   "category": "Bowl Saucen",
+   "name": "Soja Sesam Sauce",
+   "name_en": "Soy sesame sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Soja Sesam Sauce | Gluten Hinweis; Gluten Kürzel=A1; Soja; Milch; Senf; Sesam; Schärfegrad=(✓ colour (0.93, 0.41, 0.33)); Vegetarier; Schwangere"
+  },
+  {
+   "category": "Bowl Saucen",
+   "name": "Teriyaki Sauce",
+   "name_en": "Teriyaki Sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Teriyaki Sauce | Gluten Hinweis; Gluten Kürzel=A1; Soja; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Bowl Saucen",
+   "name": "Lemon Herbs Sauce",
+   "name_en": "Lemon Herbs Sauce",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Lemon Herbs Sauce | Sesam; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Kids Menü",
+   "name": "Mini Chicken Bowl",
+   "name_en": "Mini Chicken Bowl",
+   "description": "",
+   "contains": [
+    "peanut",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "onion"
+   ],
+   "raw": "Mini Chicken Bowl | Erdnüsse; Senf; Zwiebel; Schwangere"
+  },
+  {
+   "category": "Kids Menü",
+   "name": "Mini Falafel Plate",
+   "name_en": "Mini Falafel Plate",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Mini Falafel Plate | Gluten Hinweis; Gluten Kürzel=A1, A2, A3; Sesam; Knoblauch; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Sandwiches",
+   "name": "Avocado Mozzarella",
+   "name_en": "Avocado Mozzarella",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "onion"
+   ],
+   "raw": "Avocado Mozzarella | Gluten Hinweis; Gluten Kürzel=A1, A2, A3; Soja; Milch; Sesam; Zwiebel; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Sandwiches",
+   "name": "Smashed Avocado Mozarella",
+   "name_en": "Smashed Avocado Mozarella",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "onion"
+   ],
+   "raw": "Smashed Avocado Mozarella | Gluten Hinweis; Gluten Kürzel=A1, A2, A4; Soja; Milch; Sesam; Zwiebel; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Sandwiches",
+   "name": "Chicken Avocado",
+   "name_en": "Chicken Avocado",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "onion"
+   ],
+   "raw": "Chicken Avocado | Gluten Hinweis; Gluten Kürzel=A1, A2, A3; Soja; Milch; Sesam; Knoblauch=(✓ colour (0.5, 0.5, 0.5)); Zwiebel; Schwangere"
+  },
+  {
+   "category": "Sandwiches",
+   "name": "Smashed Avocado Chicken",
+   "name_en": "Smashed Avocado Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "onion"
+   ],
+   "raw": "Smashed Avocado Chicken | Gluten Hinweis; Gluten Kürzel=A1, A2, A4; Soja; Milch; Sesam; Knoblauch=(✓ colour (0.5, 0.5, 0.5)); Zwiebel; Schwangere"
+  },
+  {
+   "category": "Sandwiches",
+   "name": "Vegan Sweet Potato",
+   "name_en": "Vegan Sweet Potato",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "onion"
+   ],
+   "raw": "Vegan Sweet Potato | Gluten Hinweis; Gluten Kürzel=A1, A2, A3; Soja; Senf; Sesam; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Wraps",
+   "name": "Cesar Chicken Wrap, ganz",
+   "name_en": "Cesar Chicken Wrap, whole",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Cesar Chicken Wrap, ganz | Gluten Hinweis; Gluten Kürzel=A1, A2; Ei; Soja; Milch; Senf; Knoblauch; Alkohol=(✓ colour (0.32, 0.32, 0.32))"
+  },
+  {
+   "category": "Wraps",
+   "name": "Falafel Mezze Wrap, ganz",
+   "name_en": "Falafel Mezze Wrap, whole",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Falafel Mezze Wrap, ganz | Gluten Hinweis; Gluten Kürzel=A1, A2; Sesam; Knoblauch; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Wraps",
+   "name": "Veggie Goat Wrap, ganz",
+   "name_en": "Veggie Goat Wrap, whole",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "onion"
+   ],
+   "raw": "Veggie Goat Wrap, ganz | Gluten Hinweis; Gluten Kürzel=A1, A2; Soja; Milch; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H3; Senf; Zwiebel; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Hot Wraps",
+   "name": "Hot Chicken Teriyaki",
+   "name_en": "Hot Chicken Teriyaki",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Hot Chicken Teriyaki | Gluten Hinweis; Gluten Kürzel=A1, A2; Soja; Milch; Schwangere"
+  },
+  {
+   "category": "Hot Wraps",
+   "name": "Hot Kebab Wrap",
+   "name_en": "Hot Kebab Wrap",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "gluten",
+    "sesame",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Hot Kebab Wrap | Gluten Hinweis; Gluten Kürzel=A1, A2, A4; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H1; Senf; Sesam; Schwefel- dioxid; Knoblauch; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Hot Wraps",
+   "name": "Dip: Teriyaki",
+   "name_en": "Dip: Teriyaki",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Dip: Teriyaki | Gluten Hinweis; Gluten Kürzel=A1; Soja; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Hot Wraps",
+   "name": "Dip: Curcuma Aioli",
+   "name_en": "Dip: Curcuma Aioli",
+   "description": "",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Dip: Curcuma Aioli | Senf; Knoblauch; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Grilled Flatbread",
+   "name": "Pesto Chicken",
+   "name_en": "Pesto Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Pesto Chicken | Gluten Hinweis; Gluten Kürzel=A1, A2; Milch; Knoblauch; Zwiebel; Schwangere"
+  },
+  {
+   "category": "Grilled Flatbread",
+   "name": "Olive Schafskäse",
+   "name_en": "Olive and sheep's cheese (grilled flatbread)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Olive Schafskäse | Gluten Hinweis; Gluten Kürzel=A1, A2; Milch; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Grilled Flatbread",
+   "name": "Creamy Koriander Avocado",
+   "name_en": "Creamy coriander avocado (grilled flatbread)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Creamy Koriander Avocado | Gluten Hinweis; Gluten Kürzel=A1, A2; Milch; Knoblauch; Zwiebel; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Sweet Cups",
+   "name": "Bircher Müsli",
+   "name_en": "Bircher muesli",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Bircher Müsli | Gluten Hinweis; Gluten Kürzel=A1, A4; Milch; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H1, H2; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Sweet Cups",
+   "name": "Mango Kokosmilchreis",
+   "name_en": "Mango coconut rice pudding",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Mango Kokosmilchreis | Milch; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Sweet Cups",
+   "name": "Açaí Bowl",
+   "name_en": "Açaí Bowl",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Açaí Bowl | Gluten Hinweis; Gluten Kürzel=A3, A4, A5; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H1, H4; Vegetarier; Veganer=(✓ colour (0.48, 0.48, 0.48)); Schwangere"
+  },
+  {
+   "category": "Sweet Cups",
+   "name": "Red Berry Granola Yoghurt",
+   "name_en": "Red Berry Granola Yoghurt",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Red Berry Granola Yoghurt | Gluten Hinweis; Gluten Kürzel=A4, A5; Milch; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H1, H4; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Sweet Cups",
+   "name": "Mango Matcha Yoghurt",
+   "name_en": "Mango Matcha Yoghurt",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Mango Matcha Yoghurt | Gluten Hinweis; Gluten Kürzel=A3, A5; Milch; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H1, H4; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Kuchen, Muffins, Croissants",
+   "name": "Blueberry Muffin",
+   "name_en": "Blueberry Muffin",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Blueberry Muffin | Gluten Hinweis; Gluten Kürzel=A1; Ei; Milch; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Kuchen, Muffins, Croissants",
+   "name": "Double Chocolate Muffin",
+   "name_en": "Double Chocolate Muffin",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Double Chocolate Muffin | Gluten Hinweis; Gluten Kürzel=A1; Soja; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Kuchen, Muffins, Croissants",
+   "name": "Carrot Cake",
+   "name_en": "Carrot Cake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Carrot Cake | Gluten Hinweis; Gluten Kürzel=A1; Ei; Milch; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H3, H7; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Kuchen, Muffins, Croissants",
+   "name": "Bananabread",
+   "name_en": "Bananabread",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Bananabread | Gluten Hinweis; Gluten Kürzel=A1, A4; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H1, H2, H3; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Kuchen, Muffins, Croissants",
+   "name": "Himbeer Mandel Brownie",
+   "name_en": "Raspberry almond brownie",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Himbeer Mandel Brownie | Ei; Soja; Milch; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H1, H2; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Kuchen, Muffins, Croissants",
+   "name": "Croissant",
+   "name_en": "Croissant",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Croissant | Gluten Hinweis; Gluten Kürzel=A1; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Kuchen, Muffins, Croissants",
+   "name": "Pain au chocolat",
+   "name_en": "Pain au chocolat",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pain au chocolat | Gluten Hinweis; Gluten Kürzel=A1; Soja; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Kuchen, Muffins, Croissants",
+   "name": "Cinnamon Swirl",
+   "name_en": "Cinnamon Swirl",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Cinnamon Swirl | Gluten Hinweis; Gluten Kürzel=A1; Ei; Milch; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Kuchen, Muffins, Croissants",
+   "name": "Cranberry Porridge Bread",
+   "name_en": "Cranberry Porridge Bread",
+   "description": "",
+   "contains": [
+    "egg",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Cranberry Porridge Bread | Gluten Hinweis; Gluten Kürzel=A1, A4; Ei; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H3; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Seasonals",
+   "name": "Pumpkin Spice Curry",
+   "name_en": "Pumpkin Spice Curry",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Pumpkin Spice Curry | Sesam; Knoblauch; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Seasonals",
+   "name": "Pumpkin Spice Chicken Curry",
+   "name_en": "Pumpkin Spice Chicken Curry",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Pumpkin Spice Chicken Curry | Sesam; Knoblauch; Zwiebel; Schwangere"
+  },
+  {
+   "category": "Seasonals",
+   "name": "Pumpkin Spice planted.chicken Curry",
+   "name_en": "Pumpkin Spice planted.chicken Curry",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Pumpkin Spice planted.chicken Curry | Sesam; Knoblauch; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Seasonals",
+   "name": "Pumpkin Spice Beef Curry",
+   "name_en": "Pumpkin Spice Beef Curry",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Pumpkin Spice Beef Curry | Sesam; Knoblauch; Zwiebel; Schwangere"
+  },
+  {
+   "category": "Seasonals",
+   "name": "Pumpkin Spice Bowl, Beef",
+   "name_en": "Pumpkin Spice Bowl, Beef",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Pumpkin Spice Bowl, Beef | Gluten Hinweis; Gluten Kürzel=A1; Soja; Milch; Senf; Sesam; Knoblauch; Zwiebel; Schwangere"
+  },
+  {
+   "category": "Seasonals",
+   "name": "Pumpkin Spice Bowl, Chicken",
+   "name_en": "Pumpkin Spice Bowl, Chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Pumpkin Spice Bowl, Chicken | Gluten Hinweis; Gluten Kürzel=A1; Soja; Milch; Senf; Sesam; Knoblauch; Zwiebel; Schwangere"
+  },
+  {
+   "category": "Seasonals",
+   "name": "Pumpkin Spice Bowl, planted.chicken",
+   "name_en": "Pumpkin Spice Bowl, planted.chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Pumpkin Spice Bowl, planted.chicken | Gluten Hinweis; Gluten Kürzel=A1; Soja; Milch; Senf; Sesam; Knoblauch; Zwiebel; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Seasonals",
+   "name": "Prepacked Pumpkin Bulgur Bowl",
+   "name_en": "Prepacked Pumpkin Bulgur Bowl",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Prepacked Pumpkin Bulgur Bowl | Gluten Hinweis; Gluten Kürzel=A1; Soja; Milch; Senf; Sesam; Knoblauch; Zwiebel; Schwangere"
+  },
+  {
+   "category": "Weitere Specials",
+   "name": "XL Chicken 'n Egg Bowl",
+   "name_en": "XL Chicken 'n Egg Bowl",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "XL Chicken 'n Egg Bowl | Gluten Hinweis; Gluten Kürzel=A1; Ei; Soja; Schwangere"
+  },
+  {
+   "category": "Weitere Specials",
+   "name": "XL planted.chicken ' Egg Bowl",
+   "name_en": "XL planted.chicken ' Egg Bowl",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "XL planted.chicken ' Egg Bowl | Gluten Hinweis; Gluten Kürzel=A1; Ei; Soja; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Weitere Specials",
+   "name": "XL Protein Power Bowl",
+   "name_en": "XL Protein Power Bowl",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "XL Protein Power Bowl | Sesam; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Weitere Specials",
+   "name": "XL Chicken Protein Power Bowl",
+   "name_en": "XL Chicken Protein Power Bowl",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "XL Chicken Protein Power Bowl | Sesam; Schwangere"
+  },
+  {
+   "category": "Weitere Specials",
+   "name": "San Sebastian Cheesecake",
+   "name_en": "San Sebastian Cheesecake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "San Sebastian Cheesecake | Gluten Hinweis; Gluten Kürzel=A1; Ei; Milch; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Weitere Specials",
+   "name": "(7) Apple Tarte",
+   "name_en": "(7) Apple Tarte",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "(7) Apple Tarte | Gluten Hinweis; Gluten Kürzel=A1; Ei; Milch; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H1; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Weitere Specials",
+   "name": "Banana Walnut Bread",
+   "name_en": "Banana Walnut Bread",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Banana Walnut Bread | Gluten Hinweis; Gluten Kürzel=A1; Ei; Milch; Schalenfrüchte/ Nüsse Hinweis; Schalenfrüchte/ Nüsse Kürzel=H3; Vegetarier; Schwangere"
+  },
+  {
+   "category": "Weitere Specials",
+   "name": "Basic Smashed Avo Toast",
+   "name_en": "Basic Smashed Avo Toast",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic",
+    "onion"
+   ],
+   "raw": "Basic Smashed Avo Toast | Gluten Hinweis; Gluten Kürzel=A1, A2; Knoblauch; Zwiebel; Vegetarier; Veganer; Schwangere"
+  },
+  {
+   "category": "Weitere Specials",
+   "name": "Egg & Sourdough Plate",
+   "name_en": "Egg & Sourdough Plate",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "onion"
+   ],
+   "raw": "Egg & Sourdough Plate | Gluten Hinweis; Gluten Kürzel=A1, A2; Ei; Senf; Zwiebel; Vegetarier; Schwangere"
+  }
+ ]
+}

@@ -1,0 +1,1677 @@
+{
+ "chain": "ALEX",
+ "country": "DE",
+ "language": "de",
+ "cuisine": "All-day bar / bistro (burgers, bowls, pasta, schnitzel, desserts)",
+ "source_url": "https://www.dein-alex.de/fileadmin/user_upload/mabg/alex/_allgemein/ALEX_Speise-Karte_Mobile_2027_RZ.pdf | https://www.dein-alex.de/fileadmin/user_upload/mabg/alex/Allergene_Zusatzstoffe/2026-ALEX_Winter-Suesses.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "Stand:01.09.2026 (ALLERGENE & ZUSATZSTOFFE, food card); Stand: 10.12.2026 (desserts card)",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "celery",
+  "mustard",
+  "lupin",
+  "sulfite"
+ ],
+ "legend": "Two PDFs linked from https://www.dein-alex.de/allergene-zusatzstoffe ('ALLERGENE & ZUSATZSTOFFE'). No grid: each dish row prints one comma-separated text cell that mixes allergen names and additive names, e.g. 'Weizen, Eier, Milch, Senf, Konservierungsstoff, Farbstoff'. There is no 'may contain' marking. The chain's key (ALEX-Legende PDF on the same page) letters the EU-14 as A-N with cereals and nuts spelled out individually (Weizen, Roggen, Gerste, Hafer, Dinkel; Mandeln, Haselnüsse, Walnüsse, Kaschunüsse, Pecannüsse, Paranüsse, Pistazien, Macadamia) and numbers additives 1-23; the cards print the names, not the letters. Mapping: allergen names -> ids as in column_names (all cereals -> gluten, all nuts -> tree_nut); additive names (Konservierungsstoff, Farbstoff, Antioxidationsmittel, mit Geschmacksverstärker, Phosphat, Koffein) are ignored and kept in raw. covered = all 14 because the key defines all of them; column_names lists only the terms that occur in the rows used. 17 rows print an empty cell (contains = []); several of those are obviously incomplete in the source (e.g. 'Burrata Cremosa', 'The Ultimate Wagyu Burger', 'Churros Solo') - recorded as printed, see INDEX. Page 2 of the food card carries a hidden copy of page 1 text in its text layer; it was removed by subtracting words that sit at identical coordinates on page 1, and the result was compared with the rendered page. Left out: 'ICED DRINKS' section and shakes. Rows printed twice with the same cell were kept once. The vegetarian/vegan/spicy tick columns are not recorded.",
+ "column_names": {
+  "Glutenhaltiges Getreide": "gluten",
+  "Weizen": "gluten",
+  "Roggen": "gluten",
+  "Gerste": "gluten",
+  "Hafer": "gluten",
+  "Dinkel": "gluten",
+  "Krebstiere": "crustacean",
+  "Eier": "egg",
+  "Fische": "fish",
+  "Sojabohnen": "soy",
+  "Milch": "milk",
+  "Mandeln": "tree_nut",
+  "Haselnüsse": "tree_nut",
+  "Kaschunüsse": "tree_nut",
+  "Pecannüsse": "tree_nut",
+  "Paranüsse": "tree_nut",
+  "Pistazien": "tree_nut",
+  "Macadamia": "tree_nut",
+  "Sellerie": "celery",
+  "Senf": "mustard",
+  "Sesamsamen": "sesame",
+  "Schwefeldioxid und Sulfite": "sulfite"
+ },
+ "items": [
+  {
+   "category": "LET´S START",
+   "name": "Spicy Nachos",
+   "name_en": "Spicy Nachos",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Spicy Nachos | Sojabohnen, Milch, Farbstoff, mit Geschmacksverstärker"
+  },
+  {
+   "category": "LET´S START",
+   "name": "Flamm Chips",
+   "name_en": "Tarte flambée chips",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Flamm Chips | Weizen, Eier, Milch, Senf"
+  },
+  {
+   "category": "LET´S START",
+   "name": "Süßkartoffel Tahini Suppe",
+   "name_en": "Sweet potato tahini soup",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Süßkartoffel Tahini Suppe | Weizen, Milch, Sesamsamen, Konservierungsstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "LET´S START",
+   "name": "Lachs auf Rösti",
+   "name_en": "Salmon on rösti (potato cake)",
+   "description": "",
+   "contains": [
+    "egg",
+    "fish",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Lachs auf Rösti | Eier, Fische, Senf"
+  },
+  {
+   "category": "LET´S START",
+   "name": "Hummus & Falafel",
+   "name_en": "Hummus & Falafel",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Hummus & Falafel | Weizen, Sesamsamen, Konservierungsstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "LET´S START",
+   "name": "Pizzabrötchen",
+   "name_en": "Pizza rolls",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizzabrötchen | Weizen, Roggen, Gerste, Eier, Milch"
+  },
+  {
+   "category": "LET´S START",
+   "name": "Vegane Tomatensuppe",
+   "name_en": "Vegan tomato soup",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Vegane Tomatensuppe | Weizen, Antioxidationsmittel"
+  },
+  {
+   "category": "LET´S START",
+   "name": "Burrata Cremosa",
+   "name_en": "Creamy burrata",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Burrata Cremosa | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "LET´S START",
+   "name": "Halloumi Fries",
+   "name_en": "Halloumi Fries",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Halloumi Fries | Eier, Milch, Senf"
+  },
+  {
+   "category": "LET´S START",
+   "name": "Bruschetta",
+   "name_en": "Bruschetta",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Bruschetta | Weizen, Antioxidationsmittel"
+  },
+  {
+   "category": "LET´S START",
+   "name": "ALEX Sharing Plates Meat & Great",
+   "name_en": "ALEX Sharing Plates Meat & Great",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame",
+    "celery",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ALEX Sharing Plates Meat & Great | Glutenhaltiges Getreide, Weizen, Eier, Sojabohnen, Milch, Sellerie, Senf, Sesamsamen, Farbstoff, Antioxidationsmittel, mit Geschmacksverstärker"
+  },
+  {
+   "category": "LET´S START",
+   "name": "ALEX Sharing Plates Crispy & Veggie",
+   "name_en": "ALEX Sharing Plates Crispy & Veggie",
+   "description": "",
+   "contains": [
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ALEX Sharing Plates Crispy & Veggie | Weizen, Senf, Antioxidationsmittel"
+  },
+  {
+   "category": "OFENFRISCHER GENUSS",
+   "name": "Roasted Bread Serrano",
+   "name_en": "Roasted Bread Serrano",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Roasted Bread Serrano | Weizen, Milch, Konservierungsstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "OFENFRISCHER GENUSS",
+   "name": "Roasted Bread Lachs",
+   "name_en": "Roasted bread with salmon",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Roasted Bread Lachs | Weizen, Fische, Milch, Konservierungsstoff"
+  },
+  {
+   "category": "OFENFRISCHER GENUSS",
+   "name": "Flammkuchen Elsässer Art",
+   "name_en": "Tarte flambée, Alsatian style",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Flammkuchen Elsässer Art | Weizen, Milch, Konservierungsstoff"
+  },
+  {
+   "category": "OFENFRISCHER GENUSS",
+   "name": "Flammkuchen Veggie",
+   "name_en": "Tarte flambée, veggie",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Flammkuchen Veggie | Weizen, Senf, Sesamsamen"
+  },
+  {
+   "category": "GRÜN & GESUND",
+   "name": "Caesar Wrap",
+   "name_en": "Caesar Wrap",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Caesar Wrap | Weizen, Eier, Milch, Senf"
+  },
+  {
+   "category": "GRÜN & GESUND",
+   "name": "Duck Wrap",
+   "name_en": "Duck Wrap",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Duck Wrap | Weizen, Sojabohnen, Senf"
+  },
+  {
+   "category": "GRÜN & GESUND",
+   "name": "Super Salad",
+   "name_en": "Super Salad",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Super Salad | Weizen, Senf, Sesamsamen, Antioxidationsmittel"
+  },
+  {
+   "category": "GRÜN & GESUND",
+   "name": "Caesar Salad",
+   "name_en": "Caesar Salad",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Caesar Salad | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "GRÜN & GESUND",
+   "name": "Ofenkartoffel",
+   "name_en": "Baked potato",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Ofenkartoffel | Eier, Milch, Senf"
+  },
+  {
+   "category": "...und dazu?",
+   "name": "Frische Falafel",
+   "name_en": "Fresh falafel",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Frische Falafel | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "...und dazu?",
+   "name": "Hähnchenbrustfilet",
+   "name_en": "Chicken breast fillet",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Hähnchenbrustfilet | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "...und dazu?",
+   "name": "Champignons & Zwiebeln",
+   "name_en": "Mushrooms and onions",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Champignons & Zwiebeln | Milch, Farbstoff"
+  },
+  {
+   "category": "...und dazu?",
+   "name": "Lachs",
+   "name_en": "Salmon",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Lachs | Fische"
+  },
+  {
+   "category": "...und dazu?",
+   "name": "Broccoli Wings",
+   "name_en": "Broccoli Wings",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Broccoli Wings | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "HAPPY BOWLS",
+   "name": "Poké Tuna Bowl",
+   "name_en": "Poké Tuna Bowl",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Poké Tuna Bowl | Glutenhaltiges Getreide, Weizen, Fische, Sojabohnen, Senf, Sesamsamen, Konservierungsstoff, Farbstoff"
+  },
+  {
+   "category": "HAPPY BOWLS",
+   "name": "Chicken Karaage Bowl",
+   "name_en": "Chicken Karaage Bowl",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame",
+    "celery",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Chicken Karaage Bowl | Glutenhaltiges Getreide, Weizen, Eier, Sojabohnen, Milch, Sellerie, Senf, Sesamsamen, Konservierungsstoff, Farbstoff, mit Geschmacksverstärker"
+  },
+  {
+   "category": "HAPPY BOWLS",
+   "name": "Fresh Falafel Bowl",
+   "name_en": "Fresh Falafel Bowl",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Fresh Falafel Bowl | Glutenhaltiges Getreide, Weizen, Sojabohnen, Senf, Sesamsamen, Konservierungsstoff, Farbstoff"
+  },
+  {
+   "category": "PASTA & SCHNITZEL",
+   "name": "Linguine Cacio e Pepe con Pollo",
+   "name_en": "Linguine Cacio e Pepe con Pollo",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Linguine Cacio e Pepe con Pollo | Glutenhaltiges Getreide, Weizen, Eier, Sojabohnen, Milch, Senf, Konservierungsstoff"
+  },
+  {
+   "category": "PASTA & SCHNITZEL",
+   "name": "Pappardelle Burrata",
+   "name_en": "Pappardelle Burrata",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pappardelle Burrata | Weizen, Eier, Milch, Konservierungsstoff"
+  },
+  {
+   "category": "PASTA & SCHNITZEL",
+   "name": "Ravioli Melanzane",
+   "name_en": "Ravioli Melanzane",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Ravioli Melanzane | Glutenhaltiges Getreide, Weizen, Eier, Milch"
+  },
+  {
+   "category": "PASTA & SCHNITZEL",
+   "name": "Lasagne Bolognese",
+   "name_en": "Lasagne Bolognese",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Lasagne Bolognese | Glutenhaltiges Getreide, Weizen, Eier, Milch, Sellerie, Konservierungsstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "PASTA & SCHNITZEL",
+   "name": "Schnitzel Klassik",
+   "name_en": "Classic schnitzel",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "celery",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Schnitzel Klassik | Weizen, Eier, Sellerie, Senf"
+  },
+  {
+   "category": "PASTA & SCHNITZEL",
+   "name": "Schnitzel mit Bratkartoffel & Ei",
+   "name_en": "Schnitzel with fried potatoes and egg",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "celery",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Schnitzel mit Bratkartoffel & Ei | Weizen, Eier, Sellerie, Senf"
+  },
+  {
+   "category": "PASTA & SCHNITZEL",
+   "name": "Schnitzel mit Champignons",
+   "name_en": "Schnitzel with mushrooms",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "celery",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Schnitzel mit Champignons | Weizen, Eier, Milch, Sellerie, Senf, Farbstoff"
+  },
+  {
+   "category": "PRIME BURGER",
+   "name": "The Ultimate Wagyu Burger",
+   "name_en": "The Ultimate Wagyu Burger",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "The Ultimate Wagyu Burger | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "PRIME BURGER",
+   "name": "Vegan Deluxe Burger",
+   "name_en": "Vegan Deluxe Burger",
+   "description": "",
+   "contains": [
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Vegan Deluxe Burger | Glutenhaltiges Getreide, Weizen, Roggen, Hafer, Senf, Sesamsamen, Konservierungsstoff"
+  },
+  {
+   "category": "PRIME BURGER",
+   "name": "Hot 'n' Sexy Chickenburger",
+   "name_en": "Hot 'n' Sexy Chickenburger",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Hot 'n' Sexy Chickenburger | Glutenhaltiges Getreide, Weizen, Roggen, Sojabohnen, Senf, Konservierungsstoff"
+  },
+  {
+   "category": "PRIME BURGER",
+   "name": "Caesar Chick'n Crunch Burger",
+   "name_en": "Caesar Chick'n Crunch Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Caesar Chick'n Crunch Burger | Glutenhaltiges Getreide, Weizen, Roggen, Eier, Milch, Senf, Konservierungsstoff"
+  },
+  {
+   "category": "PRIME BURGER",
+   "name": "ALEX Cheeseburger",
+   "name_en": "ALEX Cheeseburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ALEX Cheeseburger | Glutenhaltiges Getreide, Weizen, Roggen, Milch, Senf, Farbstoff"
+  },
+  {
+   "category": "PRIME BURGER",
+   "name": "Ugly Butcher's Burger",
+   "name_en": "Ugly Butcher's Burger",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "celery",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Ugly Butcher's Burger | Glutenhaltiges Getreide, Weizen, Roggen, Eier, Sellerie, Senf, Konservierungsstoff, Farbstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "...und dazu?",
+   "name": "Pommes frites",
+   "name_en": "French fries",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pommes frites | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "...und dazu?",
+   "name": "Süßkartoffel Pommes",
+   "name_en": "Sweet potato fries",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Süßkartoffel Pommes | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "...und dazu?",
+   "name": "ALEX Fries Deluxe",
+   "name_en": "ALEX Fries Deluxe",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ALEX Fries Deluxe | Eier"
+  },
+  {
+   "category": "...und dazu?",
+   "name": "Mini Beilagensalat",
+   "name_en": "Small side salad",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Mini Beilagensalat | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "...und dazu?",
+   "name": "BBQ Corn Ribs",
+   "name_en": "BBQ Corn Ribs",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "BBQ Corn Ribs | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "...und dazu?",
+   "name": "Heinz Mayonnaise",
+   "name_en": "Heinz Mayonnaise",
+   "description": "",
+   "contains": [
+    "egg",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Heinz Mayonnaise | Eier, Senf, Antioxidationsmittel"
+  },
+  {
+   "category": "...und dazu?",
+   "name": "Heinz Ketchup",
+   "name_en": "Heinz Ketchup",
+   "description": "",
+   "contains": [
+    "celery"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Heinz Ketchup | Sellerie"
+  },
+  {
+   "category": "...und dazu?",
+   "name": "Heinz BBQ",
+   "name_en": "Heinz BBQ",
+   "description": "",
+   "contains": [
+    "celery"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Heinz BBQ | Sellerie"
+  },
+  {
+   "category": "...und dazu?",
+   "name": "Heinz Trüffelmayonnaise",
+   "name_en": "Heinz truffle mayonnaise",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Heinz Trüffelmayonnaise | Eier"
+  },
+  {
+   "category": "FEUER & FLAMME",
+   "name": "Long Bone Tomahawk",
+   "name_en": "Long Bone Tomahawk",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Long Bone Tomahawk | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "FEUER & FLAMME",
+   "name": "Rib-Eye Steak",
+   "name_en": "Rib-Eye Steak",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Rib-Eye Steak | Milch"
+  },
+  {
+   "category": "FEUER & FLAMME",
+   "name": "Rumpsteak",
+   "name_en": "Rump steak",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Rumpsteak | Milch"
+  },
+  {
+   "category": "Wähle deine Beilage zum Steak",
+   "name": "Steak & BBQ Corn Ribs",
+   "name_en": "Steak & BBQ Corn Ribs",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "celery",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Steak & BBQ Corn Ribs | Eier, Milch, Sellerie, Senf"
+  },
+  {
+   "category": "Wähle deine Beilage zum Steak",
+   "name": "Steak & Salad",
+   "name_en": "Steak & Salad",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Steak & Salad | Weizen, Antioxidationsmittel"
+  },
+  {
+   "category": "Wähle deine Beilage zum Steak",
+   "name": "Steak & Baked Potato",
+   "name_en": "Steak & Baked Potato",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Steak & Baked Potato | Eier, Milch, Senf"
+  },
+  {
+   "category": "Wähle deine Beilage zum Steak",
+   "name": "Steak & Fries",
+   "name_en": "Steak & Fries",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Steak & Fries | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "Fish & Chips",
+   "name_en": "Fish & Chips",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Fish & Chips | Weizen, Eier, Fische, Sojabohnen, Senf, Sesamsamen"
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "ALEX Currywurst Deluxe",
+   "name_en": "ALEX Currywurst Deluxe",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ALEX Currywurst Deluxe | Glutenhaltiges Getreide, Weizen, Eier, Senf, Konservierungsstoff, Farbstoff, Antioxidationsmittel, mit Geschmacksverstärker"
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "Currywurst & Pommes",
+   "name_en": "Currywurst and fries",
+   "description": "",
+   "contains": [
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Currywurst & Pommes | Glutenhaltiges Getreide, Weizen, Senf, Konservierungsstoff, Farbstoff, Antioxidationsmittel, mit Geschmacksverstärker"
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "Vegetable Panang Curry",
+   "name_en": "Vegetable Panang Curry",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "soy",
+    "gluten",
+    "sesame",
+    "celery",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Vegetable Panang Curry | Weizen, Sojabohnen, Kaschunüsse, Sellerie, Senf, Sesamsamen, Konservierungsstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "Thai Red Chicken Curry",
+   "name_en": "Thai Red Chicken Curry",
+   "description": "",
+   "contains": [
+    "tree_nut",
+    "soy",
+    "gluten",
+    "sesame",
+    "celery",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Thai Red Chicken Curry | Weizen, Sojabohnen, Kaschunüsse, Sellerie, Senf, Sesamsamen, Konservierungsstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "Chicken Tikka Masala",
+   "name_en": "Chicken Tikka Masala",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "gluten",
+    "sesame",
+    "celery",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Chicken Tikka Masala | Weizen, Milch, Kaschunüsse, Sellerie, Senf, Sesamsamen, Konservierungsstoff, Farbstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "Duck Teriyaki",
+   "name_en": "Duck Teriyaki",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Duck Teriyaki | Weizen, Sojabohnen, Senf, Sesamsamen, Konservierungsstoff"
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "Chicken Teriyaki",
+   "name_en": "Chicken Teriyaki",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Chicken Teriyaki | Weizen, Sojabohnen, Senf, Sesamsamen, Konservierungsstoff"
+  },
+  {
+   "category": "SIGNATURE DISHES",
+   "name": "Korean BBQ",
+   "name_en": "Korean BBQ",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Korean BBQ | Glutenhaltiges Getreide, Weizen, Sojabohnen, Sesamsamen, Konservierungsstoff, Farbstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "DIPS",
+   "name": "Korean BBQ",
+   "name_en": "Korean BBQ",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Korean BBQ | Glutenhaltiges Getreide, Weizen, Sojabohnen, Sesamsamen"
+  },
+  {
+   "category": "DIPS",
+   "name": "Koriander-Limette",
+   "name_en": "Coriander-lime (dip)",
+   "description": "",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Koriander-Limette | Senf"
+  },
+  {
+   "category": "DIPS",
+   "name": "Caesar",
+   "name_en": "Caesar (dip)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Caesar | Eier, Milch, Senf"
+  },
+  {
+   "category": "DIPS",
+   "name": "Honey-Mustard",
+   "name_en": "Honey-mustard (dip)",
+   "description": "",
+   "contains": [
+    "egg",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Honey-Mustard | Eier, Senf"
+  },
+  {
+   "category": "DIPS",
+   "name": "Cheddar-Cheese",
+   "name_en": "Cheddar cheese (dip)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Cheddar-Cheese | Sojabohnen, Milch, Farbstoff"
+  },
+  {
+   "category": "DIPS",
+   "name": "Aioli",
+   "name_en": "Aioli (dip)",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Aioli | Eier"
+  },
+  {
+   "category": "DIPS",
+   "name": "Joghurt",
+   "name_en": "Yoghurt (dip)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Joghurt | Eier, Milch, Senf"
+  },
+  {
+   "category": "DIPS",
+   "name": "Kräuterquark",
+   "name_en": "Herb quark (dip)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Kräuterquark | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "DIPS",
+   "name": "Smokey-Chili",
+   "name_en": "Smoky chili (dip)",
+   "description": "",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Smokey-Chili | Senf, Konservierungsstoff"
+  },
+  {
+   "category": "HITS FÜR KIDS",
+   "name": "Chicken Nuggets",
+   "name_en": "Chicken Nuggets",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Chicken Nuggets | Weizen, Milch, Sellerie"
+  },
+  {
+   "category": "HITS FÜR KIDS",
+   "name": "Mac & Cheese Bites",
+   "name_en": "Mac & Cheese Bites",
+   "description": "",
+   "contains": [
+    "milk",
+    "celery"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Mac & Cheese Bites | Milch, Sellerie"
+  },
+  {
+   "category": "HITS FÜR KIDS",
+   "name": "Nudelteller",
+   "name_en": "Plate of pasta (kids)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Nudelteller | Glutenhaltiges Getreide, Weizen, Eier, Sojabohnen, Senf"
+  },
+  {
+   "category": "HITS FÜR KIDS",
+   "name": "Fischstäbchen",
+   "name_en": "Fish fingers",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Fischstäbchen | Weizen, Fische, Milch"
+  },
+  {
+   "category": "BEILAGEN",
+   "name": "Kräuter Knoblauch Ciabatta",
+   "name_en": "Herb and garlic ciabatta",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Kräuter Knoblauch Ciabatta | Weizen, Antioxidationsmittel"
+  },
+  {
+   "category": "HAMBURGER FISCHGERICHTE",
+   "name": "Drei Matjesfilet nach Hausfrauenart",
+   "name_en": "Three matjes herring fillets, 'housewife style' (cream sauce)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "fish"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Drei Matjesfilet nach Hausfrauenart | Fische, Sojabohnen, Milch, Farbstoff"
+  },
+  {
+   "category": "HAMBURGER FISCHGERICHTE",
+   "name": "Hamburger Pannfisch",
+   "name_en": "Hamburg-style pan-fried fish",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Hamburger Pannfisch | Weizen, Milch, Senf, Farbstoff"
+  },
+  {
+   "category": "HAMBURGER FISCHGERICHTE",
+   "name": "Ofenkartoffel Teriyaki Lachs",
+   "name_en": "Baked potato with teriyaki salmon",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "fish",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Ofenkartoffel Teriyaki Lachs | Eier, Fische, Milch, Senf"
+  },
+  {
+   "category": "EIS BOWLS",
+   "name": "Banoffee Bowl",
+   "name_en": "Banoffee Bowl",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Banoffee Bowl | Glutenhaltiges Getreide, Weizen, Roggen, Gerste, Hafer, Dinkel, Krebstiere, Eier, Sojabohnen, Milch, Mandeln, Haselnüsse, Kaschunüsse, Pecannüsse, Paranüsse, Pistazien, Macadamia, Farbstoff"
+  },
+  {
+   "category": "EIS BOWLS",
+   "name": "Baklava Bowl",
+   "name_en": "Baklava Bowl",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Baklava Bowl | Glutenhaltiges Getreide, Weizen, Roggen, Gerste, Hafer, Dinkel, Krebstiere, Eier, Sojabohnen, Milch, Mandeln, Haselnüsse, Kaschunüsse, Pecannüsse, Paranüsse, Pistazien, Macadamia, Sesamsamen, Farbstoff"
+  },
+  {
+   "category": "EIS BOWLS",
+   "name": "Schoko Kirsch Bowl",
+   "name_en": "Chocolate cherry bowl (ice cream)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Schoko Kirsch Bowl | Glutenhaltiges Getreide, Weizen, Roggen, Gerste, Hafer, Dinkel, Eier, Sojabohnen, Milch, Farbstoff"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Apfelstrudel",
+   "name_en": "Apple strudel",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Apfelstrudel | Glutenhaltiges Getreide, Weizen, Roggen, Gerste, Hafer, Dinkel, Krebstiere, Eier, Fische, Sojabohnen, Milch, Mandeln, Haselnüsse, Kaschunüsse, Pecannüsse, Paranüsse, Pistazien, Macadamia, Konservierungsstoff, Farbstoff"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Mini Kaiserschmarrn",
+   "name_en": "Mini Kaiserschmarrn (shredded pancake)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Mini Kaiserschmarrn | Glutenhaltiges Getreide, Weizen, Roggen, Gerste, Hafer, Dinkel, Eier, Milch, Farbstoff"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Affogato",
+   "name_en": "Affogato",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Affogato | Glutenhaltiges Getreide, Weizen, Roggen, Gerste, Hafer, Dinkel, Krebstiere, Eier, Milch, Mandeln, Haselnüsse, Kaschunüsse, Pecannüsse, Paranüsse, Pistazien, Macadamia, Konservierungsstoff, Farbstoff, Koffein"
+  },
+  {
+   "category": "DESSERTS",
+   "name": "Pastel de Nata",
+   "name_en": "Pastel de Nata",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pastel de Nata | Glutenhaltiges Getreide, Weizen, Roggen, Gerste, Hafer, Dinkel, Krebstiere, Eier, Milch, Mandeln, Haselnüsse, Kaschunüsse, Pecannüsse, Paranüsse, Pistazien, Macadamia, Farbstoff"
+  },
+  {
+   "category": "KLASSIKER",
+   "name": "Churros Solo",
+   "name_en": "Churros Solo",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Churros Solo | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "KLASSIKER",
+   "name": "Churros & Eis",
+   "name_en": "Churros with ice cream",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Churros & Eis | Glutenhaltiges Getreide, Weizen, Roggen, Gerste, Hafer, Dinkel, Sojabohnen, Milch, Haselnüsse, Farbstoff"
+  },
+  {
+   "category": "KLASSIKER",
+   "name": "Churros High Five",
+   "name_en": "Churros High Five",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Churros High Five | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "FRISCH GEBACKENE WAFFELN",
+   "name": "Banoffee Waffel",
+   "name_en": "Banoffee waffle",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Banoffee Waffel | Weizen, Eier, Milch, Farbstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "FRISCH GEBACKENE WAFFELN",
+   "name": "Waffel mit Kirschen",
+   "name_en": "Waffle with cherries",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Waffel mit Kirschen | Weizen, Eier, Milch, Farbstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "FRISCH GEBACKENE WAFFELN",
+   "name": "Waffel mit Kirschen & Eis",
+   "name_en": "Waffle with cherries and ice cream",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Waffel mit Kirschen & Eis | Weizen, Eier, Milch, Farbstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "FRISCH GEBACKENE WAFFELN",
+   "name": "Birnen Zimt Waffel",
+   "name_en": "Pear and cinnamon waffle",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Birnen Zimt Waffel | Glutenhaltiges Getreide, Weizen, Roggen, Gerste, Hafer, Dinkel, Krebstiere, Eier, Fische, Milch, Mandeln, Haselnüsse, Kaschunüsse, Pecannüsse, Paranüsse, Pistazien, Macadamia, Konservierungsstoff, Farbstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "FRISCH GEBACKENE WAFFELN",
+   "name": "Waffel Solo",
+   "name_en": "Plain waffle",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Waffel Solo | Weizen, Eier, Milch, Farbstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "FRISCH GEBACKENE WAFFELN",
+   "name": "Waffel Solo & Eis",
+   "name_en": "Plain waffle with ice cream",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Waffel Solo & Eis | Weizen, Eier, Milch, Farbstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "FRISCH GEBACKENE WAFFELN",
+   "name": "Pistazien Waffel",
+   "name_en": "Pistachio waffle",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pistazien Waffel | Glutenhaltiges Getreide, Weizen, Roggen, Gerste, Hafer, Dinkel, Krebstiere, Eier, Milch, Mandeln, Haselnüsse, Kaschunüsse, Pecannüsse, Paranüsse, Pistazien, Macadamia, Farbstoff, Antioxidationsmittel"
+  },
+  {
+   "category": "KUCHEN",
+   "name": "Veganer Apfelkuchen",
+   "name_en": "Vegan apple cake",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Veganer Apfelkuchen | Weizen, Sojabohnen"
+  },
+  {
+   "category": "KUCHEN",
+   "name": "Beerenmix Streuselkuchen",
+   "name_en": "Mixed berry crumble cake",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Beerenmix Streuselkuchen | Glutenhaltiges Getreide, Weizen, Fische, Sojabohnen"
+  },
+  {
+   "category": "KUCHEN",
+   "name": "Bienenstich",
+   "name_en": "Bienenstich (almond-topped cream cake)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Bienenstich | Weizen, Eier, Sojabohnen, Milch, Mandeln"
+  },
+  {
+   "category": "KUCHEN",
+   "name": "Cheesecake",
+   "name_en": "Cheesecake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Cheesecake | Glutenhaltiges Getreide, Eier, Milch, Pistazien, Konservierungsstoff, Farbstoff"
+  },
+  {
+   "category": "KUCHEN",
+   "name": "ALEX Schokokuchen",
+   "name_en": "ALEX chocolate cake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ALEX Schokokuchen | Glutenhaltiges Getreide, Weizen, Roggen, Gerste, Hafer, Dinkel, Eier, Sojabohnen, Milch, Haselnüsse, Phosphat"
+  },
+  {
+   "category": "Kindereis",
+   "name": "Bueno Krümel",
+   "name_en": "Kids' ice cream 'Bueno crumble'",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Bueno Krümel | Glutenhaltiges Getreide, Weizen, Roggen, Gerste, Hafer, Dinkel, Sojabohnen, Milch, Haselnüsse"
+  },
+  {
+   "category": "Kindereis",
+   "name": "Perlen Wunder",
+   "name_en": "Kids' ice cream 'pearl wonder'",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Perlen Wunder | Weizen, Sojabohnen, Milch"
+  },
+  {
+   "category": "Kindereis",
+   "name": "Beeren Zauber",
+   "name_en": "Kids' ice cream 'berry magic'",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Beeren Zauber | Weizen, Eier, Sojabohnen, Milch"
+  },
+  {
+   "category": "EIS",
+   "name": "Bourbon Vanille",
+   "name_en": "Bourbon vanilla (ice cream)",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Bourbon Vanille | Milch"
+  },
+  {
+   "category": "EIS",
+   "name": "Schokolade",
+   "name_en": "Chocolate (ice cream)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Schokolade | Sojabohnen, Milch"
+  },
+  {
+   "category": "EIS",
+   "name": "Pistazie",
+   "name_en": "Pistachio (ice cream)",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pistazie | Glutenhaltiges Getreide, Milch, Pistazien"
+  },
+  {
+   "category": "EIS",
+   "name": "Banane",
+   "name_en": "Banana (ice cream)",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Banane | Milch"
+  },
+  {
+   "category": "EIS",
+   "name": "Haselnuss-Krokant",
+   "name_en": "Hazelnut brittle (ice cream)",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Haselnuss-Krokant | Milch, Haselnüsse"
+  },
+  {
+   "category": "EIS",
+   "name": "Salted Caramel",
+   "name_en": "Salted caramel (ice cream)",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Salted Caramel | Milch, Farbstoff"
+  },
+  {
+   "category": "EIS",
+   "name": "Kokos",
+   "name_en": "Coconut (ice cream)",
+   "description": "",
+   "contains": [
+    "milk",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Kokos | Milch, Schwefeldioxid und Sulfite"
+  },
+  {
+   "category": "EIS",
+   "name": "Birnen Sorbet",
+   "name_en": "Pear sorbet",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Birnen Sorbet | (nothing printed in the allergen/additive cell)"
+  },
+  {
+   "category": "EIS",
+   "name": "Kirsch Sorbet",
+   "name_en": "Cherry sorbet",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Kirsch Sorbet | Farbstoff"
+  },
+  {
+   "category": "EIS",
+   "name": "Aprikosen Sorbet",
+   "name_en": "Apricot sorbet",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Aprikosen Sorbet | Milch, Farbstoff"
+  },
+  {
+   "category": "EIS",
+   "name": "Erdbeer Sorbet",
+   "name_en": "Strawberry sorbet",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Erdbeer Sorbet | (nothing printed in the allergen/additive cell)"
+  }
+ ]
+}

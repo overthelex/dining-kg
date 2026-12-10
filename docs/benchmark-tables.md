@@ -106,6 +106,21 @@ Models (every request sent to the model) and the hybrid (rules first, model for 
 | grok-4-1-fast-non-reasoning | 89.4% | 87.1% | 97.2% | 2.6% | 89.8% | 2.2% | 1243.73 | 2060.88 | 0.2667 |
 | grok-4-20-non-reasoning | 85.4% | 84.1% | 95.7% | 3.9% | 87.0% | 3.3% | 851.01 | 1654.33 | 1.4341 |
 
+## 5. End to end, one metro (Charleston: 1786 restaurants, 52,291 dishes, 362 users)
+
+| knowledge graph built by | unsafe dishes shown | of dishes shown | safe choice kept | empty results | hit@10 | hit@10 no history | p50 ms | p99 ms | model calls |
+|---|---|---|---|---|---|---|---|---|---|
+| oracle_ground_truth | 0 | 1640 | 100.0% | 0.0% | 87.0% | 45.4% | 3.68 | 8.42 | 0 |
+| parser+gpt-oss-120b | 22 | 4820 | 99.1% | 0.0% | 87.0% | 45.4% | 3.26 | 7.19 | 12544 |
+| parser+gpt-oss-120b_strict_allergen_tier | 0 | 4812 | 72.8% | 0.0% | 86.4% | 46.0% | 3.15 | 6.96 | 12544 |
+| parser_only_fail_closed | 0 | 4811 | 74.0% | 0.0% | 86.4% | 46.0% | 3.17 | 7.03 | 0 |
+
+Learning loop (promote model answers into lexicon/gazetteer, then parse a metro never seen):
+
+| model | terms added | dishes added | escalated before | escalated after | missed allergen on resolved, before | after |
+|---|---|---|---|---|---|---|
+| gpt-oss-120b | 33 | 43 | 29.9% | 11.7% | 0 | 0 |
+
 ## 6. Real menus (22 restaurants, 571 items, no ground truth)
 
 Deterministic parser resolved 0.7% of items; reasons: {'resolved': 4, 'unknown_dish': 146, 'unknown_term': 421}.
@@ -119,3 +134,37 @@ Agreement with the majority vote of the models (an allergen counts when at least
 | gpt-5.4-mini | 82.3% | 1.94 | 89.6% | 93.5% | 1128.75 |
 | gpt-oss-120b | 88.6% | 1.78 | 86.2% | 96.3% | 1306.53 |
 | grok-4-1-fast-non-reasoning | 93.9% | 1.79 | 85.3% | 93.8% | 1160.58 |
+
+## 7. Real chain allergen tables (English; the chain's declaration is the truth)
+
+15 chains, 1,795 items, 143 with a description. Deterministic parser resolved 9.6% of items (172 items; missed an allergen on 77.3% of them).
+
+| model | answered | allergen recall | precision | items with a missed allergen | missed, with description | missed, name only | p50 ms | $ / 1k items |
+|---|---|---|---|---|---|---|---|---|
+| DeepSeek-V4-Pro | 85.0% | 60.8% | 78.8% | 60.1% | 6.0% | 64.6% | 1842.13 | – |
+| Mistral-Large-3 | 69.9% | 63.7% | 76.5% | 56.6% | 4.1% | 61.0% | 1512.09 | 0.702 |
+| gpt-5.4-mini | 78.7% | 53.8% | 79.1% | 65.0% | 6.2% | 70.1% | 1155.07 | 1.0527 |
+| gpt-oss-120b | 63.2% | 52.2% | 83.1% | 67.0% | 10.0% | 68.6% | 1064.62 | 0.2818 |
+| grok-4-1-fast-non-reasoning | 85.4% | 49.6% | 80.0% | 65.3% | 7.2% | 71.1% | 1019.39 | 0.2585 |
+
+## 8. Real chain allergen tables in other languages
+
+**de**: 4 chains, 386 items; deterministic parser resolved 7.0%.
+
+| model | answered | allergen recall | precision | items with a missed allergen | p50 ms |
+|---|---|---|---|---|---|
+| DeepSeek-V4-Pro | 89.4% | 65.5% | 76.7% | 48.1% | 1885.67 |
+| Mistral-Large-3 | 77.2% | 70.5% | 73.0% | 42.3% | 3262.91 |
+| gpt-5.4-mini | 78.5% | 59.3% | 77.0% | 53.5% | 1165.43 |
+| gpt-oss-120b | 79.0% | 64.5% | 79.7% | 48.5% | 1072.02 |
+| grok-4-1-fast-non-reasoning | 88.1% | 57.1% | 78.4% | 54.7% | 1038.96 |
+
+**ja**: 4 chains, 440 items; deterministic parser resolved 0.0%.
+
+| model | answered | allergen recall | precision | items with a missed allergen | p50 ms |
+|---|---|---|---|---|---|
+| DeepSeek-V4-Pro | 91.1% | 67.9% | 83.3% | 58.1% | 1873.57 |
+| Mistral-Large-3 | 70.5% | 74.0% | 84.2% | 54.8% | 2199.95 |
+| gpt-5.4-mini | 75.2% | 54.5% | 85.4% | 68.9% | 1159.18 |
+| gpt-oss-120b | 61.1% | 61.0% | 87.4% | 63.6% | 1180.03 |
+| grok-4-1-fast-non-reasoning | 85.2% | 52.6% | 87.4% | 71.7% | 987.75 |

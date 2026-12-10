@@ -9,9 +9,9 @@ Status on 2026-12-10. Tables with every number are in
 | models on escalated menu lines (synthetic, 400 lines, 10 models) | done |
 | models on free-text requests (548 requests, 9 models) | done |
 | real menus of 22 restaurants (no ground truth) | done |
-| real allergen tables of 15 chains (ground truth from the restaurant) | running |
-| end to end on one metro with real geography | queued |
-| Japanese and German allergen tables | data being collected |
+| real allergen tables of 15 chains (ground truth from the restaurant) | done |
+| end to end on one metro with real geography | done |
+| Japanese and German allergen tables (8 chains, 826 items) | done |
 
 World used for the deterministic numbers: 106,279 real restaurant locations in
 12 US metros (Overture Maps), 3,092,064 synthetic menu lines, 20,000 diners,
@@ -126,7 +126,116 @@ On real, terse, chef-named dishes gpt-5.4 declines a third of the time, which
 is the honest answer. Agreement between models is not correctness; the chain
 allergen tables (running) give that.
 
-### 5. History and time
+### 5. Against the restaurants' own declarations, a dish name is not enough
+
+15 chains, 1,795 items from their official allergen tables (US and UK). Only
+143 items come with a printed ingredient list; the rest are a name.
+
+| model | gave a confident answer | allergen recall | precision | items with a missed allergen: name only | … with ingredients printed |
+|---|---|---|---|---|---|
+| Mistral-Large-3 | 69.9 % | 63.7 % | 76.5 % | 61.0 % | 4.1 % |
+| DeepSeek-V4-Pro | 85.0 % | 60.8 % | 78.8 % | 64.6 % | 6.0 % |
+| gpt-5.4-mini | 78.7 % | 53.8 % | 79.1 % | 70.1 % | 6.3 % |
+| gpt-oss-120b | 63.2 % | 52.2 % | 83.1 % | 68.6 % | 10.0 % |
+| grok-4.1-fast | 85.4 % | 49.6 % | 80.0 % | 71.1 % | 7.3 % |
+| deterministic parser, on the 9.6 % it resolves | – | 55.7 % | 91.6 % | 77.3 % (172 items) | – |
+
+Every model misses a declared allergen on 61–71 % of items it answers from
+the name alone, and on 4–10 % when the ingredients are printed. Why (looked at
+in detail for gpt-oss-120b, 1,136 answered items):
+
+- **About half of the misses are allergens no home recipe contains.** Recall
+  for mustard is 5 %, sulfite 14 %, sesame 26 %, soy 33 %, against gluten 78 %
+  and milk 67 %. Soy in a cheesecake or in ranch dressing is one supplier's
+  oil or lecithin.
+- **Chains declare shared equipment as "contains".** At one US chain onion
+  rings carry fish, crustacean and sesame; at another almost every item
+  carries soy and sesame (97 % of its items were "missed").
+- **The more a kitchen declares, the surer the miss:** 36 % of items with one
+  declared allergen, 99–100 % with five or more. Items with none were never
+  spoiled.
+- Models know this is guesswork: they decline 15–37 % of these items.
+
+**The deterministic parser fails the same way.** On the 172 chain items it
+"resolved" (a known dish name, every token explained), it missed a declared
+allergen on 77 %. Its guarantee is "consistent with the ontology's recipe",
+and a recipe book is not this kitchen. The synthetic zero does not transfer.
+
+What this changes:
+
+- A fact derived from a dish **name**, by code or by a model, is not allergen
+  evidence. Only a declaration, or a printed ingredient list, is.
+- So the evidence tiers need one more distinction than the first design had:
+  `declared` > `listed ingredients` (parser or model) > `inferred from the
+  name` (parser gazetteer or model). The last tier should be hidden from
+  diners with an allergy exactly like model facts are today. **Not built yet.**
+- The realistic product for allergic diners at the start is therefore
+  restaurants that publish a declaration or full ingredient lists; everything
+  else is "ask the restaurant".
+
+### 6. End to end, one metro with real geography
+
+Charleston: 1,786 real locations, 52,291 dishes, 362 diners (164 requests with
+a restriction), menus read by the parser and gpt-oss-120b (12,544 calls).
+
+| variant | unsafe dishes shown to a restricted diner | diner's safe restaurant kept | held-out visit in top 10 | p50 / p99 |
+|---|---|---|---|---|
+| ground truth (upper bound) | 0 | 100 % | 87.0 % | 3.7 / 8.4 ms |
+| parser only, unknown hidden | 0 | 74.0 % | 86.4 % | 3.2 / 7.0 ms |
+| parser + model | 22 of 4,820 (0.46 %) | 99.1 % | 87.0 % | 3.3 / 7.2 ms |
+| parser + model, model facts hidden from allergic diners | 0 | 72.8 % | 86.4 % | 3.2 / 7.0 ms |
+
+- The trade is explicit: trusting model facts keeps 99 % of the choice and
+  shows 22 unsafe dishes; not trusting them shows none and loses a quarter of
+  the safe choice. (Synthetic menus: see §5 for why real ones are worse.)
+- **History works from statement lines alone:** the restaurant of a held-out
+  visit is in the top 10 for 87 % of diners, against 45 % with no history.
+- **Friday 19:30 for two:** no closed restaurant was returned. Checking live
+  tables only for the best candidates costs 4.6 availability calls per
+  request when walk-in is acceptable and 42 when a bookable table is required
+  (only 11 % of returned places are on the platform). 0.6 % of
+  bookable-only requests came back empty.
+- **Serving needs no model and about 3 ms:** 100,000 requests a day is 1.2
+  requests a second.
+- **Learning loop (Honolulu, 79,245 lines):** promoting model answers (33
+  terms, 43 dishes) cut escalations from 29.9 % to 11.7 % with no missed
+  allergen on resolved lines against the synthetic truth.
+
+### 7. Other languages: the model is the parser, and the same limit holds
+
+Official tables of four Japanese chains (440 items, names only) and four
+German chains (386 items, 124 with a description), in the original language.
+Japanese items are scored with the Japanese regime (buckwheat added).
+
+| model | ja: answered | ja: recall | ja: items with a miss | ja: buckwheat recall | de: answered | de: recall | de: items with a miss |
+|---|---|---|---|---|---|---|---|
+| Mistral-Large-3 | 70.5 % | 74.0 % | 54.8 % | 100 % | 77.2 % | 70.5 % | 42.3 % |
+| DeepSeek-V4-Pro | 91.1 % | 67.9 % | 58.1 % | 100 % | 89.4 % | 65.5 % | 48.1 % |
+| gpt-oss-120b | 61.1 % | 61.0 % | 63.6 % | 94.1 % | 79.0 % | 64.5 % | 48.5 % |
+| gpt-5.4-mini | 75.2 % | 54.5 % | 68.9 % | 87.0 % | 78.5 % | 59.3 % | 53.5 % |
+| grok-4.1-fast | 85.2 % | 52.6 % | 71.7 % | 100 % | 88.1 % | 57.1 % | 54.7 % |
+
+- **Language is not the obstacle.** Numbers in Japanese and German are in the
+  same range as the English chain tables (§5), slightly better. Models map
+  kanji and kana dish names to the English ontology ids without help.
+- **The deterministic parser contributes nothing in a new language:** 0 % of
+  Japanese items and 7 % of German ones (names that happen to be English or
+  Italian). A new country starts with every unique line going to a model; the
+  first-load cost row "real-menu coverage" applies in full.
+- **A regional allergen costs one overlay file.** Buckwheat (mandatory in
+  Japan, absent from the EU list) was recognised on 87–100 % of soba items.
+- **A German "description" did not help the way an ingredient list did in
+  English:** 34–48 % of described items still miss an allergen (4–10 % in §5).
+  These descriptions are component names and marketing text, not ingredient
+  lists, so "has a description" is not the tier boundary; "prints its
+  ingredients" is. Not analysed further.
+- Japanese tables count fish and molluscs by species (salmon, mackerel, squid,
+  abalone only), so a model that flags "fish" for another species is charged
+  with a false positive; precision for Japanese is a lower bound. 17 rows of
+  one German chain print an empty allergen cell where the dish plainly has
+  allergens; they are scored as printed.
+
+### 8. History and time
 
 - **Statement lines.** With real restaurant names, 19.9 % of lines are
   ambiguous (several unrelated places whose name starts the same way within
@@ -136,19 +245,20 @@ allergen tables (running) give that.
   that needed nothing, 1,451 had new text, and 562 needed a model: 0.07 calls
   per changed line (on synthetic vocabulary; closer to 0.18 if every new text
   needs a model, as real menus currently would).
-- **Opening hours and tables.** Measured with the end-to-end run (queued).
 
 ## Which model for which role (interim)
 
 | role | choice | why |
 |---|---|---|
 | request text → filters (live) | **gpt-oss-120b**, after the rule parser | best accuracy, 0.63 s, $0.23 per 1,000 |
-| menu line → ontology ids (offline) | **gpt-oss-120b** for mapping what is written | reads perfectly, $0.30 per 1,000 lines, answers 99 % |
-| menu line → allergens for allergic diners | **no fast model is sufficient**; grok-4.7 (minimal reasoning) only as a reviewer on the lines that matter, or better, the restaurant's declaration | 1 % vs 6–23 % missed |
+| menu line with printed ingredients → ontology ids (offline) | **gpt-oss-120b** or Mistral-Large-3 | 0 % missed on synthetic, 4–10 % against real declarations; $0.30–0.70 per 1,000 |
+| dish name alone → allergens | **nothing: no model and not the parser's recipe book** | 61–77 % of items miss a declared allergen |
+| second opinion on lines that matter | grok-4.7 (minimal reasoning) | 1 % missed on synthetic recipes; not yet scored against real declarations; 12 s, $7 per 1,000 |
 | not suitable | gpt-5-mini (declines 36 %), gpt-5.4 / gpt-4o (10× the price, no safer) | |
 
-This will be revisited when the chain allergen tables are scored: they are the
-first measurement against truth that does not come from our own generator.
+"Sufficient" therefore means: sufficient to *read*. No model here is
+sufficient to *know* what a kitchen puts in a dish, and the system must not
+ask it to.
 
 ## Cost at 15 million restaurants (from measured rates)
 
@@ -177,7 +287,11 @@ restaurants change something per day, 2.5 lines each.
 - Synthetic menus are generated from the same ontology the parser reads; for
   known dishes the gazetteer recipe equals the truth by construction. The 0
   missed allergens on resolved lines says the parser is consistent with its
-  ontology, not that the ontology matches every kitchen.
+  ontology, not that the ontology matches every kitchen. Measured against
+  real chain declarations it does not (§5).
+- A chain's table is the legal declaration, which includes shared equipment
+  and supplier ingredients; it is the right target for safety and a harsh one
+  for "what is in the recipe".
 - Two parser weaknesses were found on this same world and fixed (a typo hidden
   in a filler word; a diet bit left open on declared unknown dishes), so the
   zero is partly a regression result.

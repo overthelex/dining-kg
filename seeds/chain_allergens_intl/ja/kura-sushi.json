@@ -1,0 +1,2264 @@
+{
+ "chain": "Kura Sushi (くら寿司)",
+ "country": "JP",
+ "language": "ja",
+ "cuisine": "Conveyor-belt sushi",
+ "source_url": "https://www.kurasushi.co.jp/common/pdf/kura_allergen.pdf?20260406",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "2026年12月10日現在",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "buckwheat"
+ ],
+ "legend": "PDF linked from https://www.kurasushi.co.jp/menu/ (くら寿司アレルゲン・カロリー情報). As printed: '※特定原材料８種とそれに準じる原材料18種について記載しております。', '※アーモンド・マカダミアナッツ・ピスタチオの情報については準備中です。' (so tree_nut here is only くるみ + カシューナッツ), '●印・・・アレルギー物質を含むもの', '▲印・・・アレルギー物質を含む製品と同じラインで製造しているもの'. Mapping: ● -> contains, ▲ -> may_contain (same production line); empty cell = not marked. First column '該当なし' (none applicable) is a tick for rows with no listed allergen; it is kept in raw only. raw = name | kcal per plate | marked cells. A seeded spread of 110 out of 354 food rows (drinks left out: on the second サイドメニュー page everything from '宇治抹茶入り緑茶' down is the drinks block; the その他 page has no kcal column). Non-id columns marked ▲ appear in other as '<gloss> (may contain)'.",
+ "column_names": {
+  "該当なし": "other:none applicable (row has no listed allergen)",
+  "卵": "egg",
+  "小麦": "gluten",
+  "乳成分": "milk",
+  "落花生(ピーナッツ)": "peanut",
+  "ソバ": "buckwheat",
+  "えび": "crustacean",
+  "かに": "crustacean",
+  "クルミ": "tree_nut",
+  "いか": "mollusc",
+  "いくら": "fish",
+  "さけ": "fish",
+  "さば": "fish",
+  "牛肉": "other:beef",
+  "鶏肉": "other:chicken",
+  "豚肉": "other:pork",
+  "大豆": "soy",
+  "オレンジ": "other:orange",
+  "りんご": "other:apple",
+  "ゼラチン": "other:gelatin",
+  "バナナ": "other:banana",
+  "キウイ": "other:kiwi",
+  "山芋": "other:yam",
+  "モモ": "other:peach",
+  "ごま": "sesame",
+  "あわび": "mollusc",
+  "カシューナッツ": "tree_nut"
+ },
+ "items": [
+  {
+   "category": "定番寿司",
+   "name": "あぶりえびマヨグラタン風",
+   "name_en": "Seared shrimp with mayo, gratin style",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "あぶりえびマヨグラタン風 | 186 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=●; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=●; オレンジ=▲; りんご=●; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "定番寿司",
+   "name": "あぶりえびマヨグラタン風（一貫)",
+   "name_en": "Seared shrimp with mayo, gratin style (1 piece)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "あぶりえびマヨグラタン風（一貫) | 93 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=●; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=●; オレンジ=▲; りんご=●; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "定番寿司",
+   "name": "あぶりチーズチキン",
+   "name_en": "Seared cheese chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "あぶりチーズチキン | 162 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=▲; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=●; 豚肉=▲; 大豆=●; オレンジ=▲; りんご=●; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "定番寿司",
+   "name": "あぶりふぐ（一貫）",
+   "name_en": "Seared pufferfish (1 piece)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "あぶりふぐ（一貫） | 38 | 小麦=●; さば=●; 大豆=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "あん肝",
+   "name_en": "Monkfish liver",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [],
+   "raw": "あん肝 | 146 | 小麦=●; えび=▲; かに=▲; 大豆=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "いか天にぎり",
+   "name_en": "Squid tempura nigiri",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mollusc"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "soy",
+    "fish",
+    "crustacean",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "いか天にぎり | 201 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=▲; かに=▲; クルミ=▲; いか=●; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=▲; オレンジ=▲; りんご=▲; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "定番寿司",
+   "name": "旨だれまぐろ軍艦",
+   "name_en": "Tuna gunkan with savoury sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [
+    "apple"
+   ],
+   "raw": "旨だれまぐろ軍艦 | 107 | 小麦=●; えび=▲; かに=▲; 大豆=●; りんご=●; ごま=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "えび天にぎり（一貫）",
+   "name_en": "Shrimp tempura nigiri (1 piece)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "soy",
+    "fish",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "えび天にぎり（一貫） | 68 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=●; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=▲; オレンジ=▲; りんご=▲; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "定番寿司",
+   "name": "えんがわ（かれい）（一貫）",
+   "name_en": "Flounder fin (engawa) (1 piece)",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "other": [],
+   "raw": "えんがわ（かれい）（一貫） | 47 | 卵=▲; 小麦=▲; さけ=▲; 大豆=▲"
+  },
+  {
+   "category": "定番寿司",
+   "name": "大葉生たこ",
+   "name_en": "Raw octopus with shiso",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "大葉生たこ | 71 | 該当なし=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "海鮮細巻",
+   "name_en": "Seafood thin roll",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "海鮮細巻 | 176 | 卵=●; 小麦=●; 乳成分=●; えび=●; かに=●; いか=●; さけ=●; さば=●; 鶏肉=▲; 豚肉=▲; 大豆=●; りんご=●; ゼラチン=▲; ごま=●; あわび=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "かにみそ（一貫）",
+   "name_en": "Crab miso (crab tomalley) (1 piece)",
+   "description": "",
+   "contains": [
+    "crustacean"
+   ],
+   "may_contain": [
+    "gluten"
+   ],
+   "other": [],
+   "raw": "かにみそ（一貫） | 48 | 小麦=▲; えび=▲; かに=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "極み漬けびんちょう",
+   "name_en": "Premium marinated albacore",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "極み漬けびんちょう | 91 | 小麦=●; 大豆=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "極旨カニカマ",
+   "name_en": "Crab stick (kanikama)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "極旨カニカマ | 84 | 卵=●; 小麦=●; えび=●; かに=●; 大豆=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "サーモン・えび",
+   "name_en": "Salmon and shrimp",
+   "description": "",
+   "contains": [
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "mollusc"
+   ],
+   "other": [],
+   "raw": "サーモン・えび | 84 | えび=●; いか=▲; さけ=●; さば=▲"
+  },
+  {
+   "category": "定番寿司",
+   "name": "サーモン・たまご焼き",
+   "name_en": "Salmon and rolled omelette",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "milk",
+    "crustacean",
+    "mollusc"
+   ],
+   "other": [
+    "gelatin"
+   ],
+   "raw": "サーモン・たまご焼き | 104 | 卵=●; 小麦=●; 乳成分=▲; えび=▲; いか=▲; さけ=●; さば=▲; 大豆=●; ゼラチン=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "サラダ",
+   "name_en": "Salad (gunkan)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "other": [
+    "pork",
+    "apple"
+   ],
+   "raw": "サラダ | 178 | 卵=●; 小麦=●; 乳成分=▲; えび=●; かに=●; 豚肉=●; 大豆=●; りんご=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "熟成漬けまぐろ",
+   "name_en": "Aged marinated tuna",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "熟成漬けまぐろ | 85 | 小麦=●; 大豆=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "しんこ巻",
+   "name_en": "Pickled radish roll",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple (may contain)",
+    "gelatin"
+   ],
+   "raw": "しんこ巻 | 141 | 卵=▲; 小麦=●; 乳成分=▲; えび=▲; かに=▲; いか=▲; さけ=▲; さば=▲; 鶏肉=▲; 豚肉=▲; 大豆=●; りんご=▲; ゼラチン=●; ごま=▲"
+  },
+  {
+   "category": "定番寿司",
+   "name": "たら白子ジュレポン酢軍艦",
+   "name_en": "Cod milt gunkan with ponzu jelly",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [],
+   "raw": "たら白子ジュレポン酢軍艦 | 94 | 小麦=●; えび=▲; かに=▲; さば=●; 大豆=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "たらマヨ軍艦",
+   "name_en": "Cod roe mayo gunkan",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [
+    "apple",
+    "gelatin"
+   ],
+   "raw": "たらマヨ軍艦 | 127 | 卵=●; 小麦=●; えび=▲; かに=▲; 大豆=●; りんご=●; ゼラチン=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "超熟成 びんちょう（一貫）",
+   "name_en": "Extra-aged albacore (1 piece)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "超熟成 びんちょう（一貫） | 46 | 小麦=●; さば=●; 大豆=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "超熟成 まふぐ（一貫）",
+   "name_en": "Extra-aged pufferfish (1 piece)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "超熟成 まふぐ（一貫） | 36 | 小麦=●; さば=●; 大豆=●; ごま=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "ツナサラダ",
+   "name_en": "Tuna salad (gunkan)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [
+    "apple"
+   ],
+   "raw": "ツナサラダ | 163 | 卵=●; 小麦=●; えび=▲; かに=▲; 大豆=●; りんご=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "納豆一本巻",
+   "name_en": "Natto roll",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "納豆一本巻 | 160 | 卵=▲; 小麦=▲; 乳成分=▲; えび=▲; かに=▲; いか=▲; さけ=▲; さば=▲; 鶏肉=▲; 豚肉=▲; 大豆=●; りんご=▲; ゼラチン=▲; ごま=▲"
+  },
+  {
+   "category": "定番寿司",
+   "name": "生たこ（一貫）",
+   "name_en": "Raw octopus (1 piece)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "生たこ（一貫） | 36 | 該当なし=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "真いわし",
+   "name_en": "Sardine",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "soy",
+    "gluten"
+   ],
+   "other": [],
+   "raw": "真いわし | 108 | 小麦=▲; 大豆=▲"
+  },
+  {
+   "category": "定番寿司",
+   "name": "まぐたく軍艦",
+   "name_en": "Tuna and pickled radish gunkan",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [
+    "gelatin"
+   ],
+   "raw": "まぐたく軍艦 | 98 | 小麦=●; えび=▲; かに=▲; 大豆=●; ゼラチン=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "宮崎牛てんこもり",
+   "name_en": "Miyazaki beef, heaped",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef"
+   ],
+   "raw": "宮崎牛てんこもり | 188 | 卵=●; 小麦=●; 乳成分=●; 牛肉=●; 大豆=●"
+  },
+  {
+   "category": "定番寿司",
+   "name": "明太小柱",
+   "name_en": "Pollock roe and small scallops",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [
+    "apple"
+   ],
+   "raw": "明太小柱 | 123 | 卵=●; 小麦=●; えび=▲; かに=▲; 大豆=●; りんご=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "あなきゅう巻",
+   "name_en": "Conger eel and cucumber roll",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "あなきゅう巻 | 155 | 卵=▲; 小麦=●; 乳成分=▲; えび=▲; かに=▲; いか=▲; さけ=▲; さば=▲; 鶏肉=▲; 豚肉=▲; 大豆=●; りんご=▲; ゼラチン=▲; ごま=▲"
+  },
+  {
+   "category": "限定商品",
+   "name": "炙り生サーモン（一貫）",
+   "name_en": "Seared fresh salmon (1 piece)",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "炙り生サーモン（一貫） | 49 | 卵=▲; 小麦=▲; 乳成分=▲; 落花生(ピーナッツ)=▲; えび=▲; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=●; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=▲; オレンジ=▲; りんご=▲; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "限定商品",
+   "name": "あぶりまぐろ中とろ",
+   "name_en": "Seared medium-fatty tuna",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "あぶりまぐろ中とろ | 141 | 卵=▲; 小麦=▲; 乳成分=▲; 落花生(ピーナッツ)=▲; えび=▲; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=▲; オレンジ=▲; りんご=▲; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "限定商品",
+   "name": "活〆真鯛湯引き",
+   "name_en": "Blanched red sea bream",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "活〆真鯛湯引き | 75 | 該当なし=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "うなきゅう巻",
+   "name_en": "Eel and cucumber roll",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "うなきゅう巻 | 171 | 卵=▲; 小麦=●; 乳成分=▲; えび=▲; かに=▲; いか=▲; さけ=▲; さば=▲; 鶏肉=▲; 豚肉=▲; 大豆=●; りんご=▲; ゼラチン=▲; ごま=▲"
+  },
+  {
+   "category": "限定商品",
+   "name": "オニオン豚カルビ胡麻だれ",
+   "name_en": "Pork kalbi with onion and sesame sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "fish",
+    "crustacean"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken",
+    "pork",
+    "orange",
+    "apple",
+    "gelatin",
+    "yam (may contain)"
+   ],
+   "raw": "オニオン豚カルビ胡麻だれ | 115 | 卵=●; 小麦=●; 乳成分=●; えび=▲; かに=▲; さば=▲; 牛肉=▲; 鶏肉=●; 豚肉=●; 大豆=●; オレンジ=●; りんご=●; ゼラチン=●; 山芋=▲; ごま=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "かに三種盛り",
+   "name_en": "Three kinds of crab",
+   "description": "",
+   "contains": [
+    "crustacean"
+   ],
+   "may_contain": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "other": [
+    "gelatin (may contain)"
+   ],
+   "raw": "かに三種盛り | 109 | 小麦=▲; えび=▲; かに=●; さけ=▲; さば=▲; 大豆=▲; ゼラチン=▲"
+  },
+  {
+   "category": "限定商品",
+   "name": "牛ユッケ",
+   "name_en": "Beef yukhoe",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "牛ユッケ | 128 | 卵=●; 小麦=●; 乳成分=●; えび=▲; かに=▲; いか=▲; さけ=▲; さば=▲; 牛肉=●; 鶏肉=▲; 豚肉=▲; 大豆=●; オレンジ=▲; りんご=●; ゼラチン=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "黒毛和牛にぎり（一貫）",
+   "name_en": "Japanese Black wagyu nigiri (1 piece)",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "黒毛和牛にぎり（一貫） | 66 | 卵=▲; 小麦=▲; 乳成分=▲; 落花生(ピーナッツ)=▲; えび=▲; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=●; 鶏肉=▲; 豚肉=▲; 大豆=▲; オレンジ=▲; りんご=●; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "限定商品",
+   "name": "ゴールデンクランチロール",
+   "name_en": "Golden crunch roll",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "peanut",
+    "tree_nut",
+    "fish",
+    "mollusc"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "ゴールデンクランチロール | 274 | 卵=●; 小麦=●; 乳成分=▲; 落花生(ピーナッツ)=▲; えび=●; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=●; オレンジ=▲; りんご=●; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=●; カシューナッツ=▲"
+  },
+  {
+   "category": "限定商品",
+   "name": "極上するめいか",
+   "name_en": "Premium Japanese flying squid",
+   "description": "",
+   "contains": [
+    "mollusc"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "極上するめいか | 71 | いか=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "極上めばちまぐろ（一貫）",
+   "name_en": "Premium bigeye tuna (1 piece)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "極上めばちまぐろ（一貫） | 47 | 該当なし=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "五島列島AI漬け寒ぶり",
+   "name_en": "Goto Islands marinated winter yellowtail",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "五島列島AI漬け寒ぶり | 111 | 小麦=●; 大豆=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "サーモンねぎ塩軍艦",
+   "name_en": "Salmon gunkan with salted green onion",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [],
+   "raw": "サーモンねぎ塩軍艦 | 145 | 小麦=●; えび=▲; かに=▲; さけ=●; 大豆=●; ごま=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "サーモンマリネ",
+   "name_en": "Marinated salmon",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [
+    "crustacean",
+    "mollusc"
+   ],
+   "other": [],
+   "raw": "サーモンマリネ | 117 | えび=▲; いか=▲; さけ=●; さば=▲"
+  },
+  {
+   "category": "限定商品",
+   "name": "熟成あぶり中とろ（二貫）",
+   "name_en": "Aged seared medium-fatty tuna (2 pieces)",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "熟成あぶり中とろ（二貫） | 126 | 卵=▲; 小麦=▲; 乳成分=▲; 落花生(ピーナッツ)=▲; えび=▲; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=▲; オレンジ=▲; りんご=▲; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "限定商品",
+   "name": "熟成漬けはまち",
+   "name_en": "Aged marinated young yellowtail",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "熟成漬けはまち | 108 | 小麦=●; 大豆=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "白身魚バジルソース",
+   "name_en": "White fish with basil sauce",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "白身魚バジルソース | 141 | 該当なし=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "スパイシーポップコーンシュリンプロール",
+   "name_en": "Spicy popcorn shrimp roll",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean",
+    "sesame"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "mollusc"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "スパイシーポップコーンシュリンプロール | 304 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=●; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=●; オレンジ=▲; りんご=●; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=●; カシューナッツ=▲"
+  },
+  {
+   "category": "限定商品",
+   "name": "贅沢かに盛り合わせ",
+   "name_en": "Luxury crab assortment",
+   "description": "",
+   "contains": [
+    "crustacean"
+   ],
+   "may_contain": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "other": [
+    "gelatin (may contain)"
+   ],
+   "raw": "贅沢かに盛り合わせ | 297 | 小麦=▲; えび=▲; かに=●; さけ=▲; さば=▲; 大豆=▲; ゼラチン=▲"
+  },
+  {
+   "category": "限定商品",
+   "name": "【仙台名物】牛タン焼き（一貫）",
+   "name_en": "Sendai-style grilled beef tongue (1 piece)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "【仙台名物】牛タン焼き（一貫） | 56 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=▲; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=●; 鶏肉=▲; 豚肉=▲; 大豆=●; オレンジ=▲; りんご=●; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "限定商品",
+   "name": "チーズハンバーグ",
+   "name_en": "Cheese hamburger steak",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken",
+    "pork"
+   ],
+   "raw": "チーズハンバーグ | 132 | 卵=●; 小麦=●; 乳成分=●; 鶏肉=●; 豚肉=●; 大豆=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "超熟成とらふぐ（一貫）",
+   "name_en": "Extra-aged tiger pufferfish (1 piece)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "超熟成とらふぐ（一貫） | 38 | 小麦=●; さば=●; 大豆=●; ごま=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "とろ鉄火巻",
+   "name_en": "Fatty tuna roll",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "とろ鉄火巻 | 196 | 卵=▲; 小麦=▲; 乳成分=▲; えび=▲; かに=▲; いか=▲; さけ=▲; さば=▲; 鶏肉=▲; 豚肉=▲; 大豆=▲; りんご=▲; ゼラチン=▲; ごま=▲"
+  },
+  {
+   "category": "限定商品",
+   "name": "生さばたたき軍艦",
+   "name_en": "Chopped raw mackerel gunkan",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [
+    "gluten",
+    "crustacean"
+   ],
+   "other": [],
+   "raw": "生さばたたき軍艦 | 119 | 小麦=▲; えび=▲; かに=▲; さば=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "生ずわいがに（一貫）",
+   "name_en": "Raw snow crab (1 piece)",
+   "description": "",
+   "contains": [
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "生ずわいがに（一貫） | 40 | かに=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "【北海道産】秋刀魚",
+   "name_en": "Hokkaido Pacific saury",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "【北海道産】秋刀魚 | 106 | 該当なし=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "本ズワイガニ（一貫）",
+   "name_en": "Snow crab (1 piece)",
+   "description": "",
+   "contains": [
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "本ズワイガニ（一貫） | 36 | かに=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "まぐろ ゆずハラペーニョ",
+   "name_en": "Tuna with yuzu and jalapeno",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "まぐろ ゆずハラペーニョ | 85 | 小麦=●; 大豆=●"
+  },
+  {
+   "category": "限定商品",
+   "name": "味噌牛もつ煮込み（一貫）",
+   "name_en": "Miso-stewed beef offal (1 piece)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "pork"
+   ],
+   "raw": "味噌牛もつ煮込み（一貫） | 83 | 卵=●; 小麦=●; 乳成分=●; 牛肉=●; 豚肉=●; 大豆=●; ごま=●"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "えび天うどん",
+   "name_en": "Shrimp tempura udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "えび天うどん | 274 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=●; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=●; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=●; オレンジ=▲; りんご=▲; ゼラチン=●; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "お刺身 五種盛り",
+   "name_en": "Sashimi, five kinds",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "mollusc"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "crustacean"
+   ],
+   "other": [],
+   "raw": "お刺身 五種盛り | 115 | 卵=▲; 小麦=●; 乳成分=▲; えび=▲; かに=▲; いか=●; いくら=●; さけ=●; さば=▲; 大豆=●"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "きつねうどん",
+   "name_en": "Kitsune udon (fried tofu)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "crustacean",
+    "sesame"
+   ],
+   "other": [
+    "chicken (may contain)",
+    "pork (may contain)",
+    "gelatin"
+   ],
+   "raw": "きつねうどん | 292 | 卵=▲; 小麦=●; 乳成分=▲; えび=▲; かに=▲; さば=●; 鶏肉=▲; 豚肉=▲; 大豆=●; ゼラチン=●; ごま=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "くら出汁 水餃子",
+   "name_en": "Boiled dumplings in Kura dashi",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "crustacean"
+   ],
+   "other": [
+    "chicken",
+    "pork",
+    "gelatin"
+   ],
+   "raw": "くら出汁 水餃子 | 180 | 卵=▲; 小麦=●; 乳成分=▲; えび=▲; かに=▲; さば=●; 鶏肉=●; 豚肉=●; 大豆=●; ゼラチン=●; ごま=●"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "【くらのお魚だけシリーズ】 熟成まぐろ（シャリなし）",
+   "name_en": "Fish-only series: aged tuna (no rice)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "【くらのお魚だけシリーズ】 熟成まぐろ（シャリなし） | 37 | 該当なし=●"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "純赤だし",
+   "name_en": "Red miso soup",
+   "description": "",
+   "contains": [
+    "soy",
+    "fish"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [],
+   "raw": "純赤だし | 43 | かに=▲; さば=●; 大豆=●"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "すしやのシャリカレーうどん（甘口）",
+   "name_en": "Sushi-shop curry udon (mild)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork",
+    "orange (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "banana",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "すしやのシャリカレーうどん（甘口） | 509 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=●; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=●; 鶏肉=▲; 豚肉=●; 大豆=●; オレンジ=▲; りんご=●; ゼラチン=▲; バナナ=●; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "【世界のメニュー】カリーヴルスト",
+   "name_en": "World menu: currywurst",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork",
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "【世界のメニュー】カリーヴルスト | 165 | 卵=▲; 小麦=●; 乳成分=▲; 落花生(ピーナッツ)=▲; えび=▲; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=●; 大豆=●; オレンジ=▲; りんご=▲; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "【世界のメニュー】ダウードバシャ",
+   "name_en": "World menu: dawood basha (meatballs in tomato sauce)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "yam (may contain)"
+   ],
+   "raw": "【世界のメニュー】ダウードバシャ | 183 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; クルミ=▲; 牛肉=●; 鶏肉=●; 豚肉=▲; 大豆=●; りんご=●; ゼラチン=▲; バナナ=▲; 山芋=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "天然魚唐揚げ",
+   "name_en": "Fried wild fish",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "天然魚唐揚げ | 438 | 卵=▲; 小麦=●; 乳成分=▲; 落花生(ピーナッツ)=▲; えび=▲; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=●; さば=●; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=●; オレンジ=▲; りんご=▲; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "天然魚の味噌汁",
+   "name_en": "Wild fish miso soup",
+   "description": "",
+   "contains": [
+    "soy",
+    "fish",
+    "mollusc"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [],
+   "raw": "天然魚の味噌汁 | 157 | かに=▲; いか=●; さけ=●; さば=●; 大豆=●"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "特製茶碗蒸し",
+   "name_en": "Special chawanmushi (steamed egg custard)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [
+    "peanut",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken",
+    "pork",
+    "apple (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "特製茶碗蒸し | 67 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=●; かに=●; いか=●; さけ=●; さば=▲; 牛肉=▲; 鶏肉=●; 豚肉=●; 大豆=●; りんご=▲; ゼラチン=▲; ごま=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "まぐろ竜田揚げ",
+   "name_en": "Tuna tatsuta-age (marinated, fried)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "まぐろ竜田揚げ | 131 | 卵=▲; 小麦=●; 乳成分=▲; 落花生(ピーナッツ)=▲; えび=▲; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=●; オレンジ=▲; りんご=▲; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "松茸あんかけ茶碗蒸し",
+   "name_en": "Chawanmushi with matsutake sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [
+    "peanut",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken",
+    "pork",
+    "apple (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "松茸あんかけ茶碗蒸し | 78 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=●; かに=●; いか=●; さけ=●; さば=▲; 牛肉=▲; 鶏肉=●; 豚肉=●; 大豆=●; りんご=▲; ゼラチン=▲; ごま=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "【ランチ】 うな丼",
+   "name_en": "Lunch: eel rice bowl",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "【ランチ】 うな丼 | 309 | 小麦=●; 大豆=●"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "【ランチ】 うな丼セット 特製茶碗蒸し付",
+   "name_en": "Lunch: eel rice bowl set with chawanmushi",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [
+    "peanut",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken",
+    "pork",
+    "apple (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "【ランチ】 うな丼セット 特製茶碗蒸し付 | 376 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=●; かに=●; いか=●; さけ=●; さば=▲; 牛肉=▲; 鶏肉=●; 豚肉=●; 大豆=●; りんご=▲; ゼラチン=▲; ごま=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "えび天",
+   "name_en": "Shrimp tempura",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "soy",
+    "fish",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "えび天 | 75 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=●; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=▲; オレンジ=▲; りんご=▲; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "【健康ミニカップ】黒ごま豆乳ぷりん",
+   "name_en": "Healthy mini cup: black sesame soy-milk pudding",
+   "description": "",
+   "contains": [
+    "soy",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "gelatin"
+   ],
+   "raw": "【健康ミニカップ】黒ごま豆乳ぷりん | 60.3 | 大豆=●; ゼラチン=●; ごま=●"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "揚げたい焼き",
+   "name_en": "Fried taiyaki",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "揚げたい焼き | 352 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=▲; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=●; オレンジ=▲; りんご=▲; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "アップルベーコンチーズパンケーキ",
+   "name_en": "Apple bacon cheese pancake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork",
+    "orange (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "アップルベーコンチーズパンケーキ | 284 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=▲; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=●; 大豆=●; オレンジ=▲; りんご=●; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "カラメルりんごデニッシュ",
+   "name_en": "Caramel apple Danish",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame",
+    "buckwheat"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "カラメルりんごデニッシュ | 228 | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; ソバ=▲; えび=▲; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=●; オレンジ=▲; りんご=●; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "完熟アップルマンゴー",
+   "name_en": "Ripe apple mango",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "完熟アップルマンゴー | 88 | 該当なし=●"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "【グアテマラ産】コーヒーゼリー",
+   "name_en": "Guatemalan coffee jelly",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [
+    "gelatin"
+   ],
+   "raw": "【グアテマラ産】コーヒーゼリー | 48 | 卵=●; 乳成分=●; 大豆=●; ゼラチン=●"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "なめらかチョコプリン",
+   "name_en": "Smooth chocolate pudding",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [
+    "gelatin"
+   ],
+   "raw": "なめらかチョコプリン | 119 | 卵=●; 乳成分=●; 大豆=●; ゼラチン=●"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "冷んやりフルーツ盛り",
+   "name_en": "Chilled fruit plate",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "soy"
+   ],
+   "other": [],
+   "raw": "冷んやりフルーツ盛り | 79 | 大豆=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "別腹ちょこっとほうじ茶パフェ",
+   "name_en": "Small hojicha parfait",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut",
+    "gluten",
+    "sesame"
+   ],
+   "other": [
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "別腹ちょこっとほうじ茶パフェ | 172 | 卵=▲; 小麦=▲; 乳成分=●; 落花生(ピーナッツ)=▲; 大豆=●; オレンジ=▲; りんご=▲; ゼラチン=●; バナナ=▲; キウイ=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "マンゴー杏仁豆腐",
+   "name_en": "Mango almond jelly (annin tofu)",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "other": [
+    "gelatin"
+   ],
+   "raw": "マンゴー杏仁豆腐 | 127 | 乳成分=●; 大豆=▲; ゼラチン=●"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "ミルクレープ",
+   "name_en": "Mille crepe cake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut"
+   ],
+   "other": [
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin"
+   ],
+   "raw": "ミルクレープ | 230 | 卵=●; 小麦=●; 乳成分=●; クルミ=▲; 大豆=●; オレンジ=▲; りんご=▲; ゼラチン=●"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "夢のふわ雪 豊潤いちご",
+   "name_en": "Fluffy shaved ice, strawberry",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [
+    "soy",
+    "gluten"
+   ],
+   "other": [
+    "orange (may contain)",
+    "apple (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "夢のふわ雪 豊潤いちご | 130 | 小麦=▲; 乳成分=●; 大豆=▲; オレンジ=▲; りんご=▲; バナナ=▲; キウイ=▲; モモ=▲"
+  },
+  {
+   "category": "サイドメニュー",
+   "name": "夢のベジふわ雪 グリーンスムージー",
+   "name_en": "Fluffy veggie shaved ice, green smoothie",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [
+    "apple",
+    "banana"
+   ],
+   "raw": "夢のベジふわ雪 グリーンスムージー | 89 | 乳成分=●; りんご=●; バナナ=●"
+  },
+  {
+   "category": "その他",
+   "name": "あまだれ",
+   "name_en": "Sweet sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "あまだれ |  | 小麦=●; 大豆=●"
+  },
+  {
+   "category": "その他",
+   "name": "うどん用替え玉",
+   "name_en": "Extra noodles for udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "soy",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "うどん用替え玉 |  | 卵=●; 小麦=●; 乳成分=●; 落花生(ピーナッツ)=▲; えび=▲; かに=▲; クルミ=▲; いか=▲; いくら=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=▲; オレンジ=▲; りんご=▲; ゼラチン=▲; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "その他",
+   "name": "くら出汁",
+   "name_en": "Kura dashi broth",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "other": [
+    "gelatin"
+   ],
+   "raw": "くら出汁 |  | 小麦=●; さば=●; 大豆=●; ゼラチン=●"
+  },
+  {
+   "category": "その他",
+   "name": "米粉クッキー チョコ",
+   "name_en": "Rice-flour cookie, chocolate",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "米粉クッキー チョコ |  | 該当なし=●"
+  },
+  {
+   "category": "その他",
+   "name": "米粉クッキー プレーン",
+   "name_en": "Rice-flour cookie, plain",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "米粉クッキー プレーン |  | 該当なし=●"
+  },
+  {
+   "category": "その他",
+   "name": "塩せんべいうすやき",
+   "name_en": "Thin salted rice cracker",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "egg",
+    "gluten",
+    "crustacean"
+   ],
+   "other": [],
+   "raw": "塩せんべいうすやき |  | 卵=▲; 小麦=▲; 乳成分=▲; えび=▲"
+  },
+  {
+   "category": "その他",
+   "name": "シャインマスカット・いちごグミ",
+   "name_en": "Shine Muscat and strawberry gummies",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "シャインマスカット・いちごグミ |  | 卵=▲; 小麦=▲; 乳成分=▲; 落花生(ピーナッツ)=▲; えび=▲; かに=▲; クルミ=▲; いか=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=▲; オレンジ=▲; りんご=▲; ゼラチン=●; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "その他",
+   "name": "シャリ(合わせ酢)",
+   "name_en": "Sushi rice (seasoned vinegar)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "シャリ(合わせ酢) |  | 該当なし=●"
+  },
+  {
+   "category": "その他",
+   "name": "ジュレポン酢",
+   "name_en": "Ponzu jelly",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ジュレポン酢 |  | 小麦=●; さば=●; 大豆=●"
+  },
+  {
+   "category": "その他",
+   "name": "しょうが（薬味）",
+   "name_en": "Ginger (condiment)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "しょうが（薬味） |  | 該当なし=●"
+  },
+  {
+   "category": "その他",
+   "name": "しょうゆ",
+   "name_en": "Soy sauce",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "しょうゆ |  | 小麦=●; 大豆=●"
+  },
+  {
+   "category": "その他",
+   "name": "醤油せんべいうすやき",
+   "name_en": "Thin soy-sauce rice cracker",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "crustacean"
+   ],
+   "other": [],
+   "raw": "醤油せんべいうすやき |  | 卵=▲; 小麦=●; 乳成分=▲; えび=▲; 大豆=●"
+  },
+  {
+   "category": "その他",
+   "name": "酢漬つけ合わせ",
+   "name_en": "Vinegar-pickled garnish",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "酢漬つけ合わせ |  | 該当なし=●"
+  },
+  {
+   "category": "その他",
+   "name": "チーズソース",
+   "name_en": "Cheese sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "apple"
+   ],
+   "raw": "チーズソース |  | 卵=●; 小麦=●; 乳成分=●; 大豆=●; りんご=●"
+  },
+  {
+   "category": "その他",
+   "name": "のり",
+   "name_en": "Nori seaweed",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "gluten",
+    "crustacean"
+   ],
+   "other": [],
+   "raw": "のり |  | 小麦=▲; えび=▲; かに=▲"
+  },
+  {
+   "category": "その他",
+   "name": "ぶどう・みかんグミ",
+   "name_en": "Grape and mandarin gummies",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "egg",
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "orange (may contain)",
+    "apple (may contain)",
+    "gelatin",
+    "banana (may contain)",
+    "kiwi (may contain)",
+    "yam (may contain)",
+    "peach (may contain)"
+   ],
+   "raw": "ぶどう・みかんグミ |  | 卵=▲; 小麦=▲; 乳成分=▲; 落花生(ピーナッツ)=▲; えび=▲; かに=▲; クルミ=▲; いか=▲; さけ=▲; さば=▲; 牛肉=▲; 鶏肉=▲; 豚肉=▲; 大豆=▲; オレンジ=▲; りんご=▲; ゼラチン=●; バナナ=▲; キウイ=▲; 山芋=▲; モモ=▲; ごま=▲; カシューナッツ=▲"
+  },
+  {
+   "category": "その他",
+   "name": "ポン酢",
+   "name_en": "Ponzu",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken"
+   ],
+   "raw": "ポン酢 |  | 小麦=●; 鶏肉=●; 大豆=●"
+  },
+  {
+   "category": "その他",
+   "name": "マヨネーズ",
+   "name_en": "Mayonnaise",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "apple"
+   ],
+   "raw": "マヨネーズ |  | 卵=●; 小麦=●; 大豆=●; りんご=●"
+  },
+  {
+   "category": "その他",
+   "name": "らーめん用替え玉",
+   "name_en": "Extra noodles for ramen",
+   "description": "",
+   "contains": [
+    "egg",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "milk",
+    "soy",
+    "crustacean",
+    "sesame"
+   ],
+   "other": [
+    "chicken (may contain)",
+    "pork (may contain)"
+   ],
+   "raw": "らーめん用替え玉 |  | 卵=●; 小麦=●; 乳成分=▲; えび=▲; かに=▲; さば=●; 鶏肉=▲; 豚肉=▲; 大豆=▲; ごま=▲"
+  },
+  {
+   "category": "その他",
+   "name": "わさび",
+   "name_en": "Wasabi",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "わさび |  | 該当なし=●"
+  }
+ ]
+}

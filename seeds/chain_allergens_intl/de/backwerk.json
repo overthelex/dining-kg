@@ -1,0 +1,617 @@
+{
+ "chain": "BackWerk",
+ "country": "DE",
+ "language": "de",
+ "cuisine": "Self-service bakery / snacks",
+ "source_url": "https://back-werk.de/de/sortiment",
+ "source_format": "html",
+ "fetched_at": "2026-12-10",
+ "document_date": "(none printed)",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "celery",
+  "mustard",
+  "lupin",
+  "sulfite"
+ ],
+ "legend": "Product pages listed in https://back-werk.de/sitemap.xml under /de/sortiment/ (71 pages, each fetched once; URL in raw). Each page carries the product data with the rows 'Enthält' (allergensContain, a comma-separated list such as 'Weizen, Roggen, Milch, Sesam, Hafer, Ei, Senf, Gerste') and 'Kann enthalten' (allergensCanContain). 'Kann enthalten' is empty on every page fetched, so may_contain = [] everywhere. No fixed column set: covered = all 14 on the assumption that 'Enthält' is the full EU-14 declaration; column_names lists the terms that actually occur. Cereals (Weizen, Roggen, Gerste, Hafer) -> gluten; Walnüsse -> tree_nut. description = the product description printed on the page (often an ingredient-style list). Left out: the 30 drink pages (no description; mostly no allergen list).",
+ "column_names": {
+  "Weizen": "gluten",
+  "Gerste": "gluten",
+  "Roggen": "gluten",
+  "Hafer": "gluten",
+  "Milch": "milk",
+  "Ei": "egg",
+  "Senf": "mustard",
+  "Soja": "soy",
+  "Sesam": "sesame",
+  "Sellerie": "celery",
+  "Walnüsse": "tree_nut"
+ },
+ "items": [
+  {
+   "category": "Sortiment",
+   "name": "Apfelecke",
+   "name_en": "Apple turnover (puff pastry)",
+   "description": "Blätterteig mit Apfelfüllung",
+   "contains": [
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Apfelecke | Enthält: Weizen, Ei | https://back-werk.de/de/sortiment/apfelecke-id536"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Apfelkörbchen XL",
+   "name_en": "Apple Danish basket XL",
+   "description": "Plundergebäck mit saftiger Apfelfüllung veredelt mit heller Glasurmasse",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Apfelkörbchen XL | Enthält: Weizen | https://back-werk.de/de/sortiment/apfelkoerbchen-xl-id630"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Baguette BBQ Chicken",
+   "name_en": "BBQ chicken baguette",
+   "description": "Baguette, Hähnchen, Salat, Tomate, BBQ-Sauce, Honig-Senf-Spread",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Baguette BBQ Chicken | Enthält: Weizen, Milch, Ei, Senf | https://back-werk.de/de/sortiment/baguette-bbq-chicken-id675"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Blueberry Muffin",
+   "name_en": "Blueberry muffin",
+   "description": "ofenfrisches Küchlein mit extra vielen Blaubeeren",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Blueberry Muffin | Enthält: Weizen, Ei, Milch | https://back-werk.de/de/sortiment/blueberry-muffin-id533"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Börek Käse",
+   "name_en": "Cheese börek",
+   "description": "Snack nach orientalischer Art, gefüllt mit Käse, bestreut mit Sesam",
+   "contains": [
+    "milk",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Börek Käse | Enthält: Weizen, Sesam, Milch | https://back-werk.de/de/sortiment/boerek-kaese-id638"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Börekstange Hähnchenkebab",
+   "name_en": "Börek stick with chicken kebab",
+   "description": "Herzhafter Strudelteig nach orientalischer Art, gefüllt mit Hähnchen Kebab und Milcherzeugnis nach Tzatziki Art",
+   "contains": [
+    "milk",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Börekstange Hähnchenkebab | Enthält: Weizen, Sesam, Senf, Milch | https://back-werk.de/de/sortiment/boerekstange-haehnchenkebab-id2582"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Börekstange Spinat",
+   "name_en": "Börek stick with spinach",
+   "description": "herzhafter Strudelteig nach orientalischer Art mit Spinatfüllung, bestreut mit Sesam",
+   "contains": [
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Börekstange Spinat | Enthält: Weizen, Sesam | https://back-werk.de/de/sortiment/boerekstange-spinat-id2116"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Butter-Croissant",
+   "name_en": "Butter croissant",
+   "description": "blättriger Butter-Croissantteig",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Butter-Croissant | Enthält: Weizen, Ei, Milch | https://back-werk.de/de/sortiment/butter-croissant-id525"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Butter-Schoggibrötchen",
+   "name_en": "Butter chocolate roll",
+   "description": "Gebäck mit Schokofüllung veredelt mit kakaohaltiger Glasurmasse",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Butter-Schoggibrötchen | Enthält: Weizen, Ei, Soja, Milch | https://back-werk.de/de/sortiment/butter-schoggibroetchen-id627"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Chocolate Chunk Cookie",
+   "name_en": "Chocolate chunk cookie",
+   "description": "Außen knusprig, innen herrlich soft und mit großzügigen Stücken zartschmelzender Schokolade – der perfekte Genussmoment für zwischendurch.",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Chocolate Chunk Cookie | Enthält: Ei, Soja, Weizen | https://back-werk.de/de/sortiment/chocolate-chunk-cookie-id2580"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Chocolate Muffin",
+   "name_en": "Chocolate muffin",
+   "description": "ofenfrisches Küchlein mit Kakao und extra vielen Schokoladenstückchen",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Chocolate Muffin | Enthält: Weizen, Ei, Soja, Milch | https://back-werk.de/de/sortiment/chocolate-muffin-id532"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Crunchy Chicken",
+   "name_en": "Crunchy chicken roll",
+   "description": "Weizenbrötchen, Hähnchenpatty (paniert, flüssiggewürzt, aus Stücken zusammengefügt), Kräutercreme, Romanasalat, Tomate",
+   "contains": [
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Crunchy Chicken | Enthält: Weizen, Senf, Gerste | https://back-werk.de/de/sortiment/crunchy-chicken-id539"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Crunchy Chicken Käse",
+   "name_en": "Crunchy chicken roll with cheese",
+   "description": "Brötchen, Hähnchenpatty (paniert, flüssiggewürzt, aus Stücken zusammengefügt), Kräutercreme, Salat, Tomate, Käse",
+   "contains": [
+    "milk",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Crunchy Chicken Käse | Enthält: Weizen, Senf, Gerste, Milch | https://back-werk.de/de/sortiment/crunchy-chicken-kaese-id540"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Franzbrötchen",
+   "name_en": "Franzbrötchen (cinnamon pastry)",
+   "description": "mit Zimt verfeinert",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Franzbrötchen | Enthält: Weizen, Ei, Milch | https://back-werk.de/de/sortiment/franzbroetchen-id2584"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Frischkäsebrezel",
+   "name_en": "Pretzel with cream cheese",
+   "description": "Brezel nach schwäbischer Art mit Hagelsalz, bestrichen mit einer hauseigenen Kräuterfrischkäsezubereitung",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Frischkäsebrezel | Enthält: Weizen, Milch | https://back-werk.de/de/sortiment/frischkaesebrezel-id1465"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Geflügelrolle",
+   "name_en": "Poultry sausage roll",
+   "description": "im Teigmantel, verfeinert mit Kräutern und Gewürzen, aus Separatorenfleisch",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Geflügelrolle | Enthält: Weizen, Ei, Soja, Milch | https://back-werk.de/de/sortiment/gefluegelrolle-id639"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Geflügelrolle mit Käse",
+   "name_en": "Poultry sausage roll with cheese",
+   "description": "Geflügelrolle (aus Separatorenfleisch) in mit Käse überbackenem Teigmantel",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Geflügelrolle mit Käse | Enthält: Weizen, Ei, Soja, Milch | https://back-werk.de/de/sortiment/gefluegelrolle-mit-kaese-id640"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Hot Dog Classic",
+   "name_en": "Classic hot dog",
+   "description": "Soft Bun, Geflügelwürstchen, rote Zwiebeln, eingelegte Gurken, Ketchup, Remoulade (mit Süßungsmittel), Käse",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "celery",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Hot Dog Classic | Enthält: Weizen, Ei, Senf, Sellerie, Soja, Milch | https://back-werk.de/de/sortiment/hot-dog-classic-id645"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Hot Sandwich Caprese",
+   "name_en": "Hot caprese sandwich",
+   "description": "Focaccia-Brötchen, Tomate, Mozzarella, Pesto-Spread, Basilikum",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Hot Sandwich Caprese | Enthält: Weizen, Ei, Senf, Milch | https://back-werk.de/de/sortiment/hot-sandwich-caprese-id2115"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Hot Sandwich Chicken Kebab",
+   "name_en": "Hot chicken kebab sandwich",
+   "description": "Focaccia-Brötchen, Hähnchen-Kebab, Krautsalat (mit Süßungsmittel), Muhammara-Paste, Tsatsiki",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Hot Sandwich Chicken Kebab | Enthält: Weizen, Sellerie, Soja, Milch, Walnüsse | https://back-werk.de/de/sortiment/hot-sandwich-chicken-kebab-id1470"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Hot Sandwich Omelett mit Putenschinken",
+   "name_en": "Hot sandwich with omelette and turkey ham",
+   "description": "Focaccia-Brötchen, Omelett, Putenschinken, Sandwichcreme, Schnittlauch, Petersilie",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "celery",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Hot Sandwich Omelett mit Putenschinken | Enthält: Weizen, Sellerie, Ei, Senf, Soja, Milch | https://back-werk.de/de/sortiment/hot-sandwich-omelett-mit-putenschinken-id1474"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Käsebrötchen",
+   "name_en": "Cheese roll",
+   "description": "Weizenbrötchen mit Gouda überbacken",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Käsebrötchen | Enthält: Weizen, Milch | https://back-werk.de/de/sortiment/kaesebroetchen-id623"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Kaiserbrötchen Gouda",
+   "name_en": "Kaiser roll with Gouda",
+   "description": "Milder Gouda, saftige Tomaten und knackiger Romanasalat in einem mit Butter bestrichenem Kaiserbrötchen.",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Kaiserbrötchen Gouda | Enthält: Milch, Weizen | https://back-werk.de/de/sortiment/kaiserbroetchen-gouda-id2574"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Kaiserbrötchen",
+   "name_en": "Kaiser roll",
+   "description": "klassisches Weizenbrötchen",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Kaiserbrötchen | Enthält: Weizen | https://back-werk.de/de/sortiment/kaiserbroetchen-id622"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Kirschkörbchen XL",
+   "name_en": "Cherry Danish basket XL",
+   "description": "Plundergebäck mit Sauerkirschfüllung veredelt mit heller Glasurmasse",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Kirschkörbchen XL | Enthält: Weizen | https://back-werk.de/de/sortiment/kirschkoerbchen-xl-id534"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Laugenbrezel",
+   "name_en": "Lye pretzel",
+   "description": "frisch gebackene Laugenbrezel nach schwäbischer Art mit Salz",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Laugenbrezel | Enthält: Weizen | https://back-werk.de/de/sortiment/laugenbrezel-id1505"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Laugenspitz Tomate Mozzarella",
+   "name_en": "Lye pastry with tomato and mozzarella",
+   "description": "Butter-Plunder (belaugt, mit Sesam bestreut), Tomate, Mozzarella, Pesto-Spread, Rucola",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Laugenspitz Tomate Mozzarella | Enthält: Weizen, Sesam, Ei, Senf, Milch | https://back-werk.de/de/sortiment/laugenspitz-tomate-mozzarella-id2113"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Rustico Avocado-Hummus *vegan*",
+   "name_en": "Rustico roll with avocado and hummus (vegan)",
+   "description": "Dunkles, kerniges Weizen-Baguettebrötchen mit Hummus bestrichen und dann mit cremiger Avocado und gegrillter Paprika belegt. Herzhafte Tomaten-Salsa sorgt für einen geschmacklichen Twist.",
+   "contains": [
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Rustico Avocado-Hummus *vegan* | Enthält: Weizen, Roggen, Sesam, Hafer, Gerste | https://back-werk.de/de/sortiment/pane-avocado-hummus-id1591"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Pane Caprese",
+   "name_en": "Pane roll caprese",
+   "description": "Pane (helles Weizen- oder dunkles Körnerbrötchen) mit Saaten, Tomate, Mozzarella, Basilikum, Pesto-Spread, Rucola.",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pane Caprese | Enthält: Weizen, Roggen, Ei, Senf, Gerste, Milch | https://back-werk.de/de/sortiment/pane-caprese-id1466"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Pane Ei",
+   "name_en": "Pane roll with egg",
+   "description": "Pane (helles Weizen oder dunkles Mehrkorn) mit Ei, Schnittlauch, Romanasalat, Remoulade",
+   "contains": [
+    "egg",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pane Ei | Enthält: Weizen, Roggen, Sesam, Hafer, Ei, Senf, Gerste | https://back-werk.de/de/sortiment/pane-ei-id673"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Pane Vitale",
+   "name_en": "Pane roll with Gouda, turkey ham and egg",
+   "description": "Pane (helles Weizen- oder dunkles Mehrkornbrötchen), herzhaft belegt mit Gouda, Putenschinken und Ei, verfeinert mit fruchtigen Tomaten, frischer Gurke und Romana Salat.",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sesame",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pane Vitale | Enthält: Weizen, Roggen, Milch, Sesam, Hafer, Ei, Senf, Gerste | https://back-werk.de/de/sortiment/pane-vitale-id1468"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Pinkie Donut",
+   "name_en": "Pink-glazed doughnut",
+   "description": "Hefeteigring mit pinkfarbener Fettglasur und weißen Zuckerstreuseln überzogen",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pinkie Donut | Enthält: Weizen, Milch | https://back-werk.de/de/sortiment/pinkie-donut-id2120"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Pizza Geflügel-Salami",
+   "name_en": "Pizza with poultry salami",
+   "description": "Pizza mit Putensalami (mit Rinderfett) und Gouda überbacken",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Geflügel-Salami | Enthält: Weizen, Milch | https://back-werk.de/de/sortiment/pizza-gefluegel-salami-id646"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Pizza Margherita",
+   "name_en": "Pizza Margherita",
+   "description": "Der Klassiker - jetzt noch luftiger, lockerer...leckerer!",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Margherita | Enthält: Weizen, Milch | https://back-werk.de/de/sortiment/pizza-margherita-id647"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Plant Based Crunchy Chicken",
+   "name_en": "Plant-based crunchy 'chicken' roll",
+   "description": "Unser Klassiker in der veganen Version. Ein Patty auf Reisbasis in einer mit Tomate, Salat und veganer Kräutercreme belegten soften Boule.",
+   "contains": [
+    "gluten",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Plant Based Crunchy Chicken | Enthält: Weizen, Senf, Gerste | https://back-werk.de/de/sortiment/plant-based-crunchy-chicken-id2122"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Schoggi-Donut",
+   "name_en": "Chocolate doughnut",
+   "description": "Hefeteigring mit kakaohaltiger Fettglasur",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Schoggi-Donut | Enthält: Weizen, Soja, Milch | https://back-werk.de/de/sortiment/schoggi-donut-id628"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Schokocreme-Croissant",
+   "name_en": "Chocolate cream croissant",
+   "description": "gefüllt mit leckerer Schokocreme und mit kakaohaltiger Glasurmasse veredelt",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Schokocreme-Croissant | Enthält: Weizen, Ei, Milch | https://back-werk.de/de/sortiment/schokocreme-croissant-id626"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Simit",
+   "name_en": "Simit (sesame ring)",
+   "description": "Weizenkleingebäck mit Sesam bestreut",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Simit | Enthält: Gerste, Sesam, Soja, Weizen | https://back-werk.de/de/sortiment/simit-id2588"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Spinat-Feta-Snack",
+   "name_en": "Spinach and feta pastry",
+   "description": "mit herzhafter Spinat-Käse-Füllung",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Spinat-Feta-Snack | Enthält: Weizen, Sesam, Ei, Milch | https://back-werk.de/de/sortiment/spinat-feta-snack-id556"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Tomaten-Paprika-Snack",
+   "name_en": "Tomato and pepper pastry",
+   "description": "mit herzhafter Tomaten-Paprika-Füllung",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Tomaten-Paprika-Snack | Enthält: Weizen, Ei, Milch | https://back-werk.de/de/sortiment/tomaten-paprika-snack-id555"
+  },
+  {
+   "category": "Sortiment",
+   "name": "Vanillestange",
+   "name_en": "Vanilla puff-pastry stick",
+   "description": "Blätterteigstange gefüllt mit veganer Vanillecreme",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Vanillestange | Enthält: Weizen | https://back-werk.de/de/sortiment/vanillestange-id1458"
+  }
+ ]
+}

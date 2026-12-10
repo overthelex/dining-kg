@@ -1,0 +1,1850 @@
+{
+ "chain": "Tenya (天丼てんや)",
+ "country": "JP",
+ "language": "ja",
+ "cuisine": "Tempura / tendon, soba and udon",
+ "source_url": "https://www.tenya.jp/product_infomation/upfiles/allergen-shop.pdf?v=1602827",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "更新日 2026年11月12日",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "buckwheat"
+ ],
+ "legend": "PDF linked from https://www.tenya.jp/menu/ (てんや 栄養成分・アレルギー一覧表, 店内メニュー). 29 allergen columns (8 特定原材料 + recommended items incl. ピスタチオ). As printed: '表示される記号は ●⇒アレルゲン ▲⇒コンタミネーション 調査中⇒調査中アレルギー', '製造元でのコンタミネーションにつきましては、製造元からの情報に基づき「▲印」を付けております', 'うどんメニューでのそば欄の「▲」は、そばとうどんの両方を販売する店舗での同じ茹でめん機使用ため…' (▲ under そば on udon rows = shared noodle boiler), '店内調理器具、及び食器、揚げ油は使い分けいたしておりません' (utensils and frying oil are shared; not marked per item). Mapping: ● -> contains, ▲ -> may_contain; empty cell = not marked. The ピスタチオ column is '調査中' (under investigation) on every row: treated as unknown and kept in raw only. raw = name | kcal, protein g, fat g, carbohydrate g, salt g | marked cells. A seeded spread of 100 out of 226 food rows (アルコール, ドリンク, ちょい飲みアルコールセット, teas and juices left out). Most rows are set variants of the same tendon bowls. Non-id columns marked ▲ appear in other as '<gloss> (may contain)'.",
+ "column_names": {
+  "えび": "crustacean",
+  "カシューナッツ": "tree_nut",
+  "かに": "crustacean",
+  "くるみ": "tree_nut",
+  "小麦": "gluten",
+  "そば": "buckwheat",
+  "卵": "egg",
+  "乳": "milk",
+  "落花生": "peanut",
+  "アーモンド": "tree_nut",
+  "あわび": "mollusc",
+  "いか": "mollusc",
+  "いくら": "fish",
+  "オレンジ": "other:orange",
+  "キウイフルーツ": "other:kiwi",
+  "牛肉": "other:beef",
+  "ごま": "sesame",
+  "さけ": "fish",
+  "さば": "fish",
+  "大豆": "soy",
+  "鶏肉": "other:chicken",
+  "バナナ": "other:banana",
+  "ピスタチオ": "other:pistachio",
+  "豚肉": "other:pork",
+  "マカダミアナッツ": "tree_nut",
+  "もも": "other:peach",
+  "やまいも": "other:yam",
+  "りんご": "other:apple",
+  "ゼラチン": "other:gelatin"
+ },
+ "items": [
+  {
+   "category": "【蟹と帆立の冬幸天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "蟹と帆立の冬幸天丼(小)うどんセット(温)",
+   "name_en": "Crab and scallop winter tendon (tempura rice bowl), small bowl, set with hot udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [],
+   "raw": "蟹と帆立の冬幸天丼(小)うどんセット(温) | 1129 26.4 39.7 167.5 8.2 | えび=●; かに=●; 小麦=●; そば=▲; 卵=▲; 乳=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【蟹と帆立の冬幸天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "蟹と帆立の冬幸天丼(1人前)うどんセット(冷)",
+   "name_en": "Crab and scallop winter tendon (tempura rice bowl), regular bowl, set with cold udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "蟹と帆立の冬幸天丼(1人前)うどんセット(冷) | 1303 30.8 40.5 205.2 8.0 | えび=●; かに=●; 小麦=●; そば=▲; 卵=▲; 乳=▲; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【蟹と帆立の冬幸天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "蟹と帆立の冬幸天丼(1人前)うどんセット(温)",
+   "name_en": "Crab and scallop winter tendon (tempura rice bowl), regular bowl, set with hot udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [],
+   "raw": "蟹と帆立の冬幸天丼(1人前)うどんセット(温) | 1323 32.0 40.5 208.8 11.5 | えび=●; かに=●; 小麦=●; そば=▲; 卵=▲; 乳=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【蟹と帆立の冬幸天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "蟹と帆立の冬幸天ぷらと藪そば(温)",
+   "name_en": "Crab and scallop winter tempura, with hot yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "蟹と帆立の冬幸天ぷらと藪そば(温) | 917 28.6 40.2 111.6 9.7 | えび=●; かに=●; 小麦=●; そば=●; 卵=▲; 乳=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【蟹と帆立の冬幸天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "蟹と帆立の冬幸天ぷら定食（小鉢のしょうゆ除く）",
+   "name_en": "Crab and scallop winter tempura, set meal (side-dish soy sauce not included)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "蟹と帆立の冬幸天ぷら定食（小鉢のしょうゆ除く） | 940 22.5 39.1 126.1 5.1 | えび=●; かに=●; 小麦=●; 卵=▲; 乳=▲; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【たれづけ海鮮づくし天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "たれづけ海鮮づくし天丼 (小)藪そばセット(温)",
+   "name_en": "Sauce-dipped assorted seafood tendon (tempura rice bowl), small bowl, set with hot yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "たれづけ海鮮づくし天丼 (小)藪そばセット(温) | 999 32.4 31.7 146.5 8.1 | えび=●; 小麦=●; そば=●; 卵=▲; 乳=●; いか=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【たれづけ海鮮づくし天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "たれづけ海鮮づくし天丼 (1人前)うどんセット(冷)",
+   "name_en": "Sauce-dipped assorted seafood tendon (tempura rice bowl), regular bowl, set with cold udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "たれづけ海鮮づくし天丼 (1人前)うどんセット(冷) | 1202 35.1 31.8 194.3 8.1 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=▲; いか=●; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【たれづけ海鮮づくし天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "海鮮づくし天ぷらと藪そば(温)",
+   "name_en": "Assorted seafood tempura, with hot yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "海鮮づくし天ぷらと藪そば(温) | 816 32.8 31.5 100.7 9.9 | えび=●; 小麦=●; そば=●; 卵=▲; 乳=●; いか=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【たれづけ海鮮づくし天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "海鮮づくし天ぷらとうどん(冷)",
+   "name_en": "Assorted seafood tempura, with cold udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "海鮮づくし天ぷらとうどん(冷) | 853 28.1 30.4 117.2 6.7 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=▲; いか=●; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【たれづけ海鮮づくし天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "海鮮づくし天ぷら定食（小鉢のしょうゆ除く）",
+   "name_en": "Assorted seafood tempura, set meal (side-dish soy sauce not included)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "海鮮づくし天ぷら定食（小鉢のしょうゆ除く） | 839 26.8 30.5 115.2 5.2 | えび=●; 小麦=●; 卵=▲; 乳=▲; いか=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【冬のご馳走天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "冬のご馳走天丼（みそ汁付き）",
+   "name_en": "Winter feast tendon (tempura rice bowl), with miso soup",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "冬のご馳走天丼（みそ汁付き） | 918 26.2 36.6 121.0 4.8 | えび=●; かに=●; 小麦=●; 卵=▲; 乳=▲; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【冬のご馳走天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "冬のご馳走天丼 (1人前)藪そばセット(冷)",
+   "name_en": "Winter feast tendon (tempura rice bowl), regular bowl, set with cold yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "冬のご馳走天丼 (1人前)藪そばセット(冷) | 1238 40.2 39.3 181.7 7.8 | えび=●; かに=●; 小麦=●; そば=●; 卵=▲; 乳=▲; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【冬のご馳走天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "冬のご馳走天丼 (1人前)藪そばセット(温)",
+   "name_en": "Winter feast tendon (tempura rice bowl), regular bowl, set with hot yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "冬のご馳走天丼 (1人前)藪そばセット(温) | 1255 41.2 39.3 184.8 11.2 | えび=●; かに=●; 小麦=●; そば=●; 卵=▲; 乳=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【冬のご馳走天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "冬のご馳走天丼 (1人前)うどんセット(冷)",
+   "name_en": "Winter feast tendon (tempura rice bowl), regular bowl, set with cold udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "冬のご馳走天丼 (1人前)うどんセット(冷) | 1292 36.5 38.1 201.3 8.0 | えび=●; かに=●; 小麦=●; そば=▲; 卵=▲; 乳=▲; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【冬のご馳走天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "冬のご馳走天ぷらとうどん(温)",
+   "name_en": "Winter feast tempura, with hot udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [],
+   "raw": "冬のご馳走天ぷらとうどん(温) | 964 30.7 36.8 127.9 10.2 | えび=●; かに=●; 小麦=●; そば=▲; 卵=▲; 乳=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【海老と活〆穴子切身の天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "海老と活〆穴子切身の天丼（みそ汁付き）",
+   "name_en": "Shrimp and conger eel tendon (tempura rice bowl), with miso soup",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "海老と活〆穴子切身の天丼（みそ汁付き） | 741 19.0 25.7 109.3 4.3 | えび=●; 小麦=●; 卵=▲; 乳=▲; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【海老と活〆穴子切身の天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "海老と活〆穴子切身の天丼(小)うどんセット(冷)",
+   "name_en": "Shrimp and conger eel tendon (tempura rice bowl), small bowl, set with cold udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "海老と活〆穴子切身の天丼(小)うどんセット(冷) | 937 24.6 26.5 151.4 6.9 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=▲; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【海老と活〆穴子切身の天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "海老と活〆穴子切身の天丼(1人前）藪そばセット(冷)",
+   "name_en": "Shrimp and conger eel tendon (tempura rice bowl), regular bowl, set with cold yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "海老と活〆穴子切身の天丼(1人前）藪そばセット(冷) | 1060 33.0 28.3 170.0 7.3 | えび=●; 小麦=●; そば=●; 卵=▲; 乳=▲; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【海老と活〆穴子切身の天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "海老と活〆穴子切身の天丼(1人前)藪そばセット(温)",
+   "name_en": "Shrimp and conger eel tendon (tempura rice bowl), regular bowl, set with hot yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "海老と活〆穴子切身の天丼(1人前)藪そばセット(温) | 1077 34.0 28.4 173.1 10.7 | えび=●; 小麦=●; そば=●; 卵=▲; 乳=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【海老と活〆穴子切身の天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "海老と活〆穴子切身の天ぷらと(1人前)藪そば(冷)",
+   "name_en": "Shrimp and conger eel tempura, with cold yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "海老と活〆穴子切身の天ぷらと(1人前)藪そば(冷) | 712 26.1 26.9 92.9 5.9 | えび=●; 小麦=●; そば=●; 卵=▲; 乳=▲; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【てんや流 鴨つけそば（うどん）】 （小皿の漬物を含みます）",
+   "name": "てんや流 鴨つけそば",
+   "name_en": "Tenya-style duck dipping soba",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "てんや流 鴨つけそば | 578 22.7 19.6 79.1 3.6 | えび=●; 小麦=●; そば=●; 卵=●; 乳=▲; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【てんや流 鴨つけそば（うどん）】 （小皿の漬物を含みます）",
+   "name": "てんや流 鴨つけうどん",
+   "name_en": "Tenya-style duck dipping udon",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "てんや流 鴨つけうどん | 639 19.6 18.5 99.7 4.8 | えび=●; 小麦=●; そば=▲; 卵=●; 乳=▲; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【てんや流 カレーつけそば（うどん）】 （小皿の漬物を含みます）",
+   "name": "てんや流 カレーつけそば",
+   "name_en": "Tenya-style curry dipping soba",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin"
+   ],
+   "raw": "てんや流 カレーつけそば | 569 21.2 16.4 84.8 3.6 | えび=●; かに=▲; 小麦=●; そば=●; 卵=▲; 乳=●; 牛肉=●; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中; 豚肉=●; りんご=●; ゼラチン=●"
+  },
+  {
+   "category": "【てんや流 カレーつけそば（うどん）】 （小皿の漬物を含みます）",
+   "name": "てんや流 カレーつけうどん",
+   "name_en": "Tenya-style curry dipping udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin"
+   ],
+   "raw": "てんや流 カレーつけうどん | 630 18.1 15.3 105.4 4.8 | えび=●; かに=▲; 小麦=●; そば=▲; 卵=▲; 乳=●; 牛肉=●; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中; 豚肉=●; りんご=●; ゼラチン=●"
+  },
+  {
+   "category": "季節の天ぷら（単品）",
+   "name": "活〆一本穴子",
+   "name_en": "Whole conger eel",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "other": [],
+   "raw": "活〆一本穴子 | 100 4.0 6.4 6.3 0.1 | 小麦=●; 卵=▲; 乳=▲; 大豆=▲; ピスタチオ=調査中"
+  },
+  {
+   "category": "季節の天ぷら（単品）",
+   "name": "天然大海老",
+   "name_en": "Wild large prawn",
+   "description": "",
+   "contains": [
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "other": [],
+   "raw": "天然大海老 | 98 7.0 4.2 8.5 0.1 | えび=●; 小麦=●; 卵=▲; 乳=▲; 大豆=▲; ピスタチオ=調査中"
+  },
+  {
+   "category": "季節の天ぷら（単品）",
+   "name": "国産 大葉",
+   "name_en": "Japanese shiso leaf",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "other": [],
+   "raw": "国産 大葉 | 37 0.2 3.2 1.9 0.0 | 小麦=●; 卵=▲; 乳=▲; 大豆=▲; ピスタチオ=調査中"
+  },
+  {
+   "category": "季節の天ぷら（単品）",
+   "name": "穴子切身",
+   "name_en": "Conger eel slice",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "other": [],
+   "raw": "穴子切身 | 54 2.5 3.4 3.7 0.1 | 小麦=●; 卵=▲; 乳=▲; 大豆=▲; ピスタチオ=調査中"
+  },
+  {
+   "category": "季節の天ぷら（単品）",
+   "name": "あじ",
+   "name_en": "Horse mackerel",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "other": [],
+   "raw": "あじ | 170 4.7 13.1 8.8 0.1 | 小麦=●; 卵=▲; 乳=▲; 大豆=▲; ピスタチオ=調査中"
+  },
+  {
+   "category": "【オールスター天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "オールスター天丼 (小)藪そばセット(冷)",
+   "name_en": "All-star tendon (tempura rice bowl), small bowl, set with cold yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "オールスター天丼 (小)藪そばセット(冷) | 967 31.9 28.2 148.2 7.3 | えび=●; 小麦=●; そば=●; 卵=▲; 乳=●; いか=●; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【オールスター天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "オールスター天丼 (小)うどんセット(温)",
+   "name_en": "All-star tendon (tempura rice bowl), small bowl, set with hot udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "オールスター天丼 (小)うどんセット(温) | 995 30.1 27.7 157.9 7.7 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=●; いか=●; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【オールスター天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "オールスター天丼 (1人前)うどんセット(冷)",
+   "name_en": "All-star tendon (tempura rice bowl), regular bowl, set with cold udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "オールスター天丼 (1人前)うどんセット(冷) | 1169 34.5 28.4 195.6 7.5 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=●; いか=●; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【オールスター天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "オールスター天ぷらとうどん（冷）",
+   "name_en": "All-star tempura, with cold udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "オールスター天ぷらとうどん（冷） | 821 27.6 26.9 118.5 6.1 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=●; いか=●; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【オールスター天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "オールスター天ぷら定食（小鉢のしょうゆ除く）",
+   "name_en": "All-star tempura, set meal (side-dish soy sauce not included)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "オールスター天ぷら定食（小鉢のしょうゆ除く） | 806 26.2 27.1 116.5 4.6 | えび=●; 小麦=●; 卵=▲; 乳=●; いか=●; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【鶏と舞茸の天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "鶏と舞茸の天丼（みそ汁付き）",
+   "name_en": "Chicken and maitake tendon (tempura rice bowl), with miso soup",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "鶏と舞茸の天丼（みそ汁付き） | 755 17.7 28.7 107.5 4.2 | 小麦=●; 卵=▲; 乳=●; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【鶏と舞茸の天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "鶏と舞茸の天丼 (小)藪そばセット(温)",
+   "name_en": "Chicken and maitake tendon (tempura rice bowl), small bowl, set with hot yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "鶏と舞茸の天丼 (小)藪そばセット(温) | 926 25.4 30.0 140.0 7.3 | 小麦=●; そば=●; 卵=▲; 乳=●; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【鶏と舞茸の天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "鶏と舞茸の天丼 (1人前)藪そばセット(冷)",
+   "name_en": "Chicken and maitake tendon (tempura rice bowl), regular bowl, set with cold yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "鶏と舞茸の天丼 (1人前)藪そばセット(冷) | 1075 31.7 31.3 168.2 7.1 | 小麦=●; そば=●; 卵=▲; 乳=●; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【鶏と舞茸の天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "鶏と舞茸の天丼 (1人前)うどんセット(冷)",
+   "name_en": "Chicken and maitake tendon (tempura rice bowl), regular bowl, set with cold udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "鶏と舞茸の天丼 (1人前)うどんセット(冷) | 1129 28.1 30.2 187.8 7.3 | 小麦=●; そば=▲; 卵=▲; 乳=●; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【鶏と舞茸の天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "鶏と舞茸の天丼 (1人前)うどんセット(温)",
+   "name_en": "Chicken and maitake tendon (tempura rice bowl), regular bowl, set with hot udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "鶏と舞茸の天丼 (1人前)うどんセット(温) | 1149 29.2 30.3 191.5 10.9 | 小麦=●; そば=▲; 卵=▲; 乳=●; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【野菜天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "野菜天丼 (小)うどんセット(冷)",
+   "name_en": "Vegetable tendon (tempura rice bowl), small bowl, set with cold udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "野菜天丼 (小)うどんセット(冷) | 948 16.4 28.7 158.7 6.5 | 小麦=●; そば=▲; 卵=▲; 乳=▲; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【野菜天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "野菜天丼 (1人前)うどんセット(冷)",
+   "name_en": "Vegetable tendon (tempura rice bowl), regular bowl, set with cold udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "野菜天丼 (1人前)うどんセット(冷) | 1126 21.2 29.4 196.9 7.1 | 小麦=●; そば=▲; 卵=▲; 乳=▲; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【野菜天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "野菜天丼 (1人前)うどんセット(温)",
+   "name_en": "Vegetable tendon (tempura rice bowl), regular bowl, set with hot udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [],
+   "raw": "野菜天丼 (1人前)うどんセット(温) | 1145 22.3 29.5 200.5 10.7 | 小麦=●; そば=▲; 卵=▲; 乳=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【野菜天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "野菜天ぷらと藪そば（冷）",
+   "name_en": "Vegetable tempura, with cold yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "野菜天ぷらと藪そば（冷） | 723 17.9 29.1 100.2 5.5 | 小麦=●; そば=●; 卵=▲; 乳=▲; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【野菜天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "野菜天ぷらと藪そば（温）",
+   "name_en": "Vegetable tempura, with hot yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "野菜天ぷらと藪そば（温） | 740 18.9 29.1 103.3 8.9 | 小麦=●; そば=●; 卵=▲; 乳=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【海鮮かき揚げ天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "海鮮かき揚げ天丼（みそ汁付き）",
+   "name_en": "Seafood kakiage tendon (tempura rice bowl), with miso soup",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "海鮮かき揚げ天丼（みそ汁付き） | 853 20.4 37.4 109.0 4.2 | えび=●; 小麦=●; 卵=▲; 乳=▲; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【海鮮かき揚げ天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "海鮮かき揚げ天丼 (小)うどんセット(温)",
+   "name_en": "Seafood kakiage tendon (tempura rice bowl), small bowl, set with hot udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [],
+   "raw": "海鮮かき揚げ天丼 (小)うどんセット(温) | 1053 26.3 38.2 151.6 7.6 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【海鮮かき揚げ天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "海鮮かき揚げ天丼 (1人前)藪そばセット(温)",
+   "name_en": "Seafood kakiage tendon (tempura rice bowl), regular bowl, set with hot yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "海鮮かき揚げ天丼 (1人前)藪そばセット(温) | 1190 35.4 40.1 172.8 10.5 | えび=●; 小麦=●; そば=●; 卵=▲; 乳=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【海鮮かき揚げ天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "海鮮かき揚げ天丼 (1人前)うどんセット(温)",
+   "name_en": "Seafood kakiage tendon (tempura rice bowl), regular bowl, set with hot udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [],
+   "raw": "海鮮かき揚げ天丼 (1人前)うどんセット(温) | 1247 31.9 39.0 193.0 10.9 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【海鮮かき揚げ天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "海鮮かき揚げとうどん(温)",
+   "name_en": "Seafood kakiage, with hot udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [],
+   "raw": "海鮮かき揚げとうどん(温) | 899 25.0 37.5 115.9 9.5 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【てんやの特上天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "てんやの特上天丼（みそ汁付き）",
+   "name_en": "Tenya premium (tokujo) tendon (tempura rice bowl), with miso soup",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "てんやの特上天丼（みそ汁付き） | 702 19.5 22.0 107.0 4.1 | えび=●; 小麦=●; 卵=▲; 乳=▲; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【てんやの特上天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "てんやの特上天丼 (小)藪そばセット(冷)",
+   "name_en": "Tenya premium (tokujo) tendon (tempura rice bowl), small bowl, set with cold yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "てんやの特上天丼 (小)藪そばセット(冷) | 875 27.2 23.4 139.9 7.1 | えび=●; 小麦=●; そば=●; 卵=▲; 乳=▲; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【てんやの特上天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "てんやの特上天丼 (小)藪そばセット(温)",
+   "name_en": "Tenya premium (tokujo) tendon (tempura rice bowl), small bowl, set with hot yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "てんやの特上天丼 (小)藪そばセット(温) | 874 27.2 23.4 139.6 7.3 | えび=●; 小麦=●; そば=●; 卵=▲; 乳=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【てんやの特上天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "てんやの特上天丼 (1人前)うどんセット(冷)",
+   "name_en": "Tenya premium (tokujo) tendon (tempura rice bowl), regular bowl, set with cold udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "てんやの特上天丼 (1人前)うどんセット(冷) | 1077 29.8 23.5 187.3 7.3 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=▲; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【てんやの特上天丼】セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "てんやの特上天ぷらとうどん（冷）",
+   "name_en": "Tenya premium (tokujo) tempura, with cold udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "てんやの特上天ぷらとうどん（冷） | 728 22.9 22.1 110.2 5.9 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=▲; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【てんやの上天丼】 セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "てんやの上天丼 (小)藪そばセット(冷)",
+   "name_en": "Tenya deluxe (jo) tendon (tempura rice bowl), small bowl, set with cold yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "てんやの上天丼 (小)藪そばセット(冷) | 831 23.7 20.6 139.6 7.0 | えび=●; 小麦=●; そば=●; 卵=▲; 乳=▲; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【てんやの上天丼】 セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "てんやの上天丼 (小)うどんセット(冷)",
+   "name_en": "Tenya deluxe (jo) tendon (tempura rice bowl), small bowl, set with cold udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "てんやの上天丼 (小)うどんセット(冷) | 855 21.6 20.0 148.9 6.6 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=▲; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【てんやの上天丼】 セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "てんやの上天丼 (小)うどんセット(温)",
+   "name_en": "Tenya deluxe (jo) tendon (tempura rice bowl), small bowl, set with hot udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [],
+   "raw": "てんやの上天丼 (小)うどんセット(温) | 859 22.0 20.0 149.3 7.4 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【てんやの上天丼】 セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "てんやの上天丼 (1人前)藪そばセット(冷)",
+   "name_en": "Tenya deluxe (jo) tendon (tempura rice bowl), regular bowl, set with cold yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "てんやの上天丼 (1人前)藪そばセット(冷) | 978 30.0 21.9 167.4 7.0 | えび=●; 小麦=●; そば=●; 卵=▲; 乳=▲; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【てんやの上天丼】 セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "てんやの上天ぷらとうどん（冷）",
+   "name_en": "Tenya deluxe (jo) tempura, with cold udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "てんやの上天ぷらとうどん（冷） | 684 19.4 19.3 109.9 5.8 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=▲; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【元祖てんやの天丼】 セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "元祖てんやの天丼 (1人前)藪そばセット(温)",
+   "name_en": "Original Tenya tendon (tempura rice bowl), regular bowl, set with hot yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "元祖てんやの天丼 (1人前)藪そばセット(温) | 1052 35.3 25.9 170.8 10.8 | えび=●; 小麦=●; そば=●; 卵=▲; 乳=●; いか=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【元祖てんやの天丼】 セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "元祖てんやの天ぷらと藪そば（冷）",
+   "name_en": "Original Tenya tempura, with cold yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "元祖てんやの天ぷらと藪そば（冷） | 687 27.3 24.5 90.6 6.0 | えび=●; 小麦=●; そば=●; 卵=▲; 乳=▲; いか=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【元祖てんやの天丼】 セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "元祖てんやの天ぷらとうどん（冷）",
+   "name_en": "Original Tenya tempura, with cold udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "元祖てんやの天ぷらとうどん（冷） | 742 23.7 23.3 110.2 6.2 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=▲; いか=●; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【元祖てんやの天丼】 セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "元祖てんやの天ぷらとうどん（温）",
+   "name_en": "Original Tenya tempura, with hot udon",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [],
+   "raw": "元祖てんやの天ぷらとうどん（温） | 761 24.8 23.4 113.9 9.8 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=●; いか=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "【元祖てんやの天丼】 セット・そば・うどん・定食（小皿の漬物を含みます）",
+   "name": "元祖てんやの天ぷら定食（小鉢のしょうゆ除く）",
+   "name_en": "Original Tenya tempura, set meal (side-dish soy sauce not included)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "元祖てんやの天ぷら定食（小鉢のしょうゆ除く） | 727 22.3 23.5 108.2 4.7 | えび=●; 小麦=●; 卵=▲; 乳=▲; いか=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "天ぷら（単品）",
+   "name": "海老",
+   "name_en": "Shrimp",
+   "description": "",
+   "contains": [
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "other": [],
+   "raw": "海老 | 54 3.5 2.0 5.5 0.1 | えび=●; 小麦=●; 卵=▲; 乳=▲; 大豆=▲; ピスタチオ=調査中"
+  },
+  {
+   "category": "天ぷら（単品）",
+   "name": "きす開き",
+   "name_en": "Whiting (butterflied)",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "other": [],
+   "raw": "きす開き | 95 5.1 4.4 8.7 0.4 | 小麦=●; 卵=▲; 乳=▲; 大豆=▲; ピスタチオ=調査中"
+  },
+  {
+   "category": "天ぷら（単品）",
+   "name": "かぼちゃ",
+   "name_en": "Pumpkin",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy"
+   ],
+   "other": [],
+   "raw": "かぼちゃ | 56 0.6 3.6 6.0 0.0 | 小麦=●; 卵=▲; 乳=▲; 大豆=▲; ピスタチオ=調査中"
+  },
+  {
+   "category": "天ぷら（単品）",
+   "name": "チーズ天ぷら（2枚）",
+   "name_en": "Cheese tempura (2 pieces)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "soy"
+   ],
+   "other": [],
+   "raw": "チーズ天ぷら（2枚） | 166 11.5 11.3 5.2 0.3 | 小麦=●; 卵=▲; 乳=●; 大豆=▲; ピスタチオ=調査中"
+  },
+  {
+   "category": "天ぷら（単品）",
+   "name": "スイートポテト天ぷら",
+   "name_en": "Sweet-potato dessert tempura",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [
+    "soy"
+   ],
+   "other": [],
+   "raw": "スイートポテト天ぷら | 188 1.3 11.2 20.7 0.0 | 小麦=●; 卵=●; 乳=●; 大豆=▲; ピスタチオ=調査中"
+  },
+  {
+   "category": "天ぷら盛合わせ （天つゆを含みます）",
+   "name": "元祖てんやの天ぷら盛合わせ",
+   "name_en": "Original Tenya tempura, assortment",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "元祖てんやの天ぷら盛合わせ | 369 13.4 21.8 30.4 3.0 | えび=●; 小麦=●; 卵=▲; 乳=▲; いか=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "天ぷら盛合わせ （天つゆを含みます）",
+   "name": "野菜天ぷら盛合わせ",
+   "name_en": "Vegetable tempura, assortment",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [],
+   "raw": "野菜天ぷら盛合わせ | 405 3.9 26.5 39.9 2.6 | 小麦=●; 卵=▲; 乳=▲; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "サイドメニュー （お好みでお使いいただく、しょうゆ等は含んでおりません）",
+   "name": "ほうれん草のおひたし",
+   "name_en": "Boiled spinach in dashi (ohitashi)",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "fish"
+   ],
+   "other": [],
+   "raw": "ほうれん草のおひたし | 11 1.5 0.1 1.4 0.1 | さば=▲; ピスタチオ=調査中"
+  },
+  {
+   "category": "サイドメニュー （お好みでお使いいただく、しょうゆ等は含んでおりません）",
+   "name": "冷奴",
+   "name_en": "Chilled tofu",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [
+    "fish"
+   ],
+   "other": [],
+   "raw": "冷奴 | 96 8.1 5.0 4.7 0.0 | さば=▲; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "サイドメニュー （お好みでお使いいただく、しょうゆ等は含んでおりません）",
+   "name": "半熟玉子",
+   "name_en": "Soft-boiled egg",
+   "description": "",
+   "contains": [
+    "egg"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "半熟玉子 | 76 6.4 5.1 0.1 0.2 | 卵=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "サイドメニュー （お好みでお使いいただく、しょうゆ等は含んでおりません）",
+   "name": "大根おろし",
+   "name_en": "Grated daikon radish",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "大根おろし | 5 0.1 0.0 1.0 0.0 | ピスタチオ=調査中"
+  },
+  {
+   "category": "サイドメニュー （お好みでお使いいただく、しょうゆ等は含んでおりません）",
+   "name": "広島菜（青じそ風味）",
+   "name_en": "Hiroshima greens pickle (shiso flavour)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "広島菜（青じそ風味） | 13 0.3 0.0 3.0 1.4 | 小麦=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "ごはん・みそ汁",
+   "name": "ごはん（普通盛り）",
+   "name_en": "Rice (regular)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "ごはん（普通盛り） | 326 5.8 0.9 74.1 0.0 | ピスタチオ=調査中"
+  },
+  {
+   "category": "ごはん・みそ汁",
+   "name": "ごはん（小盛り）",
+   "name_en": "Rice (small)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "ごはん（小盛り） | 218 3.9 0.6 49.4 0.0 | ピスタチオ=調査中"
+  },
+  {
+   "category": "ごはん・みそ汁",
+   "name": "ごはん（大盛り）",
+   "name_en": "Rice (large)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "ごはん（大盛り） | 529 9.4 1.4 119.9 0.0 | ピスタチオ=調査中"
+  },
+  {
+   "category": "ごはん・みそ汁",
+   "name": "みそ汁",
+   "name_en": "Miso soup",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "みそ汁 | 21 1.3 0.6 2.5 1.5 | 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "ごはん・みそ汁",
+   "name": "豚汁",
+   "name_en": "Pork miso soup (tonjiru)",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "other": [
+    "pork"
+   ],
+   "raw": "豚汁 | 225 5.9 17.8 12.6 2.4 | 小麦=▲; 卵=▲; 乳=▲; 大豆=●; ピスタチオ=調査中; 豚肉=●"
+  },
+  {
+   "category": "そば・うどん",
+   "name": "(小)藪そば(冷)",
+   "name_en": "Small cold yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "(小)藪そば(冷) | 173 7.7 1.3 32.9 2.9 | 小麦=●; そば=●; 卵=▲; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "そば・うどん",
+   "name": "(小)うどん(冷)",
+   "name_en": "Small cold udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "(小)うどん(冷) | 197 5.6 0.8 42.1 2.5 | 小麦=●; そば=▲; 卵=▲; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "そば・うどん",
+   "name": "(1人前)藪そば(冷)",
+   "name_en": "Regular cold yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "(1人前)藪そば(冷) | 320 14.0 2.6 60.7 3.0 | 小麦=●; そば=●; 卵=▲; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "そば・うどん",
+   "name": "(大盛)藪そば(温)",
+   "name_en": "Large hot yabu soba (buckwheat noodles)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "(大盛)藪そば(温) | 484 21.3 4.0 91.6 6.4 | 小麦=●; そば=●; 卵=▲; 乳=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "そば・うどん",
+   "name": "(大盛)うどん(冷)",
+   "name_en": "Large cold udon",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "(大盛)うどん(冷) | 571 15.9 2.3 122.4 5.7 | 小麦=●; そば=▲; 卵=▲; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "コンディメント ・お茶",
+   "name": "卓上しょうゆ（10ｇ当り）",
+   "name_en": "Table soy sauce (per 10 g)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "卓上しょうゆ（10ｇ当り） | 7 0.9 0.0 1.0 1.7 | 小麦=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "コンディメント ・お茶",
+   "name": "漬物（15ｇ当り）",
+   "name_en": "Pickles (per 15 g)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "漬物（15ｇ当り） | 8 0.1 0.0 2.0 0.5 | 小麦=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "コンディメント ・お茶",
+   "name": "やげん堀七味（10ｇ当り）",
+   "name_en": "Yagenbori shichimi seven-spice (per 10 g)",
+   "description": "",
+   "contains": [
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "やげん堀七味（10ｇ当り） | 46 1.4 2.0 5.9 0.0 | ごま=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "コンディメント ・お茶",
+   "name": "淡路島の藻塩（10ｇ当り）",
+   "name_en": "Awaji seaweed salt (per 10 g)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "淡路島の藻塩（10ｇ当り） | 1 0.0 0.0 0.2 9.3 | ピスタチオ=調査中"
+  },
+  {
+   "category": "おこさま",
+   "name": "冷たいおこさまうどん（うどんと天ぷら）※１",
+   "name_en": "Kids' cold udon (udon and tempura)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "buckwheat"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "冷たいおこさまうどん（うどんと天ぷら）※１ | 321 9.5 6.1 58.2 2.6 | えび=●; 小麦=●; そば=▲; 卵=▲; 乳=▲; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "おこさま",
+   "name": "ゼリー（オレンジ）",
+   "name_en": "Jelly (orange)",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk"
+   ],
+   "other": [
+    "orange"
+   ],
+   "raw": "ゼリー（オレンジ） | 19 0.0 0.0 4.8 0.0 | 乳=▲; オレンジ=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "おこさま",
+   "name": "ゼリー（りんご）",
+   "name_en": "Jelly (apple)",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk"
+   ],
+   "other": [
+    "apple"
+   ],
+   "raw": "ゼリー（りんご） | 20 0.0 0.0 4.9 0.0 | 乳=▲; ピスタチオ=調査中; りんご=●"
+  },
+  {
+   "category": "おこさま",
+   "name": "ゼリー（ぶどう）",
+   "name_en": "Jelly (grape)",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk"
+   ],
+   "other": [],
+   "raw": "ゼリー（ぶどう） | 20 0.0 0.0 4.9 0.0 | 乳=▲; ピスタチオ=調査中"
+  },
+  {
+   "category": "おこさま",
+   "name": "ビスコ（いちごクリーム）",
+   "name_en": "Bisco biscuits (strawberry cream)",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ビスコ（いちごクリーム） | 42 0.4 1.9 5.8 0.0 | 小麦=●; 乳=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "エキア北千住店",
+   "name": "焼き鯖朝定食",
+   "name_en": "Grilled mackerel breakfast set",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "焼き鯖朝定食 | 481 18.1 9.9 79.5 2.3 | 小麦=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "エキア北千住店",
+   "name": "納豆朝定食",
+   "name_en": "Natto breakfast set",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "納豆朝定食 | 484 17.7 8.8 83.4 2.5 | 小麦=●; 卵=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "エキア北千住店",
+   "name": "稲荷ミニそば（温）セット",
+   "name_en": "Inari sushi and mini hot soba set",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame",
+    "buckwheat"
+   ],
+   "may_contain": [
+    "egg"
+   ],
+   "other": [],
+   "raw": "稲荷ミニそば（温）セット | 347 12.2 4.9 63.9 4.6 | 小麦=●; そば=●; 卵=▲; 乳=●; ごま=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "エキア北千住店",
+   "name": "稲荷ミニうどん（温）セット",
+   "name_en": "Inari sushi and mini hot udon set",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "sesame"
+   ],
+   "may_contain": [
+    "egg",
+    "buckwheat"
+   ],
+   "other": [],
+   "raw": "稲荷ミニうどん（温）セット | 372 10.0 4.3 73.5 4.0 | 小麦=●; そば=▲; 卵=▲; 乳=●; ごま=●; さば=●; 大豆=●; ピスタチオ=調査中"
+  },
+  {
+   "category": "刈谷ハイウエイオアシス店",
+   "name": "名古屋コーチンの鶏天とろ玉天丼（味噌汁・漬物含む）",
+   "name_en": "Nagoya Cochin chicken tempura and soft egg tendon (incl. miso soup and pickles)",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "名古屋コーチンの鶏天とろ玉天丼（味噌汁・漬物含む） | 940 29.9 42.2 113.5 4.2 | 小麦=●; 卵=●; 乳=▲; さば=●; 大豆=●; 鶏肉=●; ピスタチオ=調査中"
+  }
+ ]
+}

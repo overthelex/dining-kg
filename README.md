@@ -29,7 +29,12 @@ opening hours and table availability (the American Express dining scenario).
 - Models read printed ingredients almost perfectly (0 % missed) and miss an allergen on 6–23 % of
   lines that leave ingredients out. Only a slow reasoning model gets that near 1 %.
 - gpt-oss-120b is sufficient for request parsing (89 % exact, 0.6 s, $0.23 per 1,000) and for
-  mapping menu wording; no fast model is sufficient as the allergen authority.
+  mapping printed ingredients to the ontology.
+- Against real chain allergen tables (15 English, 4 Japanese, 4 German chains) every model, and the
+  parser's own recipe book, misses a declared allergen on roughly half to three quarters of items
+  when only the dish name is known. A dish name is not allergen evidence; a declaration is.
+- Serving is about 3 ms per request with no model; history from card-statement lines puts a held-out
+  visit in the top 10 for 87 % of diners (45 % without history).
 - Details and caveats: [docs/results.md](docs/results.md).
 
 ## Layout
@@ -81,6 +86,7 @@ dining-kg bench-query                     # rule parser and models on free-text 
 dining-kg bench-e2e   --models gpt-5.4-mini,gpt-oss-120b
 dining-kg bench-real  --models gpt-5.4,gpt-5.4-mini,gpt-oss-120b
 dining-kg bench-gold  --models gpt-oss-120b,Mistral-Large-3    # real chain allergen tables
+dining-kg bench-gold-intl --models gpt-oss-120b,Mistral-Large-3   # the same in Japanese and German
 dining-kg report                          # → docs/benchmark-tables.md
 ```
 

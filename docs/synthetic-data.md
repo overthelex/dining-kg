@@ -111,7 +111,7 @@ chat language with the constraints kept (`bench_sets/query_eval.jsonl`).
 | menus of restaurants bookable through Resy | 22 restaurants, 571 items | none | `seeds/real_menus/` |
 | Resy profiles of those restaurants | 21 venues | – | `seeds/resy_profiles.json` |
 | official allergen tables of chains (US, UK) | 15 chains, 1,795 items | **the chain's own declaration** | `seeds/chain_allergens/` |
-| official allergen tables in Japanese and German | being collected | the chain's own declaration | `seeds/chain_allergens_intl/` |
+| official allergen tables in Japanese and German | 8 chains, 826 items | the chain's own declaration | `seeds/chain_allergens_intl/` |
 | real restaurant locations | 106,279 places | – | built by `scripts/fetch_overture_places.py` |
 
 - Menus were fetched from each restaurant's **own** website. Resy, American

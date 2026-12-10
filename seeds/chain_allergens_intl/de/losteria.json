@@ -1,0 +1,1643 @@
+{
+ "chain": "L'Osteria",
+ "country": "DE",
+ "language": "de",
+ "cuisine": "Italian (pizza, pasta)",
+ "source_url": "https://losteria.net/fileadmin/user_upload/speisekarten/Allergenkarte_DE_Stand_10.2026_de.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "Stand: 10.2026",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "celery",
+  "mustard",
+  "lupin",
+  "sulfite"
+ ],
+ "legend": "PDF 'ALLERGENKARTE' linked from https://losteria.net/de/speisekarte/pizza/. Ruled grid, columns PRODUKT, ZUSATZSTOFFE, VEGETARISCH, VEGAN, then EIER, ERDNÜSSE, FISCH, GLUTEN, KREBSTIERE, LACTOSE, MILCHEIWEIS, LUPINE, SCHALENFRÜCHTE, SELLERIE, SENF, SESAM, SOJA, SULFITE, WEICHTIERE, ALKOHOL, KNOBLAUCH. Each dish is a grey summary row followed by one row per component (ingredient) with its own marks. Cell values as printed: 'x' = contains; in GLUTEN the cereals are named ('Weizen', 'Weizen, Roggen, Gerste'), in SCHALENFRÜCHTE sometimes the nut ('Walnuss', 'Pistazie', 'Haselnuss'); 'Spuren' = traces. Mapping: x / cereal name / nut name -> contains; 'Spuren' -> may_contain; LACTOSE and MILCHEIWEIS both -> milk; ALKOHOL, KNOBLAUCH -> other. The ZUSATZSTOFFE column is free text with additive names (kept in raw, not mapped; note that it sometimes says 'enthält Sulfite' while the SULFITE cell carries the x). items = the dish summary rows; description = the component row names of that dish as printed, joined by ', ' (the source has no prose description). Check: for 83 dishes with component rows the summary row equals the union of its component rows in all 15 allergen columns; dishes where it does not were dropped. TOPPING rows (single ingredients) are included as items with empty description. Left out: BIBITE (drinks). Printed notice: 'HINWEIS: Es kann keine Garantie für eine hundertprozentige Vollständigkeit der Angaben übernommen werden. Kreuzkontaminationen bei den einzelnen Zutaten sowie technologisch unvermeidbare Verunreinigungen einzelner Produkte können nicht ausgeschlossen werden.' Cells are assigned by the x-range of the header cells; text is extracted per ruled row.",
+ "column_names": {
+  "EIER": "egg",
+  "ERDNÜSSE": "peanut",
+  "FISCH": "fish",
+  "GLUTEN": "gluten",
+  "KREBSTIERE": "crustacean",
+  "LACTOSE": "milk",
+  "MILCHEIWEIS": "milk",
+  "LUPINE": "lupin",
+  "SCHALEN- FRÜCHTE": "tree_nut",
+  "SELLERIE": "celery",
+  "SENF": "mustard",
+  "SESAM": "sesame",
+  "SOJA": "soy",
+  "SULFITE": "sulfite",
+  "WEICHTIERE": "mollusc",
+  "ALKOHOL": "other:alcohol",
+  "KNOBLAUCH": "other:garlic"
+ },
+ "items": [
+  {
+   "category": "ANTIPASTI",
+   "name": "Antipasti",
+   "name_en": "Antipasti (mixed starter plate)",
+   "description": "Proscuitto Crudo, Brot, Bruschetta Tomaten, Vitello Tonnato, Artischocken, Zucchini, Cipolle Boretana, Auberginen, Rucola, Burrata, Oliven schwarz, Pesto Genovese, Pfeffer, Ital. Hartkäse",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish",
+    "celery",
+    "sulfite"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "soy",
+    "sesame",
+    "mustard"
+   ],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Antipasti | ZUSATZSTOFFE=Konservierungsstoffe: Kaliumnitrat (Nitritpökelsalz), Trennmittel: Kaliumferrocyanid, Antioxidationsmittel: Ascorbinsäure, Verdickungsmittel: Guarkernmehl, Johannisbrotkernmehl, Säuerungsmittel und Säureregulator: Zitronensäure, Milchsäure, enthält Sulfite, Farbstoffe: AmmoniumSulfite-Zuckerkulör, Konservierungsmittel: Kaliumsorbat; EIER=x; FISCH=x; GLUTEN=Weizen, Roggen, Gerste; LACTOSE=x; MILCHEIWEIS=x; SCHALEN- FRÜCHTE=Spuren; SELLERIE=x; SENF=Spuren; SESAM=Spuren; SOJA=Spuren; SULFITE=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "ANTIPASTI",
+   "name": "Carpaccio",
+   "name_en": "Beef carpaccio",
+   "description": "Carpaccio, Salz, Rucola, Ital. Hartkäse, Zitrone, Kirschtomate, Pfeffer, Olivenöl",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Carpaccio | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid; MILCHEIWEIS=x"
+  },
+  {
+   "category": "ANTIPASTI",
+   "name": "Crema di Pomodoro",
+   "name_en": "Cream of tomato soup",
+   "description": "Crema di Pomodoro, Sahne, Pfeffer, Basilikum",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Crema di Pomodoro | ZUSATZSTOFFE=Säureregulator: Zitronensäure, Trennmittel: Kaliumferrocyanid, Verdickungsmittel: Carrageen; VEGETARISCH=x; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "ANTIPASTI",
+   "name": "Burrata Caprese",
+   "name_en": "Burrata caprese",
+   "description": "Kirschtomaten, Basilikum, Burrata, Salz, Pfeffer, Olivenöl",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Burrata Caprese | ZUSATZSTOFFE=Konservierungsmittel: Kaliumsorbat, Säureregulator:Milchsäure ,Trennmittel: Kaliumferrocyanid; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "ANTIPASTI",
+   "name": "Vitello Tonnato",
+   "name_en": "Veal with tuna sauce",
+   "description": "Vitellosauce, Carne Vitello, Kapern, Kirschtomaten, Rucola, Pfeffer",
+   "contains": [
+    "egg",
+    "gluten",
+    "fish",
+    "celery"
+   ],
+   "may_contain": [
+    "milk",
+    "tree_nut",
+    "soy",
+    "mustard"
+   ],
+   "other": [],
+   "raw": "Vitello Tonnato | ZUSATZSTOFFE=Verdickugnsmittel: Guarkernmehl, Johannisbrotkernmehl; EIER=x; FISCH=x; GLUTEN=Weizen; LACTOSE=Spuren; MILCHEIWEIS=Spuren; SCHALEN- FRÜCHTE=Spuren; SELLERIE=x; SENF=Spuren; SOJA=Spuren"
+  },
+  {
+   "category": "ANTIPASTI",
+   "name": "Bruschetta",
+   "name_en": "Bruschetta",
+   "description": "Brot, Bruschetta Tomaten, Rucola",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [
+    "soy",
+    "sesame"
+   ],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Bruschetta | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid; VEGAN=x; GLUTEN=Weizen, Roggen, Gerste; SESAM=Spuren; SOJA=Spuren; KNOBLAUCH=x"
+  },
+  {
+   "category": "ANTIPASTI",
+   "name": "Insalata Pomodoro",
+   "name_en": "Tomato salad",
+   "description": "Kirschtomaten, rote Zwiebeln, Basilikum, Olivenöl, Salz, Pfeffer",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Insalata Pomodoro | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid"
+  },
+  {
+   "category": "ANTIPASTI",
+   "name": "Pizza Pane",
+   "name_en": "Pizza bread",
+   "description": "Pizzateig, Knoblauchöl, Bruschetta Tomaten, Rosmarin",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Pizza Pane | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid; VEGAN=x; GLUTEN=Weizen; KNOBLAUCH=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Torchio di Fiume",
+   "name_en": "Torchio pasta with seafood",
+   "description": "Maccheroni al Torchio, Rapsöl, Zwiebeln, Zucchini, Karotten, Rosmarin, Salz, Pfeffer, Flusskrebse, Hummersauce",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "may_contain": [],
+   "other": [
+    "alcohol"
+   ],
+   "raw": "Torchio di Fiume | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid,enthält Alkohol, Säureregulator: Zitronensäure, Stabilisator: Xanthan; EIER=x; FISCH=x; GLUTEN=Weizen; KREBSTIERE=x; LACTOSE=x; MILCHEIWEIS=x; WEICHTIERE=x; ALKOHOL=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Gnocchi Gamberetti",
+   "name_en": "Gnocchi with prawns",
+   "description": "Gnocchi, Knoblauchöl, scharfes Öl, Garnelen, Salz, Weinbrand, passierte Tomaten, Sahne, Hummersauce, Zitrone, Petersilie, Pfeffer",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "other": [
+    "alcohol",
+    "garlic"
+   ],
+   "raw": "Gnocchi Gamberetti | ZUSATZSTOFFE=Konservierungsmittel: Natriumdisulfit, Antioxidationsmittel: Ascorbylpalmitat, Emulgatoren: Mono- und Diglyceride von Speisefettsäuren, Stabilisator: Xanthan, Säureregulator: Zitronensäure, geschwefelt, Stabilisator: Triphosphat, Verdickungsmittel: Carrageen, enthält Alkohol, Trennmittel: Kaliumferrocyanid; EIER=x; FISCH=x; GLUTEN=Weizen; KREBSTIERE=x; LACTOSE=x; MILCHEIWEIS=x; SULFITE=x; WEICHTIERE=x; ALKOHOL=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Lasagne",
+   "name_en": "Lasagne",
+   "description": "Lasagne, Edamer, Ital. Hartkäse, Kirschtomaten, Basilikum",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "celery",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "other": [
+    "alcohol",
+    "garlic"
+   ],
+   "raw": "Lasagne | ZUSATZSTOFFE=enthält Alkohol, Stabilisator: Kalziumchlorid; EIER=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; SELLERIE=x; SULFITE=x; ALKOHOL=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Orechhiette di Manzo al Limone",
+   "name_en": "Orecchiette with beef and lemon",
+   "description": "Orecchiette, Rindfleisch, Knoblauchöl, scharfes Öl, Zwiebeln, Paprika rot, Rosmarin, Zitronenzeste, Salz, Pfeffer, Zitrone, Mascarpone, Rucola",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Orechhiette di Manzo al Limone | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Säuerungsmittel: Zitronensäure; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Mezzalune Spinaci",
+   "name_en": "Spinach mezzelune (filled pasta)",
+   "description": "Mezzalune, Knoblauchöl, Butter, Zwiebeln, Spinat, Brühe, Sahne, Salz, Pfeffer, Muskatnuss, Ital. Hartkäse",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Mezzalune Spinaci | ZUSATZSTOFFE=Säuerungsmittel: Zitronensäure, Verdickungsmittel: Carrageen, Trennmittel: Kaliumferrocyanid; EIER=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Rigatoni Colorati",
+   "name_en": "Rigatoni with colourful vegetables",
+   "description": "Rigatoni, Knoblauchöl, weiße Zwiebeln, gegrilltes Gemüse, Kirschtomaten, passierte Tomaten, Brühe, Salz, Pfeffer, Basilikumblüte",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Rigatoni Colorati | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Säureregulator: Zitronensäure; VEGAN=x; GLUTEN=Weizen; KNOBLAUCH=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Rigatoni Gorgonzola",
+   "name_en": "Rigatoni with gorgonzola",
+   "description": "Rigatoni, Gorgonzola, Butter, Sahne, Pfeffer, Salz, Ital. Hartkäse, Petersilie",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Rigatoni Gorgonzola | ZUSATZSTOFFE=Verdickungsmittel: Carrageen, Trennmittel: Kaliumferrocyanid; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Penne Pollo Aurora",
+   "name_en": "Penne with chicken in tomato cream sauce",
+   "description": "Penne, Knoblauchöl, Hähnchenfilet- streifen mariniert, Zwiebeln weiß, Zucchini, Karotten, Salz, Pfeffer, Oregano, passierte Tomaten, Sahne, Ital. Hartkäse, Petersilie",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Penne Pollo Aurora | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Verdickungsmittel: Carrageen, Säureregulator: Zitronensäure; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Risotto Funghi",
+   "name_en": "Mushroom risotto",
+   "description": "Risotto, Egerlinge, Steinpilze, Knoblauchöl, Salz, Pfeffer, Brühe, Ital. Hartkäse, Petersilie, Butter",
+   "contains": [
+    "milk",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "other": [
+    "alcohol",
+    "garlic"
+   ],
+   "raw": "Risotto Funghi | ZUSATZSTOFFE=enthält Alkohol, enthält Sulfite, Trennmittel: Kaliumferrocyanid, Antioxidationsmittel: Ascorbinsäure, Säureregulator: Milchsäure; VEGETARISCH=x; LACTOSE=x; MILCHEIWEIS=x; SULFITE=x; ALKOHOL=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Spaghetti Carbonara",
+   "name_en": "Spaghetti carbonara",
+   "description": "Spaghetti, Butter, Speck, Brühe, Sahne, Pfeffer, Eigelb, Ital. Hartkäse, Petersilie",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Spaghetti Carbonara | ZUSATZSTOFFE=Nitritpökelsalz, mit Phosphat, Säuerungsmittel: Kaliumacetat, Natriumacetat, Natriumcitrat, Stabilisator: Diphosphate, Antioxidationsmittel: Natriumascorbat, Konservierungsmittel: Natriumnitrit, Verdickungsmittel: Carrageen; EIER=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Spaghetti Pomodoro e Basilico",
+   "name_en": "Spaghetti with tomato and basil",
+   "description": "Spaghetti, Knoblauchöl, Zwiebeln, passierte Tomaten, Salz, Basilikum",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Spaghetti Pomodoro e Basilico | ZUSATZSTOFFE=Säureregulator: Zitronensäure, Trennmittel: Kaliumferrocyanid; VEGAN=x; GLUTEN=Weizen; KNOBLAUCH=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Spaghetti Chitarra Ragu alla Bolognese",
+   "name_en": "Spaghetti chitarra with Bolognese ragù",
+   "description": "Spaghetti Chitarra, Ragu, Ital. Hartkäse, Petersilie",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [],
+   "other": [
+    "alcohol"
+   ],
+   "raw": "Spaghetti Chitarra Ragu alla Bolognese | ZUSATZSTOFFE=enthält Alkohol; EIER=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; SELLERIE=x; ALKOHOL=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Fusilli Rucola Pomodorini",
+   "name_en": "Fusilli with rocket and cherry tomatoes",
+   "description": "Fusilli, Knoblauchöl, scharfes Öl, Kirschtomaten, Salz, Pfeffer, passierte Tomaten, Brühe, Rucola",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Fusilli Rucola Pomodorini | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Säureregulator: Zitronensäure; VEGAN=x; GLUTEN=Weizen; KNOBLAUCH=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Tortelloni Proscuitto e Panna",
+   "name_en": "Tortelloni with ham and cream",
+   "description": "Tortelloni, Butter, Zwiebeln, Schinken, Sahne, Salz, Pfeffer, Muskatnuss, Ital. Hartkäse, Petersilie",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Tortelloni Proscuitto e Panna | ZUSATZSTOFFE=Stabilisator: Diphosphate, Antioxidationsmittel: Natriumascorbat, Konservierungsstoffe: Natriumnitrit, mit Phosphat, Säuerungsmittel: Zitronensäure, Verdickungsmittel: Carrageen, Trennmittel: Kaliumferrocyanid; EIER=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Zoodles Gamberetti",
+   "name_en": "Zucchini noodles with prawns",
+   "description": "Zoodles, Knoblauchöl, scharfes Öl, Garnelen, Karotten, Sellerie, Kirschtomaten, Salz, Pfeffer",
+   "contains": [
+    "crustacean",
+    "celery"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Zoodles Gamberetti | ZUSATZSTOFFE=Stabilisator: Triphosphat, Trennmittel: Kaliumferrocyanid; KREBSTIERE=x; SELLERIE=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Fusillii Pesto Genovese",
+   "name_en": "Fusilli with Genovese pesto",
+   "description": "Fusillii, Pesto Genovese, Ital. Hartkäse, Pinienkerne, Basilikum",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Fusillii Pesto Genovese | ZUSATZSTOFFE=Antioxidationsmittel: Ascorbinsäure; VEGETARISCH=x; EIER=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Penne Arrabbiata",
+   "name_en": "Penne arrabbiata",
+   "description": "Penne, Knoblauchöl, scharfes Öl, passierte Tomaten, Salz, Petersilie",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Penne Arrabbiata | ZUSATZSTOFFE=Säureregulator: Zitronensäure, Trennmittel: Kaliumferrocyanid; VEGAN=x; GLUTEN=Weizen; KNOBLAUCH=x"
+  },
+  {
+   "category": "PASTA",
+   "name": "Spaghetti Aglio e Olio",
+   "name_en": "Spaghetti with garlic and oil",
+   "description": "Spaghetti, Knoblauch, Knoblauchöl, getrocknete Peperoncini, Kirschtomaten, Petersilie, Olivenöl, Salz",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Spaghetti Aglio e Olio | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid; VEGAN=x; GLUTEN=Weizen; KNOBLAUCH=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza BBQ Chicken",
+   "name_en": "Pizza BBQ chicken",
+   "description": "Pizzateig, Barbequesauce, Mozzarellawürfel, Hähnchen frittiert, rote Zwiebeln, rote Paprika, scharfes Öl",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Pizza BBQ Chicken | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Verdickungsmittel: Xanthan, Säureregulator: Zitronensäure; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; SOJA=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Calzone",
+   "name_en": "Calzone",
+   "description": "Pizzateig, Schinken, Salami, Edamer, Egerlinge, Pizzasauce",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Calzone | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Diphosphate, Kalziumchlorid, Antioxidationsmittel: Natriumascorbat, Konservierungsstoffe: Natriumnitrit,Kaliumsorbat, mit Phosphat, Nitripökelsalz; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Marinara Speciale",
+   "name_en": "Pizza marinara speciale",
+   "description": "Pizzateig, Pizzasauce, Cherrytomaten, Oregano, Basilikum",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Marinara Speciale | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid; VEGAN=x; GLUTEN=Weizen"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Silciliana",
+   "name_en": "Pizza Siciliana",
+   "description": "Pizzateig, Pizzasauce, Mozzarellawürfel, Rote Zwiebeln, Sardellen, Kapern, Oliven, Oregano",
+   "contains": [
+    "milk",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Silciliana | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Säureregulator: Zitronensäure; FISCH=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Caprese di Buffala",
+   "name_en": "Pizza caprese with buffalo mozzarella",
+   "description": "Pizzateig, Pizzasauce, Mozzarellawürfel, Mini Mozzarella di Buffala Kugeln, Kirschtomaten, Pfeffer, Öl, Basilikum",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Caprese di Buffala | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Säureregulator: Zitronensäure; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Capricciosa",
+   "name_en": "Pizza capricciosa",
+   "description": "Pizzateig, Pizzasauce, Edamer, Egerlinge, Schinken, Artischocken, Oliven",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Capricciosa | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid,Stabilisator: Kalziumchlorid, Säureregulator: Zitronensäure, Milchsäure Konservierungsstoff, Nitripökelsalz, mit Phosphat; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Funghi Freschi",
+   "name_en": "Pizza with fresh mushrooms",
+   "description": "Pizzateig, Pizzasauce, Edamer, Egerlinge",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Funghi Freschi | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Kalziumchlorid; VEGETARISCH=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Gamberetti",
+   "name_en": "Pizza with prawns",
+   "description": "Pizzateig, Bruschetta Tomaten, Shrimps, Edamer, Petersilie, Knoblauchöl",
+   "contains": [
+    "milk",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Pizza Gamberetti | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Triphosphat, Polyphosphat, Kalziumchlorid; GLUTEN=Weizen; KREBSTIERE=x; LACTOSE=x; MILCHEIWEIS=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Hawaii",
+   "name_en": "Pizza Hawaii",
+   "description": "Pizzateig, Pizzasauce, Edamer, Ananas, Schinken",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Hawaii | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Kalziumchlorid, Stabilisator: Diphosphate, Antioxidationsmittel: Natriumascorbat, Konservierungsstoffe: Natriumnitrit, mit Phosphat, Nitripökelsalz; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Margherita",
+   "name_en": "Pizza Margherita",
+   "description": "Pizzateig, Pizzasauce, Mozzarellawürfel, Kirschtomaten, Basilikum",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Margherita | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Säureregulator: Zitronensäure; VEGETARISCH=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Frutti di Mare",
+   "name_en": "Seafood pizza",
+   "description": "Pizzateig, Pizzasauce, Edamer, Meeresfrüchte, Knoblauchöl, Petersilie, Zitrone",
+   "contains": [
+    "milk",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Pizza Frutti di Mare | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Kalziumchlorid, Natriumcitrat, Zitronensäure, Triphosphat; FISCH=x; GLUTEN=Weizen; KREBSTIERE=x; LACTOSE=x; MILCHEIWEIS=x; SULFITE=x; WEICHTIERE=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Nduja e Friggione",
+   "name_en": "Pizza with nduja and friggione (onion-tomato stew)",
+   "description": "Pizzateig, Pizzasauce, Mozzarellawürfel, Nduja, Friggione, Rucola",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Nduja e Friggione | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Säureregulator: Zitronensäure; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Prosciutto",
+   "name_en": "Pizza with ham",
+   "description": "Pizzateig, Pizzasauce, Edamer, Schinken",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Prosciutto | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Kalziumchlorid, Diphosphate, Antioxidationsmittel: Natriumascorbat, Konservierungsstoffe: Natriumnitrit, mit Phosphat, Nitripökelsalz; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Proscuitto Crudo",
+   "name_en": "Pizza with cured ham",
+   "description": "Pizzateig, Pizzasauce, Mozzarellawürfel, Proscuitto Crudo/ Matonella",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Proscuitto Crudo | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Konservierungsstoff: Kaliumnitrat, Nitritpökelsalz, Säureregulator: Zitronensäure; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Prosciutto e Funghi",
+   "name_en": "Pizza with ham and mushrooms",
+   "description": "Pizzateig, Pizzasauce, Egerlinge, Edamer, Schinken",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Prosciutto e Funghi | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Kalziumchlorid, Diphosphate, Antioxidationsmittel: Natriumascorbat, Konservierungsstoffe: Natriumnitrit, mit Phosphat, Nitripökelsalz; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Quattro Formaggi",
+   "name_en": "Four-cheese pizza",
+   "description": "Pizzateig, Pizzasauce, Edamer, Mozzarellawürfel, Gorgonzola, Ital. Hartkäse",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Quattro Formaggi | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Kalziumchlorid,Säureregulator: Zitronensäure; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Rucola",
+   "name_en": "Pizza with rocket",
+   "description": "Pizzateig, Pizzasauce, Mozzarellawürfel, Rucola, Ital. Hartkäse, Knoblauchöl",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Pizza Rucola | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Säureregulator: Zitronensäure; VEGETARISCH=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Rustica",
+   "name_en": "Pizza rustica",
+   "description": "Pizzateig, Pizzasauce, Mozzarellawürfel, Tomaten, Zwiebeln, Oliven, Oregano, scharfes Öl",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Rustica | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Säureregulator: Zitronensäure; VEGETARISCH=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Salami",
+   "name_en": "Pizza salami",
+   "description": "Pizzateig, Pizzasauce, Edamer, Salami",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Salami | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Kalziumchlorid, Antioxidationsmittel: Natrium-L- Ascorbat, Konservierungsstoffe: Natriumnitrit, Kaliumsorbat, mit Nitripökelsalz; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Salsiccia Piccante",
+   "name_en": "Pizza with spicy sausage",
+   "description": "Pizzateig, Pizzasauce, Mozzarellawürfel, Peperoni Salami, Kirschtomaten, scharfes Öl, Basilikum",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Salsiccia Piccante | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Antioxidationsmittel: Natrium-L-Ascorbat, Ascorbinsäure, Farbstoff: echtes Karmin, Konservierungsmittel: Natriumnitrit, Kaliumsorbat, Nitritpökelsalz, Säureregulator: Zitronensäure; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Tonno",
+   "name_en": "Tuna pizza",
+   "description": "Pizzateig, Pizzasauce, Edamer, Thunfisch, rote Zwiebeln",
+   "contains": [
+    "milk",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Tonno | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Kalziumchlorid; FISCH=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Vegetariana",
+   "name_en": "Vegetarian pizza",
+   "description": "Pizzateig, Pizzasauce, Mozzareallawürfel, Egerlinge, gegrilltes Gemüse, Rucola, Knoblauchöl",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Pizza Vegetariana | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Säureregulator: Zitronensäure; VEGETARISCH=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Degli Artisti",
+   "name_en": "Pizza degli artisti",
+   "description": "Pizzateig, Pizzasauce, Edamer, Egerlinge, Schinken, Salami, Rote Paprika, Peperoni, Zwiebeln",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Degli Artisti | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Kalziumchlorid, Diphosphate, Antioxidationsmittel: Natriumascorbat, Konservierungsstoffe: Natriumnitrit, Kaliumsorbat, Säuerungsmittel: Zitronensäure, Festigungsmittel: Calciumchlorid, mit Phosphat, Nitripökelsalz; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Caesare e Pollo",
+   "name_en": "Pizza Caesar with chicken",
+   "description": "Pizzateig, Caesaredressing, Mozzarellawürfel, Hähnchen frittiert, Romanasalat, ital. Hartkäse",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Caesare e Pollo | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Verdickungsmittel: Xanthan,Säureregulator: Zitronensäure; FISCH=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; SENF=x; SOJA=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizza Forza",
+   "name_en": "Pizza Forza (vegan)",
+   "description": "Pizzateig, Pizzasauce, Pizzaschmelz auf Kokos- und Sonnen- blumenölbasis, Spinat, Paprika rot, Zwiebeln rot, vegane Streifen auf Weizen-, Pilz und und Erbsenprotein- basis, Knoblauchöl, Pfeffer",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Pizza Forza | ZUSATZSTOFFE=Farbstoff: Beta-Carotin, Konservierungsstoff: Kaliumsorbat, Trennmittel: Kaliumferrocyanid, modifizeirte Stärke: Maisstärke, Kartoffelstärke, Verdickungsmittel: Guarkernmehl; VEGAN=x; GLUTEN=Weizen; KNOBLAUCH=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizzabrötchen",
+   "name_en": "Pizza rolls",
+   "description": "Pizzateig, Kräuterbutter",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizzabrötchen | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizzabrötchen Salami",
+   "name_en": "Pizza rolls with salami",
+   "description": "Pizzateig, Edamer, Salami, Kräuterbutter",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizzabrötchen Salami | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Kalziumchlorid, Antioxidationsmittel: Natrium-L- Ascorbat, Konservierungsstoffe: Natriumnitrit, Kaliumsorbat, mit Nitripökelsalz; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizzabrötchen Schinken",
+   "name_en": "Pizza rolls with ham",
+   "description": "Pizzateig, Edamer, Schinken, Kräuterbutter",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizzabrötchen Schinken | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Kalziumchlorid, Stabilisator: Diphosphate, Antioxidationsmittel: Natriumascorbat, Konservierungsstoffe: Natriumnitrit, mit Phosphat, Nitripökelsalz; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizzabrötchen Thunfisch",
+   "name_en": "Pizza rolls with tuna",
+   "description": "Pizzateig, Edamer, Thunfisch, Kräuterbutter",
+   "contains": [
+    "milk",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizzabrötchen Thunfisch | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Kalziumchlorid; FISCH=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizzabrötchen Käse",
+   "name_en": "Pizza rolls with cheese",
+   "description": "Pizzateig, Edamer, Kräuterbutter",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizzabrötchen Käse | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Kalziumchlorid; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Pizzabrötchen Pollo",
+   "name_en": "Pizza rolls with chicken",
+   "description": "Pizzateig, Edamer, Hähnchen frittiert, Barbequesauce",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Pizzabrötchen Pollo | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Stabilisator: Kalziumchlorid, Verdickungsmittel: Xanthan; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; SOJA=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Italian Dip",
+   "name_en": "Italian dip",
+   "description": "",
+   "contains": [
+    "egg",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Italian Dip | ZUSATZSTOFFE=Emulgator: Polysorbat, Verdickugnsmittel: Xanthan; VEGETARISCH=x; EIER=x; SENF=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Tartufo Dip",
+   "name_en": "Truffle dip",
+   "description": "",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Tartufo Dip | ZUSATZSTOFFE=Verdickungsmittel: Xanthan; VEGETARISCH=x; SENF=x"
+  },
+  {
+   "category": "PIZZA",
+   "name": "Rosso Delizioso",
+   "name_en": "Rosso delizioso (red dip)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Rosso Delizioso | ZUSATZSTOFFE=Verdickungsmittel: Xanthan, Guarkernmehl; VEGAN=x"
+  },
+  {
+   "category": "SALAT",
+   "name": "Insalata Avocado e Gamberetti",
+   "name_en": "Salad with avocado and prawns",
+   "description": "Salatmix, Gurken Radieschenmix, Hausdressing, Avocado, Garnelen, Kirschtomaten",
+   "contains": [
+    "crustacean",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Insalata Avocado e Gamberetti | ZUSATZSTOFFE=Stabilisator: Triphosphat, Verdickungsmittel: Xanthan; KREBSTIERE=x; SENF=x"
+  },
+  {
+   "category": "SALAT",
+   "name": "Insalat Caesare",
+   "name_en": "Caesar salad",
+   "description": "Romanasalat, Caesardressing, Croutons, Ital. Hartkäse, Hähnchen, Pfeffer",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish",
+    "mustard"
+   ],
+   "may_contain": [
+    "sesame"
+   ],
+   "other": [],
+   "raw": "Insalat Caesare | ZUSATZSTOFFE=Verdickungsmittel: Xanthan, Trennmittel: Kaliumferrocyanid; FISCH=x; GLUTEN=Weizen, Roggen, Gerste; LACTOSE=x; MILCHEIWEIS=x; SENF=x; SESAM=Spuren; SOJA=x"
+  },
+  {
+   "category": "SALAT",
+   "name": "Insalat Pollo Italiana",
+   "name_en": "Italian chicken salad",
+   "description": "Salatmix, Quinoa/ Pomgranate, Hähnchen, getrocknete Kirschtomaten, Zucchini, Mini Mozzarella di Buffala Kugeln, Zitronenvinaigrette",
+   "contains": [
+    "milk",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Insalat Pollo Italiana | ZUSATZSTOFFE=Verdickungsmittel: Xanthan, Trennmittel: Kaliumferrocyanid, Säureregulator: Milchsäure; LACTOSE=x; MILCHEIWEIS=x; SENF=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "SALAT",
+   "name": "Insalata Campagnola",
+   "name_en": "Country-style salad",
+   "description": "Salatmix, Apfel, Hausdressing, Rote Bete, Ziegenkäse, Butter, Karamellisierte Walnuss, Honig",
+   "contains": [
+    "milk",
+    "tree_nut",
+    "gluten",
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Insalata Campagnola | ZUSATZSTOFFE=Verdickungsmittel: Xanthan, enthält Sulfite; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; SCHALEN- FRÜCHTE=Walnuss; SENF=x; SULFITE=x"
+  },
+  {
+   "category": "SALAT",
+   "name": "Insalata Mista",
+   "name_en": "Mixed salad",
+   "description": "Salatmix, Gurken Radieschen Mix, Hausdressing, Kirschtomaten",
+   "contains": [
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Insalata Mista | ZUSATZSTOFFE=Verdickungsmittel: Xanthan; VEGAN=x; SENF=x"
+  },
+  {
+   "category": "SALAT",
+   "name": "Insalata Manzo e Ceci",
+   "name_en": "Salad with beef and chickpeas",
+   "description": "Salatmix, Rindfleisch-streifen, getrocknete Kirschtomaten, Kirschtomaten, Kichererbsen, Ital. Hartkäse, Hausdressing",
+   "contains": [
+    "milk",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Insalata Manzo e Ceci | ZUSATZSTOFFE=Säureregulator: Milchsäure, Verdickungsmittel: Xanthan, Trennmittel: Kaliumferrocyanid; MILCHEIWEIS=x; SENF=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "SALAT",
+   "name": "Insalata Quinoa e Avocado",
+   "name_en": "Salad with quinoa and avocado",
+   "description": "Salatmix, Hausdressing, Avocado, Quinoa/ Pomgranate, Rote Beete, Limette, Olivenöl, Pfeffer, Kirschtomaten",
+   "contains": [
+    "mustard",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Insalata Quinoa e Avocado | ZUSATZSTOFFE=Verdickungsmittel: Xanthan, Trennmittel: Kaliumferrocyanid; VEGAN=x; SENF=x; SULFITE=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "SALAT",
+   "name": "Insalata Tonno e Limone",
+   "name_en": "Salad with tuna and lemon",
+   "description": "Salatmix, Kirschtomaten, Kichererbsen, Thunfisch, Rote Zwieblen, Ei, Zitronenvinaigrette",
+   "contains": [
+    "egg",
+    "fish",
+    "mustard"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "Insalata Tonno e Limone | ZUSATZSTOFFE=Verdickungsmittel: Xanthan; VEGETARISCH=x; EIER=x; FISCH=x; SENF=x; KNOBLAUCH=x"
+  },
+  {
+   "category": "Dessert",
+   "name": "Crema al Mascarpone con Frutta",
+   "name_en": "Mascarpone cream with fruit",
+   "description": "Crema, Erdbeeren, Apfel Ragout, Kakao",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "lupin",
+    "sulfite"
+   ],
+   "other": [],
+   "raw": "Crema al Mascarpone con Frutta | ZUSATZSTOFFE=Trennmittel: Calciumcarbonat, Calciumphosphat, Säuerungsmittel: Zitronensäure, Stabilisator: Carageen, Säureregulator: Milchsäure, Verdickungsmittel: Xanthan, Stabilisator: Aluminiumsulfat, Konservierungsstoff: Kaliumsorbat, modifizierte Stärke; VEGETARISCH=x; EIER=x; ERDNÜSSE=Spuren; GLUTEN=Spuren; LACTOSE=x; MILCHEIWEIS=x; LUPINE=Spuren; SCHALEN- FRÜCHTE=Spuren; SOJA=Spuren; SULFITE=Spuren"
+  },
+  {
+   "category": "Dessert",
+   "name": "Panna Cotta",
+   "name_en": "Panna cotta",
+   "description": "Panna cotta, Erdbeersauce, Erdbeeren, Puderzucker",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Panna Cotta | ZUSATZSTOFFE=Verdickungsmittel: Carrageen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "Dessert",
+   "name": "Piccolo Tiramisu",
+   "name_en": "Small tiramisu",
+   "description": "Tiramisu, Erdbeere, Kakaopulver",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "soy",
+    "lupin"
+   ],
+   "other": [
+    "alcohol"
+   ],
+   "raw": "Piccolo Tiramisu | ZUSATZSTOFFE=Stabilisator: Carrageen, Säuerungsmittel: Zitronensäure,Säureregulator: Milchsäure, Verdickungsmittel: Xanthan, Stabilisator: Aluminiumsulfat, Konservierungsstoff: Kaliumsorbat, Schwefeldioxid, Farbstoff: Zuckerkulör, Trennmittel: Calciumphosphat,Calciumcarbonat, enthält Koffei, enthält Alkohol; VEGETARISCH=x; EIER=x; ERDNÜSSE=Spuren; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; LUPINE=Spuren; SCHALEN- FRÜCHTE=Spuren; SOJA=Spuren; SULFITE=x; ALKOHOL=x"
+  },
+  {
+   "category": "Dessert",
+   "name": "Piccolo Tiramisu al Pistacchio",
+   "name_en": "Small pistachio tiramisu",
+   "description": "Crema, Pistaziencreme, Gehackte Pistazien",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "soy"
+   ],
+   "may_contain": [
+    "peanut",
+    "gluten",
+    "lupin",
+    "sulfite"
+   ],
+   "other": [],
+   "raw": "Piccolo Tiramisu al Pistacchio | ZUSATZSTOFFE=Säuerungsmittel: Zitronensäure, Stabilisator: Carageen, Säureregulator: Milchsäure, Verdickungsmittel: Xanthan, Stabilisator: Aluminiumsulfat, Konservierungsstoff: Kaliumsorbat, Trennmittel: Calciumphosphat; Emulgator: Sojalecithin; Farbstoffe: Curcumin, Chlorophyll crupic; VEGETARISCH=x; EIER=x; ERDNÜSSE=Spuren; GLUTEN=Spuren; LACTOSE=x; MILCHEIWEIS=x; LUPINE=Spuren; SCHALEN- FRÜCHTE=Pistazie; SOJA=x; SULFITE=Spuren"
+  },
+  {
+   "category": "Dessert",
+   "name": "Piccolo Crema al Mascarpone con Frutta",
+   "name_en": "Small mascarpone cream with fruit",
+   "description": "Crema, Erdbeeren, Apfel Ragout, Kakao",
+   "contains": [
+    "milk",
+    "egg"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "soy",
+    "gluten",
+    "lupin",
+    "sulfite"
+   ],
+   "other": [],
+   "raw": "Piccolo Crema al Mascarpone con Frutta | ZUSATZSTOFFE=Trennmittel: Calciumcarbonat, Calciumphosphat, Säuerungsmittel: Zitronensäure, Stabilisator: Carageen, Säureregulator: Milchsäure, Verdickungsmittel: Xanthan, Stabilisator: Aluminiumsulfat, Konservierungsstoff: Kaliumsorbat, modifizierte Stärke; VEGETARISCH=x; EIER=x; ERDNÜSSE=Spuren; GLUTEN=Spuren; LACTOSE=x; MILCHEIWEIS=x; LUPINE=Spuren; SCHALEN- FRÜCHTE=Spuren; SOJA=Spuren; SULFITE=Spuren"
+  },
+  {
+   "category": "Dessert",
+   "name": "Piccolo Panna Cotta",
+   "name_en": "Small panna cotta",
+   "description": "Panna Cotta, Erdbeersauce",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Piccolo Panna Cotta | ZUSATZSTOFFE=Verdickungsmittel: Carrageen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "Dessert",
+   "name": "Souffle al Cioccolato",
+   "name_en": "Chocolate soufflé",
+   "description": "Schokoladensouffle, Exoticsorbet, Schokoraspel, Minze, Puderzucker",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Souffle al Cioccolato | ZUSATZSTOFFE=Emulgator: Sojalecithin, Sonnenblumen Lecithin; VEGETARISCH=x; EIER=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; SOJA=x"
+  },
+  {
+   "category": "Dessert",
+   "name": "Spaghetti Eis - Erdbeersauce",
+   "name_en": "Spaghetti ice cream with strawberry sauce",
+   "description": "Spaghetti Eis, Erdbeersauce, Schokoraspel",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Spaghetti Eis - Erdbeersauce | ZUSATZSTOFFE=Emulgator: Mono- und Diglyceride von Speisefettsäuren, Sonnenblumen Lecithin; Verdickungsmittel: Johannisbrotkernmehl, Guarkernmehl; VEGETARISCH=x; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "Dessert",
+   "name": "Tiramisu",
+   "name_en": "Tiramisu",
+   "description": "Tiramisu, Erdbeere, Kakaopulver, Minze",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "soy",
+    "lupin"
+   ],
+   "other": [
+    "alcohol"
+   ],
+   "raw": "Tiramisu | ZUSATZSTOFFE=Stabilisator: Carrageen, Säuerungsmittel: Zitronensäure,Säureregulator: Milchsäure, Verdickungsmittel: Xanthan, Stabilisator: Aluminiumsulfat, Konservierungsstoff: Kaliumsorbat, Schwefeldioxid, Farbstoff: Zuckerkulör, Trennmittel: Calciumphosphat,Calciumcarbonat, enthält Koffei, enthält Alkohol,; VEGETARISCH=x; EIER=x; ERDNÜSSE=Spuren; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; LUPINE=Spuren; SCHALEN- FRÜCHTE=Spuren; SOJA=Spuren; SULFITE=x; ALKOHOL=x"
+  },
+  {
+   "category": "Dessert",
+   "name": "Profiteroles alla Nocciola",
+   "name_en": "Hazelnut profiteroles",
+   "description": "Profiteroles alla Nocciola, Kakaopulver, Minze",
+   "contains": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "soy",
+    "sesame",
+    "celery",
+    "mustard",
+    "lupin"
+   ],
+   "other": [],
+   "raw": "Profiteroles alla Nocciola | ZUSATZSTOFFE=Verdickungsmittel: Carrageen, Guarkernmehl; Farbstoff: Annatto, Riboflavin; Backtriebmittel: Ammoniumcarbonate, Trennmittel: Calciumcarbonat; EIER=x; ERDNÜSSE=Spuren; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; LUPINE=Spuren; SCHALEN- FRÜCHTE=Haselnuss; SELLERIE=Spuren; SENF=Spuren; SESAM=Spuren; SOJA=Spuren"
+  },
+  {
+   "category": "Dessert",
+   "name": "Eis Lemon Sorbet",
+   "name_en": "Lemon sorbet",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Eis Lemon Sorbet | ZUSATZSTOFFE=Säuerungsmittel: Zitronensäure, Apfelpektin, Verdickungsmittel: Guarkernmehl, Johannisbrotkernmehl; VEGAN=x"
+  },
+  {
+   "category": "Dessert",
+   "name": "Eis Bacio",
+   "name_en": "Bacio ice cream (chocolate hazelnut)",
+   "description": "",
+   "contains": [
+    "milk",
+    "tree_nut"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Eis Bacio | ZUSATZSTOFFE=Verdickungsmittel: Guarkernmehl, Johannisbrotkernmehl, Emulgator: Sonnenblumenlecithin; VEGETARISCH=x; LACTOSE=x; MILCHEIWEIS=x; SCHALEN- FRÜCHTE=Haselnüsse"
+  },
+  {
+   "category": "Dessert",
+   "name": "Eis Panna Cotta Fragola",
+   "name_en": "Panna cotta strawberry ice cream",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Eis Panna Cotta Fragola | ZUSATZSTOFFE=Säuerungsmittel: Zitronensäure, Verdickungsmittel: Guarkernmehl, Johannisbrotkernmehl; VEGETARISCH=x; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "KINDERKARTE",
+   "name": "Kinderpasta mit Butter",
+   "name_en": "Kids' pasta with butter",
+   "description": "Pasta, Butter",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Kinderpasta mit Butter | VEGETARISCH=x; EIER=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "KINDERKARTE",
+   "name": "Kinderpasta mit Tomatensauce",
+   "name_en": "Kids' pasta with tomato sauce",
+   "description": "Pasta, Butter, Tomatensauce",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Kinderpasta mit Tomatensauce | VEGETARISCH=x; EIER=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "KINDERKARTE",
+   "name": "Kinderpasta mit Ragu",
+   "name_en": "Kids' pasta with ragù",
+   "description": "Pasta, Ragu",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "celery"
+   ],
+   "may_contain": [],
+   "other": [
+    "alcohol"
+   ],
+   "raw": "Kinderpasta mit Ragu | ZUSATZSTOFFE=enthält Alkohol; EIER=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; SELLERIE=x; ALKOHOL=x"
+  },
+  {
+   "category": "KINDERKARTE",
+   "name": "Gnocchi Prosciutto e Panna",
+   "name_en": "Gnocchi with ham and cream",
+   "description": "Schinken, Sahnesauce, Zwiebeln, Ital. Hartkäse, Gnocchi",
+   "contains": [
+    "milk",
+    "egg",
+    "gluten",
+    "sulfite"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Gnocchi Prosciutto e Panna | ZUSATZSTOFFE=Stabilisator: Diphosphate, Antioxidationsmittel: Natriumascorbat, Ascorbylpalmitat, Konservierungsstoffe: Natriumnitrit, Emulgatoren: Mono- und Diglyceride von Speisefettsäuren, mit Phosphat, Nitripökelsalz, Verdickungsmittel: Carrageen, Säureregulator: Zitronensäure, geschwefelt; EIER=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x; SULFITE=x"
+  },
+  {
+   "category": "KINDERKARTE",
+   "name": "Pizza Alfonso",
+   "name_en": "Kids' pizza Alfonso",
+   "description": "Pizzateig, Pizzasauce, Mozzarellawürfel, Kirschtomaten, Basilikum",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Alfonso | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Säureregulator: Zitronensäure; VEGETARISCH=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "KINDERKARTE",
+   "name": "Pizza Maria Salami",
+   "name_en": "Kids' pizza Maria with salami",
+   "description": "Pizzateig, Pizzasauce, Mozzarellawürfel, Salami",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Maria Salami | ZUSATZSTOFFE=Antioxidationsmittel: Natrium-L-Ascorbat, Konservierungsstoffe: Natriumnitrit, Kaliumsorbat, mit Nitripökelsalz Trennmittel: Kaliumferrocyanid; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "KINDERKARTE",
+   "name": "Pizza Maria Schinken",
+   "name_en": "Kids' pizza Maria with ham",
+   "description": "Pizzateig, Pizzasauce, Mozzarellawürfel, Schinken",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Maria Schinken | ZUSATZSTOFFE=Stabilisator: Diphosphate, Antioxidationsmittel: Natriumascorbat, Konservierungsstoffe: Natriumnitrit, mit Phosphat, Nitripökelsalz Trennmittel: Kaliumferrocyanid, Säureregulator: Zitronensäure; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "KINDERKARTE",
+   "name": "Pizza Maria Funghi",
+   "name_en": "Kids' pizza Maria with mushrooms",
+   "description": "Pizzateig, Pizzasauce, Mozzarellawürfel, Egerlinge",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pizza Maria Funghi | ZUSATZSTOFFE=Trennmittel: Kaliumferrocyanid, Säureregulator: Zitronensäure; VEGETARISCH=x; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Artischocken",
+   "name_en": "Artichokes",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Artischocken | ZUSATZSTOFFE=Säureregulator: Zitronensäure, Milchsäure"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Pilze",
+   "name_en": "Mushrooms",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Pilze | "
+  },
+  {
+   "category": "TOPPING",
+   "name": "gegrilltes Gemüse",
+   "name_en": "Grilled vegetables",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "gegrilltes Gemüse | "
+  },
+  {
+   "category": "TOPPING",
+   "name": "Kapern",
+   "name_en": "Capers",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Kapern | "
+  },
+  {
+   "category": "TOPPING",
+   "name": "Oliven",
+   "name_en": "Olives",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Oliven | "
+  },
+  {
+   "category": "TOPPING",
+   "name": "Peperoni",
+   "name_en": "Hot peppers",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Peperoni | ZUSATZSTOFFE=Säuerungsmittel: Zitronensäure , Festigungsmittel: Calciumchlorid"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Rucola",
+   "name_en": "Rocket",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Rucola | "
+  },
+  {
+   "category": "TOPPING",
+   "name": "Hähnchen",
+   "name_en": "Chicken",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Hähnchen | "
+  },
+  {
+   "category": "TOPPING",
+   "name": "Hähnchen frittiert",
+   "name_en": "Fried chicken",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Hähnchen frittiert | "
+  },
+  {
+   "category": "TOPPING",
+   "name": "Prosciutto Crudo",
+   "name_en": "Cured ham",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Prosciutto Crudo | ZUSATZSTOFFE=Konservierungsstoff: Kaliumnitrat, Nitritpökelsalz"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Nduja",
+   "name_en": "Nduja (spicy spreadable sausage)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Nduja | "
+  },
+  {
+   "category": "TOPPING",
+   "name": "Rindfleisch",
+   "name_en": "Beef",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Rindfleisch | LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Salami",
+   "name_en": "Salami",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Salami | ZUSATZSTOFFE=Antioxidationsmittel: Natrium-L-Ascorbat, Konservierungsstoffe: Natriumnitrit, Kaliumsorbat, mit Nitripökelsalz"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Peperoni-Salami",
+   "name_en": "Pepperoni salami",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Peperoni-Salami | ZUSATZSTOFFE=Antioxidationsmittel: Natrium-L-Ascorbat, Ascorbinsäure, Farbstoff: echtes Karmin, Konservierungsmittel: Natriumnitrit, Kaliumsorbat, Nitritpökelsalz"
+  },
+  {
+   "category": "TOPPING",
+   "name": "gekochter Schinken",
+   "name_en": "Cooked ham",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "gekochter Schinken | ZUSATZSTOFFE=Stabilisator: Diphosphate, Antioxidationsmittel: Natriumascorbat, Konservierungsstoffe: Natriumnitrit, Mit Phosphat, Nitripökelsalz"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Garnelen",
+   "name_en": "Prawns",
+   "description": "",
+   "contains": [
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Garnelen | ZUSATZSTOFFE=Stabilisator: Triphosphat; KREBSTIERE=x"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Sardellen",
+   "name_en": "Anchovies",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Sardellen | FISCH=x"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Shrimps",
+   "name_en": "Shrimps",
+   "description": "",
+   "contains": [
+    "crustacean"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Shrimps | ZUSATZSTOFFE=Stabilisator: Triphosphat , Polyphosphat; KREBSTIERE=x"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Thunfisch",
+   "name_en": "Tuna",
+   "description": "",
+   "contains": [
+    "fish"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Thunfisch | FISCH=x"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Burrata",
+   "name_en": "Burrata",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Burrata | ZUSATZSTOFFE=Konservierungsmittel: Kaliumsorbat, Säureregulator:Milchsäure; VEGETARISCH=tierisches Lab; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Gorgonzola",
+   "name_en": "Gorgonzola",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Gorgonzola | VEGETARISCH=tierisches Lab; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Edamer",
+   "name_en": "Edam cheese",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Edamer | ZUSATZSTOFFE=Stabilisator: Kalziumchlorid; VEGETARISCH=mikrobielles Lab; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Mozzarella",
+   "name_en": "Mozzarella",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Mozzarella | ZUSATZSTOFFE=Säureregulator: Zitronensäure; VEGETARISCH=mikrobielles Lab; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Ziegenkäse",
+   "name_en": "Goat's cheese",
+   "description": "",
+   "contains": [
+    "milk",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "Ziegenkäse | VEGETARISCH=tierisches Lab; GLUTEN=Weizen; LACTOSE=x; MILCHEIWEIS=x"
+  },
+  {
+   "category": "TOPPING",
+   "name": "Ananas",
+   "name_en": "Pineapple",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "Ananas | "
+  },
+  {
+   "category": "TOPPING",
+   "name": "vegane Streifen auf Weizen-, Pilz und und Erbsenproteinbasis",
+   "name_en": "Vegan strips based on wheat, mushroom and pea protein",
+   "description": "",
+   "contains": [
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "garlic"
+   ],
+   "raw": "vegane Streifen auf Weizen-, Pilz und und Erbsenproteinbasis | ZUSATZSTOFFE=Verdickungsmittel: Guarkernmehl; GLUTEN=Weizen; KNOBLAUCH=x"
+  }
+ ]
+}

@@ -1,0 +1,2542 @@
+{
+ "chain": "MOS Burger (モスバーガー)",
+ "country": "JP",
+ "language": "ja",
+ "cuisine": "Burgers / fast food",
+ "source_url": "https://www.mos.jp/menu/pdf/allergy.pdf",
+ "source_format": "pdf",
+ "fetched_at": "2026-12-10",
+ "document_date": "更新日 2026年11月11日",
+ "covered": [
+  "milk",
+  "egg",
+  "peanut",
+  "tree_nut",
+  "soy",
+  "gluten",
+  "fish",
+  "crustacean",
+  "mollusc",
+  "sesame",
+  "buckwheat"
+ ],
+ "legend": "PDF linked from https://www.mos.jp/menu/ (モスバーガー商品 アレルギー情報). 29 columns: 特定原材料（8品目）+ 特定原材料に準ずるもの（20品目）+ 魚介類; every cell is filled. Legend as printed: '●：原材料に使用しているもの', '△：店舗で揚げ油を共有しているもの', '▽：店舗で調理器具を共有しているもの', '◇：工場の製造設備を共有しているもの', '－：原材料に使用していないもの（※偶然に工場や店舗で混入する場合がありますのでご注意ください）'. Mapping: ● -> contains; △ / ▽ / ◇ (alone or combined, e.g. '△◇') -> may_contain (shared frying oil / shared utensils / shared factory equipment; the exact symbols are in raw). '魚介類' (printed note: used when fish sauce / seafood extract of unidentifiable species is an ingredient) has no id of ours -> other 'seafood (unspecified)'. Names are printed as 'Japanese／English'; name = Japanese part, name_en = the English part printed in the PDF (own gloss for the 10 rows printed without English). ※ notes printed in the name cell are kept in raw. The ドリンク section and the MOS Cafe pages (a different 8-column table) were left out; rows repeated with identical cells were kept once. Non-id columns marked with a shared-equipment symbol appear in other as '<gloss> (may contain)'.",
+ "column_names": {
+  "卵": "egg",
+  "乳": "milk",
+  "小麦": "gluten",
+  "えび": "crustacean",
+  "かに": "crustacean",
+  "そば": "buckwheat",
+  "落花生": "peanut",
+  "くるみ": "tree_nut",
+  "アーモンド": "tree_nut",
+  "あわび": "mollusc",
+  "いか": "mollusc",
+  "いくら": "fish",
+  "オレンジ": "other:orange",
+  "カシューナッツ": "tree_nut",
+  "キウイフルーツ": "other:kiwi",
+  "牛肉": "other:beef",
+  "ごま": "sesame",
+  "さけ": "fish",
+  "さば": "fish",
+  "大豆": "soy",
+  "鶏肉": "other:chicken",
+  "バナナ": "other:banana",
+  "豚肉": "other:pork",
+  "マカダミアナッツ": "tree_nut",
+  "もも": "other:peach",
+  "やまいも": "other:yam",
+  "りんご": "other:apple",
+  "ゼラチン": "other:gelatin",
+  "魚介類": "other:seafood (unspecified)"
+ },
+ "items": [
+  {
+   "category": "【とびきりバーガー／Tobikiri Hamburger】",
+   "name": "とびきりチーズ ～北海道チーズ～",
+   "name_en": "Tobikiri Cheese Burger～Hokkaido Cheese～",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin"
+   ],
+   "raw": "とびきりチーズ ～北海道チーズ～ ※原料として配合しているチーズのうち、北海道産チーズは95％です。 ／ Tobikiri Cheese Burger～Hokkaido Cheese～ | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=●"
+  },
+  {
+   "category": "【とびきりバーガー／Tobikiri Hamburger】",
+   "name": "ダブルとびきりチーズ ～北海道チーズ～",
+   "name_en": "Tobikiri Cheese Burger Double Patty 〜Hokkaido Cheese〜",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin"
+   ],
+   "raw": "ダブルとびきりチーズ ～北海道チーズ～ ※原料として配合しているチーズのうち、北海道産チーズは95％です。 ／ Tobikiri Cheese Burger Double Patty 〜Hokkaido Cheese〜 | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=●"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "冬の白いモスバーガー",
+   "name_en": "Winter White MOS Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "crustacean",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "冬の白いモスバーガー／Winter White MOS Burger | 卵=●; 乳=●; 小麦=●; えび=◇; かに=◇; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ダブル冬の白いモスバーガー",
+   "name_en": "Winter White MOS Burger Double Patty",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "crustacean",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "ダブル冬の白いモスバーガー／Winter White MOS Burger Double Patty | 卵=●; 乳=●; 小麦=●; えび=◇; かに=◇; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "モスの匠味 黒毛和牛ダブルバーガー ～大葉の香味ソース ゆず皮添え～",
+   "name_en": "Japanese Black Beef Burger Double Patty 〜Herbal Shiso Sauce with Yuzu Peel〜",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "tree_nut"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "モスの匠味 黒毛和牛ダブルバーガー ～大葉の香味ソース ゆず皮添え～ ／Japanese Black Beef Burger Double Patty 〜Herbal Shiso Sauce with Yuzu Peel〜 | 卵=●; 乳=●; 小麦=●; くるみ=◇; 牛肉=●; 大豆=●; 鶏肉=▽; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "モスバーガー",
+   "name_en": "MOS Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "モスバーガー／MOS Burger | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "テリヤキバーガー",
+   "name_en": "Teriyaki Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "テリヤキバーガー／Teriyaki Burger | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=▽; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "テリヤキチキンバーガー",
+   "name_en": "Teriyaki Chicken Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "テリヤキチキンバーガー／Teriyaki Chicken Burger | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=▽; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=▽; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "モスチーズバーガー",
+   "name_en": "MOS Cheese Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "モスチーズバーガー／MOS Cheese Burger | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "モス野菜バーガー",
+   "name_en": "MOS Yasai Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "モス野菜バーガー／MOS Yasai Burger | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=▽; 豚肉=▽; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "海老カツバーガー",
+   "name_en": "Shrimp Cutlet Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "orange (may contain)",
+    "beef (may contain)",
+    "chicken (may contain)",
+    "banana (may contain)",
+    "pork (may contain)",
+    "peach (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "海老カツバーガー／Shrimp Cutlet Burger | 卵=●; 乳=●; 小麦=●; えび=●; かに=△; 落花生=◇; くるみ=◇; アーモンド=◇; いか=△◇; オレンジ=◇; カシューナッツ=◇; 牛肉=△◇; ごま=◇; さけ=◇; さば=△◇; 大豆=●; 鶏肉=△◇; バナナ=◇; 豚肉=△◇; もも=◇; りんご=●; ゼラチン=△◇"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ロースカツバーガー",
+   "name_en": "Pork Cutlet Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "ロースカツバーガー／Pork Cutlet Burger | 卵=●; 乳=●; 小麦=●; えび=△; かに=△; 落花生=◇; くるみ=◇; いか=△; 牛肉=△; ごま=◇; さば=△; 大豆=●; 鶏肉=△; 豚肉=●; りんご=●; ゼラチン=△"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "フィッシュバーガー",
+   "name_en": "Fish Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "フィッシュバーガー／Fish Burger | 卵=●; 乳=●; 小麦=●; えび=△; かに=△; 落花生=◇; くるみ=◇; いか=△; 牛肉=△; ごま=◇; さば=△; 大豆=●; 鶏肉=△; 豚肉=△; りんご=●; ゼラチン=△"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "チキンバーガー",
+   "name_en": "Chicken Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "チキンバーガー／Chicken Burger | 卵=●; 乳=●; 小麦=●; えび=△; かに=△; 落花生=◇; くるみ=◇; いか=△; 牛肉=△; ごま=◇; さば=△; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=△"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ハンバーガー",
+   "name_en": "Hamburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "ハンバーガー／Hamburger | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=▽; 豚肉=▽; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "チーズバーガー",
+   "name_en": "Cheeseburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "チーズバーガー／Cheeseburger | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=▽; 豚肉=▽; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ダブルモスバーガー",
+   "name_en": "MOS Burger Double Patty",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "ダブルモスバーガー／MOS Burger Double Patty | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ダブルモスチーズバーガー",
+   "name_en": "MOS Cheese Burger Double Patty",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "ダブルモスチーズバーガー／MOS Cheese Burger Double Patty | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ダブルテリヤキバーガー",
+   "name_en": "Teriyaki Burger Double Patty",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "ダブルテリヤキバーガー／Teriyaki Burger Double Patty | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=▽; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ダブルモス野菜バーガー",
+   "name_en": "MOS Yasai Burger Double Patty",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "ダブルモス野菜バーガー／MOS Yasai Burger Double Patty | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=▽; 豚肉=▽; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ダブルハンバーガー",
+   "name_en": "Hamburger Double Patty",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "ダブルハンバーガー／Hamburger Double Patty | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=▽; 豚肉=▽; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ダブルチーズバーガー",
+   "name_en": "Cheeseburger Double Patty",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "ダブルチーズバーガー／Cheeseburger Double Patty | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=▽; 豚肉=▽; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "スパイシーモスバーガー",
+   "name_en": "Spicy MOS Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "スパイシーモスバーガー／Spicy MOS Burger | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "スパイシーモスチーズバーガー",
+   "name_en": "Spicy MOS Cheese Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "スパイシーモスチーズバーガー／Spicy MOS Cheese Burger | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "スパイシーダブルモスバーガー",
+   "name_en": "Spicy MOS Burger Double Patty",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "スパイシーダブルモスバーガー／Spicy MOS Burger Double Patty | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "スパイシーダブルモスチーズバーガー",
+   "name_en": "Spicy MOS Cheese Burger Double Patty",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "スパイシーダブルモスチーズバーガー／Spicy MOS Cheese Burger Double Patty | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "米粉入りバンズのアボカドバジルバーガー",
+   "name_en": "Avocado Basil Burger with Rice Flour Buns",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "orange (may contain)",
+    "beef (may contain)",
+    "chicken (may contain)",
+    "banana (may contain)",
+    "pork (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)",
+    "seafood (unspecified) (may contain)"
+   ],
+   "raw": "米粉入りバンズのアボカドバジルバーガー ／Avocado Basil Burger with Rice Flour Buns | 卵=▽◇; 乳=▽◇; 小麦=●; えび=◇; かに=◇; くるみ=◇; アーモンド=◇; いか=◇; オレンジ=◇; カシューナッツ=◇; 牛肉=▽◇; ごま=◇; さけ=◇; さば=◇; 大豆=●; 鶏肉=▽◇; バナナ=◇; 豚肉=▽◇; りんご=▽◇; ゼラチン=▽◇; 魚介類=◇"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "米粉入りバンズのアボカドバジルバーガー（ソース含まず）",
+   "name_en": "Avocado Basil Burger with Rice Flour Buns（No Sauce）",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "orange (may contain)",
+    "beef (may contain)",
+    "chicken (may contain)",
+    "banana (may contain)",
+    "pork (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)",
+    "seafood (unspecified) (may contain)"
+   ],
+   "raw": "米粉入りバンズのアボカドバジルバーガー（ソース含まず） ／Avocado Basil Burger with Rice Flour Buns（No Sauce） | 卵=▽◇; 乳=▽◇; 小麦=●; えび=◇; かに=◇; くるみ=◇; アーモンド=◇; いか=◇; オレンジ=◇; カシューナッツ=◇; 牛肉=▽◇; ごま=◇; さけ=◇; さば=◇; 大豆=●; 鶏肉=▽◇; バナナ=◇; 豚肉=▽◇; りんご=▽◇; ゼラチン=▽◇; 魚介類=◇"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "プラントベースタルタルソース(国産バジル）",
+   "name_en": "Add-on sauce",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "プラントベースタルタルソース(国産バジル）／Add-on sauce | 大豆=●"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "あとがけソース（プラントベースタルタルソース(国産バジル））",
+   "name_en": "Add-on sauce",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "あとがけソース（プラントベースタルタルソース(国産バジル）） ／Add-on sauce | 大豆=●"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "モスの菜摘モス野菜",
+   "name_en": "NATSUMI MOS Yasai Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "モスの菜摘モス野菜／NATSUMI MOS Yasai Burger | 卵=●; 乳=●; 小麦=●; 牛肉=●; 大豆=●; 鶏肉=▽; 豚肉=▽; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "モスの菜摘テリヤキチキン",
+   "name_en": "NATSUMI Teriyaki Chicken Burger",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "モスの菜摘テリヤキチキン／NATSUMI Teriyaki Chicken Burger | 卵=●; 乳=▽; 小麦=●; 牛肉=▽; 大豆=●; 鶏肉=●; 豚肉=▽; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "モスの菜摘フィッシュ",
+   "name_en": "NATSUMI Fish Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "モスの菜摘フィッシュ／NATSUMI Fish Burger | 卵=●; 乳=●; 小麦=●; えび=△; かに=△; いか=△; 牛肉=△; さば=△; 大豆=●; 鶏肉=△; 豚肉=△; りんご=●; ゼラチン=△"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "モスの菜摘海老カツ",
+   "name_en": "NATSUMI Shrimp Cutlet Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "crustacean"
+   ],
+   "may_contain": [
+    "tree_nut",
+    "fish",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "orange (may contain)",
+    "beef (may contain)",
+    "chicken (may contain)",
+    "banana (may contain)",
+    "pork (may contain)",
+    "peach (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "モスの菜摘海老カツ ／NATSUMI Shrimp Cutlet Burger | 卵=●; 乳=●; 小麦=●; えび=●; かに=△; アーモンド=◇; いか=△◇; オレンジ=◇; カシューナッツ=◇; 牛肉=△◇; ごま=◇; さけ=◇; さば=△◇; 大豆=●; 鶏肉=△◇; バナナ=◇; 豚肉=△◇; もも=◇; りんご=●; ゼラチン=△◇"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "モスの菜摘ロースカツ",
+   "name_en": "NATSUMI Pork Cutlet Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "モスの菜摘ロースカツ／NATSUMI Pork Cutlet Burger | 卵=●; 乳=●; 小麦=●; えび=△; かに=△; いか=△; 牛肉=△; さば=△; 大豆=●; 鶏肉=△; 豚肉=●; りんご=●; ゼラチン=△"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "モスの菜摘チキン",
+   "name_en": "NATSUMI Chicken Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "モスの菜摘チキン／NATSUMI Chicken Burger | 卵=●; 乳=●; 小麦=●; えび=△; かに=△; いか=△; 牛肉=△; さば=△; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=△"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "モスの菜摘ソイモス野菜",
+   "name_en": "NATSUMI Soy Patty MOS Yasai Burger",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "banana (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "seafood (unspecified) (may contain)"
+   ],
+   "raw": "モスの菜摘ソイモス野菜／NATSUMI Soy Patty MOS Yasai Burger | 卵=●; 乳=▽◇; 小麦=●; えび=◇; かに=◇; いか=◇; 牛肉=▽◇; ごま=◇; さば=◇; 大豆=●; 鶏肉=▽◇; バナナ=◇; 豚肉=▽◇; りんご=●; ゼラチン=▽◇; 魚介類=◇"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ソイモスバーガー",
+   "name_en": "Soy Patty MOS Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "banana (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)",
+    "seafood (unspecified) (may contain)"
+   ],
+   "raw": "ソイモスバーガー／Soy Patty MOS Burger | 卵=●; 乳=●; 小麦=●; えび=◇; かに=◇; 落花生=◇; くるみ=◇; いか=◇; 牛肉=●; ごま=◇; さば=◇; 大豆=●; 鶏肉=●; バナナ=◇; 豚肉=●; りんご=●; ゼラチン=▽◇; 魚介類=◇"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ソイスパイシーモスバーガー",
+   "name_en": "Soy Patty Spicy MOS Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "banana (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)",
+    "seafood (unspecified) (may contain)"
+   ],
+   "raw": "ソイスパイシーモスバーガー／Soy Patty Spicy MOS Burger | 卵=●; 乳=●; 小麦=●; えび=◇; かに=◇; 落花生=◇; くるみ=◇; いか=◇; 牛肉=●; ごま=◇; さば=◇; 大豆=●; 鶏肉=●; バナナ=◇; 豚肉=●; りんご=●; ゼラチン=▽◇; 魚介類=◇"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ソイモスチーズバーガー",
+   "name_en": "Soy Patty MOS Cheese Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "banana (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)",
+    "seafood (unspecified) (may contain)"
+   ],
+   "raw": "ソイモスチーズバーガー／Soy Patty MOS Cheese Burger | 卵=●; 乳=●; 小麦=●; えび=◇; かに=◇; 落花生=◇; くるみ=◇; いか=◇; 牛肉=●; ごま=◇; さば=◇; 大豆=●; 鶏肉=●; バナナ=◇; 豚肉=●; りんご=●; ゼラチン=▽◇; 魚介類=◇"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ソイスパイシーモスチーズバーガー",
+   "name_en": "Soy Patty Spicy MOS Cheese Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "banana (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)",
+    "seafood (unspecified) (may contain)"
+   ],
+   "raw": "ソイスパイシーモスチーズバーガー／Soy Patty Spicy MOS Cheese Burger | 卵=●; 乳=●; 小麦=●; えび=◇; かに=◇; 落花生=◇; くるみ=◇; いか=◇; 牛肉=●; ごま=◇; さば=◇; 大豆=●; 鶏肉=●; バナナ=◇; 豚肉=●; りんご=●; ゼラチン=▽◇; 魚介類=◇"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ソイテリヤキバーガー",
+   "name_en": "Soy Patty Teriyaki Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "banana (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)",
+    "seafood (unspecified) (may contain)"
+   ],
+   "raw": "ソイテリヤキバーガー／Soy Patty Teriyaki Burger | 卵=●; 乳=●; 小麦=●; えび=◇; かに=◇; 落花生=◇; くるみ=◇; いか=◇; 牛肉=●; ごま=◇; さば=◇; 大豆=●; 鶏肉=▽◇; バナナ=◇; 豚肉=●; りんご=●; ゼラチン=▽◇; 魚介類=◇"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ソイモス野菜バーガー",
+   "name_en": "Soy Patty MOS Yasai Burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "banana (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "seafood (unspecified) (may contain)"
+   ],
+   "raw": "ソイモス野菜バーガー／Soy Patty MOS Yasai Burger | 卵=●; 乳=●; 小麦=●; えび=◇; かに=◇; 落花生=◇; くるみ=◇; いか=◇; 牛肉=▽◇; ごま=◇; さば=◇; 大豆=●; 鶏肉=▽◇; バナナ=◇; 豚肉=▽◇; りんご=●; ゼラチン=▽◇; 魚介類=◇"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ソイハンバーガー",
+   "name_en": "Soy Patty Hamburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "banana (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "seafood (unspecified) (may contain)"
+   ],
+   "raw": "ソイハンバーガー／Soy Patty Hamburger | 卵=▽◇; 乳=●; 小麦=●; えび=◇; かに=◇; 落花生=◇; くるみ=◇; いか=◇; 牛肉=▽◇; ごま=◇; さば=◇; 大豆=●; 鶏肉=▽◇; バナナ=◇; 豚肉=▽◇; りんご=●; ゼラチン=▽◇; 魚介類=◇"
+  },
+  {
+   "category": "【ハンバーガー／Hamburger】",
+   "name": "ソイチーズバーガー",
+   "name_en": "Soy Patty Cheeseburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "banana (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "seafood (unspecified) (may contain)"
+   ],
+   "raw": "ソイチーズバーガー／Soy Patty Cheeseburger | 卵=▽◇; 乳=●; 小麦=●; えび=◇; かに=◇; 落花生=◇; くるみ=◇; いか=◇; 牛肉=▽◇; ごま=◇; さば=◇; 大豆=●; 鶏肉=▽◇; バナナ=◇; 豚肉=▽◇; りんご=●; ゼラチン=▽◇; 魚介類=◇"
+  },
+  {
+   "category": "【モスライスバーガー／MOS Rice Burger】",
+   "name": "モスライスバーガー 海鮮かきあげ（塩だれ）",
+   "name_en": "MOS Rice Burger Kaisen Kakiage",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef (may contain)",
+    "chicken",
+    "pork",
+    "gelatin"
+   ],
+   "raw": "モスライスバーガー 海鮮かきあげ（塩だれ） ／MOS Rice Burger Kaisen Kakiage | 卵=●; 乳=●; 小麦=●; えび=●; かに=△; いか=●; 牛肉=△; ごま=●; さば=●; 大豆=●; 鶏肉=●; 豚肉=●; ゼラチン=●"
+  },
+  {
+   "category": "【モスライスバーガー／MOS Rice Burger】",
+   "name": "モスライスバーガー焼肉",
+   "name_en": "MOS Rice Burger Yakiniku",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef"
+   ],
+   "raw": "モスライスバーガー焼肉／MOS Rice Burger Yakiniku | 小麦=●; 牛肉=●; 大豆=●"
+  },
+  {
+   "category": "【ホットドッグ ／Hot Dog】",
+   "name": "ホットドッグ",
+   "name_en": "Hot Dog",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "pork",
+    "apple"
+   ],
+   "raw": "ホットドッグ ／Hot Dog | 卵=◇; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; ごま=◇; 大豆=●; 豚肉=●; りんご=●"
+  },
+  {
+   "category": "【ホットドッグ ／Hot Dog】",
+   "name": "チリドッグ",
+   "name_en": "Chili Dog",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "チリドッグ／Chili Dog | 卵=◇; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●"
+  },
+  {
+   "category": "【ホットドッグ ／Hot Dog】",
+   "name": "スパイシーチリドッグ",
+   "name_en": "Spicy Chili Dog",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "スパイシーチリドッグ ／Spicy Chili Dog | 卵=◇; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●"
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "香る醤油のローストチキン ～鹿児島県産 若鶏～",
+   "name_en": "Soy-sauce roast chicken (Kagoshima chicken)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "fish",
+    "sesame"
+   ],
+   "other": [
+    "chicken",
+    "pork (may contain)",
+    "yam (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)",
+    "seafood (unspecified) (may contain)"
+   ],
+   "raw": "香る醤油のローストチキン ～鹿児島県産 若鶏～ | 卵=●; 乳=●; 小麦=●; ごま=◇; さば=◇; 大豆=●; 鶏肉=●; 豚肉=◇; やまいも=◇; りんご=◇; ゼラチン=◇; 魚介類=◇"
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "フレンチフライポテト",
+   "name_en": "French Fries",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "gluten",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "フレンチフライポテト／French Fries | 卵=△; 乳=△◇; 小麦=△◇; えび=△; かに=△; いか=△; 牛肉=△; さば=△; 大豆=●; 鶏肉=△; 豚肉=△; ゼラチン=△"
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "オニオンフライ",
+   "name_en": "Onion Rings",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "オニオンフライ／Onion Rings | 卵=△◇; 乳=△◇; 小麦=●; えび=△; かに=△; いか=△; 牛肉=△; さば=△; 大豆=●; 鶏肉=△; 豚肉=△; ゼラチン=△"
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "オニポテ",
+   "name_en": "Onion Potato",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "オニポテ／Onion Potato | 卵=△◇; 乳=△◇; 小麦=●; えび=△; かに=△; いか=△; 牛肉=△; さば=△; 大豆=●; 鶏肉=△; 豚肉=△; ゼラチン=△"
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "こだわりサラダ 和風ドレッシング<減塩タイプ>",
+   "name_en": "Mixed Salad Japanese Dressing 〈Reduced Salt〉",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken",
+    "pork"
+   ],
+   "raw": "こだわりサラダ 和風ドレッシング<減塩タイプ> ／Mixed Salad Japanese Dressing 〈Reduced Salt〉 | 小麦=●; ごま=●; 大豆=●; 鶏肉=●; 豚肉=●"
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "こだわりサラダ（ドレッシング含まず）",
+   "name_en": "Mixed Salad（No Dressing)",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "こだわりサラダ（ドレッシング含まず）／Mixed Salad（No Dressing) | "
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "和風ドレッシング<減塩タイプ>",
+   "name_en": "Low Salt Japanese Dressing",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken",
+    "pork"
+   ],
+   "raw": "和風ドレッシング<減塩タイプ>／Low Salt Japanese Dressing | 小麦=●; ごま=●; 大豆=●; 鶏肉=●; 豚肉=●"
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "チキンナゲット（５コ入り）",
+   "name_en": "Chicken Nuggets (5pcs)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "egg",
+    "crustacean",
+    "mollusc"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken",
+    "pork (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "チキンナゲット（５コ入り）／Chicken Nuggets (5pcs) | 卵=△◇; 乳=●; 小麦=●; えび=△; かに=△; いか=△; 牛肉=△; さば=●; 大豆=●; 鶏肉=●; 豚肉=△; ゼラチン=△"
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "モスチキン",
+   "name_en": "MOS Chicken",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken",
+    "pork (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "モスチキン／MOS Chicken | 卵=△◇; 乳=△◇; 小麦=●; えび=△; かに=△; いか=△; 牛肉=△; さば=△; 大豆=●; 鶏肉=●; 豚肉=△; ゼラチン=△"
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "冷凍モスチキン",
+   "name_en": "Frozen MOS Chicken",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg"
+   ],
+   "other": [
+    "chicken"
+   ],
+   "raw": "冷凍モスチキン／Frozen MOS Chicken | 卵=◇; 乳=◇; 小麦=●; 大豆=●; 鶏肉=●"
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "チリディップソース",
+   "name_en": "Chili Dip",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple"
+   ],
+   "raw": "チリディップソース／Chili Dip | 小麦=●; 牛肉=●; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●"
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "カップハラペーニョ",
+   "name_en": "Jalapeño Cup",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "カップハラペーニョ／Jalapeño Cup | "
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "バーベキューソース",
+   "name_en": "BBQ Sauce",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken",
+    "apple",
+    "gelatin"
+   ],
+   "raw": "バーベキューソース／BBQ Sauce | 大豆=●; 鶏肉=●; りんご=●; ゼラチン=●"
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "マスタードソース",
+   "name_en": "Mustard Sauce",
+   "description": "",
+   "contains": [
+    "egg",
+    "soy"
+   ],
+   "may_contain": [],
+   "other": [
+    "apple"
+   ],
+   "raw": "マスタードソース／ Mustard Sauce | 卵=●; 大豆=●; りんご=●"
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "バラエティパックＡ",
+   "name_en": "New Variety Pack A",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "バラエティパックＡ／New Variety Pack A | 卵=△◇; 乳=△◇; 小麦=●; えび=△; かに=△; いか=△; 牛肉=△; さば=△; 大豆=●; 鶏肉=△; 豚肉=△; ゼラチン=△"
+  },
+  {
+   "category": "【サイドメニュー／Side Menu】",
+   "name": "バラエティパックＢ （ソース含まず）",
+   "name_en": "New Variety Pack B（No Sauce）",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "egg",
+    "crustacean",
+    "mollusc"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken",
+    "pork (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "バラエティパックＢ （ソース含まず）／New Variety Pack B（No Sauce） | 卵=△◇; 乳=●; 小麦=●; えび=△; かに=△; いか=△; 牛肉=△; さば=●; 大豆=●; 鶏肉=●; 豚肉=△; ゼラチン=△"
+  },
+  {
+   "category": "【スープ／Soup】",
+   "name": "コーンスープ 北海道産コーン使用",
+   "name_en": "Corn Soup",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken"
+   ],
+   "raw": "コーンスープ 北海道産コーン使用／Corn Soup | 卵=●; 乳=●; 小麦=●; 大豆=●; 鶏肉=●"
+  },
+  {
+   "category": "【スープ／Soup】",
+   "name": "クラムチャウダー",
+   "name_en": "Clam Chowder",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [
+    "chicken",
+    "pork"
+   ],
+   "raw": "クラムチャウダー／Clam Chowder | 卵=●; 乳=●; 小麦=●; かに=◇; 大豆=●; 鶏肉=●; 豚肉=●"
+  },
+  {
+   "category": "【スープ／Soup】",
+   "name": "ブロッコリーと赤インゲン豆のトマトポタージュ",
+   "name_en": "Tomato Potage with Broccoli and Red Kidney Beans",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "chicken"
+   ],
+   "raw": "ブロッコリーと赤インゲン豆のトマトポタージュ ／Tomato Potage with Broccoli and Red Kidney Beans | 乳=●; 小麦=●; 大豆=●; 鶏肉=●"
+  },
+  {
+   "category": "【デザート／Dessert】",
+   "name": "アイスドルチェ カップ ショコラ風ムースケーキ",
+   "name_en": "Iced Dolce Chocolaty Mousse Cake Cup",
+   "description": "",
+   "contains": [
+    "soy"
+   ],
+   "may_contain": [
+    "gluten"
+   ],
+   "other": [],
+   "raw": "アイスドルチェ カップ ショコラ風ムースケーキ ／Iced Dolce Chocolaty Mousse Cake Cup | 小麦=◇; 大豆=●"
+  },
+  {
+   "category": "【デザート／Dessert】",
+   "name": "シングル ふんわりスフレパンケーキ＜メープルシロップ＞",
+   "name_en": "The Fluffy Soufflé Pancake Single〈Maple syrup〉",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "シングル ふんわりスフレパンケーキ＜メープルシロップ＞ ／The Fluffy Soufflé Pancake Single〈Maple syrup〉 | 卵=●; 乳=●; 小麦=●; 大豆=●"
+  },
+  {
+   "category": "【デザート／Dessert】",
+   "name": "シングル ふんわりスフレパンケーキ（メープルシロップ含まず）",
+   "name_en": "The Fluffy Soufflé Pancake Single(No Maple syrup)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "シングル ふんわりスフレパンケーキ（メープルシロップ含まず） ／The Fluffy Soufflé Pancake Single(No Maple syrup) | 卵=●; 乳=●; 小麦=●; 大豆=●"
+  },
+  {
+   "category": "【デザート／Dessert】",
+   "name": "メープルシロップ",
+   "name_en": "Maple syrup",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "メープルシロップ／Maple syrup | "
+  },
+  {
+   "category": "【デザート／Dessert】",
+   "name": "ダブル ふんわりスフレパンケーキ＜メープルシロップ＞",
+   "name_en": "The Fluffy Soufflé Pancake Double 〈Maple syrup〉",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ダブル ふんわりスフレパンケーキ＜メープルシロップ＞ ／The Fluffy Soufflé Pancake Double 〈Maple syrup〉 | 卵=●; 乳=●; 小麦=●; 大豆=●"
+  },
+  {
+   "category": "【デザート／Dessert】",
+   "name": "ダブル ふんわりスフレパンケーキ（メープルシロップ含まず）",
+   "name_en": "The Fluffy Soufflé Pancake Double （No Maple syrup）",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ダブル ふんわりスフレパンケーキ（メープルシロップ含まず） ／The Fluffy Soufflé Pancake Double （No Maple syrup） | 卵=●; 乳=●; 小麦=●; 大豆=●"
+  },
+  {
+   "category": "【デザート／Dessert】",
+   "name": "＜冷凍＞ふんわりスフレパンケーキ",
+   "name_en": "〈Frozen〉The Fluffy Soufflé Pancake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "＜冷凍＞ふんわりスフレパンケーキ／〈Frozen〉The Fluffy Soufflé Pancake | 卵=●; 乳=●; 小麦=●; 大豆=●"
+  },
+  {
+   "category": "【デザート／Dessert】",
+   "name": "バスクチーズケーキ",
+   "name_en": "Basque Cheesecake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "バスクチーズケーキ／Basque Cheesecake | 卵=●; 乳=●; 小麦=●; 大豆=●"
+  },
+  {
+   "category": "【デザート／Dessert】",
+   "name": "＜冷凍＞バスクチーズケーキ",
+   "name_en": "〈Frozen〉Basque Cheesecake",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "＜冷凍＞バスクチーズケーキ／〈Frozen〉Basque Cheesecake | 卵=●; 乳=●; 小麦=●; 大豆=●"
+  },
+  {
+   "category": "【デザート／Dessert】",
+   "name": "おしるこ（粒あん）",
+   "name_en": "Sweet Red-bean Soup (coarse red-bean paste)",
+   "description": "",
+   "contains": [],
+   "may_contain": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "other": [
+    "yam (may contain)",
+    "apple (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "おしるこ（粒あん）／Sweet Red-bean Soup (coarse red-bean paste) | 卵=◇; 乳=◇; 小麦=◇; ごま=◇; 大豆=◇; やまいも=◇; りんご=◇; ゼラチン=◇"
+  },
+  {
+   "category": "【低アレルゲンメニュー／Low Allergen Menu】",
+   "name": "ポークサンド<米粉>",
+   "name_en": "Pork Burger <Rice Flour>",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [
+    "pork",
+    "apple"
+   ],
+   "raw": "ポークサンド<米粉>／Pork Burger <Rice Flour> | 豚肉=●; りんご=●"
+  },
+  {
+   "category": "【低アレルゲンメニュー／Low Allergen Menu】",
+   "name": "ポークサンド<米粉>（ケチャップ含まず）",
+   "name_en": "Pork Burger <Rice Flour> （No ketchup）",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [
+    "pork"
+   ],
+   "raw": "ポークサンド<米粉>（ケチャップ含まず） ／Pork Burger <Rice Flour> （No ketchup） | 豚肉=●"
+  },
+  {
+   "category": "【低アレルゲンメニュー／Low Allergen Menu】",
+   "name": "トマトケチャップ減塩タイプ",
+   "name_en": "Low Salt Tomato Ketchup",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [
+    "apple"
+   ],
+   "raw": "トマトケチャップ減塩タイプ／Low Salt Tomato Ketchup | りんご=●"
+  },
+  {
+   "category": "【低アレルゲンメニュー／Low Allergen Menu】",
+   "name": "ポークロール<米粉>",
+   "name_en": "Pork Hot Dog <Rice Flour>",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [
+    "pork",
+    "apple"
+   ],
+   "raw": "ポークロール<米粉>／Pork Hot Dog <Rice Flour> | 豚肉=●; りんご=●"
+  },
+  {
+   "category": "【低アレルゲンメニュー／Low Allergen Menu】",
+   "name": "ポークロール<米粉>（ケチャップ含まず）",
+   "name_en": "Pork Hot Dog <Rice Flour>（No ketchup）",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [
+    "pork"
+   ],
+   "raw": "ポークロール<米粉>（ケチャップ含まず） ／ Pork Hot Dog <Rice Flour>（No ketchup） | 豚肉=●"
+  },
+  {
+   "category": "【モスワイワイセット／MOS Y-Y Set】",
+   "name": "ワイワイモスチーズバーガーセット（バーガー単品）",
+   "name_en": "Y-Y MOS Cheeseburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "ワイワイモスチーズバーガーセット（バーガー単品） ／Y-Y MOS Cheeseburger | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【モスワイワイセット／MOS Y-Y Set】",
+   "name": "ワイワイテリヤキバーガーセット（バーガー単品）",
+   "name_en": "Y-Y Teriyakiburger Set",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "ワイワイテリヤキバーガーセット（バーガー単品）／Y-Y Teriyakiburger Set | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=▽; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【モスワイワイセット／MOS Y-Y Set】",
+   "name": "ワイワイバーガーセット（バーガー単品）",
+   "name_en": "Y-Y Hamburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "ワイワイバーガーセット（バーガー単品）／Y-Y Hamburger | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=▽; 豚肉=▽; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【モスワイワイセット／MOS Y-Y Set】",
+   "name": "ワイワイチーズバーガーセット（バーガー単品）",
+   "name_en": "Y-Y Cheeseburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "ワイワイチーズバーガーセット（バーガー単品）／Y-Y Cheeseburger | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=▽; 豚肉=▽; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【モスワイワイセット／MOS Y-Y Set】",
+   "name": "ワイワイナゲットセット（ナゲット単品）",
+   "name_en": "Y-Y Nugget",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten",
+    "fish"
+   ],
+   "may_contain": [
+    "egg",
+    "crustacean",
+    "mollusc"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken",
+    "pork (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "ワイワイナゲットセット（ナゲット単品）／Y-Y Nugget | 卵=△◇; 乳=●; 小麦=●; えび=△; かに=△; いか=△; 牛肉=△; さば=●; 大豆=●; 鶏肉=●; 豚肉=△; ゼラチン=△"
+  },
+  {
+   "category": "【朝モス／MOS Morning】",
+   "name": "朝の野菜バーガー ～オーロラソース～",
+   "name_en": "Morning Yasai Burger～ Aurora Sauce～",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "朝の野菜バーガー ～オーロラソース～／Morning Yasai Burger～ Aurora Sauce～ | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=▽; 豚肉=▽; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【朝モス／MOS Morning】",
+   "name": "朝のとろったまチーズバーガー ～テリヤキソース～",
+   "name_en": "Morning Creamy Egg Cheese Burger～Teriyaki Sauce～",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "朝のとろったまチーズバーガー ～テリヤキソース～ ／Morning Creamy Egg Cheese Burger～Teriyaki Sauce～ | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=▽; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【朝モス／MOS Morning】",
+   "name": "ソイ朝の野菜バーガー ～オーロラソース～",
+   "name_en": "Soy Patty Morning Yasai Burger～Aurora Sauce～",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "banana (may contain)",
+    "pork (may contain)",
+    "apple",
+    "gelatin (may contain)",
+    "seafood (unspecified) (may contain)"
+   ],
+   "raw": "ソイ朝の野菜バーガー ～オーロラソース～ ／Soy Patty Morning Yasai Burger～Aurora Sauce～ | 卵=●; 乳=●; 小麦=●; えび=◇; かに=◇; 落花生=◇; くるみ=◇; いか=◇; 牛肉=▽◇; ごま=◇; さば=◇; 大豆=●; 鶏肉=▽◇; バナナ=◇; 豚肉=▽◇; りんご=●; ゼラチン=▽◇; 魚介類=◇"
+  },
+  {
+   "category": "【朝モス／MOS Morning】",
+   "name": "ソイ朝のとろったまチーズバーガー ～テリヤキソース～",
+   "name_en": "Soy Patty Morning Creamy Egg Cheese Burger～Teriyaki Sauce～",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "banana (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)",
+    "seafood (unspecified) (may contain)"
+   ],
+   "raw": "ソイ朝のとろったまチーズバーガー ～テリヤキソース～ ／Soy Patty Morning Creamy Egg Cheese Burger～Teriyaki Sauce～ | 卵=●; 乳=●; 小麦=●; えび=◇; かに=◇; 落花生=◇; くるみ=◇; いか=◇; 牛肉=●; ごま=◇; さば=◇; 大豆=●; 鶏肉=▽◇; バナナ=◇; 豚肉=●; りんご=●; ゼラチン=▽◇; 魚介類=◇"
+  },
+  {
+   "category": "【朝モス／MOS Morning】",
+   "name": "朝のホットドッグ",
+   "name_en": "Morning Hot Dog",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "朝のホットドッグ／Morning Hot Dog | 卵=▽◇; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=▽; ごま=◇; 大豆=●; 鶏肉=▽; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【朝モス／MOS Morning】",
+   "name": "トースト",
+   "name_en": "Toast",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut"
+   ],
+   "other": [
+    "apple (may contain)"
+   ],
+   "raw": "トースト／Toast | 卵=▽◇; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 大豆=●; りんご=◇"
+  },
+  {
+   "category": "【朝モス／MOS Morning】",
+   "name": "トースト（バター含まず）",
+   "name_en": "Toast (No butter)",
+   "description": "",
+   "contains": [
+    "milk",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "egg",
+    "peanut",
+    "tree_nut"
+   ],
+   "other": [
+    "apple (may contain)"
+   ],
+   "raw": "トースト（バター含まず） ／Toast (No butter) | 卵=▽◇; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 大豆=●; りんご=◇"
+  },
+  {
+   "category": "【朝モス／MOS Morning】",
+   "name": "ポーションバター",
+   "name_en": "butter",
+   "description": "",
+   "contains": [
+    "milk"
+   ],
+   "may_contain": [],
+   "other": [],
+   "raw": "ポーションバター／butter | 乳=●"
+  },
+  {
+   "category": "【朝モス／MOS Morning】",
+   "name": "朝モスプレート",
+   "name_en": "Morning MOS Plate",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "朝モスプレート／Morning MOS Plate | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=▽; 大豆=●; 鶏肉=▽; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【朝モス／MOS Morning】",
+   "name": "朝モスプレート （バター含まず）",
+   "name_en": "Morning MOS Plate(No butter)",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "朝モスプレート （バター含まず）／Morning MOS Plate(No butter) | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=▽; 大豆=●; 鶏肉=▽; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【朝モス／MOS Morning】",
+   "name": "ストロベリージャム",
+   "name_en": "Strawberry Jam",
+   "description": "",
+   "contains": [],
+   "may_contain": [],
+   "other": [],
+   "raw": "ストロベリージャム／Strawberry Jam | "
+  },
+  {
+   "category": "【夜モス／Nighttime MOS】",
+   "name": "トリプルモスバーガー",
+   "name_en": "MOS Burger Triple Patty",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "トリプルモスバーガー／MOS Burger Triple Patty | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【夜モス／Nighttime MOS】",
+   "name": "トリプルモスチーズバーガー",
+   "name_en": "MOS Cheese Burger Triple Patty",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "トリプルモスチーズバーガー／MOS Cheese Burger Triple Patty | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【金曜日限定／Friday Only】",
+   "name": "オニオンフライデーパック",
+   "name_en": "Onion \"Fry-day\" pack (onion rings)",
+   "description": "",
+   "contains": [
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "milk",
+    "egg",
+    "fish",
+    "crustacean",
+    "mollusc"
+   ],
+   "other": [
+    "beef (may contain)",
+    "chicken (may contain)",
+    "pork (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "オニオンフライデーパック | 卵=△◇; 乳=△◇; 小麦=●; えび=△; かに=△; いか=△; 牛肉=△; さば=△; 大豆=●; 鶏肉=△; 豚肉=△; ゼラチン=△"
+  },
+  {
+   "category": "【店舗限定／Limited stores】",
+   "name": "とびきり 大盛りトマト モス野菜チーズバーガー",
+   "name_en": "Tobikiri extra-tomato MOS vegetable cheeseburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin"
+   ],
+   "raw": "とびきり 大盛りトマト モス野菜チーズバーガー | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=●"
+  },
+  {
+   "category": "【店舗限定／Limited stores】",
+   "name": "金沢カレーカツバーガー",
+   "name_en": "Kanazawa curry cutlet burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "fish",
+    "crustacean",
+    "mollusc",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "banana",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "金沢カレーカツバーガー | 卵=●; 乳=●; 小麦=●; えび=△; かに=△; 落花生=◇; くるみ=◇; いか=△; 牛肉=●; ごま=◇; さば=△; 大豆=●; 鶏肉=△; バナナ=●; 豚肉=●; りんご=●; ゼラチン=△"
+  },
+  {
+   "category": "【店舗限定／Limited stores】",
+   "name": "朝のチーズオムトースト～テリヤキソース～",
+   "name_en": "Morning cheese omelette toast, teriyaki sauce",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork",
+    "apple",
+    "gelatin"
+   ],
+   "raw": "朝のチーズオムトースト～テリヤキソース～ | 卵=●; 乳=●; 小麦=●; 牛肉=●; 大豆=●; 鶏肉=▽; 豚肉=●; りんご=●; ゼラチン=●"
+  },
+  {
+   "category": "【店舗限定／Limited stores】",
+   "name": "モスライスバーガー〈のり弁〉～白身魚フライときんぴら～",
+   "name_en": "MOS rice burger \"nori bento\": fried white fish and kinpira",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [
+    "apple"
+   ],
+   "raw": "モスライスバーガー〈のり弁〉～白身魚フライときんぴら～ | 卵=●; 乳=●; 小麦=●; えび=◇; かに=◇; 大豆=●; りんご=●"
+  },
+  {
+   "category": "【店舗限定／Limited stores】",
+   "name": "モスライスバーガー〈のり弁〉～鶏唐揚げ～",
+   "name_en": "MOS rice burger \"nori bento\": fried chicken",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten",
+    "sesame"
+   ],
+   "may_contain": [
+    "crustacean"
+   ],
+   "other": [
+    "chicken",
+    "apple"
+   ],
+   "raw": "モスライスバーガー〈のり弁〉～鶏唐揚げ～ | 卵=●; 乳=●; 小麦=●; えび=◇; かに=◇; ごま=●; 大豆=●; 鶏肉=●; りんご=●"
+  },
+  {
+   "category": "【店舗限定／Limited stores】",
+   "name": "黒アヒージョチーズバーガー",
+   "name_en": "Black ajillo cheeseburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken (may contain)",
+    "pork",
+    "apple (may contain)",
+    "gelatin (may contain)"
+   ],
+   "raw": "黒アヒージョチーズバーガー | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=▽; 豚肉=●; りんご=▽◇; ゼラチン=▽"
+  },
+  {
+   "category": "【店舗限定／Limited stores】",
+   "name": "ぜいたくモスバーガー",
+   "name_en": "Deluxe MOS burger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "ぜいたくモスバーガー | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=▽"
+  },
+  {
+   "category": "【店舗限定／Limited stores】",
+   "name": "ぜいたくモスチーズバーガー",
+   "name_en": "Deluxe MOS cheeseburger",
+   "description": "",
+   "contains": [
+    "milk",
+    "egg",
+    "soy",
+    "gluten"
+   ],
+   "may_contain": [
+    "peanut",
+    "tree_nut",
+    "sesame"
+   ],
+   "other": [
+    "beef",
+    "chicken",
+    "pork",
+    "apple",
+    "gelatin (may contain)"
+   ],
+   "raw": "ぜいたくモスチーズバーガー | 卵=●; 乳=●; 小麦=●; 落花生=◇; くるみ=◇; 牛肉=●; ごま=◇; 大豆=●; 鶏肉=●; 豚肉=●; りんご=●; ゼラチン=▽"
+  }
+ ]
+}
