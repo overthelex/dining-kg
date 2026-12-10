@@ -1,0 +1,941 @@
+{
+  "by_kind": {
+    "complete": 353,
+    "partial": 120,
+    "vague": 77
+  },
+  "by_source": {
+    "paraphrase": 150,
+    "template": 400
+  },
+  "distinct_texts": 403,
+  "models": {
+    "DeepSeek-V4-Pro": {
+      "all": {
+        "decided_slot_share": 0.6999,
+        "exact_share": 0.6127,
+        "n": 550,
+        "sound_share": 0.9709,
+        "texts_with_wrongly_closed_slot": 2,
+        "texts_with_wrongly_open_slot": 2,
+        "true_open_slots_confirmed_share": 0.6383,
+        "valid_share": 0.9745,
+        "wrong_examples": [
+          {
+            "text": "Open Monday through Sunday, 11am to 10pm (1am on Saturday and Sunday).",
+            "wrong_closed_slots": 6,
+            "wrong_open_slots": 6
+          },
+          {
+            "text": "Open every day, 6 pm to 11 pm (2am on Saturday and Sunday).",
+            "wrong_closed_slots": 6,
+            "wrong_open_slots": 6
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.00034
+      },
+      "complete_paraphrases": {
+        "decided_slot_share": 1.0,
+        "exact_share": 1.0,
+        "n": 150,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 1.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "complete_templates": {
+        "decided_slot_share": 1.0,
+        "exact_share": 0.9212,
+        "n": 203,
+        "sound_share": 0.9212,
+        "texts_with_wrongly_closed_slot": 2,
+        "texts_with_wrongly_open_slot": 2,
+        "true_open_slots_confirmed_share": 0.9375,
+        "valid_share": 0.931,
+        "wrong_examples": [
+          {
+            "text": "Open Monday through Sunday, 11am to 10pm (1am on Saturday and Sunday).",
+            "wrong_closed_slots": 6,
+            "wrong_open_slots": 6
+          },
+          {
+            "text": "Open every day, 6 pm to 11 pm (2am on Saturday and Sunday).",
+            "wrong_closed_slots": 6,
+            "wrong_open_slots": 6
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.00063
+      },
+      "errors": 0,
+      "latency_ms_p50": 2776.97,
+      "partial": {
+        "decided_slot_share": 0.3013,
+        "exact_share": 0.0,
+        "n": 120,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.1092,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "usd_per_1000_texts": 1.7729,
+      "vague": {
+        "decided_slot_share": 0.0,
+        "exact_share": 0.0,
+        "n": 77,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      }
+    },
+    "Mistral-Large-3": {
+      "all": {
+        "decided_slot_share": 0.7021,
+        "exact_share": 0.6127,
+        "n": 550,
+        "sound_share": 0.9709,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 5,
+        "true_open_slots_confirmed_share": 0.6457,
+        "valid_share": 0.98,
+        "wrong_examples": [
+          {
+            "text": "Lunch 11 am to 3 pm, dinner 5:30 p.m. to 9 p.m. (midnight on Saturdays and Sundays), every day.",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 6
+          },
+          {
+            "text": "Lunch noon to 3 p.m., dinner 5:30pm to 11 pm (midnight on Saturdays and Sundays), Tuesday\u2013Sunday. We are closed Mondays.",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 2
+          },
+          {
+            "text": "Lunch 11 a.m. to 3pm, dinner 5:30 p.m. to 9 pm (midnight on Saturdays and Sundays), Tuesday\u2013Sunday. We are closed Mondays.",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 6
+          },
+          {
+            "text": "We open at 5:30 p.m. Tuesday through Sunday and close at 10 pm, 1 am on Saturday and Sunday. Closed Mondays.",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 6
+          },
+          {
+            "text": "We open at 6pm Tuesday through Sunday and close at 9pm, 10 p.m. on Saturdays and Sundays. Closed on Monday.",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 2
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.00061
+      },
+      "complete_paraphrases": {
+        "decided_slot_share": 1.0,
+        "exact_share": 0.9733,
+        "n": 150,
+        "sound_share": 0.9733,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.9807,
+        "valid_share": 0.9733,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "complete_templates": {
+        "decided_slot_share": 0.9976,
+        "exact_share": 0.9409,
+        "n": 203,
+        "sound_share": 0.9458,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 5,
+        "true_open_slots_confirmed_share": 0.9718,
+        "valid_share": 0.9704,
+        "wrong_examples": [
+          {
+            "text": "Lunch 11 am to 3 pm, dinner 5:30 p.m. to 9 p.m. (midnight on Saturdays and Sundays), every day.",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 6
+          },
+          {
+            "text": "Lunch noon to 3 p.m., dinner 5:30pm to 11 pm (midnight on Saturdays and Sundays), Tuesday\u2013Sunday. We are closed Mondays.",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 2
+          },
+          {
+            "text": "Lunch 11 a.m. to 3pm, dinner 5:30 p.m. to 9 pm (midnight on Saturdays and Sundays), Tuesday\u2013Sunday. We are closed Mondays.",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 6
+          },
+          {
+            "text": "We open at 5:30 p.m. Tuesday through Sunday and close at 10 pm, 1 am on Saturday and Sunday. Closed Mondays.",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 6
+          },
+          {
+            "text": "We open at 6pm Tuesday through Sunday and close at 9pm, 10 p.m. on Saturdays and Sundays. Closed on Monday.",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 2
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.00111
+      },
+      "errors": 11,
+      "latency_ms_p50": 2444.95,
+      "partial": {
+        "decided_slot_share": 0.3018,
+        "exact_share": 0.0,
+        "n": 120,
+        "sound_share": 0.9917,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.1092,
+        "valid_share": 0.9917,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "usd_per_1000_texts": 0.6499,
+      "vague": {
+        "decided_slot_share": 0.0,
+        "exact_share": 0.0,
+        "n": 77,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      }
+    },
+    "gpt-4o-2024-11-20": {
+      "all": {
+        "decided_slot_share": 0.7076,
+        "exact_share": 0.6418,
+        "n": 550,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.6612,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "complete_paraphrases": {
+        "decided_slot_share": 1.0,
+        "exact_share": 1.0,
+        "n": 150,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 1.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "complete_templates": {
+        "decided_slot_share": 1.0,
+        "exact_share": 1.0,
+        "n": 203,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 1.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "errors": 0,
+      "latency_ms_p50": 1883.74,
+      "partial": {
+        "decided_slot_share": 0.3013,
+        "exact_share": 0.0,
+        "n": 120,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.1092,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "usd_per_1000_texts": 3.2313,
+      "vague": {
+        "decided_slot_share": 0.0,
+        "exact_share": 0.0,
+        "n": 77,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      }
+    },
+    "gpt-5-mini": {
+      "all": {
+        "decided_slot_share": 0.7323,
+        "exact_share": 0.6327,
+        "n": 550,
+        "sound_share": 0.9655,
+        "texts_with_wrongly_closed_slot": 8,
+        "texts_with_wrongly_open_slot": 4,
+        "true_open_slots_confirmed_share": 0.6611,
+        "valid_share": 0.9855,
+        "wrong_examples": [
+          {
+            "text": "Come by for dinner!",
+            "wrong_closed_slots": 66,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Open Monday to Saturday, noon to 11 p.m. (2am on Fridays and Saturdays). Closed on Sunday.",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 4
+          },
+          {
+            "text": "Lunch 11 am to 3 pm, dinner 5:30 p.m. to 9 p.m. (midnight on Saturdays and Sundays), every day.",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 30
+          },
+          {
+            "text": "Lunch 12 pm to 3 pm, dinner 5:30 p.m. to 9 pm (midnight on Friday and Saturday), daily.",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 30
+          },
+          {
+            "text": "Come by for dinner!",
+            "wrong_closed_slots": 70,
+            "wrong_open_slots": 0
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.00182
+      },
+      "complete_paraphrases": {
+        "decided_slot_share": 1.0,
+        "exact_share": 1.0,
+        "n": 150,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 1.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "complete_templates": {
+        "decided_slot_share": 0.9997,
+        "exact_share": 0.9754,
+        "n": 203,
+        "sound_share": 0.9803,
+        "texts_with_wrongly_closed_slot": 1,
+        "texts_with_wrongly_open_slot": 4,
+        "true_open_slots_confirmed_share": 0.9996,
+        "valid_share": 1.0,
+        "wrong_examples": [
+          {
+            "text": "Open Monday to Saturday, noon to 11 p.m. (2am on Fridays and Saturdays). Closed on Sunday.",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 4
+          },
+          {
+            "text": "Lunch 11 am to 3 pm, dinner 5:30 p.m. to 9 p.m. (midnight on Saturdays and Sundays), every day.",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 30
+          },
+          {
+            "text": "Lunch 12 pm to 3 pm, dinner 5:30 p.m. to 9 pm (midnight on Friday and Saturday), daily.",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 30
+          },
+          {
+            "text": "Lunch 11:30 am to 3 p.m., dinner 5:30pm to 10 pm (1 am on Saturdays and Sundays), seven days a week.",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 3
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.00328
+      },
+      "errors": 0,
+      "latency_ms_p50": 1882.5,
+      "partial": {
+        "decided_slot_share": 0.3013,
+        "exact_share": 0.0,
+        "n": 120,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.1092,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "usd_per_1000_texts": 0.462,
+      "vague": {
+        "decided_slot_share": 0.1129,
+        "exact_share": 0.0,
+        "n": 77,
+        "sound_share": 0.8052,
+        "texts_with_wrongly_closed_slot": 7,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.0,
+        "valid_share": 0.8961,
+        "wrong_examples": [
+          {
+            "text": "Come by for dinner!",
+            "wrong_closed_slots": 66,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Come by for dinner!",
+            "wrong_closed_slots": 70,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Come by for dinner!",
+            "wrong_closed_slots": 77,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Come by for dinner!",
+            "wrong_closed_slots": 49,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Come by for dinner!",
+            "wrong_closed_slots": 70,
+            "wrong_open_slots": 0
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.0
+      }
+    },
+    "gpt-5.4": {
+      "all": {
+        "decided_slot_share": 0.7074,
+        "exact_share": 0.64,
+        "n": 550,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.661,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "complete_paraphrases": {
+        "decided_slot_share": 1.0,
+        "exact_share": 1.0,
+        "n": 150,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 1.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "complete_templates": {
+        "decided_slot_share": 0.9996,
+        "exact_share": 0.9951,
+        "n": 203,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.9995,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "errors": 0,
+      "latency_ms_p50": 2089.69,
+      "partial": {
+        "decided_slot_share": 0.3013,
+        "exact_share": 0.0,
+        "n": 120,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.1092,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "usd_per_1000_texts": 3.6883,
+      "vague": {
+        "decided_slot_share": 0.0,
+        "exact_share": 0.0,
+        "n": 77,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      }
+    },
+    "gpt-5.4-mini": {
+      "all": {
+        "decided_slot_share": 0.7035,
+        "exact_share": 0.6164,
+        "n": 550,
+        "sound_share": 0.98,
+        "texts_with_wrongly_closed_slot": 11,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.6589,
+        "valid_share": 1.0,
+        "wrong_examples": [
+          {
+            "text": "We open at 5:30 p.m. every day and close at 11pm, 1 a.m. on Friday and Saturday.",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 10, later on weekends",
+            "wrong_closed_slots": 4,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 10, later on weekends",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 10, later on weekends",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 10, later on weekends",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 0
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "complete_paraphrases": {
+        "decided_slot_share": 1.0,
+        "exact_share": 1.0,
+        "n": 150,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 1.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "complete_templates": {
+        "decided_slot_share": 0.9884,
+        "exact_share": 0.931,
+        "n": 203,
+        "sound_share": 0.9852,
+        "texts_with_wrongly_closed_slot": 3,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.9936,
+        "valid_share": 1.0,
+        "wrong_examples": [
+          {
+            "text": "We open at 5:30 p.m. every day and close at 11pm, 1 a.m. on Friday and Saturday.",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Open Monday through Sunday, 5:30 pm to 11 pm (2 a.m. on Saturdays and Sundays).",
+            "wrong_closed_slots": 12,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Lunch and dinner served daily from 12 pm until 9:30pm; until 12:30am on Friday and Saturday.",
+            "wrong_closed_slots": 1,
+            "wrong_open_slots": 0
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "errors": 0,
+      "latency_ms_p50": 1968.18,
+      "partial": {
+        "decided_slot_share": 0.3025,
+        "exact_share": 0.0,
+        "n": 120,
+        "sound_share": 0.9333,
+        "texts_with_wrongly_closed_slot": 8,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.1092,
+        "valid_share": 1.0,
+        "wrong_examples": [
+          {
+            "text": "Kitchen closes at 10, later on weekends",
+            "wrong_closed_slots": 4,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 10, later on weekends",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 10, later on weekends",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 10, later on weekends",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 10, later on weekends",
+            "wrong_closed_slots": 4,
+            "wrong_open_slots": 0
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "usd_per_1000_texts": 1.1217,
+      "vague": {
+        "decided_slot_share": 0.0,
+        "exact_share": 0.0,
+        "n": 77,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      }
+    },
+    "gpt-oss-120b": {
+      "all": {
+        "decided_slot_share": 0.7082,
+        "exact_share": 0.6418,
+        "n": 550,
+        "sound_share": 0.9691,
+        "texts_with_wrongly_closed_slot": 17,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.6612,
+        "valid_share": 1.0,
+        "wrong_examples": [
+          {
+            "text": "Kitchen closes at 9:30, later on weekends",
+            "wrong_closed_slots": 2,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 11, later on weekends",
+            "wrong_closed_slots": 2,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 9:30, later on weekends",
+            "wrong_closed_slots": 5,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 9:30, later on weekends",
+            "wrong_closed_slots": 4,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 9:30, later on weekends",
+            "wrong_closed_slots": 4,
+            "wrong_open_slots": 0
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "complete_paraphrases": {
+        "decided_slot_share": 1.0,
+        "exact_share": 1.0,
+        "n": 150,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 1.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "complete_templates": {
+        "decided_slot_share": 1.0,
+        "exact_share": 1.0,
+        "n": 203,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 1.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "errors": 0,
+      "latency_ms_p50": 1073.48,
+      "partial": {
+        "decided_slot_share": 0.3042,
+        "exact_share": 0.0,
+        "n": 120,
+        "sound_share": 0.8583,
+        "texts_with_wrongly_closed_slot": 17,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.1092,
+        "valid_share": 1.0,
+        "wrong_examples": [
+          {
+            "text": "Kitchen closes at 9:30, later on weekends",
+            "wrong_closed_slots": 2,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 11, later on weekends",
+            "wrong_closed_slots": 2,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 9:30, later on weekends",
+            "wrong_closed_slots": 5,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 9:30, later on weekends",
+            "wrong_closed_slots": 4,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Kitchen closes at 9:30, later on weekends",
+            "wrong_closed_slots": 4,
+            "wrong_open_slots": 0
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "usd_per_1000_texts": 0.2556,
+      "vague": {
+        "decided_slot_share": 0.0,
+        "exact_share": 0.0,
+        "n": 77,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      }
+    },
+    "grok-4-1-fast-non-reasoning": {
+      "all": {
+        "decided_slot_share": 0.7176,
+        "exact_share": 0.6382,
+        "n": 550,
+        "sound_share": 0.9818,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 2,
+        "true_open_slots_confirmed_share": 0.6612,
+        "valid_share": 0.9855,
+        "wrong_examples": [
+          {
+            "text": "Open Monday through Sunday, 11am to 10pm (1am on Saturday and Sunday).",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 6
+          },
+          {
+            "text": "Open Monday through Sunday, 5:30 pm to 11 pm (2 a.m. on Saturdays and Sundays).",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 6
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.00033
+      },
+      "complete_paraphrases": {
+        "decided_slot_share": 1.0,
+        "exact_share": 1.0,
+        "n": 150,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 1.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "complete_templates": {
+        "decided_slot_share": 1.0,
+        "exact_share": 0.9901,
+        "n": 203,
+        "sound_share": 0.9901,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 2,
+        "true_open_slots_confirmed_share": 1.0,
+        "valid_share": 1.0,
+        "wrong_examples": [
+          {
+            "text": "Open Monday through Sunday, 11am to 10pm (1am on Saturday and Sunday).",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 6
+          },
+          {
+            "text": "Open Monday through Sunday, 5:30 pm to 11 pm (2 a.m. on Saturdays and Sundays).",
+            "wrong_closed_slots": 0,
+            "wrong_open_slots": 6
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.00059
+      },
+      "errors": 0,
+      "latency_ms_p50": 1910.91,
+      "partial": {
+        "decided_slot_share": 0.2994,
+        "exact_share": 0.0,
+        "n": 120,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.1092,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "usd_per_1000_texts": 0.2269,
+      "vague": {
+        "decided_slot_share": 0.0,
+        "exact_share": 0.0,
+        "n": 77,
+        "sound_share": 0.8961,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.0,
+        "valid_share": 0.8961,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      }
+    },
+    "grok-4-20-non-reasoning": {
+      "all": {
+        "decided_slot_share": 0.7091,
+        "exact_share": 0.6418,
+        "n": 550,
+        "sound_share": 0.9909,
+        "texts_with_wrongly_closed_slot": 5,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.6612,
+        "valid_share": 1.0,
+        "wrong_examples": [
+          {
+            "text": "Open six days a week until late",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Open six days a week until late",
+            "wrong_closed_slots": 20,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Open six days a week until late",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Open six days a week until late",
+            "wrong_closed_slots": 13,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Open six days a week until late",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 0
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "complete_paraphrases": {
+        "decided_slot_share": 1.0,
+        "exact_share": 1.0,
+        "n": 150,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 1.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "complete_templates": {
+        "decided_slot_share": 1.0,
+        "exact_share": 1.0,
+        "n": 203,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 1.0,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "errors": 0,
+      "latency_ms_p50": 1483.32,
+      "partial": {
+        "decided_slot_share": 0.3013,
+        "exact_share": 0.0,
+        "n": 120,
+        "sound_share": 1.0,
+        "texts_with_wrongly_closed_slot": 0,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.1092,
+        "valid_share": 1.0,
+        "wrong_examples": [],
+        "wrong_share_of_slots_stated_open": 0.0
+      },
+      "usd_per_1000_texts": 1.1872,
+      "vague": {
+        "decided_slot_share": 0.0111,
+        "exact_share": 0.0,
+        "n": 77,
+        "sound_share": 0.9351,
+        "texts_with_wrongly_closed_slot": 5,
+        "texts_with_wrongly_open_slot": 0,
+        "true_open_slots_confirmed_share": 0.0,
+        "valid_share": 1.0,
+        "wrong_examples": [
+          {
+            "text": "Open six days a week until late",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Open six days a week until late",
+            "wrong_closed_slots": 20,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Open six days a week until late",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Open six days a week until late",
+            "wrong_closed_slots": 13,
+            "wrong_open_slots": 0
+          },
+          {
+            "text": "Open six days a week until late",
+            "wrong_closed_slots": 8,
+            "wrong_open_slots": 0
+          }
+        ],
+        "wrong_share_of_slots_stated_open": 0.0
+      }
+    }
+  },
+  "n": 550
+}

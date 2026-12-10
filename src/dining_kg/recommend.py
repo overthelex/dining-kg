@@ -49,6 +49,8 @@ class Request:
     party: int = 2
     book: bool = False       # True = only restaurants with a free table to book
     allergy_mask: int | None = None   # allergies within block_mask; None = all its allergen bits
+    unconfirmed_hours: bool = True  # for a request with a time: also return restaurants whose hours are not
+                                    # known for that time, after the confirmed ones, marked hours="unconfirmed"
     ask_fallback: bool = True  # when strict mode leaves fewer than k restaurants, fill the list with
                                # restaurants that fit but have no vouched-for dish, marked "ask the restaurant"
     strict_diets: bool = False  # treat a diet like an allergy: only dishes with a printed ingredient list
@@ -57,8 +59,9 @@ class Request:
 
 
 class Index:
-    def __init__(self, onto: O.Ontology, restaurants: list[dict], facts):
-        """restaurants: dicts with id, cuisine, lat, lon, price_tier, rating. facts: DishFact list."""
+    def __init__(self, onto: O.Ontology, restaurants: list[dict], facts, hours: dict | None = None):
+        """restaurants: dicts with id, cuisine, lat, lon, price_tier, rating. facts: DishFact list.
+        hours: {hours_text: (sure week, maybe week)} from the hours model, for texts the parser refuses."""
         self.onto = onto
         self.ing_idx = {i: n for n, i in enumerate(sorted(onto.ingredients))}
         n_ing = len(self.ing_idx)
@@ -70,6 +73,7 @@ class Index:
         self.rating = np.zeros(n)
         self.hours = np.zeros((n, 7), np.uint64)
         self.hours_known = np.zeros(n, bool)
+        self.hours_maybe = np.zeros((n, 7), np.uint64)   # slots where the restaurant may be open (not stated)
         self.on_platform = np.zeros(n, bool)
         self.availability = None      # object with .offers(rid, day, slot, party) -> [slots]; None = not checked
         self.today_dow = 0            # weekday of day 0
@@ -82,6 +86,10 @@ class Index:
             week = parse_hours(r["hours_text"]) if r.get("hours_text") else None
             if week is not None:
                 self.hours[i], self.hours_known[i] = week, True
+            elif hours and hours.get(r.get("hours_text")):
+                self.hours[i], self.hours_maybe[i] = hours[r["hours_text"]]
+            else:
+                self.hours_maybe[i] = (1 << 48) - 1          # nothing known: any slot is possible
             self.on_platform[i] = bool(r.get("on_platform"))
             cells.setdefault(h3.latlng_to_cell(r["lat"], r["lon"], H3_RES), []).append(i)
         self.cells = {c: np.array(sorted(v)) for c, v in cells.items()}
@@ -108,17 +116,25 @@ class Index:
         self.dish_row = {int(d): j for j, d in enumerate(self.d_id)}
 
     # ---- profile from visit history (pure counting) -------------------------
-    def profile(self, block_mask: int, visits: list[int], allergy_mask: int | None = None) -> Profile:
-        """visits: restaurant ids the diner went to (resolved transactions and reservations)."""
+    def profile(self, block_mask: int, visits: list[int], allergy_mask: int | None = None,
+                cuisine_visits=()) -> Profile:
+        """visits: restaurant ids the diner went to (resolved transactions and reservations).
+        cuisine_visits: (cuisine, price tier or 0) of visits where only that much is known."""
         p = Profile(block_mask=block_mask, allergy_mask=allergy_mask)
-        if not visits:
+        if not visits and not cuisine_visits:
             return p
         tiers = []
         for rid in visits:
             p.cuisine_w[self.cuisine[rid]] += 1
             tiers.append(int(self.tier[rid]))
             p.visits[rid] = p.visits.get(rid, 0) + 1
-        p.cuisine_w /= len(visits)
+        for cuisine, tier in cuisine_visits:
+            p.cuisine_w[O.CUISINES.index(cuisine)] += 1
+            if tier:
+                tiers.append(int(tier))
+        p.cuisine_w /= len(visits) + len(cuisine_visits)
+        if not tiers:
+            return p
         p.tier = max(sorted(set(tiers)), key=tiers.count)
         return p
 
@@ -138,9 +154,12 @@ class Index:
         if q.exclude_cuisines:
             keep &= ~np.isin(self.cuisine[cand], [O.CUISINES.index(c) for c in q.exclude_cuisines])
         if q.slot >= 0:
-            # must be open at that weekday and half-hour; unknown hours are left out (fail closed)
+            # stated open at that weekday and half-hour; "maybe open" only as a flagged fallback
             dow = (self.today_dow + max(q.day, 0)) % 7
-            keep &= self.hours_known[cand] & ((self.hours[cand, dow] >> np.uint64(q.slot)) & np.uint64(1)).astype(bool)
+            bit = lambda w: ((w[cand, dow] >> np.uint64(q.slot)) & np.uint64(1)).astype(bool)
+            sure = bit(self.hours)
+            unconfirmed = set(cand[bit(self.hours_maybe) & ~sure].tolist()) if q.unconfirmed_hours else set()
+            keep &= sure | np.isin(cand, list(unconfirmed))
         if q.book:
             keep &= self.on_platform[cand]
         cand, dist = cand[keep], dist[keep]
@@ -203,6 +222,9 @@ class Index:
                 have = {r["restaurant_id"] for r in out}
                 out += [dict(r, evidence="ask_restaurant", safe_dishes=0, dishes=[])
                         for r in ranked(consider(False)) if r["restaurant_id"] not in have]
+        if q.slot >= 0:
+            out = [dict(r, hours="unconfirmed" if r["restaurant_id"] in unconfirmed else "confirmed") for r in out]
+            out.sort(key=lambda r: r["hours"] == "unconfirmed")     # stable: confirmed hours first
         if q.slot < 0 or self.availability is None:
             return out[:q.k]
         # live availability: ask only for the best candidates, in rank order, until k are found

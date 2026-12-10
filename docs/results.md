@@ -12,10 +12,13 @@ Status on 2026-12-10. Tables with every number are in
 | real allergen tables of 15 chains (ground truth from the restaurant) | done |
 | end to end on one metro with real geography | done |
 | Japanese and German allergen tables (8 chains, 826 items) | done |
+| opening hours written as prose (550 texts, 9 models) | done |
+| ambiguous statement lines settled without guessing | done |
+| parser coverage of 2,396 real menus as model answers are promoted | done |
 
 World used for the deterministic numbers: 106,279 real restaurant locations in
-12 US metros (Overture Maps), 3,092,064 synthetic menu lines, 20,000 diners,
-564,986 card-statement lines, 149,172 reservations.
+12 US metros (Overture Maps), 3,092,285 synthetic menu lines, 20,000 diners,
+565,101 card-statement lines, 148,320 reservations.
 
 ## What is established so far
 
@@ -25,8 +28,9 @@ World used for the deterministic numbers: 106,279 real restaurant locations in
 |---|---|---|
 | synthetic menu lines | 70.7 % | 0 lines of 2.19 M with a missed allergen or diet bit |
 | **real menu items (22 restaurants, 571 items)** | **0.7 %** | – |
-| opening-hours text | 88.0 % | 0 of 93,500 |
-| card-statement lines | 74.9 % | 1 of 74,880 (a duplicate listing of the same venue) |
+| **real menu items (300 held-out restaurants of 2,396, 16,479 items)** | **2.3 %**, 26.9 % after learning from 800 other restaurants (§10) | – |
+| opening-hours text | 88.0 % | 0 of 93,568 |
+| card-statement lines | 75.1 % by name, 89.0 % with the bill, bookings and shared cuisine (§8) | 1 of 74,146 (a duplicate listing of the same venue) |
 | free-text requests | 31.6 % (19 % of naturally worded ones) | 0 of 173 |
 
 The second row is the most important number in this document. The synthetic
@@ -38,9 +42,10 @@ The parser's value in production is therefore not the starting coverage, it is:
 - the contract (it never guesses, so what it resolves needs no review),
 - everything that is not a menu line (hours, statement lines, price changes,
   structured requests) stays model-free from day one,
-- coverage that grows as model answers are promoted into the lexicon. How fast
-  it grows on real menus is not measured yet (on synthetic menus one metro's
-  promoted answers cut escalations from 29.9 % to 11.7 %, §6).
+- coverage that grows as model answers are promoted into the lexicon: slowly
+  on real menus (2.3 % to 26.9 % after 800 restaurants, §10), quickly on
+  synthetic ones (one metro's answers cut escalations elsewhere from 29.9 %
+  to 8.9 %, §6).
 
 ### 2. Models read what is written; they cannot know what is not written
 
@@ -182,9 +187,9 @@ a restriction), menus read by the parser and gpt-oss-120b (12,544 lines).
 | variant | dishes shown that violate an allergy | … a diet | truly safe dishes still visible | requests with no confirmed restaurant | confirmed restaurants in the top 10 | p50 |
 |---|---|---|---|---|---|---|
 | ground truth (upper bound) | 0 | 0 | 100 % | 0 % | 10.0 | 4.1 ms |
-| **parser + model, strict (the default)** | **0** | 23 of 3,228 | 18.1 % | 21.5 % | 7.6 | 2.9 ms |
+| **parser + model, strict (the default)** | **0** | 23 of 3,230 | 18.1 % | 21.5 % | 7.6 | 2.9 ms |
 | … with strict diets as well | 0 | 0 | 18.1 % | 41.0 % | 5.6 | 2.9 ms |
-| parser + model, inferred facts trusted | 45 of 4,232 | 32 | 95.3 % | 0 % | 10.0 | 3.2 ms |
+| parser + model, inferred facts trusted | 43 of 4,234 | 32 | 95.4 % | 0 % | 10.0 | 3.2 ms |
 | parser only, strict | 0 | 0 | 16.0 % | 21.5 % | 7.6 | 2.9 ms |
 | parser only, inferred facts trusted | 0 | 0 | 70.6 % | 0 % | 10.0 | 3.2 ms |
 
@@ -195,7 +200,7 @@ the US allergen list only (architecture §7).
 - **Strict mode removes every allergy violation and most of the choice.** Only
   13.5 % of dishes in this world carry a declaration and none prints an
   ingredient list, so 18.1 % of the truly safe dishes stay visible. Trusting
-  inferred facts shows 45 allergy-violating dishes on synthetic menus, where
+  inferred facts shows 43 allergy-violating dishes on synthetic menus, where
   inference is far easier than on real ones.
 - **No request comes back empty.** When fewer than ten restaurants have a
   vouched-for dish, the list is filled with restaurants that fit by everything
@@ -228,8 +233,8 @@ dish. The share is an assumption, not a measurement.
 Other results of the same run:
 
 - **History works from statement lines alone:** the restaurant of a held-out
-  visit is in the top 10 for 84 % of diners with inferred facts trusted,
-  against 44 % with no history; 74 % against 41 % in strict mode, where an
+  visit is in the top 10 for 85 % of diners with inferred facts trusted,
+  against 44 % with no history; 75 % against 41 % in strict mode, where an
   allergic diner's usual place is often an "ask the restaurant" entry ranked
   after the confirmed ones. Most held-out visits are repeat visits.
 - **Friday 19:30 for two:** no closed restaurant was returned. Checking live
@@ -239,9 +244,11 @@ Other results of the same run:
   bookable-only requests came back empty.
 - **Serving needs no model and about 3 ms:** 100,000 requests a day is 1.2
   requests a second.
-- **Learning loop (Honolulu, 79,245 lines):** promoting model answers (27
-  terms, 43 dishes) cut escalations from 29.9 % to 13.2 % with no missed
-  allergen on resolved lines against the synthetic truth.
+- **Learning loop (Honolulu, 79,245 lines):** promoting model answers (312
+  terms, 122 dishes) cut escalations from 29.9 % to 8.9 % with no missed
+  allergen on resolved lines against the synthetic truth. Earlier versions of
+  this document reported 13.2 %: votes for a term were lost between runs, so
+  only lines that also occurred in the target metro were promoted (fixed).
 
 ### 7. Other languages: the model is the parser, and the same limit holds
 
@@ -279,14 +286,78 @@ Japanese items are scored with the Japanese regime (buckwheat added).
 
 ### 8. History and time
 
-- **Statement lines.** With real restaurant names, 19.9 % of lines are
-  ambiguous (several unrelated places whose name starts the same way within
-  one city) and 5.2 % do not name the merchant. Those lines are dropped rather
-  than guessed, so the profile is built from three quarters of the visits.
-- **Menu changes.** Of 7,962 changed lines on day 2, 4,764 were price changes
-  that needed nothing, 1,451 had new text, and 562 needed a model: 0.07 calls
-  per changed line (on synthetic vocabulary; closer to 0.18 if every new text
-  needs a model, as real menus currently would).
+**Statement lines.** With real restaurant names, 19.9 % of lines are ambiguous
+(several unrelated places whose name starts the same way within one city;
+three candidates at the median) and 5.0 % do not name the merchant. The name
+alone is never guessed from. An ambiguous line is settled by what else is
+known about the payment (`parsers/merchant.py`, 98,756 lines of 3,500 diners):
+
+| rule | ambiguous lines it settles alone | wrong |
+|---|---|---|
+| the diner booked one candidate for that day and hour | 21.1 % | 0 |
+| the bill is below the cheapest dish of every other candidate | 0.04 % | 0 |
+| all candidates serve the same cuisine: the cuisine counts, no restaurant does | 61.8 % | 0 |
+| exactly one candidate is a place the diner has provably been to | 32.1 % | 3.4 % |
+| the nearest candidate is 4× nearer to home than the rest (10×, 30×) | 20.9 % (7.0 %, 2.9 %) | 9.5 % (4.7 %, 2.7 %) |
+
+- **The three rules that do not guess are the default.** Together they settle
+  69.9 % of ambiguous lines (21.1 % to a restaurant, 48.8 % to a cuisine) and
+  raise the share of statement lines that feed the profile from 75.1 % to
+  89.0 %, with the same one wrong line in 74,146.
+- **The two inferring rules are measured and left off.** After the certain
+  rules they add 1.9 points of lines at 9.6–9.7 % wrong. A known place and a
+  short distance are both weaker evidence than they look: same-name places
+  cluster, and the diner's regular may be the other branch.
+- **The recommendation barely changes.** In Charleston the settled lines raise
+  known visits per diner from 16.7 to 18.5, and a held-out visit in the top 10
+  from 84.2 % to 84.5 %. A cuisine count adds little to a profile that already
+  has sixteen visits; the gain would be larger for diners with short history,
+  which this world does not have.
+
+**Opening hours written as prose.** 12 % of restaurants print hours the parser
+refuses. A third model function reads them (`llm.hours_resolver`), and the
+answer may have gaps: per day it is "closed", "unknown", or periods whose
+opening or closing time may be missing. Code turns that into three states per
+half-hour: *stated open*, *possible*, *stated closed*
+(`parsers/hours.week_from_timetable`). Only *stated open* is told to a diner
+as fact. Measured on 550 texts with the true week (400 from templates of three
+kinds, 150 rewrites of structured hours by gpt-5.4; 403 distinct texts):
+
+| model | valid answers | texts with a slot wrongly stated open | … wrongly stated closed | complete texts recovered exactly (templates / rewrites) | $ per 1,000 texts |
+|---|---|---|---|---|---|
+| gpt-4o | 100 % | 0 | 0 | 100 % / 100 % | 3.23 |
+| gpt-5.4 | 100 % | 0 | 0 | 99.5 % / 100 % | 3.69 |
+| grok-4.20 | 100 % | 0 | 5 | 100 % / 100 % | 1.19 |
+| grok-4.1-fast | 98.5 % | 2 | 0 | 99.0 % / 100 % | 0.23 |
+| gpt-oss-120b | 100 % | 0 | 17 | 100 % / 100 % | 0.26 |
+| DeepSeek-V4-Pro | 97.5 % | 2 | 2 | 92.1 % / 100 % | 1.77 |
+| Mistral-Large-3 | 98.0 % | 5 | 0 | 94.1 % / 97.3 % | 0.65 |
+| gpt-5.4-mini | 100 % | 0 | 11 | 93.1 % / 100 % | 1.12 |
+| gpt-5-mini | 98.5 % | 4 | 8 | 97.5 % / 100 % | 0.46 |
+
+- **Two models made no mistake: gpt-4o and gpt-5.4.** Hours are read once per
+  restaurant (1.8 M texts at 12 % of 15 M is about $6 k even at their price),
+  so this is the one role where the expensive model is the right choice.
+- **gpt-oss-120b never states "open" wrongly,** but in 17 texts of the form
+  "kitchen closes at 10, later on weekends" it closes Friday or Saturday at
+  the weekday time. Stated-closed errors lose a restaurant; stated-open errors
+  send a diner to a locked door, and it has none.
+- **What a text does not say stays unsaid.** On partial texts every model
+  decides about 30 % of the week's half-hours and confirms 11 % of the truly
+  open ones; on vague texts ("Open late") the good models decide nothing.
+- **A timed request now returns such restaurants flagged, after the confirmed
+  ones** (`hours: "unconfirmed"`, `Request.unconfirmed_hours`), instead of
+  dropping them. In Charleston on a Monday at 22:30 within 2 km, the parser
+  alone leaves 177 of 214 prose restaurants as possible though closed; the
+  model states 54 of them closed and none of the 37 open ones. Unconfirmed
+  entries fall from 0.75 to 0.62 per request and none of the confirmed ones
+  is closed. The synthetic prose is mostly of the vague kind, so the model
+  can rule out but never confirm there.
+
+**Menu changes.** Of 8,004 changed lines on day 2, 4,774 were price changes
+that needed nothing, 1,463 had new text, and 578 needed a model: 0.07 calls
+per changed line (on synthetic vocabulary; closer to 0.18 if every new text
+needs a model, as real menus currently would).
 
 ### 9. Cheaper model stage: several lines per call, only where the model reads
 
@@ -338,9 +409,8 @@ So ingest routes by a rule the parser can evaluate (`llm.menu_resolver`):
 list, one line per call otherwise.** On Charleston: 12,544 escalated lines,
 6,352 of them batched, 6,474 calls instead of 12,507, $2.46 instead of about
 $3.73 (estimate from average single-call tokens), with the same end-to-end
-safety numbers. One side effect: batched answers map fewer unknown terms
-(27 promoted instead of 33), so the learning loop cut escalations on a new
-metro to 13.2 % instead of 11.7 %.
+safety numbers. Batched answers map somewhat fewer unknown terms than
+single-line ones, which slows the learning loop a little.
 
 **Stored answers now survive vocabulary growth.** The request cache is keyed
 on the whole request, and the instruction lists every ingredient id, so adding
@@ -348,6 +418,49 @@ one ingredient used to forget every line. Menu answers are now also stored by
 line (`LLM.menu`); after a vocabulary change an answer is asked again only if
 the change could improve it: the model was not confident, left a term
 unmapped, or used an id that no longer exists.
+
+### 10. Real menus at scale: coverage grows, slowly, and it is not safety
+
+A public collection of real menus (Hugging Face `jdnvn/menu-items-allmenus`:
+2,396 restaurants in five US cities, 308,326 items with name and description)
+was used to measure what §1 could only assert. 300 restaurants were held out;
+the parser and gpt-oss-120b ingested up to 800 others (at most 40 lines each),
+promoting what at least two lines agreed on; after each step the parser alone
+read the held-out menus (16,479 lines).
+
+| restaurants learned from | lines | terms / dishes promoted | held-out lines the parser resolves | dish name known | lines of the newest restaurants sent to the model |
+|---|---|---|---|---|---|
+| 0 | 0 | – | 2.3 % | 6.8 % | – |
+| 25 | 946 | 44 / 26 | 3.3 % | 9.3 % | 96.2 % |
+| 50 | 1,899 | 98 / 51 | 4.2 % | 10.8 % | 93.7 % |
+| 100 | 3,831 | 167 / 134 | 7.1 % | 17.4 % | 93.8 % |
+| 200 | 7,688 | 270 / 318 | 14.0 % | 34.0 % | 84.8 % |
+| 400 | 15,346 | 415 / 685 | 20.6 % | 48.7 % | 77.1 % |
+| 800 | 30,655 | 587 / 1,241 | 26.9 % | 63.1 % | 68.4 % |
+
+- **Coverage roughly doubles with every doubling of data at first, then
+  slows.** After 800 restaurants two thirds of a new restaurant's lines still
+  go to the model, so the first load of 15 M restaurants stays close to the
+  "nearly every line is asked" cost (below); the saving from learning comes
+  later and is not yet measurable at this scale. The model stage for the
+  30,655 lines cost $5.62.
+- **Dish names are learned faster than descriptions are explained.** The dish
+  is known on 63 % of held-out lines, yet 58 % of lines still stop on a word
+  the parser cannot explain: real descriptions are sentences ("two eggs any
+  style served with beans"), and the parser accepts a line only when every
+  token is accounted for. The next gain is in reading descriptions, not in
+  more vocabulary.
+- **Learned coverage is not safety.** The same learned parser resolves 55 % of
+  the chain-table items of §5 instead of 9.6 %, and on those it misses a
+  declared allergen in 74 % of cases, as before. Everything it resolves this
+  way is `inferred` and is not shown to an allergic diner (§6).
+- **Restaurants on an aggregator publish almost nothing about allergens.**
+  0.12 % of items carry an allergen statement the parser recognises, 0.002 %
+  an ingredient list, 3.0 % a diet or free-from marker ("vegan", "(GF)");
+  0.4 % of restaurants declare anything and 0.04 % declare half their menu.
+  The 15 % and 30 % scenarios of §6 are therefore not reachable from menu
+  text of this kind: declarations have to come from the restaurants' own
+  allergen tables (§5) or from the restaurants directly.
 
 ## Which model for which role
 
@@ -358,6 +471,7 @@ There is no single leader; it depends on the job.
 | request text → filters (live) | **gpt-oss-120b**, after the rule parser | best accuracy, 0.63 s, $0.23 per 1,000 |
 | menu line with printed ingredients → ontology ids (offline) | **gpt-oss-120b** or Mistral-Large-3 | 0 % missed on synthetic, 4–10 % against real declarations; $0.30–0.70 per 1,000 |
 | second reader where a missed allergen matters most | **Mistral-Large-3**, or DeepSeek-V4-Pro in 20-line calls (3.3 % missed on synthetic lines at $0.41–0.49 per 1,000) | fewest misses on real tables in all three languages (42–61 % vs 48–72 %), paid for with the lowest precision (73–84 %) and 23–30 % declined |
+| opening hours in prose → timetable with gaps (offline, once per restaurant) | **gpt-5.4** or gpt-4o | the only two with no wrong slot in 550 texts; about $3.5 per 1,000 |
 | dish name alone → allergens | **nothing: no model and not the parser's recipe book** | 42–77 % of items miss a declared allergen |
 | second opinion on lines that matter | grok-4.7 (minimal reasoning) | 1 % missed on synthetic recipes; not yet scored against real declarations; 12 s, $7 per 1,000 |
 | not suitable | gpt-5-mini (declines 36 %), gpt-5.4 / gpt-4o (10× the price, no safer) | |
@@ -415,10 +529,18 @@ restaurants change something per day, 2.5 lines each.
 
 - The base world was regenerated on 2026-12-10 with the current generator: the
   first copy could not be reproduced exactly (3,092,064 dishes then, 3,092,285
-  now; the same menus in Charleston, different diners). §6 uses the new world;
-  the whole-world numbers in §1 and §8 are from the first copy and differ from
-  the new one in the third significant digit (resolved 70.67 % vs 70.70 %,
-  hours parsed 88.0 % vs 88.0 %, statement lines used 74.9 % vs 75.0 %).
+  now; why is not established). The deterministic numbers (§1, §8) and the
+  end-to-end run (§6) are from the new world. The 400-line menu sample of §2
+  and §9 and the request set of §3 were drawn from the first copy and kept, so
+  that model answers stay comparable. The 15 % and 30 % rows of §6 come from
+  worlds generated before the prose hours and the learning loop were fixed;
+  neither affects the columns shown.
+- The prose-hours texts are ours (templates and one model's rewrites); real
+  hours text is more varied, and the instruction contains three worked
+  examples written after a first run showed where models slipped.
+- The real-menu collection is an aggregator's copy of menus from five US
+  cities, of unknown date; it has no allergen ground truth, so §10 measures
+  coverage only. The file is not in the repository.
 
 - Synthetic menus are generated from the same ontology the parser reads; for
   known dishes the gazetteer recipe equals the truth by construction. The 0
@@ -439,16 +561,18 @@ restaurants change something per day, 2.5 lines each.
 
 ## Open work
 
-- Measure on real data what share of restaurants publish a declaration or
-  an ingredient list (chains mostly do, independents rarely); §6 only shows
-  what each share would buy.
+- Collect restaurants' own allergen tables at scale: menu text on aggregators
+  carries almost none (§10), so this is the only source of `declared` facts.
+- Let the parser read description sentences (quantities, cooking words,
+  "served with"), which is what stops 58 % of real lines after learning.
 - Decide whether diets get the strict rule by default (`Request.strict_diets`).
 - Score grok-4.7 against the real chain tables; so far it is measured on
   synthetic lines only.
 - Record the provider's cached-token counts per call so that cached prices
   come from usage, not from a probe.
-- Measure how fast parser coverage grows on real menus as model answers are
-  promoted.
+- Extend the real-menu learning curve beyond 800 restaurants to see where it
+  flattens.
+- Real opening-hours prose (and holiday hours) for the hours model.
 - Give restaurants a country so the allergen regime is per restaurant (the
   ingest takes a per-restaurant map; the synthetic world is all US).
 - Find the cause of the 6.6 % unusable answers of gpt-oss-120b on the English

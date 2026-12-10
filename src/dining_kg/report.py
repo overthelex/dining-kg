@@ -84,6 +84,45 @@ def write_report() -> str:
             ["of used lines: right chain, another branch", pct(mr["used_right_chain_other_branch_share"])],
             ["of used lines: wrong restaurant", f"{mr['used_wrong_share'] * 100:.4f}%"],
             ["speed", f"{mr['microseconds_per_line']} µs per line"]]), ""]
+        amb = mr.get("ambiguous")
+        if amb:
+            md += [f"Ambiguous lines ({amb['lines']:,}; median {amb['candidates_median']} candidates), each rule on its own:", "",
+                   _tbl(["rule", "settles", "wrong", "wrong share"],
+                        [[k, pct(v["settled_share_of_ambiguous"]), v["wrong"], pct(v["wrong_share"])]
+                         for k, v in amb["each_rule_alone"].items()]), "",
+                   _tbl(["rule set", "to a restaurant", "of which wrong", "to a cuisine", "still ambiguous",
+                         "all lines used", "wrong restaurant, all lines"],
+                        [[k, pct(v["settled_to_a_restaurant_share"]), pct(v["settled_to_a_restaurant_wrong_share"]),
+                          pct(v["settled_to_a_cuisine_share"]), pct(v["still_ambiguous_share"]),
+                          pct(v["all_lines_used_share"]), f"{v['all_lines_wrong_restaurant_share'] * 100:.4f}%"]
+                         for k, v in (("certain_rules", amb["certain_rules"]), ("all_rules", amb["all_rules"]))]), ""]
+    hm = _load("hours_model")
+    if hm:
+        md += [f"## 2c. Opening hours written as prose ({hm['n']} texts, {hm['distinct_texts']} distinct)", "",
+               _tbl(["model", "valid", "sound", "texts wrongly open", "texts wrongly closed", "exact, complete templates",
+                     "exact, rewrites", "sound, partial", "sound, vague", "slots decided", "open slots confirmed",
+                     "$ / 1k texts", "p50 ms"],
+                    [[k, pct(v["all"]["valid_share"]), pct(v["all"]["sound_share"]), v["all"]["texts_with_wrongly_open_slot"],
+                      v["all"]["texts_with_wrongly_closed_slot"], pct(v["complete_templates"]["exact_share"]),
+                      pct(v["complete_paraphrases"]["exact_share"]), pct(v["partial"]["sound_share"]),
+                      pct(v["vague"]["sound_share"]), pct(v["all"]["decided_slot_share"]),
+                      pct(v["all"]["true_open_slots_confirmed_share"]), v["usd_per_1000_texts"], v["latency_ms_p50"]]
+                     for k, v in hm["models"].items()]), ""]
+    cv = _load("coverage")
+    if cv:
+        pb = cv["published"]
+        md += [f"## 2d. Real menus: parser coverage as answers are promoted ({pb['restaurants']:,} restaurants, "
+               f"{pb['items']:,} items; {cv['holdout_lines']:,} held-out lines; {cv['model']})", "",
+               _tbl(["restaurants learned from", "lines", "terms", "dishes", "resolved", "resolved, food sections",
+                     "dish name known", "newest batch sent to model", "chain tables resolved", "… with a missed allergen",
+                     "model stage $"],
+                    [[p["restaurants_learned_from"], p["lines_learned_from"], p["terms_added"], p["dishes_added"],
+                      pct(p["resolved_share"]), pct(p["resolved_share_food_sections"]), pct(p["dish_name_known_share"]),
+                      pct(p["sent_to_model_share_of_last_batch"]), pct(p["chain_tables_resolved_share"]),
+                      pct(p["chain_tables_resolved_with_missed_allergen_share"]), round(p["model_stage"]["usd"] or 0, 2)]
+                     for p in cv["curve"]]), "",
+               _tbl(["what restaurants publish in menu text", "share"],
+                    [[k.replace("_", " "), f"{v * 100:.3f}%"] for k, v in pb.items() if k.endswith("share")]), ""]
     m = _load("menu")
     if m:
         rows = [[k, pct(v["answered_share"]), pct(v["abstain_share"]), pct(v["invalid_json_share"] + v["error_share"]),
@@ -137,6 +176,20 @@ def write_report() -> str:
                         [[f"{sh}%", k, v["of_which_allergen"], v["unsafe_dishes_shown"], pct(v["safe_choice_kept_share"]),
                           pct(v["no_confirmed_restaurant_share"]), v["confirmed_restaurants_avg"], pct(v["hit_at_10_holdout"])]
                          for sh, e2 in sc for k, v in e2["variants"].items() if k.startswith("parser+")]), ""]
+        if e.get("history"):
+            md += ["History from statement lines (inferred facts trusted):", "",
+                   _tbl(["ambiguous lines settled by", "visits known per diner", "hit@10", "held-out restaurants in top 10"],
+                        [[k, v["visits_known_per_diner"], pct(v["hit_at_10_holdout"]), pct(v["holdout_restaurants_in_top_10_share"])]
+                         for k, v in e["history"]["modes"].items()]), ""]
+        if e.get("hours"):
+            md += ["Timed walk-in requests within 2 km, restaurants with prose hours:", "",
+                   _tbl(["moment", "hours from", "returned", "confirmed", "unconfirmed", "closed among confirmed",
+                         "closed among unconfirmed", "prose: open then", "stated closed", "… but open"],
+                        [[lab, k, v["returned_avg"], v["confirmed_returned_avg"], v["unconfirmed_returned_avg"],
+                          v["closed_among_confirmed"], v["closed_among_unconfirmed"],
+                          f"{v['prose_open_then']} of {v['prose_restaurants']}", v["prose_stated_closed"],
+                          v["prose_stated_closed_but_open"]]
+                         for lab, modes in e["hours"]["timed_walk_in_2km"].items() for k, v in modes.items()]), ""]
         if e.get("learning_loop"):
             md += ["Learning loop (promote model answers into lexicon/gazetteer, then parse a metro never seen):", "",
                    _tbl(["model", "terms added", "dishes added", "escalated before", "escalated after",

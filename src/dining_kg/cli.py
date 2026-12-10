@@ -26,12 +26,14 @@ def main(argv=None) -> None:
                       ("bench-delta", "incremental ingest of day-2 menu changes"),
                       ("bench-merchant", "card-statement lines -> restaurants"),
                       ("bench-hours", "opening-hours text -> weekly bitmap"),
+                      ("bench-hours-model", "models on opening hours written as prose"),
                       ("bench-gold", "real chain allergen tables"),
                       ("bench-gold-intl", "real chain allergen tables in Japanese and German"),
                       ("bench-menu", "models on escalated menu lines"),
                       ("bench-query", "rule parser and models on free-text requests"),
                       ("bench-e2e", "full pipeline on one metro"),
                       ("bench-real", "real restaurant menus"),
+                      ("bench-coverage", "parser coverage of real menus as model answers are promoted"),
                       ("report", "write docs/benchmark-results.md from results/*.json"),
                       ("demo", "one recommendation, end to end")):
         p = sub.add_parser(name, help=hlp)
@@ -40,6 +42,7 @@ def main(argv=None) -> None:
         p.add_argument("--n", type=int, default=400)
         p.add_argument("--metro", default="Charleston")
         p.add_argument("--text", default="")
+        p.add_argument("--menus", default="data/real/allmenus/food_menu_items.csv")
         p.add_argument("--batch", type=int, default=1, help="menu lines per model call (bench-menu, bench-gold)")
     a = ap.parse_args(argv)
 
@@ -57,6 +60,8 @@ def main(argv=None) -> None:
         print(json.dumps(bench.bench_delta(world), indent=2))
     elif a.cmd == "bench-hours":
         print(json.dumps(bench.bench_hours(world), indent=2))
+    elif a.cmd == "bench-hours-model":
+        bench.bench_hours_model(models)
     elif a.cmd == "bench-merchant":
         print(json.dumps(bench.bench_merchant(world), indent=2))
     elif a.cmd == "bench-gold-intl":
@@ -69,6 +74,8 @@ def main(argv=None) -> None:
         bench.bench_query(world, models)
     elif a.cmd == "bench-e2e":
         bench.bench_e2e(world, models, a.metro)
+    elif a.cmd == "bench-coverage":
+        bench.bench_coverage(Path(a.menus), models[0] if a.models != ",".join(REQUEST_MODELS) else "gpt-oss-120b")
     elif a.cmd == "bench-real":
         bench.bench_real(models)
     elif a.cmd == "report":

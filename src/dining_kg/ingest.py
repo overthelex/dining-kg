@@ -84,6 +84,7 @@ class Ingestor:
         self.resolver = resolver
         self.memo: dict[str, ParsedLine] = {}      # raw line -> parse
         self.answers: dict[str, dict | None] = {}  # line key -> LLM answer
+        self.asked: dict[str, ParsedLine] = {}     # line key -> the line as it was parsed when it was asked
 
     def parse(self, line: str) -> ParsedLine:
         p = self.memo.get(line)
@@ -132,6 +133,7 @@ class Ingestor:
         todo = [p for p in uniq.values() if p.status == "escalate" and p.key not in self.answers]
         if self.resolver and todo:
             stats.llm_requests = len(todo)
+            self.asked.update((p.key, p) for p in todo)
             self.answers.update(self.resolver(todo))
         facts = [self.fact(d, r, p) for (d, r, _), p in zip(rows, parsed)]
         for f in facts:
@@ -149,9 +151,8 @@ class Ingestor:
         """
         term_votes: dict[str, Counter] = {}
         dish_votes: dict[str, list] = {}
-        by_key = {p.key: p for p in self.memo.values()}
         for key, ans in self.answers.items():
-            p = by_key.get(key)
+            p = self.asked.get(key)      # not the memo: it is cleared between runs, the votes must not be
             if not ans or not ans["confident"] or p is None:
                 continue
             for surface, ing in ans["terms"].items():

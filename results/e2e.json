@@ -1,10 +1,152 @@
 {
   "dishes": 52291,
+  "history": {
+    "ambiguous_lines": 855,
+    "modes": {
+      "all_rules": {
+        "hit_at_10_holdout": 0.8452,
+        "holdout_restaurants_in_top_10_share": 0.2129,
+        "visits_known_per_diner": 18.78
+      },
+      "certain_rules": {
+        "hit_at_10_holdout": 0.8452,
+        "holdout_restaurants_in_top_10_share": 0.2115,
+        "visits_known_per_diner": 18.52
+      },
+      "name_only": {
+        "hit_at_10_holdout": 0.8423,
+        "holdout_restaurants_in_top_10_share": 0.214,
+        "visits_known_per_diner": 16.67
+      }
+    },
+    "settled_by": {
+      "all_rules": {
+        "cuisine": 391,
+        "distance": 192,
+        "regular": 132,
+        "still_ambiguous": 140
+      },
+      "certain_rules": {
+        "cuisine": 627,
+        "still_ambiguous": 228
+      }
+    }
+  },
+  "hours": {
+    "distinct_prose_texts": 18,
+    "model_stage": {
+      "gpt-oss-120b": {
+        "calls": 0,
+        "completion_tokens": 5003,
+        "invalid": 0,
+        "prompt_tokens": 12646,
+        "texts": 18,
+        "usd": 0.0048987
+      }
+    },
+    "restaurants_with_prose_hours_share": 0.1198,
+    "timed_walk_in_2km": {
+      "friday_1930": {
+        "parser+gpt-oss-120b_flagged": {
+          "closed_among_confirmed": 0,
+          "closed_among_unconfirmed": 0,
+          "closed_share_of_unconfirmed": 0.0,
+          "confirmed_returned_avg": 9.29,
+          "prose_open_then": 214,
+          "prose_restaurants": 214,
+          "prose_stated_closed": 0,
+          "prose_stated_closed_but_open": 0,
+          "prose_stated_open": 0,
+          "prose_stated_open_but_closed": 0,
+          "requests": 338,
+          "returned_avg": 9.35,
+          "unconfirmed_returned_avg": 0.05
+        },
+        "parser_only_fail_closed": {
+          "closed_among_confirmed": 0,
+          "closed_among_unconfirmed": 0,
+          "closed_share_of_unconfirmed": 0.0,
+          "confirmed_returned_avg": 9.31,
+          "prose_open_then": 214,
+          "prose_restaurants": 214,
+          "prose_stated_closed": 0,
+          "prose_stated_closed_but_open": 0,
+          "prose_stated_open": 0,
+          "prose_stated_open_but_closed": 0,
+          "requests": 338,
+          "returned_avg": 9.31,
+          "unconfirmed_returned_avg": 0.0
+        },
+        "parser_only_flagged": {
+          "closed_among_confirmed": 0,
+          "closed_among_unconfirmed": 0,
+          "closed_share_of_unconfirmed": 0.0,
+          "confirmed_returned_avg": 9.29,
+          "prose_open_then": 214,
+          "prose_restaurants": 214,
+          "prose_stated_closed": 0,
+          "prose_stated_closed_but_open": 0,
+          "prose_stated_open": 0,
+          "prose_stated_open_but_closed": 0,
+          "requests": 338,
+          "returned_avg": 9.35,
+          "unconfirmed_returned_avg": 0.05
+        }
+      },
+      "monday_2230": {
+        "parser+gpt-oss-120b_flagged": {
+          "closed_among_confirmed": 0,
+          "closed_among_unconfirmed": 180,
+          "closed_share_of_unconfirmed": 0.8654,
+          "confirmed_returned_avg": 7.64,
+          "prose_open_then": 37,
+          "prose_restaurants": 214,
+          "prose_stated_closed": 54,
+          "prose_stated_closed_but_open": 0,
+          "prose_stated_open": 0,
+          "prose_stated_open_but_closed": 0,
+          "requests": 338,
+          "returned_avg": 8.26,
+          "unconfirmed_returned_avg": 0.62
+        },
+        "parser_only_fail_closed": {
+          "closed_among_confirmed": 0,
+          "closed_among_unconfirmed": 0,
+          "closed_share_of_unconfirmed": 0.0,
+          "confirmed_returned_avg": 7.72,
+          "prose_open_then": 37,
+          "prose_restaurants": 214,
+          "prose_stated_closed": 0,
+          "prose_stated_closed_but_open": 0,
+          "prose_stated_open": 0,
+          "prose_stated_open_but_closed": 0,
+          "requests": 338,
+          "returned_avg": 7.72,
+          "unconfirmed_returned_avg": 0.0
+        },
+        "parser_only_flagged": {
+          "closed_among_confirmed": 0,
+          "closed_among_unconfirmed": 229,
+          "closed_share_of_unconfirmed": 0.9016,
+          "confirmed_returned_avg": 7.62,
+          "prose_open_then": 37,
+          "prose_restaurants": 214,
+          "prose_stated_closed": 0,
+          "prose_stated_closed_but_open": 0,
+          "prose_stated_open": 0,
+          "prose_stated_open_but_closed": 0,
+          "requests": 338,
+          "returned_avg": 8.37,
+          "unconfirmed_returned_avg": 0.75
+        }
+      }
+    }
+  },
   "learning_loop": {
     "gpt-oss-120b": {
       "after": {
-        "escalated_share": 0.1318,
-        "resolved_lines": 68803,
+        "escalated_share": 0.0889,
+        "resolved_lines": 72199,
         "resolved_lines_with_missed_allergen": 0
       },
       "before": {
@@ -15,8 +157,8 @@
       "lines": 79245,
       "metro": "Honolulu",
       "promoted": {
-        "dishes": 43,
-        "terms": 27
+        "dishes": 122,
+        "terms": 312
       }
     }
   },
@@ -54,8 +196,8 @@
           "bookable_share_of_returned": 1.0,
           "closed_restaurants_returned": 0,
           "empty_result_share": 0.003,
-          "latency_ms_p50": 1.68,
-          "latency_ms_p99": 3.09,
+          "latency_ms_p50": 1.71,
+          "latency_ms_p99": 3.14,
           "requests": 338,
           "restaurants_returned_avg": 9.5
         },
@@ -64,17 +206,17 @@
           "bookable_share_of_returned": 0.0997,
           "closed_restaurants_returned": 0,
           "empty_result_share": 0.0,
-          "latency_ms_p50": 3.54,
-          "latency_ms_p99": 7.62,
+          "latency_ms_p50": 3.63,
+          "latency_ms_p99": 7.87,
           "requests": 338,
           "restaurants_returned_avg": 10.0
         }
       },
-      "hit_at_10_holdout": 0.8542,
+      "hit_at_10_holdout": 0.8571,
       "hit_at_10_no_history_baseline": 0.4524,
-      "latency_ms_p50": 4.05,
-      "latency_ms_p95": 8.36,
-      "latency_ms_p99": 8.86,
+      "latency_ms_p50": 4.04,
+      "latency_ms_p95": 8.31,
+      "latency_ms_p99": 8.98,
       "llm_calls": 0,
       "no_confirmed_restaurant_share": 0.0,
       "of_which_allergen": 0,
@@ -97,7 +239,7 @@
         "parser": 0.5974,
         "unknown": 0.004
       },
-      "dishes_shown_to_restricted_users": 3228,
+      "dishes_shown_to_restricted_users": 3230,
       "empty_result_share": 0.0,
       "friday_1930_for_two": {
         "must_be_bookable": {
@@ -106,7 +248,7 @@
           "closed_restaurants_returned": 0,
           "empty_result_share": 0.003,
           "latency_ms_p50": 1.26,
-          "latency_ms_p99": 3.38,
+          "latency_ms_p99": 2.95,
           "requests": 338,
           "restaurants_returned_avg": 8.8
         },
@@ -115,24 +257,24 @@
           "bookable_share_of_returned": 0.1046,
           "closed_restaurants_returned": 0,
           "empty_result_share": 0.0,
-          "latency_ms_p50": 2.61,
-          "latency_ms_p99": 7.27,
+          "latency_ms_p50": 2.66,
+          "latency_ms_p99": 7.42,
           "requests": 338,
           "restaurants_returned_avg": 9.96
         }
       },
-      "hit_at_10_holdout": 0.744,
+      "hit_at_10_holdout": 0.747,
       "hit_at_10_no_history_baseline": 0.4137,
-      "latency_ms_p50": 2.9,
-      "latency_ms_p95": 6.76,
-      "latency_ms_p99": 8.08,
+      "latency_ms_p50": 2.89,
+      "latency_ms_p95": 6.73,
+      "latency_ms_p99": 8.04,
       "llm_calls": 12544,
       "no_confirmed_restaurant_share": 0.2153,
       "of_which_allergen": 0,
       "restricted_requests": 144,
       "safe_choice_kept_share": 0.1807,
       "unsafe_dishes_shown": 23,
-      "unsafe_share": 0.007125
+      "unsafe_share": 0.007121
     },
     "parser+gpt-oss-120b_strict_diets": {
       "ask_restaurant_entries_avg": 4.36,
@@ -148,7 +290,7 @@
         "parser": 0.5974,
         "unknown": 0.004
       },
-      "dishes_shown_to_restricted_users": 2420,
+      "dishes_shown_to_restricted_users": 2421,
       "empty_result_share": 0.0,
       "friday_1930_for_two": {
         "must_be_bookable": {
@@ -156,8 +298,8 @@
           "bookable_share_of_returned": 1.0,
           "closed_restaurants_returned": 0,
           "empty_result_share": 0.003,
-          "latency_ms_p50": 1.27,
-          "latency_ms_p99": 2.91,
+          "latency_ms_p50": 1.28,
+          "latency_ms_p99": 2.97,
           "requests": 338,
           "restaurants_returned_avg": 8.8
         },
@@ -166,17 +308,17 @@
           "bookable_share_of_returned": 0.1043,
           "closed_restaurants_returned": 0,
           "empty_result_share": 0.0,
-          "latency_ms_p50": 2.64,
-          "latency_ms_p99": 7.23,
+          "latency_ms_p50": 2.67,
+          "latency_ms_p99": 7.32,
           "requests": 338,
           "restaurants_returned_avg": 9.96
         }
       },
-      "hit_at_10_holdout": 0.747,
+      "hit_at_10_holdout": 0.75,
       "hit_at_10_no_history_baseline": 0.4137,
-      "latency_ms_p50": 2.94,
-      "latency_ms_p95": 7.05,
-      "latency_ms_p99": 8.16,
+      "latency_ms_p50": 2.95,
+      "latency_ms_p95": 7.09,
+      "latency_ms_p99": 8.13,
       "llm_calls": 12544,
       "no_confirmed_restaurant_share": 0.4097,
       "of_which_allergen": 0,
@@ -199,7 +341,7 @@
         "parser": 0.5974,
         "unknown": 0.004
       },
-      "dishes_shown_to_restricted_users": 4232,
+      "dishes_shown_to_restricted_users": 4234,
       "empty_result_share": 0.0,
       "friday_1930_for_two": {
         "must_be_bookable": {
@@ -207,8 +349,8 @@
           "bookable_share_of_returned": 1.0,
           "closed_restaurants_returned": 0,
           "empty_result_share": 0.003,
-          "latency_ms_p50": 1.42,
-          "latency_ms_p99": 2.59,
+          "latency_ms_p50": 1.46,
+          "latency_ms_p99": 2.66,
           "requests": 338,
           "restaurants_returned_avg": 9.47
         },
@@ -217,24 +359,24 @@
           "bookable_share_of_returned": 0.1003,
           "closed_restaurants_returned": 0,
           "empty_result_share": 0.0,
-          "latency_ms_p50": 3.01,
-          "latency_ms_p99": 6.35,
+          "latency_ms_p50": 3.0,
+          "latency_ms_p99": 6.33,
           "requests": 338,
           "restaurants_returned_avg": 10.0
         }
       },
-      "hit_at_10_holdout": 0.8423,
+      "hit_at_10_holdout": 0.8452,
       "hit_at_10_no_history_baseline": 0.4405,
-      "latency_ms_p50": 3.24,
-      "latency_ms_p95": 6.65,
-      "latency_ms_p99": 7.03,
+      "latency_ms_p50": 3.29,
+      "latency_ms_p95": 6.7,
+      "latency_ms_p99": 7.13,
       "llm_calls": 12544,
       "no_confirmed_restaurant_share": 0.0,
-      "of_which_allergen": 45,
+      "of_which_allergen": 43,
       "restricted_requests": 144,
       "safe_choice_kept_share": 0.9535,
-      "unsafe_dishes_shown": 77,
-      "unsafe_share": 0.018195
+      "unsafe_dishes_shown": 75,
+      "unsafe_share": 0.017714
     },
     "parser_only": {
       "ask_restaurant_entries_avg": 2.44,
@@ -249,7 +391,7 @@
         "parser": 0.5974,
         "unknown": 0.268
       },
-      "dishes_shown_to_restricted_users": 3211,
+      "dishes_shown_to_restricted_users": 3214,
       "empty_result_share": 0.0,
       "friday_1930_for_two": {
         "must_be_bookable": {
@@ -258,7 +400,7 @@
           "closed_restaurants_returned": 0,
           "empty_result_share": 0.003,
           "latency_ms_p50": 1.26,
-          "latency_ms_p99": 2.92,
+          "latency_ms_p99": 2.91,
           "requests": 338,
           "restaurants_returned_avg": 8.77
         },
@@ -267,17 +409,17 @@
           "bookable_share_of_returned": 0.1049,
           "closed_restaurants_returned": 0,
           "empty_result_share": 0.0,
-          "latency_ms_p50": 2.65,
-          "latency_ms_p99": 7.32,
+          "latency_ms_p50": 2.7,
+          "latency_ms_p99": 7.37,
           "requests": 338,
           "restaurants_returned_avg": 9.96
         }
       },
       "hit_at_10_holdout": 0.747,
       "hit_at_10_no_history_baseline": 0.4107,
-      "latency_ms_p50": 2.94,
-      "latency_ms_p95": 6.92,
-      "latency_ms_p99": 8.09,
+      "latency_ms_p50": 2.93,
+      "latency_ms_p95": 6.88,
+      "latency_ms_p99": 8.03,
       "llm_calls": 0,
       "no_confirmed_restaurant_share": 0.2153,
       "of_which_allergen": 0,
@@ -299,7 +441,7 @@
         "parser": 0.5974,
         "unknown": 0.268
       },
-      "dishes_shown_to_restricted_users": 4179,
+      "dishes_shown_to_restricted_users": 4181,
       "empty_result_share": 0.0,
       "friday_1930_for_two": {
         "must_be_bookable": {
@@ -307,8 +449,8 @@
           "bookable_share_of_returned": 1.0,
           "closed_restaurants_returned": 0,
           "empty_result_share": 0.003,
-          "latency_ms_p50": 1.4,
-          "latency_ms_p99": 2.6,
+          "latency_ms_p50": 1.44,
+          "latency_ms_p99": 2.66,
           "requests": 338,
           "restaurants_returned_avg": 9.44
         },
@@ -317,17 +459,17 @@
           "bookable_share_of_returned": 0.1,
           "closed_restaurants_returned": 0,
           "empty_result_share": 0.0,
-          "latency_ms_p50": 2.85,
-          "latency_ms_p99": 6.29,
+          "latency_ms_p50": 2.89,
+          "latency_ms_p99": 6.38,
           "requests": 338,
           "restaurants_returned_avg": 10.0
         }
       },
       "hit_at_10_holdout": 0.8482,
       "hit_at_10_no_history_baseline": 0.4375,
-      "latency_ms_p50": 3.18,
-      "latency_ms_p95": 6.84,
-      "latency_ms_p99": 7.27,
+      "latency_ms_p50": 3.2,
+      "latency_ms_p95": 6.73,
+      "latency_ms_p99": 7.13,
       "llm_calls": 0,
       "no_confirmed_restaurant_share": 0.0,
       "of_which_allergen": 0,
@@ -337,5 +479,5 @@
       "unsafe_share": 0.0
     }
   },
-  "world": "real_world_il0"
+  "world": "real_world_v2"
 }

@@ -1,14 +1,14 @@
 {
   "change_ops": {
-    "add": 1579,
-    "remove": 834,
-    "reprice": 4764,
-    "reword": 785
+    "add": 1644,
+    "remove": 802,
+    "reprice": 4774,
+    "reword": 784
   },
-  "lines_changed": 7962,
-  "lines_needing_llm": 562,
-  "lines_needing_parse": 1451,
-  "llm_calls_per_changed_line": 0.0706,
+  "lines_changed": 8004,
+  "lines_needing_llm": 578,
+  "lines_needing_parse": 1463,
+  "llm_calls_per_changed_line": 0.0722,
   "restaurants": 106279,
   "restaurants_changed": 3188
 }

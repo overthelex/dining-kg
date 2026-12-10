@@ -11,19 +11,22 @@ from __future__ import annotations
 
 import json
 import random
+import re
 import statistics
 import time
 from collections import Counter
 from pathlib import Path
 
+import numpy as np
+
 import pyarrow.parquet as pq
 
 from . import ontology as O
 from .ingest import visible_to, DishFact, Ingestor
-from .llm import (LLM, MODELS, cost_usd, menu_resolver, menu_system_prompt, menu_user_prompt, query_system_prompt,
+from .llm import (LLM, MODELS, cost_usd, menu_resolver, menu_system_prompt, menu_user_prompt, query_system_prompt, hours_resolver,
                   read_menu_answer, read_query_answer)
 from .parsers.menu import MenuParser
-from .parsers.merchant import MerchantResolver
+from .parsers.merchant import ALL_RULES, Disambiguator, MerchantResolver
 from .parsers.query import QueryParser
 from .availability import SimulatedAvailability
 from .parsers.hours import parse_hours
@@ -327,6 +330,7 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
     for r in _table(world, "reservation"):
         if r["user_id"] in uids and r["id"] not in holdout_rs:
             hist.setdefault(r["user_id"], []).append(r["restaurant_id"])
+    pending = []
     for t in _table(world, "transaction"):
         u = uids.get(t["user_id"])
         if u is None or t["id"] in holdout_tx or (t["user_id"], t["day"], t["hour"]) in seen_visit:
@@ -334,6 +338,28 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
         got = resolver.resolve(t["descriptor"], (u["lat"], u["lon"]))
         if got.status in ("restaurant", "chain") and got.restaurant_id in rids:
             hist.setdefault(t["user_id"], []).append(got.restaurant_id)
+        elif got.status == "ambiguous":
+            pending.append((t, got))
+    # ambiguous statement lines: settled from the bill, known visits and distance (parsers/merchant.py)
+    hist_name_only = {u: list(v) for u, v in hist.items()}
+    cheapest: dict = {}
+    for l in lines:
+        p = truth[l["dish_id"]]["price"]
+        if p is not None and p < cheapest.get(l["restaurant_id"], 1e9):
+            cheapest[l["restaurant_id"]] = p
+    def settle_all(dis):
+        h, ch, by = {u: list(v) for u, v in hist_name_only.items()}, {}, Counter()
+        for t, got in pending:
+            u = uids[t["user_id"]]
+            got = dis.settle(got, (u["lat"], u["lon"]), t["amount"], (), Counter(hist_name_only.get(t["user_id"], ())))
+            by[got.rule or "still_ambiguous"] += 1
+            if got.status == "restaurant" and got.restaurant_id in rids:
+                h.setdefault(t["user_id"], []).append(got.restaurant_id)
+            elif got.status == "cuisine":
+                ch.setdefault(t["user_id"], []).append((got.cuisine, got.tier))
+        return h, ch, dict(sorted(by.items()))
+    hist, cuisine_hist, settled = settle_all(Disambiguator(rest_all, cheapest))      # the default: no guessing
+    hist_all, cuisine_all, settled_all = settle_all(Disambiguator(rest_all, cheapest, rules=ALL_RULES))
     hours_truth = {r["restaurant_id"]: r["week"] for r in _table(world, "truth_hours") if r["restaurant_id"] in rids}
     rating = {r["id"]: r["rating"] for r in rest}
     rows = [(l["dish_id"], l["restaurant_id"], l["line"]) for l in lines]
@@ -349,7 +375,7 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
         kept = possible = 0
         for u in users:
             block, allergy = u["block_mask"], O.allergens_to_mask(u["allergens"])
-            prof = index.profile(block, hist.get(u["id"], []), allergy)
+            prof = index.profile(block, hist.get(u["id"], []), allergy, cuisine_hist.get(u["id"], ()))
             q = Request(u["lat"], u["lon"], 6.0, 0, k=10, strict=strict, strict_diets=strict_diets)
             t0 = time.perf_counter()
             recs = index.recommend(prof, q)
@@ -391,7 +417,8 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
                 prof = index.profile(u["block_mask"], hist.get(u["id"], []), O.allergens_to_mask(u["allergens"]))
                 t0 = time.perf_counter()
                 recs = index.recommend(prof, Request(u["lat"], u["lon"], 6.0, day=4, slot=39, party=2, book=book,
-                                                     strict=strict, strict_diets=strict_diets))
+                                                     strict=strict, strict_diets=strict_diets,
+                                                     unconfirmed_hours=False))
                 tlat.append((time.perf_counter() - t0) * 1000)
                 n_t += 1; empty_t += not recs; returned += len(recs)
                 for r in recs:
@@ -471,6 +498,68 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
                     "before": before, "after": measure(ing)}
         print("learning", m, learn[m], flush=True)
     res["learning_loop"] = learn
+
+    # ---- what settling ambiguous statement lines adds to the history ------------------------------
+    index = Index(O.load(), rest, facts)
+    res["history"] = {"ambiguous_lines": len(pending), "settled_by": {"certain_rules": settled, "all_rules": settled_all},
+                      "modes": {}}
+    for name, h, ch in (("name_only", hist_name_only, {}), ("certain_rules", hist, cuisine_hist),
+                        ("all_rules", hist_all, cuisine_all)):
+        hit = found = total = n_h = 0
+        for u in users:
+            if u["id"] not in hold:
+                continue
+            prof = index.profile(u["block_mask"], h.get(u["id"], []), O.allergens_to_mask(u["allergens"]), ch.get(u["id"], ()))
+            got = {r["restaurant_id"] for r in index.recommend(prof, Request(u["lat"], u["lon"], 6.0, 0, k=10, strict=False))}
+            n_h += 1; hit += bool(hold[u["id"]] & got); found += len(hold[u["id"]] & got); total += len(hold[u["id"]])
+        res["history"]["modes"][name] = {
+            "visits_known_per_diner": round(sum(len(h.get(u["id"], ())) + len(ch.get(u["id"], ())) for u in users) / len(users), 2),
+            "hit_at_10_holdout": round(hit / max(1, n_h), 4), "holdout_restaurants_in_top_10_share": round(found / max(1, total), 4)}
+    print("history", res["history"], flush=True)
+
+    # ---- opening hours written as prose: parser only, flagged fallback, hours model ----------------
+    refused = sorted({r["hours_text"] for r in rest if parse_hours(r["hours_text"]) is None})
+    res["hours"] = {"restaurants_with_prose_hours_share": round(
+        sum(parse_hours(r["hours_text"]) is None for r in rest) / len(rest), 4), "distinct_prose_texts": len(refused),
+        "timed_walk_in_2km": {}}
+    modes = [("parser_only_fail_closed", None, False), ("parser_only_flagged", None, True)]
+    for m in models:
+        hres = hours_resolver(llm, m, workers)
+        got = hres(refused)
+        res["hours"].setdefault("model_stage", {})[m] = dict(hres.stats, usd=cost_usd(m, hres.stats["prompt_tokens"], hres.stats["completion_tokens"]))
+        modes.append((f"parser+{m}_flagged", got, True))
+    prose = [r for r in rest if parse_hours(r["hours_text"]) is None]
+    for name, got, flagged in modes:
+        index = Index(O.load(), rest, facts, got)
+        for label, dow, slot in (("friday_1930", 4, 39), ("monday_2230", 0, 45)):       # day 0 is a Monday
+            n_t = conf = unconf = closed_conf = closed_unconf = 0
+            is_open = lambda rid: bool(hours_truth[rid][dow] >> slot & 1)
+            for u in users:
+                prof = index.profile(u["block_mask"], hist.get(u["id"], []), O.allergens_to_mask(u["allergens"]),
+                                     cuisine_hist.get(u["id"], ()))
+                recs = index.recommend(prof, Request(u["lat"], u["lon"], 2.0, day=dow, slot=slot, party=2,
+                                                     unconfirmed_hours=flagged))
+                n_t += 1
+                for r in recs:
+                    if r["hours"] == "confirmed":
+                        conf += 1; closed_conf += not is_open(r["restaurant_id"])
+                    else:
+                        unconf += 1; closed_unconf += not is_open(r["restaurant_id"])
+            bit = lambda w, rid: bool(int(w[rid, dow]) >> slot & 1)
+            res["hours"]["timed_walk_in_2km"].setdefault(label, {})[name] = {
+                "requests": n_t, "returned_avg": round((conf + unconf) / max(1, n_t), 2),
+                "confirmed_returned_avg": round(conf / max(1, n_t), 2),
+                "unconfirmed_returned_avg": round(unconf / max(1, n_t), 2),
+                "closed_among_confirmed": closed_conf, "closed_among_unconfirmed": closed_unconf,
+                "closed_share_of_unconfirmed": round(closed_unconf / max(1, unconf), 4),
+                "prose_restaurants": len(prose),
+                "prose_open_then": sum(is_open(r["id"]) for r in prose),
+                "prose_stated_open": sum(bit(index.hours, r["id"]) for r in prose),
+                "prose_stated_open_but_closed": sum(bit(index.hours, r["id"]) and not is_open(r["id"]) for r in prose),
+                "prose_stated_closed": sum(not bit(index.hours, r["id"]) and not bit(index.hours_maybe, r["id"]) for r in prose),
+                "prose_stated_closed_but_open": sum(not bit(index.hours, r["id"]) and not bit(index.hours_maybe, r["id"])
+                                                    and is_open(r["id"]) for r in prose)}
+            print("hours", label, name, res["hours"]["timed_walk_in_2km"][label][name], flush=True)
     res["world"] = world.name
     return _save("e2e" if world.name == "real_world" else f"e2e_{world.name}", res)
 
@@ -498,25 +587,127 @@ def bench_hours(world: Path) -> dict:
         "microseconds_per_restaurant": round(dt / len(rest) * 1e6, 1), "refused_examples": refused})
 
 
+HOURS_PARAPHRASE_SYSTEM = """Rewrite these restaurant opening hours as one or two natural sentences, the way a restaurant writes them on its website or door sign (words like noon, midnight, through, every day except). Keep every day and every time exactly; do not drop, add or round anything. Do not use the words weekday, weekdays, weekend or weekends. Return JSON: {"text": "..."}"""
+
+
+def build_hours_set(n: int = 400, n_paraphrase: int = 150) -> list[dict]:
+    """Prose opening hours with the true week: templates plus model paraphrases of structured hours."""
+    from .synth.hours_prose import cases
+    path = Path("bench_sets/hours_eval.jsonl")
+    if path.exists():
+        return [json.loads(x) for x in path.read_text().splitlines()]
+    items = [dict(c, source="template") for c in cases(n)]
+    base = cases(n_paraphrase, seed=41)
+    llm = LLM()
+    outs = llm.map(lambda c: llm.chat("gpt-5.4", HOURS_PARAPHRASE_SYSTEM, c["structured"], 300), base, 8)
+    for c, o in zip(base, outs):
+        try:
+            text = json.loads(o["content"])["text"]
+        except Exception:
+            continue
+        if parse_hours(text) is None:                 # keep only what the parser cannot read
+            items.append({"text": text, "week": c["week"], "kind": "complete", "structured": c["structured"],
+                          "source": "paraphrase"})
+    for it in items:
+        it.pop("structured", None) if it["source"] == "template" else None
+    path.parent.mkdir(exist_ok=True)
+    path.write_text("\n".join(json.dumps(i, ensure_ascii=False) for i in items) + "\n")
+    return items
+
+
+def _hours_metrics(items, answers) -> dict:
+    n = len(items)
+    valid = sound = exact = wrong_open = wrong_closed = sure_slots = bad_sure = decided = open_found = open_true = 0
+    examples = []
+    for it, a in zip(items, answers):
+        truth = it["week"]
+        open_true += sum(_bits(t) for t in truth)
+        if a is None:
+            continue
+        valid += 1
+        sure, maybe = a
+        wo = sum(_bits(s & ~t) for s, t in zip(sure, truth))
+        wc = sum(_bits(t & ~(s | m)) for s, m, t in zip(sure, maybe, truth))
+        wrong_open += wo > 0; wrong_closed += wc > 0; sound += not (wo or wc)
+        exact += list(sure) == list(truth) and not any(maybe)
+        sure_slots += sum(_bits(s) for s in sure); bad_sure += wo
+        decided += 336 - sum(_bits(m) for m in maybe)
+        open_found += sum(_bits(s & t) for s, t in zip(sure, truth))
+        if (wo or wc) and len(examples) < 5:
+            examples.append({"text": it["text"], "wrong_open_slots": wo, "wrong_closed_slots": wc})
+    return {"n": n, "valid_share": round(valid / max(1, n), 4), "sound_share": round(sound / max(1, n), 4),
+            "exact_share": round(exact / max(1, n), 4),
+            "texts_with_wrongly_open_slot": wrong_open, "texts_with_wrongly_closed_slot": wrong_closed,
+            "wrong_share_of_slots_stated_open": round(bad_sure / max(1, sure_slots), 5),
+            "decided_slot_share": round(decided / max(1, valid * 336), 4),
+            "true_open_slots_confirmed_share": round(open_found / max(1, open_true), 4),
+            "wrong_examples": examples}
+
+
+def bench_hours_model(models: list[str], workers: int = 12) -> dict:
+    """The hours model on prose the parser refuses: is everything it states true, and how much does it state."""
+    from .llm import HOURS_SYSTEM, read_hours_answer
+    items = build_hours_set()
+    llm = LLM()
+    res = {"n": len(items), "by_kind": dict(Counter(i["kind"] for i in items)),
+           "by_source": dict(Counter(i["source"] for i in items)),
+           "distinct_texts": len({i["text"] for i in items}), "models": {}}
+    for m in models:
+        outs = llm.map(lambda it: llm.chat(m, HOURS_SYSTEM, it["text"], 700), items, workers)
+        ans = [None if o["error"] else read_hours_answer(o["content"]) for o in outs]
+        pin, pout = sum(o["prompt_tokens"] for o in outs), sum(o["completion_tokens"] for o in outs)
+        lat = [o["latency_ms"] for o in outs if o["latency_ms"]]
+        usd = cost_usd(m, pin, pout)
+        sel = lambda f: _hours_metrics([it for it in items if f(it)], [a for it, a in zip(items, ans) if f(it)])
+        res["models"][m] = {
+            "all": sel(lambda it: True),
+            "complete_templates": sel(lambda it: it["kind"] == "complete" and it["source"] == "template"),
+            "complete_paraphrases": sel(lambda it: it["source"] == "paraphrase"),
+            "partial": sel(lambda it: it["kind"] == "partial"), "vague": sel(lambda it: it["kind"] == "vague"),
+            "errors": sum(bool(o["error"]) for o in outs),
+            "usd_per_1000_texts": None if usd is None else round(usd / len(items) * 1000, 4),
+            "latency_ms_p50": _pct(lat, 0.5)}
+        a = res["models"][m]["all"]
+        print(m, "valid", a["valid_share"], "sound", a["sound_share"], "wrong-open texts", a["texts_with_wrongly_open_slot"],
+              "wrong-closed texts", a["texts_with_wrongly_closed_slot"], "exact(complete)",
+              res["models"][m]["complete_templates"]["exact_share"], res["models"][m]["complete_paraphrases"]["exact_share"],
+              "$", res["models"][m]["usd_per_1000_texts"], flush=True)
+    return _save("hours_model", res)
+
+
 # ---------------------------------------------------------------------------
-def bench_merchant(world: Path) -> dict:
+def bench_merchant(world: Path, n_users: int = 3500) -> dict:
+    """Statement lines of a sample of diners (all lines of each, so that their known visits can be used)."""
     rest = _table(world, "restaurant")
     by_id = {r["id"]: r for r in rest}
-    users = {u["id"]: u for u in _table(world, "user")}
+    all_users = _table(world, "user")
+    rng = random.Random(5)
+    users = {u["id"]: u for u in rng.sample(all_users, min(len(all_users), n_users))}
     truth = {v["transaction_id"]: v["restaurant_id"] for v in _table(world, "truth_visit") if v["transaction_id"] >= 0}
     resolver = MerchantResolver(rest)
-    tx = _table(world, "transaction")
-    rng = random.Random(5)
-    sample = rng.sample(tx, min(len(tx), 100_000))
+    sample = [t for t in _table(world, "transaction") if t["user_id"] in users]
+    booked: dict = {}
+    for r in _table(world, "reservation"):
+        if r["user_id"] in users:
+            booked.setdefault((r["user_id"], r["day"], r["hour"]), set()).add(r["restaurant_id"])
+    cheapest: dict = {}
+    lines = pq.read_table(world / "menu_line.parquet", columns=["restaurant_id"]).column(0).to_pylist()
+    prices = pq.read_table(world / "truth_dish.parquet", columns=["price"]).column(0).to_pylist()
+    for rid, p in zip(lines, prices):                 # the printed price of every dish
+        if p is not None and (rid not in cheapest or p < cheapest[rid]):
+            cheapest[rid] = p
     status, right, right_chain, wrong = Counter(), 0, 0, 0
     examples = {"ambiguous": [], "unknown": [], "wrong": []}
     t0 = time.perf_counter()
+    first, visited = [], {}
     for t in sample:
         u = users[t["user_id"]]
         got = resolver.resolve(t["descriptor"], (u["lat"], u["lon"]))
+        first.append(got)
         status[got.status] += 1
         true = by_id[truth[t["id"]]]
         if got.status in ("restaurant", "chain"):
+            visited.setdefault(t["user_id"], Counter())[got.restaurant_id] += 1
             if got.restaurant_id == true["id"]:
                 right += 1
             elif got.chain_id >= 0 and got.chain_id == true["chain_id"]:
@@ -528,15 +719,63 @@ def bench_merchant(world: Path) -> dict:
         elif len(examples[got.status]) < 5:
             examples[got.status].append([t["descriptor"], true["name"]])
     dt = time.perf_counter() - t0
+    for (uid, _, _), rids in booked.items():
+        visited.setdefault(uid, Counter()).update(rids)
     n = len(sample)
     used = right + right_chain + wrong
+    amb = [(t, g) for t, g in zip(sample, first) if g.status == "ambiguous"]
+    n_cand = [len(g.candidates) for _, g in amb]
+
+    def run(dis):
+        by_rule, left = {}, 0
+        for t, g in amb:
+            u = users[t["user_id"]]
+            got = dis.settle(g, (u["lat"], u["lon"]), t["amount"], booked.get((t["user_id"], t["day"], t["hour"]), ()),
+                             visited.get(t["user_id"], ()))
+            true = by_id[truth[t["id"]]]
+            if got.status == "ambiguous":
+                left += 1
+                continue
+            c = by_rule.setdefault(got.rule, [0, 0])
+            c[0] += 1
+            c[1] += (true["cuisine"] != got.cuisine) if got.status == "cuisine" else (got.restaurant_id != true["id"])
+        return by_rule, left
+    each = {}
+    alone = [(r, r, {}) for r in ("booking", "amount", "cuisine")]
+    alone += [(f"regular_min_visits_{k}", "regular", {"regular_min_visits": k}) for k in (1, 2, 3)]
+    alone += [(f"distance_ratio_{x:g}", "distance", {"distance_ratio": x}) for x in (2.0, 4.0, 10.0, 30.0)]
+    for name, rule, kw in alone:                                              # every rule on its own
+        k, w = run(Disambiguator(rest, cheapest, rules=(rule,), **kw))[0].get(rule, [0, 0])
+        each[name] = {"settled_share_of_ambiguous": round(k / max(1, len(amb)), 4), "wrong": w,
+                      "wrong_share": round(w / max(1, k), 4)}
+
+    def summary(dis):
+        by_rule, left = run(dis)
+        to_rest = sum(v[0] for k, v in by_rule.items() if k != "cuisine")
+        to_rest_wrong = sum(v[1] for k, v in by_rule.items() if k != "cuisine")
+        cz = by_rule.get("cuisine", [0, 0])
+        return {"by_rule": {k: {"lines": v[0], "share_of_ambiguous": round(v[0] / max(1, len(amb)), 4), "wrong": v[1],
+                                "wrong_share": round(v[1] / max(1, v[0]), 4)} for k, v in sorted(by_rule.items())},
+                "settled_to_a_restaurant_share": round(to_rest / max(1, len(amb)), 4),
+                "settled_to_a_restaurant_wrong_share": round(to_rest_wrong / max(1, to_rest), 4),
+                "settled_to_a_cuisine_share": round(cz[0] / max(1, len(amb)), 4), "cuisine_wrong": cz[1],
+                "still_ambiguous_share": round(left / max(1, len(amb)), 4),
+                "all_lines_used_share": round((used + to_rest + cz[0]) / n, 4),
+                "all_lines_used_for_a_restaurant_share": round((used + to_rest) / n, 4),
+                "all_lines_wrong_restaurant_share": round((wrong + to_rest_wrong) / max(1, used + to_rest), 6)}
     return _save("merchant", {
-        "transactions": n, "status_share": {k: round(v / n, 4) for k, v in sorted(status.items())},
+        "users": len(users), "transactions": n, "status_share": {k: round(v / n, 4) for k, v in sorted(status.items())},
         "used_share": round(used / n, 4),
         "used_exact_restaurant_share": round(right / max(1, used), 4),
         "used_right_chain_other_branch_share": round(right_chain / max(1, used), 4),
         "used_wrong_share": round(wrong / max(1, used), 6),
-        "microseconds_per_line": round(dt / n * 1e6, 1), "examples": examples})
+        "microseconds_per_line": round(dt / n * 1e6, 1), "examples": examples,
+        "ambiguous": {
+            "lines": len(amb), "candidates_median": sorted(n_cand)[len(n_cand) // 2] if n_cand else 0,
+            "two_candidates_share": round(sum(c == 2 for c in n_cand) / max(1, len(amb)), 4),
+            "each_rule_alone": each,
+            "certain_rules": summary(Disambiguator(rest, cheapest)),
+            "all_rules": summary(Disambiguator(rest, cheapest, rules=ALL_RULES))}})
 
 
 # ---------------------------------------------------------------------------
@@ -563,6 +802,115 @@ def bench_delta(world: Path) -> dict:
         "change_ops": dict(ops), "lines_changed": len(delta),
         "lines_needing_parse": len(new_keys), "lines_needing_llm": esc,
         "llm_calls_per_changed_line": round(esc / max(1, len(delta)), 4)})
+
+
+ITEM_CODE_RE = re.compile(r"^\s*(?:[A-Za-z]{0,2}\d{1,3}[A-Za-z]?|[A-Za-z])[.)]\s+")
+DRINK_RE = re.compile(r"beverage|drink|soda|coffee|tea\b|juice|beer|wine|cocktail|smoothie|shake|sake|liquor|spirits", re.I)
+MARKER_RE = re.compile(r"\((?:v|vg|ve|gf|df|n)\)|gluten[- ]free|dairy[- ]free|nut[- ]free|\bvegan\b|\bvegetarian\b", re.I)
+
+
+def _real_menus(path: Path) -> dict[str, list[dict]]:
+    """allmenus rows -> {menu url: [{line, drink}]}; the item code in front of a name ("1B. ") is dropped."""
+    import csv
+    csv.field_size_limit(10 ** 7)
+    out: dict[str, list[dict]] = {}
+    with open(path, newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            name = ITEM_CODE_RE.sub("", (r["name"] or "").strip())
+            desc = " ".join((r["description"] or "").split())
+            if not name:
+                continue
+            out.setdefault(r["menu_url"], []).append({
+                "line": f"{name} - {desc}" if desc else name, "drink": bool(DRINK_RE.search(r["category"] or "")),
+                "text": f"{name} {desc}"})
+    return out
+
+
+def bench_coverage(path: Path, model: str = "gpt-oss-120b", holdout: int = 300, cap: int = 40,
+                   checkpoints=(0, 25, 50, 100, 200, 400, 800), workers: int = 16) -> dict:
+    """How fast the parser's coverage of real menus grows as model answers are promoted.
+
+    Restaurants are shuffled once. The first ``holdout`` are never shown to the model; after
+    0, 25, ... restaurants have been ingested (parser, then the model for what it escalates,
+    then promotion of what at least two lines agree on) the parser alone reads the held-out menus."""
+    menus = _real_menus(path)
+    urls = sorted(menus)
+    rng = random.Random(17)
+    rng.shuffle(urls)
+    pick = lambda u, k: [m for m in (rng.sample(menus[u], k) if len(menus[u]) > k else menus[u])]
+    held = [it for u in urls[:holdout] for it in pick(u, 60)]
+    train = [[it["line"] for it in pick(u, cap)] for u in urls[holdout:holdout + max(checkpoints)]]
+    onto, llm = O.load(), LLM()
+    resolver = menu_resolver(llm, onto, model, workers)
+    ing = Ingestor(onto, resolver, default_regime="US")
+
+    # what restaurants publish, on every item of the dataset (parser only)
+    parser, n_items, declared, listed, marker = MenuParser(O.load()), 0, 0, 0, 0
+    per_rest = []
+    for u in urls:
+        d = l = 0
+        for it in menus[u]:
+            p = parser.parse(it["line"])
+            d += p.declared_mask is not None; l += p.listed; marker += bool(MARKER_RE.search(it["text"]))
+        n_items += len(menus[u]); declared += d; listed += l
+        per_rest.append((d / len(menus[u]), l / len(menus[u])))
+    published = {
+        "restaurants": len(urls), "items": n_items,
+        "items_with_allergen_declaration_share": round(declared / n_items, 5),
+        "items_with_ingredient_list_share": round(listed / n_items, 5),
+        "items_with_diet_or_free_from_marker_share": round(marker / n_items, 4),
+        "restaurants_with_any_declaration_share": round(sum(d > 0 for d, _ in per_rest) / len(urls), 4),
+        "restaurants_declaring_half_or_more_share": round(sum(d >= 0.5 for d, _ in per_rest) / len(urls), 4),
+        "restaurants_listing_ingredients_half_or_more_share": round(sum(l >= 0.5 for _, l in per_rest) / len(urls), 4)}
+    print("published", published, flush=True)
+
+    gold = []
+    for f in sorted(Path("seeds/chain_allergens").glob("*.json")):
+        j = json.loads(f.read_text())
+        covered = O.allergens_to_mask(j["covered"])
+        gold += [(it["name"], it.get("description") or "", O.allergens_to_mask(it["contains"]) & covered) for it in j["items"]]
+
+    def measure() -> dict:
+        ing.memo.clear()
+        st, food_n, food_res, known_dish = Counter(), 0, 0, 0
+        for it in held:
+            p = ing.parse(it["line"])
+            st[p.reason or "resolved"] += 1
+            known_dish += p.gazetteer is not None
+            if not it["drink"]:
+                food_n += 1; food_res += p.status == "resolved"
+        g_res = g_miss = 0
+        for name, desc, true in gold:
+            p = ing.parser.parse_parts(name, desc)
+            if p.status == "resolved":
+                g_res += 1; g_miss += bool(true & ~p.block_mask)
+        return {"resolved_share": round(st["resolved"] / len(held), 4),
+                "resolved_share_food_sections": round(food_res / max(1, food_n), 4),
+                "dish_name_known_share": round(known_dish / len(held), 4),
+                "reasons": {k: round(v / len(held), 4) for k, v in st.most_common(6)},
+                "chain_tables_resolved_share": round(g_res / max(1, len(gold)), 4),
+                "chain_tables_resolved_with_missed_allergen_share": round(g_miss / max(1, g_res), 4)}
+
+    res = {"dataset": "jdnvn/menu-items-allmenus (Hugging Face)", "model": model, "published": published,
+           "holdout_restaurants": holdout, "holdout_lines": len(held), "lines_per_training_restaurant_max": cap,
+           "curve": []}
+    done = lines_seen = terms = dishes = 0
+    for cp in checkpoints:
+        batch = [line for menu in train[done:cp] for line in menu]
+        escalated = 0
+        if batch:
+            _, st = ing.run((i, 0, line) for i, line in enumerate(batch))
+            escalated = st.llm_requests
+            got = ing.promote()
+            terms += got["terms"]; dishes += got["dishes"]; lines_seen += len(batch)
+        done = cp
+        point = dict(restaurants_learned_from=cp, lines_learned_from=lines_seen, terms_added=terms, dishes_added=dishes,
+                     sent_to_model_share_of_last_batch=round(escalated / max(1, len(batch)), 4), **measure(),
+                     model_stage=dict(resolver.stats, usd=cost_usd(model, resolver.stats["prompt_tokens"],
+                                                                   resolver.stats["completion_tokens"])))
+        res["curve"].append(point)
+        print({k: v for k, v in point.items() if k not in ("reasons", "model_stage")}, flush=True)
+    return _save("coverage", res)
 
 
 # ---------------------------------------------------------------------------

@@ -60,7 +60,9 @@ tier, 3 regular places). A visit appears as:
 Hours are printed in the styles restaurants use: `Mon-Thu 11:30am-10pm; Fri-Sat
 11:30am-11pm; Sun closed`, OpenStreetMap style (`Mo-Fr 11:00-22:00`), split
 service, closing after midnight, `Open 24 hours`; 12 % are free prose the
-parser is meant to refuse ("Dinner nightly from 5"). Platform membership rises
+parser is meant to refuse ("Dinner nightly from 5"). A separate set of 400
+prose texts with their true week (`synth/hours_prose.py`: complete, partial
+and vague wordings) measures the hours model. Platform membership rises
 with price tier (10 % of the cheapest, 85 % of the most expensive). Table
 availability is a simulated live service: a pure function of restaurant, day,
 half-hour and party size, busiest at 18:30–21:00, on weekends and at

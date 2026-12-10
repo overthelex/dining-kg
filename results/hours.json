@@ -1,8 +1,8 @@
 {
-  "microseconds_per_restaurant": 14.7,
-  "on_platform_share": 0.3634,
+  "microseconds_per_restaurant": 14.6,
+  "on_platform_share": 0.3624,
   "parsed_but_wrong": 0,
-  "parsed_share": 0.88,
+  "parsed_share": 0.8804,
   "refused_examples": [
     "Dinner most nights from 5",
     "Kitchen closes at 11, later on weekends",
@@ -11,6 +11,6 @@
     "Dinner nightly from 5",
     "Kitchen closes at 9, later on weekends"
   ],
-  "refused_share": 0.12,
+  "refused_share": 0.1196,
   "restaurants": 106279
 }

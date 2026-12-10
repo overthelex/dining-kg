@@ -1,67 +1,197 @@
 {
+  "ambiguous": {
+    "all_rules": {
+      "all_lines_used_for_a_restaurant_share": 0.8425,
+      "all_lines_used_share": 0.9086,
+      "all_lines_wrong_restaurant_share": 0.005709,
+      "by_rule": {
+        "amount": {
+          "lines": 6,
+          "share_of_ambiguous": 0.0003,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "booking": {
+          "lines": 4138,
+          "share_of_ambiguous": 0.2108,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "cuisine": {
+          "lines": 6529,
+          "share_of_ambiguous": 0.3326,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "distance": {
+          "lines": 2673,
+          "share_of_ambiguous": 0.1362,
+          "wrong": 259,
+          "wrong_share": 0.0969
+        },
+        "regular": {
+          "lines": 2235,
+          "share_of_ambiguous": 0.1138,
+          "wrong": 215,
+          "wrong_share": 0.0962
+        }
+      },
+      "cuisine_wrong": 0,
+      "settled_to_a_cuisine_share": 0.3326,
+      "settled_to_a_restaurant_share": 0.4611,
+      "settled_to_a_restaurant_wrong_share": 0.0524,
+      "still_ambiguous_share": 0.2063
+    },
+    "candidates_median": 3,
+    "certain_rules": {
+      "all_lines_used_for_a_restaurant_share": 0.7928,
+      "all_lines_used_share": 0.8897,
+      "all_lines_wrong_restaurant_share": 1.3e-05,
+      "by_rule": {
+        "amount": {
+          "lines": 6,
+          "share_of_ambiguous": 0.0003,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "booking": {
+          "lines": 4138,
+          "share_of_ambiguous": 0.2108,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "cuisine": {
+          "lines": 9574,
+          "share_of_ambiguous": 0.4877,
+          "wrong": 0,
+          "wrong_share": 0.0
+        }
+      },
+      "cuisine_wrong": 0,
+      "settled_to_a_cuisine_share": 0.4877,
+      "settled_to_a_restaurant_share": 0.2111,
+      "settled_to_a_restaurant_wrong_share": 0.0,
+      "still_ambiguous_share": 0.3012
+    },
+    "each_rule_alone": {
+      "amount": {
+        "settled_share_of_ambiguous": 0.0004,
+        "wrong": 0,
+        "wrong_share": 0.0
+      },
+      "booking": {
+        "settled_share_of_ambiguous": 0.2108,
+        "wrong": 0,
+        "wrong_share": 0.0
+      },
+      "cuisine": {
+        "settled_share_of_ambiguous": 0.6182,
+        "wrong": 0,
+        "wrong_share": 0.0
+      },
+      "distance_ratio_10": {
+        "settled_share_of_ambiguous": 0.0699,
+        "wrong": 64,
+        "wrong_share": 0.0466
+      },
+      "distance_ratio_2": {
+        "settled_share_of_ambiguous": 0.438,
+        "wrong": 1481,
+        "wrong_share": 0.1722
+      },
+      "distance_ratio_30": {
+        "settled_share_of_ambiguous": 0.0288,
+        "wrong": 15,
+        "wrong_share": 0.0265
+      },
+      "distance_ratio_4": {
+        "settled_share_of_ambiguous": 0.2087,
+        "wrong": 391,
+        "wrong_share": 0.0954
+      },
+      "regular_min_visits_1": {
+        "settled_share_of_ambiguous": 0.3205,
+        "wrong": 215,
+        "wrong_share": 0.0342
+      },
+      "regular_min_visits_2": {
+        "settled_share_of_ambiguous": 0.0609,
+        "wrong": 83,
+        "wrong_share": 0.0695
+      },
+      "regular_min_visits_3": {
+        "settled_share_of_ambiguous": 0.0161,
+        "wrong": 23,
+        "wrong_share": 0.0726
+      }
+    },
+    "lines": 19632,
+    "two_candidates_share": 0.4784
+  },
   "examples": {
     "ambiguous": [
       [
-        "TST* VITA NEW YORK NY",
-        "Vita"
+        "TST* AUNTIE ANNES #8632 PHILADELPHIA PA",
+        "Auntie Anne's"
       ],
       [
-        "TST* GREENPOINT FISH & LOBS NEW YORK NY",
-        "Greenpoint Fish & Lobster Co."
+        "DUNKIN #2609 PHILADELPHIA PA",
+        "Dunkin'"
       ],
       [
-        "FRIENDS WITH BENEDICTS SAN FRANCISCO CA",
-        "Friends with Benedicts"
+        "TST* FIESTA PIZZA PHILADELPHIA PA",
+        "Fiesta Pizza"
       ],
       [
-        "SHOO LOONG KAN NEW YORK NY",
-        "Shoo Loong Kan"
+        "SQ *AUNTIE ANNES PHILADELPHIA PA",
+        "Auntie Anne's"
       ],
       [
-        "SQ *HAPPY CAMPER CHICAGO IL",
-        "Happy Camper"
+        "TST* FIESTA PIZZA PHILADELPHIA PA",
+        "Fiesta Pizza"
       ]
     ],
     "unknown": [
       [
         "UBER EATS PENDING HELP.UBER.COM CA",
-        "Sushi Koo"
+        "Macho's Grill"
+      ],
+      [
+        "SU TQR THALYS CHICAGO IL",
+        "Su Taqueria Thaly's"
       ],
       [
         "UBER   *EATS HELP.UBER.COM CA",
-        "Mitla New York City"
+        "Las de Aca - Tortas ahogadas"
       ],
       [
         "UBER   *EATS HELP.UBER.COM CA",
-        "La Zona Sushi"
+        "ChowTime"
       ],
       [
-        "UBER EATS PENDING HELP.UBER.COM CA",
-        "Serafina Italian Restaurant In The Sky | Pod Hotel"
-      ],
-      [
-        "KFC #2825 LOS ANGELES CA",
-        "KFC"
+        "UBER   *EATS HELP.UBER.COM CA",
+        "Traktir O"
       ]
     ],
     "wrong": [
       [
-        "NINOS PZZR NEW YORK NY",
-        "Nino\"s Pizzeria",
-        "Nino's Pizzeria"
+        "TST* HNDY LOS ANGELES CA",
+        "Honda-Ya",
+        "HINODEYA Ramen & Bar Palms"
       ]
     ]
   },
-  "microseconds_per_line": 43.7,
+  "microseconds_per_line": 47.1,
   "status_share": {
-    "ambiguous": 0.1993,
-    "chain": 0.0761,
-    "restaurant": 0.6727,
-    "unknown": 0.0519
+    "ambiguous": 0.1988,
+    "chain": 0.0764,
+    "restaurant": 0.6745,
+    "unknown": 0.0504
   },
-  "transactions": 100000,
-  "used_exact_restaurant_share": 0.9522,
-  "used_right_chain_other_branch_share": 0.0478,
-  "used_share": 0.7488,
-  "used_wrong_share": 1.3e-05
+  "transactions": 98756,
+  "used_exact_restaurant_share": 0.9509,
+  "used_right_chain_other_branch_share": 0.0491,
+  "used_share": 0.7508,
+  "used_wrong_share": 1.3e-05,
+  "users": 3500
 }

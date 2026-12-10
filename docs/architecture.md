@@ -251,8 +251,14 @@ sequenceDiagram
   state; match the (possibly truncated, possibly vowel-squeezed) name as a
   prefix among restaurants of that city. One hit ⇒ that restaurant. Several
   hits of one chain ⇒ the chain (cuisine and price tier are the same; the
-  nearest branch is taken). Several unrelated hits, or an aggregator line that
-  names no merchant ⇒ the line is not used. It never guesses.
+  nearest branch is taken). An aggregator line that names no merchant ⇒ not
+  used. Several unrelated hits ⇒ the name decides nothing, and the line is
+  settled only by other evidence that cannot be wrong: a booking by the same
+  diner for that day and hour, a bill smaller than the cheapest dish of every
+  other candidate, or all candidates serving the same cuisine (then the visit
+  counts for the cuisine and for no restaurant). "The diner's regular place"
+  and "the nearest one" exist as optional rules; they are wrong in 3–10 % of
+  cases and are off by default.
 - **Profile** is counting, not learning: cuisine frequencies, most common price
   tier, and how often each restaurant was visited. It can be explained to the
   diner line by line.
@@ -262,9 +268,14 @@ sequenceDiagram
   11:30am-10pm; Sun closed", OpenStreetMap style, split service, past
   midnight) is parsed by code into 7 × 48 bits, one per half-hour of the week;
   "open on Friday at 19:30" is a single bit test. Text the parser does not
-  fully understand ("Dinner nightly from 5") gives *unknown hours*: the
-  restaurant stays visible for requests with no time and is left out of
-  requests that name one.
+  fully understand ("Dinner nightly from 5") goes to the hours model once.
+  Its answer is a timetable that may have gaps (a day is closed, unknown, or
+  a list of periods with an opening or closing time possibly missing), and
+  code turns it into two weeks of bits: *stated open* and *possible*. A slot
+  in neither is stated closed. A request that names a time returns the
+  restaurants stated open first; those merely possible follow, marked
+  `hours: "unconfirmed"`; those stated closed are left out. With no model
+  answer every slot of such a restaurant is merely possible.
 - **Table availability is not a fact in the graph.** It changes with every
   booking, so it is a live lookup against the reservation platform. To keep
   that cheap it is asked only after ranking, for the best candidates in order,
@@ -344,8 +355,9 @@ and let the model do what it is reliable at — mapping wording to ontology ids.
 | request text → filters | single LLM call, closed vocabulary, cached | only free-text requests the rules cannot explain | yes |
 | new menu source → extractor config | offline agent, output reviewed | once per source | design only |
 | ontology curator (promote terms and dishes) | offline, proposes diffs | batch | mechanical version built (`Ingestor.promote`) |
+| opening hours in prose → timetable with gaps | single LLM call, fixed schema, cached | once per distinct text the parser refuses (12 % of restaurants) | yes |
 | card-statement line → restaurant | **no model** | every transaction | yes |
-| opening hours, table availability | **no model** | every timed request | yes |
+| opening hours in a regular format, table availability | **no model** | every timed request | yes |
 | ranking, filtering, geo, profile | **no model** | every request | yes |
 
 No embedding search is used: preferences are counts over cuisines, price tiers

@@ -1,0 +1,208 @@
+{
+  "curve": [
+    {
+      "chain_tables_resolved_share": 0.0958,
+      "chain_tables_resolved_with_missed_allergen_share": 0.7733,
+      "dish_name_known_share": 0.068,
+      "dishes_added": 0,
+      "lines_learned_from": 0,
+      "model_stage": {
+        "batched_lines": 0,
+        "calls": 0,
+        "completion_tokens": 0.0,
+        "lines": 0,
+        "prompt_tokens": 0.0,
+        "stored": 0,
+        "usd": 0.0
+      },
+      "reasons": {
+        "resolved": 0.0225,
+        "unknown_dish": 0.3163,
+        "unknown_term": 0.6594,
+        "unknown_term+declared": 0.0017
+      },
+      "resolved_share": 0.0225,
+      "resolved_share_food_sections": 0.0252,
+      "restaurants_learned_from": 0,
+      "sent_to_model_share_of_last_batch": 0.0,
+      "terms_added": 0
+    },
+    {
+      "chain_tables_resolved_share": 0.1187,
+      "chain_tables_resolved_with_missed_allergen_share": 0.7324,
+      "dish_name_known_share": 0.0933,
+      "dishes_added": 26,
+      "lines_learned_from": 946,
+      "model_stage": {
+        "batched_lines": 43,
+        "calls": 856.0,
+        "completion_tokens": 181330.0,
+        "lines": 910,
+        "prompt_tokens": 946741.0,
+        "stored": 14,
+        "usd": 0.25080915
+      },
+      "reasons": {
+        "resolved": 0.0333,
+        "unknown_dish": 0.3179,
+        "unknown_term": 0.6471,
+        "unknown_term+declared": 0.0017
+      },
+      "resolved_share": 0.0333,
+      "resolved_share_food_sections": 0.0318,
+      "restaurants_learned_from": 25,
+      "sent_to_model_share_of_last_batch": 0.9619,
+      "terms_added": 44
+    },
+    {
+      "chain_tables_resolved_share": 0.1242,
+      "chain_tables_resolved_with_missed_allergen_share": 0.7399,
+      "dish_name_known_share": 0.1079,
+      "dishes_added": 51,
+      "lines_learned_from": 1899,
+      "model_stage": {
+        "batched_lines": 91,
+        "calls": 1698.9999999999982,
+        "completion_tokens": 377945.9999999999,
+        "lines": 1803,
+        "prompt_tokens": 1881370.000000001,
+        "stored": 19,
+        "usd": 0.5089731000000001
+      },
+      "reasons": {
+        "resolved": 0.0415,
+        "unknown_dish": 0.3248,
+        "unknown_term": 0.632,
+        "unknown_term+declared": 0.0017
+      },
+      "resolved_share": 0.0415,
+      "resolved_share_food_sections": 0.0377,
+      "restaurants_learned_from": 50,
+      "sent_to_model_share_of_last_batch": 0.937,
+      "terms_added": 98
+    },
+    {
+      "chain_tables_resolved_share": 0.1666,
+      "chain_tables_resolved_with_missed_allergen_share": 0.7358,
+      "dish_name_known_share": 0.174,
+      "dishes_added": 134,
+      "lines_learned_from": 3831,
+      "model_stage": {
+        "batched_lines": 223,
+        "calls": 3375.999999999992,
+        "completion_tokens": 765349.0000000003,
+        "lines": 3616,
+        "prompt_tokens": 3739770.0,
+        "stored": 30,
+        "usd": 1.0201749000000002
+      },
+      "reasons": {
+        "resolved": 0.0709,
+        "unknown_dish": 0.3075,
+        "unknown_term": 0.6199,
+        "unknown_term+declared": 0.0017
+      },
+      "resolved_share": 0.0709,
+      "resolved_share_food_sections": 0.0672,
+      "restaurants_learned_from": 100,
+      "sent_to_model_share_of_last_batch": 0.9384,
+      "terms_added": 167
+    },
+    {
+      "chain_tables_resolved_share": 0.2869,
+      "chain_tables_resolved_with_missed_allergen_share": 0.7359,
+      "dish_name_known_share": 0.3397,
+      "dishes_added": 318,
+      "lines_learned_from": 7688,
+      "model_stage": {
+        "batched_lines": 604,
+        "calls": 6271.000000000061,
+        "completion_tokens": 1401721.000000001,
+        "lines": 6886,
+        "prompt_tokens": 6951206.000000004,
+        "stored": 44,
+        "usd": 1.883713500000001
+      },
+      "reasons": {
+        "resolved": 0.1396,
+        "unknown_dish": 0.2507,
+        "unknown_term": 0.6079,
+        "unknown_term+declared": 0.0017
+      },
+      "resolved_share": 0.1396,
+      "resolved_share_food_sections": 0.1335,
+      "restaurants_learned_from": 200,
+      "sent_to_model_share_of_last_batch": 0.8478,
+      "terms_added": 270
+    },
+    {
+      "chain_tables_resolved_share": 0.4256,
+      "chain_tables_resolved_with_missed_allergen_share": 0.7395,
+      "dish_name_known_share": 0.4869,
+      "dishes_added": 685,
+      "lines_learned_from": 15346,
+      "model_stage": {
+        "batched_lines": 1961,
+        "calls": 10871.000000000304,
+        "completion_tokens": 2496784.000000014,
+        "lines": 12788,
+        "prompt_tokens": 12083641.999999996,
+        "stored": 57,
+        "usd": 3.3106167000000077
+      },
+      "reasons": {
+        "resolved": 0.2063,
+        "unknown_dish": 0.1995,
+        "unknown_term": 0.5925,
+        "unknown_term+declared": 0.0017
+      },
+      "resolved_share": 0.2063,
+      "resolved_share_food_sections": 0.2036,
+      "restaurants_learned_from": 400,
+      "sent_to_model_share_of_last_batch": 0.7707,
+      "terms_added": 415
+    },
+    {
+      "chain_tables_resolved_share": 0.5504,
+      "chain_tables_resolved_with_missed_allergen_share": 0.7379,
+      "dish_name_known_share": 0.6311,
+      "dishes_added": 1241,
+      "lines_learned_from": 30655,
+      "model_stage": {
+        "batched_lines": 5513,
+        "calls": 17957.999999997737,
+        "completion_tokens": 4352139.000000077,
+        "lines": 23258,
+        "prompt_tokens": 20072792.000000168,
+        "stored": 66,
+        "usd": 5.622202200000072
+      },
+      "reasons": {
+        "resolved": 0.2685,
+        "unknown_dish": 0.1456,
+        "unknown_term": 0.5842,
+        "unknown_term+declared": 0.0016
+      },
+      "resolved_share": 0.2685,
+      "resolved_share_food_sections": 0.2635,
+      "restaurants_learned_from": 800,
+      "sent_to_model_share_of_last_batch": 0.6839,
+      "terms_added": 587
+    }
+  ],
+  "dataset": "jdnvn/menu-items-allmenus (Hugging Face)",
+  "holdout_lines": 16479,
+  "holdout_restaurants": 300,
+  "lines_per_training_restaurant_max": 40,
+  "model": "gpt-oss-120b",
+  "published": {
+    "items": 308326,
+    "items_with_allergen_declaration_share": 0.00124,
+    "items_with_diet_or_free_from_marker_share": 0.0299,
+    "items_with_ingredient_list_share": 2e-05,
+    "restaurants": 2396,
+    "restaurants_declaring_half_or_more_share": 0.0004,
+    "restaurants_listing_ingredients_half_or_more_share": 0.0,
+    "restaurants_with_any_declaration_share": 0.0042
+  }
+}

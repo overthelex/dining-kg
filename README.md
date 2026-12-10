@@ -39,7 +39,12 @@ opening hours and table availability (the American Express dining scenario).
   dishes are offered as "ask the restaurant". If 15 % of restaurants printed ingredient lists, every
   allergic diner would get a full list of confirmed places.
 - Serving is about 3 ms per request with no model; history from card-statement lines puts a held-out
-  visit in the top 10 for 87 % of diners (45 % without history).
+  visit in the top 10 for 85 % of diners (44 % without history). 89 % of statement lines feed the
+  profile without a guess.
+- On 2,396 real menus the parser starts at 2 % of lines and reaches 27 % after learning from 800
+  restaurants; restaurants print almost no allergen information in menu text (0.1 % of items).
+- Opening hours written as prose are read by a model into "stated open / possible / stated closed";
+  gpt-5.4 and gpt-4o made no wrong statement in 550 texts.
 - Details and caveats: [docs/results.md](docs/results.md).
 
 ## Layout
@@ -67,12 +72,14 @@ results/           raw benchmark output
 
 ```bash
 python -m venv .venv && . .venv/bin/activate && pip install -e '.[dev]'
-pytest                                    # 30 tests, no network
+pytest                                    # 34 tests, no network
 dining-kg generate                        # 50,000 restaurants, 1.44 M dishes → data/world (≈ 75 MB, not committed)
 dining-kg bench-parser                    # no model
 dining-kg bench-delta                     # no model
 dining-kg bench-hours                     # no model
 dining-kg bench-merchant                  # no model
+dining-kg bench-hours-model               # models on prose opening hours
+dining-kg bench-coverage                  # real menus: parser coverage as answers are promoted
 dining-kg demo --metro Charleston         # one recommendation, no model
 ```
 

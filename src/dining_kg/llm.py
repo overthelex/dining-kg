@@ -1,8 +1,9 @@
 """The only place where a language model is called.
 
-Two single-shot functions (no tools, no loops, no agent state):
+Three single-shot functions (no tools, no loops, no agent state):
   extract_menu(name, description, unresolved)  -> ingredients / allergens / term mapping
   parse_query(text)                            -> intent JSON
+  read_hours(text)                             -> weekly timetable, gaps allowed
 
 Every call is content-addressed (model + full request) and stored in SQLite, so
 a repeated call returns the stored answer and replays are bit-for-bit identical.
@@ -397,6 +398,49 @@ def read_query_answer(onto: O.Ontology, content: str) -> dict | None:
         out["max_price"] = int(out["max_price"]) if out["max_price"] == int(out["max_price"]) else out["max_price"]
     out["sort"] = j.get("sort") if j.get("sort") in ("distance", "rating") else None
     return out
+
+
+HOURS_SYSTEM = """You turn a restaurant's opening-hours text into a weekly timetable. Return one JSON object and nothing else:
+{"mon": D, "tue": D, "wed": D, "thu": D, "fri": D, "sat": D, "sun": D}
+D is "closed", "unknown", or a list of service periods: [{"open": "HH:MM", "close": "HH:MM", "certain": true}]
+
+- Times are 24-hour. A period that ends after midnight stays on the day it starts ("17:00" to "01:00"). Midnight as a closing time is "00:00". A split day (lunch and dinner) is two periods.
+- State only what the text states. Use null for an opening or closing time the text does not give ("until late", "from 5" with no closing time, "later on weekends"). Never fill in a typical time.
+- A bare hour takes the reading that fits a restaurant: "dinner from 5" is 17:00, "closes at 10" is 22:00, "lunch from 11" is 11:00.
+- "certain" is false when the text does not make clear that the restaurant opens on that particular day ("most nights", "six days a week" without naming the closed day, "hours vary").
+- "closed": the text says the restaurant is closed that day, or it names the days it opens and this day is not among them ("Tuesday through Sunday" means Monday is closed).
+- "unknown": the text says nothing usable about that day.
+- "weekend" and "weekends" without the days named are ambiguous (Friday night? Sunday?). For Friday, Saturday and Sunday keep only what holds under every reading and use null for the rest. "Weekdays" covers Monday to Thursday for certain; Friday follows the same rule.
+- A time is "HH:MM" or null, nothing else. Never write "00:00" for an opening time the text does not give.
+- Text that is not about opening hours: every day "unknown".
+
+Examples (only the value of one day is shown):
+"Bar shuts at midnight, later at weekends" -> Monday to Thursday [{"open": null, "close": "00:00", "certain": true}]; Friday, Saturday, Sunday [{"open": null, "close": null, "certain": true}] (later than midnight, time not given)
+"Brunch some days from 10" -> every day [{"open": "10:00", "close": null, "certain": false}]
+"Wed-Sun noon to 9, till 11 Fri and Sat" -> Wednesday, Thursday, Sunday [{"open": "12:00", "close": "21:00", "certain": true}]; Friday, Saturday [{"open": "12:00", "close": "23:00", "certain": true}]; Monday, Tuesday "closed"."""
+
+
+def read_hours_answer(content: str):
+    """-> (sure week, maybe week) or None when the answer is not a valid timetable."""
+    from .parsers.hours import week_from_timetable
+    return week_from_timetable(extract_json(content or ""))
+
+
+def hours_resolver(llm: "LLM", model: str, workers: int = 12):
+    """-> resolve(texts) -> {text: (sure, maybe) | None}. One call per distinct text, cached."""
+    stats = {"texts": 0, "calls": 0, "invalid": 0, "prompt_tokens": 0, "completion_tokens": 0}
+
+    def resolve(texts) -> dict:
+        uniq = sorted(set(texts))
+        outs = llm.map(lambda t: llm.chat(model, HOURS_SYSTEM, t, 700), uniq, workers)
+        got = {}
+        for t, o in zip(uniq, outs):
+            got[t] = None if o["error"] else read_hours_answer(o["content"])
+            stats["texts"] += 1; stats["calls"] += not o["cached"]; stats["invalid"] += got[t] is None
+            stats["prompt_tokens"] += o["prompt_tokens"]; stats["completion_tokens"] += o["completion_tokens"]
+        return got
+    resolve.stats = stats
+    return resolve
 
 
 # USD per 1M input tokens the provider served from its own prompt cache (where it has one and

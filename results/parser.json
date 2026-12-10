@@ -1,26 +1,26 @@
 {
-  "lines": 3092064,
-  "microseconds_per_line": 30.4,
+  "lines": 3092285,
+  "microseconds_per_line": 33.9,
   "resolved_allergen_recall": 1.0,
-  "resolved_lines_overflagged_share": 0.0012,
+  "resolved_lines_overflagged_share": 0.0011,
   "resolved_lines_with_missed_allergen": 0,
   "resolved_lines_with_missed_diet_bit": 0,
-  "resolved_share": 0.7067,
+  "resolved_share": 0.707,
   "resolved_share_by_tag": {
     "declared": 0.812,
-    "heldout_dish": 0.113,
+    "heldout_dish": 0.112,
     "heldout_term": 0.01,
     "name_only": 0.823,
-    "omitted_core": 0.699,
+    "omitted_core": 0.7,
     "plain": 1.0,
-    "typo": 0.344
+    "typo": 0.345
   },
   "status_share": {
-    "escalate:unknown_dish": 0.1229,
-    "escalate:unknown_term": 0.1432,
-    "escalate:unknown_term+declared": 0.0272,
-    "resolved": 0.7067
+    "escalate:unknown_dish": 0.1232,
+    "escalate:unknown_term": 0.1429,
+    "escalate:unknown_term+declared": 0.0268,
+    "resolved": 0.707
   },
-  "unique_escalated": 608042,
-  "unique_lines": 1747012
+  "unique_escalated": 606369,
+  "unique_lines": 1744743
 }

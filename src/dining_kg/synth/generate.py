@@ -165,9 +165,10 @@ def make_hours(rng: random.Random, tier: int):
         else:
             fill(d, open_m, end)
     if r < 0.15:                                      # free prose: the parser must refuse it
+        bare = lambda x: f"{(x // 60 - 1) % 12 + 1}{':30' if x % 60 else ''}"
         txt = rng.choice([
-            f"{'Lunch & dinner' if lunch else 'Dinner'} {'nightly' if closed_day is None else 'most nights'} from {(open_m // 60 - 1) % 12 + 1}",
-            f"Kitchen closes at {(close_wk // 60 - 1) % 12 + 1}, later on weekends",
+            f"{'Lunch & dinner' if lunch else 'Dinner'} {'nightly' if closed_day is None else 'most nights'} from {bare(open_m)}",
+            f"Kitchen closes at {bare(close_wk)}, later on weekends",
             f"Open {'every day' if closed_day is None else 'six days a week'} until late"])
         return txt, week
     style = 1 if rng.random() < 0.3 else 0

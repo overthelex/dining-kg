@@ -220,7 +220,8 @@ def test_time_request_only_returns_open_and_free(world, onto):
             for r in index.recommend(index.profile(u["block_mask"], []), q):
                 got += 1
                 rid = r["restaurant_id"]
-                assert truth[rid][4] >> 39 & 1                       # really open Friday 19:30
+                if r["hours"] == "confirmed":
+                    assert truth[rid][4] >> 39 & 1                   # really open Friday 19:30
                 if r["bookable"]:
                     assert platform[rid] and all(avail.free(rid, 4, s, 2) for s in r["offered_slots"])
                 else:
@@ -423,3 +424,75 @@ def test_ingredient_list_restaurants_do_not_disturb_the_rest_of_the_world(world,
         assert "Ingredients:" in l["line"] and "listed" in t["tags"] and p.listed
         if p.status == "resolved":                       # every ingredient is printed, so nothing can be missed
             assert t["true_mask"] & ~p.block_mask == 0
+
+
+def test_timetable_with_gaps_states_only_what_is_known():
+    from dining_kg.parsers.hours import week_from_timetable
+    bit = lambda w, d, slot: bool(w[d] >> slot & 1)
+    day = lambda *p: [dict(zip(("open", "close", "certain"), x)) for x in p]
+    j = {"mon": "closed", "tue": day(("17:00", "01:00", True)), "wed": day(("17:00", None, True)),
+         "thu": day((None, "22:00", True)), "fri": day(("11:30", "15:00", True), ("17:30", "23:00", True)),
+         "sat": day(("17:00", "22:00", False)), "sun": "unknown"}
+    sure, maybe = week_from_timetable(j)
+    assert bit(sure, 1, 39) and bit(sure, 2, 1) and not bit(sure, 2, 2)       # Tuesday runs to 01:00 on Wednesday
+    assert not bit(sure, 0, 39) and bit(maybe, 0, 3)                          # Monday closed; Sunday may spill over
+    assert not bit(sure, 2, 39) and bit(maybe, 2, 39) and not bit(maybe, 2, 33)   # "from 5": possible after, closed before
+    assert bit(maybe, 3, 43) and not bit(maybe, 3, 44) and not any(sure[3:4])     # "closes at 10"
+    assert bit(sure, 4, 23) and not bit(sure, 4, 31) and not bit(maybe, 4, 31) and bit(sure, 4, 39)   # split day
+    assert not bit(sure, 5, 39) and bit(maybe, 5, 39)                         # not certain that it opens on Saturday
+    assert all(not (s & m) for s, m in zip(sure, maybe))
+    for bad in ({}, dict(j, mon=[]), dict(j, mon=day(("25:00", "26:00", True))), dict(j, mon="shut")):
+        assert week_from_timetable(bad) is None
+
+
+def test_prose_hours_set_is_consistent_and_refused_by_the_parser():
+    from dining_kg.parsers.hours import parse_hours
+    from dining_kg.synth.hours_prose import cases
+    cs = cases(300)
+    assert cases(300) == cs and {c["kind"] for c in cs} == {"complete", "partial", "vague"}
+    for c in cs:
+        assert parse_hours(c["text"]) is None, c["text"]
+        if c["kind"] != "partial" or "Weekend hours vary" not in c["text"]:
+            assert parse_hours(c["structured"]) == c["week"], c["structured"]
+
+
+def test_unconfirmed_hours_are_flagged_and_ranked_last(onto):
+    from dining_kg.ingest import DishFact
+    from dining_kg.parsers.hours import week_from_timetable
+    from dining_kg.recommend import Profile
+    texts = ["Daily 5pm-10pm", "Dinner nightly from 5", "Open late", "Daily 11am-3pm"]
+    rest = [{"id": r, "cuisine": "italian", "lat": 40.0, "lon": -74.0 + r * 0.001, "price_tier": 2, "rating": 4.0 + r / 10,
+             "hours_text": t} for r, t in enumerate(texts)]
+    facts = [DishFact(r * 10 + d, r, "", f"dish {d}", 10.0, (), 0, "parser", False, "inferred") for r in range(4) for d in range(3)]
+    closed_evenings = week_from_timetable({d: [{"open": "11:00", "close": "15:00", "certain": True}]
+                                           for d in ("mon", "tue", "wed", "thu", "fri", "sat", "sun")})
+    index = Index(onto, rest, facts, {"Open late": closed_evenings})
+    got = index.recommend(Profile(), Request(40.0, -74.0, day=4, slot=39))
+    # 0: stated open. 1: prose, no model answer -> possible. 2: the model says closed in the evening. 3: closed.
+    assert [(r["restaurant_id"], r["hours"]) for r in got] == [(0, "confirmed"), (1, "unconfirmed")]
+    assert [r["restaurant_id"] for r in index.recommend(Profile(), Request(40.0, -74.0, day=4, slot=39,
+                                                                           unconfirmed_hours=False))] == [0]
+    assert "hours" not in index.recommend(Profile(), Request(40.0, -74.0))[0]
+
+
+def test_ambiguous_statement_lines_are_settled_by_evidence_not_by_name():
+    from dining_kg.parsers.merchant import Disambiguator, MerchantResolver
+    mk = lambda i, cuisine, tier, lon: {"id": i, "name": "Vita", "metro": "Boston", "chain_id": -1, "lat": 42.0,
+                                        "lon": lon, "cuisine": cuisine, "price_tier": tier}
+    rest = [mk(0, "italian", 2, -71.00), mk(1, "italian", 2, -71.01), mk(2, "italian", 4, -71.60)]
+    got = MerchantResolver(rest).resolve("TST* VITA BOSTON MA")
+    assert got.status == "ambiguous" and got.candidates == (0, 1, 2)
+    from dining_kg.parsers.merchant import ALL_RULES
+    certain = Disambiguator(rest, {0: 9.0, 1: 12.0, 2: 48.0})
+    assert certain.settle(got, (42.0, -71.001), 30.0, visited={1}).status == "cuisine"   # by default nothing is inferred
+    dis = Disambiguator(rest, {0: 9.0, 1: 12.0, 2: 48.0}, rules=ALL_RULES)
+    home = (42.0, -71.30)
+    assert dis.settle(got, home, 60.0).status == "cuisine" and dis.settle(got, home, 60.0).cuisine == "italian"
+    assert dis.settle(got, home, 60.0).tier == 0                               # the price tiers differ
+    assert dis.settle(got, home, 60.0, booked={2}).restaurant_id == 2          # a reservation that day settles it
+    assert (dis.settle(got, home, 10.0).restaurant_id, dis.settle(got, home, 10.0).rule) == (0, "amount")
+    assert dis.settle(got, home, 30.0, visited={1}).rule == "regular"          # 2 is too expensive, 1 is a known place
+    near = dis.settle(got, (42.0, -71.001), 60.0)
+    assert (near.restaurant_id, near.rule) == (0, "distance")                  # the others are 4x farther or more
+    assert Disambiguator(rest + [mk(3, "thai", 2, -71.02)], {}).settle(
+        MerchantResolver(rest + [mk(3, "thai", 2, -71.02)]).resolve("TST* VITA BOSTON MA"), home, 60.0).status == "ambiguous"
