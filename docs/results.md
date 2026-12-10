@@ -262,6 +262,61 @@ Japanese items are scored with the Japanese regime (buckwheat added).
   per changed line (on synthetic vocabulary; closer to 0.18 if every new text
   needs a model, as real menus currently would).
 
+### 9. Cheaper model stage: several lines per call, only where the model reads
+
+A single-line call spends about 1,050 input tokens, almost all of it the
+constant instruction with the ingredient vocabulary. Two ways to stop paying
+for it on every line were measured.
+
+**The provider's own prompt cache** helps only some models: DeepSeek-V4-Pro
+and grok-4.1-fast report 1,024–1,123 of the input tokens as cached from the
+second call on; gpt-oss-120b, Mistral-Large-3 and gpt-5.4-mini report none.
+For the models chosen here it is not available.
+
+**Several lines in one call** (400 synthetic lines; chain tables in brackets):
+
+| model | lines per call | lines with a missed allergen | $ / 1,000 lines | p50 per call |
+|---|---|---|---|---|
+| gpt-oss-120b | 1 | 9.6 % (67.0 %) | 0.30 | 0.9 s |
+| | 10 | 16.5 % (68.3 %) | 0.12 | 4.1 s |
+| | 20 | 18.3 % (67.8 %) | 0.10 | 5.7 s |
+| Mistral-Large-3 | 1 | 4.8 % (56.6 %) | 0.71 | 1.6 s |
+| | 10 | 10.8 % (60.9 %) | 0.19 | 11.3 s |
+| | 20 | 10.9 % (61.2 %) | 0.16 | 24.7 s |
+| DeepSeek-V4-Pro | 1 | 6.5 % (60.1 %) | not listed | 1.7 s |
+| | 20 | 3.3 % (64.1 %) | not listed | 10.3 s |
+
+Cost falls three to four times and no batch ever lost a line, but the misses
+of gpt-oss-120b and Mistral roughly double. Splitting the same lines by what
+the model is asked to do explains it:
+
+| lines per call | dish known to the parser (165 lines) | dish unknown (235 lines) |
+|---|---|---|
+| gpt-oss-120b: 1 / 10 / 20 | 0 % / 0 % / 0 % | 16.3 % / 28.3 % / 31.8 % |
+| Mistral-Large-3: 1 / 10 / 20 | 0 % / 0 % / 0 % | 8.3 % / 18.6 % / 18.7 % |
+| DeepSeek-V4-Pro: 1 / 10 / 20 | 0 % / 0 % / 0 % | 11.1 % / 7.8 % / 5.5 % |
+
+- When the parser knows the dish, the recipe comes from the gazetteer and the
+  model only maps wording: batching costs nothing in quality.
+- When the model has to supply the recipe, a batch makes two of the three
+  models recall less of it (DeepSeek does the opposite; not explained).
+
+So ingest routes by a rule the parser can evaluate (`llm.menu_resolver`):
+**20 lines per call when the dish is known or the line prints an ingredient
+list, one line per call otherwise.** On Charleston: 12,544 escalated lines,
+6,352 of them batched, 6,474 calls instead of 12,507, $2.46 instead of about
+$3.73 (estimate from average single-call tokens), with the same end-to-end
+safety numbers. One side effect: batched answers map fewer unknown terms
+(27 promoted instead of 33), so the learning loop cut escalations on a new
+metro to 13.2 % instead of 11.7 %.
+
+**Stored answers now survive vocabulary growth.** The request cache is keyed
+on the whole request, and the instruction lists every ingredient id, so adding
+one ingredient used to forget every line. Menu answers are now also stored by
+line (`LLM.menu`); after a vocabulary change an answer is asked again only if
+the change could improve it: the model was not confident, left a term
+unmapped, or used an id that no longer exists.
+
 ## Which model for which role
 
 There is no single leader; it depends on the job.
@@ -288,17 +343,27 @@ Assumptions, each a guess to be replaced by data: 30 dishes per menu (450 M
 lines); 56.5 % of lines unique (synthetic world with real chain share); 3 % of
 restaurants change something per day, 2.5 lines each.
 
-| | model calls | gpt-oss-120b | Mistral-Large-3 | grok-4.7 minimal |
+| | lines sent to a model | gpt-oss-120b | Mistral-Large-3 | grok-4.7 minimal |
 |---|---|---|---|---|
-| first load, synthetic coverage (19.7 % of lines escalate) | 88 M | $26 k | $62 k | $620 k |
-| first load, real-menu coverage (≈ every unique line) | 254 M | $76 k | $179 k | $1.8 M |
+| first load, synthetic coverage (19.7 % of lines escalate), one line per call | 88 M | $26 k | $62 k | $620 k |
+| … with routed batching (51 % of those lines batched) | 88 M | $17 k | $38 k | – |
+| first load, real-menu coverage (≈ every unique line), one line per call | 254 M | $76 k | $179 k | $1.8 M |
+| … with routed batching (5 % batched: 26 of 571 real dishes are known) | 254 M | $73 k | $172 k | – |
 | per day, synthetic coverage | 79 k | $24 | $56 | $560 |
 | per day, real-menu coverage | 205 k | $61 | $145 | $1.4 k |
 | requests: 100,000 / day, 30 % free text, 19 % of those resolved by rules | 24 k / day | $6 | $16 | – |
 
+- Routed batching cuts the first load by a third on synthetic menus and by
+  almost nothing on real ones today: the saving follows the share of dishes
+  the parser knows, so it grows with the gazetteer. Batching every line would
+  cut the real-menu load about threefold ($76 k → about $25 k for
+  gpt-oss-120b) at the price of worse name-inferred facts, which strict mode
+  already keeps away from diners with an allergy; that trade is available
+  through `menu_resolver(batch=…)` but is not the default.
 - The one-off load dominates; daily upkeep is small with any fast model.
-- 254 M calls at about one second each need roughly 15 days at 200 parallel
-  calls; this is a batch job and can use batch pricing where offered.
+- 254 M single-line calls at about one second each need roughly 15 days at
+  200 parallel calls; this is an offline job and can use batch pricing where
+  offered.
 - Parser compute for all 450 M lines is about 4 core-hours.
 - Using a reasoning model for every line is a seven-figure decision; using it
   only where a diner with an allergy would otherwise see a model-derived dish
@@ -331,6 +396,8 @@ restaurants change something per day, 2.5 lines each.
 - Decide whether diets get the strict rule too.
 - Score grok-4.7 against the real chain tables; so far it is measured on
   synthetic lines only.
+- Price DeepSeek-V4-Pro: it improves when batched and its provider caches the
+  instruction, but it has no list price in the Azure API.
 - Measure how fast parser coverage grows on real menus as model answers are
   promoted.
 - Give restaurants a country so the allergen regime is per restaurant (the

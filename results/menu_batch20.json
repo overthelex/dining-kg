@@ -1,0 +1,178 @@
+{
+  "lines_per_call": 20,
+  "models": {
+    "DeepSeek-V4-Pro": {
+      "abstain_share": 0.0025,
+      "allergen_precision": 0.94,
+      "allergen_recall": 0.9872,
+      "answered_listed": 95,
+      "answered_recipe": 304,
+      "answered_share": 0.9975,
+      "asked_again_alone_share": 0.0,
+      "completion_tokens_avg": 90.8,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.8371,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 10288.39,
+      "latency_ms_p95": 17127.46,
+      "lines_with_missed_allergen_share": 0.0326,
+      "meat_missed_share": 0.01,
+      "missed_examples": [
+        {
+          "line": "Reuben. Braised beef with cabbge and gryuere. 17",
+          "missed": [
+            "egg"
+          ]
+        },
+        {
+          "line": "Blanquette de Veau ......... 36.50",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "Dan Dan Mian ............ 21.00",
+          "missed": [
+            "peanut"
+          ]
+        },
+        {
+          "line": "Salade Lyonnaise | lettuce, croutons, egg yolk  $22",
+          "missed": [
+            "mustard"
+          ]
+        },
+        {
+          "line": "Salade Lyonnaise. Crispy smoked bacon with egg, lettuce and croutons. 14",
+          "missed": [
+            "mustard"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.0428,
+      "n": 400,
+      "prompt_tokens_avg": 98.5,
+      "usd_per_1000_lines": null
+    },
+    "Mistral-Large-3": {
+      "abstain_share": 0.085,
+      "allergen_precision": 0.8937,
+      "allergen_recall": 0.9474,
+      "answered_listed": 91,
+      "answered_recipe": 275,
+      "answered_share": 0.915,
+      "asked_again_alone_share": 0.0,
+      "completion_tokens_avg": 71.6,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.6831,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 24739.85,
+      "latency_ms_p95": 48652.61,
+      "lines_with_missed_allergen_share": 0.1093,
+      "meat_missed_share": 0.0328,
+      "missed_examples": [
+        {
+          "line": "Okonomiyaki. Braised cabbage with pork, flour, fried egg and mayo. 14",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "Japchae - sesame oil, rice noodles, spinach, carrot  $21.5",
+          "missed": [
+            "soy"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Japchae\", \"description\": \"ground beef, sesame oil, sesame seeds, glass noodles, shiitake\", \"offers\": {\"@type\": \"Offer\", \"price\": ",
+          "missed": [
+            "soy"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Reuben\", \"description\": \"sourdough, cabbage, swiss cheese, pickles, beef\", \"offers\": {\"@type\": \"Offer\", \"price\": \"15.50\", \"priceC",
+          "missed": [
+            "egg"
+          ]
+        },
+        {
+          "line": "House Salade Lyonnaise - lettuce, dijon mustard  $14",
+          "missed": [
+            "gluten"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.1455,
+      "n": 400,
+      "prompt_tokens_avg": 102.9,
+      "usd_per_1000_lines": 0.1588
+    },
+    "gpt-oss-120b": {
+      "abstain_share": 0.0325,
+      "allergen_precision": 0.9857,
+      "allergen_recall": 0.9078,
+      "answered_listed": 95,
+      "answered_recipe": 292,
+      "answered_share": 0.9675,
+      "asked_again_alone_share": 0.0,
+      "completion_tokens_avg": 135.4,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.7907,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 5713.99,
+      "latency_ms_p95": 15204.32,
+      "lines_with_missed_allergen_share": 0.1835,
+      "meat_missed_share": 0.0543,
+      "missed_examples": [
+        {
+          "line": "Okonomiyaki. Braised cabbage with pork, flour, fried egg and mayo. 14",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "Cioppino. Seasonal crab with tomato, shrimp, mussels, cod and clams. 35.5",
+          "missed": [
+            "sulfite"
+          ]
+        },
+        {
+          "line": "Japchae - sesame oil, rice noodles, spinach, carrot  $21.5",
+          "missed": [
+            "soy",
+            "gluten"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Japchae\", \"description\": \"ground beef, sesame oil, sesame seeds, glass noodles, shiitake\", \"offers\": {\"@type\": \"Offer\", \"price\": ",
+          "missed": [
+            "soy",
+            "gluten"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Aguachile\", \"description\": \"chili, onion, cucumber\", \"offers\": {\"@type\": \"Offer\", \"price\": \"23.00\", \"priceCurrency\": \"USD\"}}",
+          "missed": [
+            "crustacean"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.2432,
+      "n": 400,
+      "prompt_tokens_avg": 96.1,
+      "usd_per_1000_lines": 0.0957
+    }
+  },
+  "sample": 400,
+  "sample_tags": {
+    "declared": 33,
+    "heldout_dish": 235,
+    "heldout_term": 139,
+    "name_only": 30,
+    "omitted_core": 275,
+    "typo": 78
+  }
+}

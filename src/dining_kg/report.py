@@ -53,6 +53,17 @@ def write_report() -> str:
             ["lines that needed parsing (new content hash)", f"{d['lines_needing_parse']:,}"],
             ["lines that needed a model", f"{d['lines_needing_llm']:,}"],
             ["model calls per changed line", d["llm_calls_per_changed_line"]]]), ""]
+    rows = []
+    for size in (10, 20):
+        f = R / f"menu_batch{size}.json"
+        if m0 := (json.loads(f.read_text()) if f.exists() else None):
+            rows += [[k, size, pct(v["answered_share"]), pct(v["lines_with_missed_allergen_share"]),
+                      pct(v["missed_share_when_all_ingredients_listed"]), pct(v["missed_share_when_recipe_knowledge_needed"]),
+                      pct(v["asked_again_alone_share"]), v["usd_per_1000_lines"], v["latency_ms_p50"]]
+                     for k, v in m0["models"].items()]
+    batch_md = ["## 3a. Several menu lines per model call", "",
+                _tbl(["model", "lines per call", "answered", "missed", "missed, all listed", "missed, recipe needed",
+                      "asked again alone", "$ / 1k lines", "p50 ms per call"], rows), ""] if rows else []
     h = _load("hours")
     if h:
         md += ["## 2a. Opening-hours text", "", _tbl(["measure", "value"], [
@@ -87,6 +98,7 @@ def write_report() -> str:
                _tbl(["model", "answered", "abstained", "invalid/error", "allergen recall", "precision",
                      "missed, all listed", "missed, recipe needed", "p50 ms", "p95 ms", "out tokens", "$ / 1k lines"],
                     rows), ""]
+    md += batch_md
     q = _load("query")
     if q:
         rp = q["rule_parser"]

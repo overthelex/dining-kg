@@ -38,6 +38,7 @@ def main(argv=None) -> None:
         p.add_argument("--n", type=int, default=400)
         p.add_argument("--metro", default="Charleston")
         p.add_argument("--text", default="")
+        p.add_argument("--batch", type=int, default=1, help="menu lines per model call (bench-menu, bench-gold)")
     a = ap.parse_args(argv)
 
     if a.cmd == "generate":
@@ -59,9 +60,9 @@ def main(argv=None) -> None:
     elif a.cmd == "bench-gold-intl":
         bench.bench_gold(models, pattern="seeds/chain_allergens_intl/*/*.json", out="gold_intl", by_language=True)
     elif a.cmd == "bench-gold":
-        bench.bench_gold(models)
+        bench.bench_gold(models, batch=a.batch)
     elif a.cmd == "bench-menu":
-        bench.bench_menu(world, models, a.n)
+        bench.bench_menu(world, models, a.n, batch=a.batch)
     elif a.cmd == "bench-query":
         bench.bench_query(world, models)
     elif a.cmd == "bench-e2e":

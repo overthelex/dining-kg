@@ -197,6 +197,20 @@ Stages, cheapest first; a line stops at the first stage that explains it.
    therefore falls over time. This step is the second offline "agent-like"
    role: an ontology curator proposing diffs for a person to accept.
 
+### How the model stage is called
+
+- **One line, or twenty.** A line whose dish the parser knows (the recipe
+  comes from the gazetteer) or that prints an ingredient list is a reading
+  job: such lines go 20 per call, which costs a third as much and loses
+  nothing. A line whose recipe the model must supply goes alone, because
+  batching doubled missed allergens there (results §9). The parser decides,
+  so the routing is deterministic.
+- **Answers are stored per line, not per request.** The instruction contains
+  the ingredient vocabulary, so the request text changes whenever the
+  vocabulary grows. A stored answer is reused across vocabulary versions
+  unless the new version could improve it (not confident, unmapped term, or a
+  removed id); its `allergens` list never depends on the vocabulary.
+
 ## 6. Query
 
 ```mermaid

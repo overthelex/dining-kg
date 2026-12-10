@@ -49,7 +49,7 @@ src/dining_kg/
   parsers/query.py     free-text request → filters, or "escalate"
   parsers/hours.py     opening-hours text → 7 × 48-bit week
   parsers/merchant.py  card-statement line → restaurant
-  llm.py           the two model functions, content-addressed cache, output validation
+  llm.py           the two model functions, stored answers, routed batching, output validation
   ingest.py        hash → parser → model → fail closed; learning loop
   recommend.py     H3 index, profile from visits, ranking, rank-then-check availability
   availability.py  simulated live reservation service
@@ -65,7 +65,7 @@ results/           raw benchmark output
 
 ```bash
 python -m venv .venv && . .venv/bin/activate && pip install -e '.[dev]'
-pytest                                    # 26 tests, no network
+pytest                                    # 29 tests, no network
 dining-kg generate                        # 50,000 restaurants, 1.44 M dishes → data/world (≈ 75 MB, not committed)
 dining-kg bench-parser                    # no model
 dining-kg bench-delta                     # no model
@@ -85,6 +85,7 @@ AZURE_IVIA_KEY=...
 
 ```bash
 dining-kg bench-menu  --n 400             # every model in llm.MODELS on escalated menu lines
+dining-kg bench-menu  --batch 20 --models gpt-oss-120b    # several lines per call
 dining-kg bench-query                     # rule parser and models on free-text requests
 dining-kg bench-e2e   --models gpt-5.4-mini,gpt-oss-120b
 dining-kg bench-real  --models gpt-5.4,gpt-5.4-mini,gpt-oss-120b

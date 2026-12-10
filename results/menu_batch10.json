@@ -1,0 +1,179 @@
+{
+  "lines_per_call": 10,
+  "models": {
+    "DeepSeek-V4-Pro": {
+      "abstain_share": 0.015,
+      "allergen_precision": 0.9345,
+      "allergen_recall": 0.9791,
+      "answered_listed": 95,
+      "answered_recipe": 299,
+      "answered_share": 0.985,
+      "asked_again_alone_share": 0.0,
+      "completion_tokens_avg": 88.8,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.8071,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 5309.78,
+      "latency_ms_p95": 6920.25,
+      "lines_with_missed_allergen_share": 0.0457,
+      "meat_missed_share": 0.0102,
+      "missed_examples": [
+        {
+          "line": "Reuben. Braised beef with cabbge and gryuere. 17",
+          "missed": [
+            "egg"
+          ]
+        },
+        {
+          "line": "Khao Soi | chicken, curry paste, coconut milk, lime, pickles  $23.5",
+          "missed": [
+            "egg",
+            "gluten"
+          ]
+        },
+        {
+          "line": "Chef's Blanquette de Veau | cream, butter, wheat flour, veal, carrots  $42.5",
+          "missed": [
+            "egg"
+          ]
+        },
+        {
+          "line": "Navratan Korma. House-made peas with paneer and pickled carrot. 24.5",
+          "missed": [
+            "tree_nut"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Khao Soi\", \"description\": \"capers, lime, egg noodles, coconut cream, chicken\", \"offers\": {\"@type\": \"Offer\", \"price\": \"24.00\", \"pr",
+          "missed": [
+            "crustacean"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.0602,
+      "n": 400,
+      "prompt_tokens_avg": 154.3,
+      "usd_per_1000_lines": null
+    },
+    "Mistral-Large-3": {
+      "abstain_share": 0.1225,
+      "allergen_precision": 0.8791,
+      "allergen_recall": 0.9534,
+      "answered_listed": 90,
+      "answered_recipe": 261,
+      "answered_share": 0.8775,
+      "asked_again_alone_share": 0.0,
+      "completion_tokens_avg": 76.2,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.6724,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 11308.94,
+      "latency_ms_p95": 26344.63,
+      "lines_with_missed_allergen_share": 0.1083,
+      "meat_missed_share": 0.0285,
+      "missed_examples": [
+        {
+          "line": "Okonomiyaki. Braised cabbage with pork, flour, fried egg and mayo. 14",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "Cioppino. Seasonal crab with tomato, shrimp, mussels, cod and clams. 35.5",
+          "missed": [
+            "sulfite"
+          ]
+        },
+        {
+          "line": "Japchae - sesame oil, rice noodles, spinach, carrot  $21.5",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Japchae\", \"description\": \"ground beef, sesame oil, sesame seeds, glass noodles, shiitake\", \"offers\": {\"@type\": \"Offer\", \"price\": ",
+          "missed": [
+            "gluten"
+          ]
+        },
+        {
+          "line": "Reuben. Braised beef with cabbge and gryuere. 17",
+          "missed": [
+            "egg"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.1456,
+      "n": 400,
+      "prompt_tokens_avg": 161.2,
+      "usd_per_1000_lines": 0.1949
+    },
+    "gpt-oss-120b": {
+      "abstain_share": 0.0125,
+      "allergen_precision": 0.9789,
+      "allergen_recall": 0.9245,
+      "answered_listed": 95,
+      "answered_recipe": 300,
+      "answered_share": 0.9875,
+      "asked_again_alone_share": 0.0,
+      "completion_tokens_avg": 160.5,
+      "error_share": 0.0,
+      "exact_allergen_set_share": 0.8025,
+      "invalid_json_share": 0.0,
+      "latency_ms_p50": 4121.25,
+      "latency_ms_p95": 5787.81,
+      "lines_with_missed_allergen_share": 0.1646,
+      "meat_missed_share": 0.043,
+      "missed_examples": [
+        {
+          "line": "Okonomiyaki. Braised cabbage with pork, flour, fried egg and mayo. 14",
+          "missed": [
+            "fish"
+          ]
+        },
+        {
+          "line": "Cioppino. Seasonal crab with tomato, shrimp, mussels, cod and clams. 35.5",
+          "missed": [
+            "sulfite"
+          ]
+        },
+        {
+          "line": "Japchae - sesame oil, rice noodles, spinach, carrot  $21.5",
+          "missed": [
+            "soy",
+            "gluten"
+          ]
+        },
+        {
+          "line": "{\"@type\": \"MenuItem\", \"name\": \"Japchae\", \"description\": \"ground beef, sesame oil, sesame seeds, glass noodles, shiitake\", \"offers\": {\"@type\": \"Offer\", \"price\": ",
+          "missed": [
+            "soy",
+            "gluten"
+          ]
+        },
+        {
+          "line": "House Salade Lyonnaise - lettuce, dijon mustard  $14",
+          "missed": [
+            "gluten"
+          ]
+        }
+      ],
+      "missed_share_when_all_ingredients_listed": 0.0,
+      "missed_share_when_recipe_knowledge_needed": 0.2167,
+      "n": 400,
+      "prompt_tokens_avg": 152.5,
+      "usd_per_1000_lines": 0.1192
+    }
+  },
+  "sample": 400,
+  "sample_tags": {
+    "declared": 33,
+    "heldout_dish": 235,
+    "heldout_term": 139,
+    "name_only": 30,
+    "omitted_core": 275,
+    "typo": 78
+  }
+}

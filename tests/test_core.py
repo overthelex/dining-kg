@@ -318,3 +318,80 @@ def test_recommender_applies_strict_mode_and_reports_filters():
     f = applied_filters(Profile(block_mask=sesame), Request(40.0, -74.0, block_mask=O.BIT["peanut"], max_price=30), "model")
     assert f["avoid_allergens"] == [{"id": "peanut", "from": ["model"]}, {"id": "sesame", "from": ["profile"]}]
     assert f["allergen_evidence"].startswith("declaration") and f["max_price"] == 30 and f["diet"] is None
+
+
+# ---- model answers: kept across vocabulary changes, batched calls ----------------
+class _FakeLLM:
+    """LLM with the network replaced by a canned reply; counts real calls."""
+    def __new__(cls, tmp_path, reply):
+        from dining_kg.llm import LLM
+        llm = LLM(cache_path=tmp_path / "llm.sqlite")
+        llm.calls = 0
+
+        def chat(model, system, user, max_tokens=600):
+            llm.calls += 1
+            return {"content": reply(user), "prompt_tokens": 1000, "completion_tokens": 50, "latency_ms": 1.0,
+                    "error": None, "cached": False}
+        llm.chat = chat
+        return llm
+
+
+def test_menu_answer_survives_vocabulary_growth(tmp_path):
+    import json
+    llm = _FakeLLM(tmp_path, lambda user: json.dumps(
+        {"ingredients": ["rice", "chicken"], "allergens": [], "terms": {"zorbo": "rice"}, "confident": True}))
+    onto = O.load()
+    m = "gpt-oss-120b"
+    llm.menu(m, onto, "Zorbo Bowl", "zorbo, chicken", ["zorbo"])
+    llm.menu(m, onto, "Zorbo Bowl", "zorbo, chicken", ["zorbo"])
+    assert llm.calls == 1
+    onto.ingredients["new_thing"] = onto.ingredients["rice"]            # the vocabulary grows
+    r, ans = llm.menu(m, onto, "Zorbo Bowl", "zorbo, chicken", ["zorbo"])
+    assert llm.calls == 1 and r["vocab_changed"] and ans["ingredients"] == ["rice", "chicken"]
+    # an answer that left a term unmapped is asked again once the vocabulary has changed
+    llm.menu(m, onto, "Other Bowl", "blarg", ["blarg"])
+    onto.ingredients["newer_thing"] = onto.ingredients["rice"]
+    llm.menu(m, onto, "Other Bowl", "blarg", ["blarg"])
+    assert llm.calls == 3
+
+
+def test_batched_menu_call_and_lost_item(tmp_path):
+    import json
+    from dining_kg.llm import menu_batch_system_prompt, menu_system_prompt
+
+    def reply(user):
+        items = json.loads(user)["items"]
+        return json.dumps({"results": [{"id": it["id"], "ingredients": ["rice"], "allergens": ["soy"], "terms": {},
+                                        "confident": True} for it in items if it["name"] != "Lost"]})
+    llm = _FakeLLM(tmp_path, reply)
+    onto = O.load()
+    outs = llm.menu_batch("gpt-oss-120b", onto, [("A", "", []), ("Lost", "", []), ("C", "", [])])
+    assert llm.calls == 1 and [a is None for _, a in outs] == [False, True, False]
+    assert outs[0][1]["allergens"] == ["soy"] and round(outs[0][0]["prompt_tokens"]) == 333
+    single, batch = menu_system_prompt(onto), menu_batch_system_prompt(onto)
+    assert '"results"' in batch and '"results"' not in single
+    assert batch.split("Ingredient vocabulary:")[1] == single.split("Ingredient vocabulary:")[1]
+
+
+def test_resolver_batches_only_lines_the_model_just_reads(tmp_path):
+    import json
+    from dining_kg.ingest import Ingestor
+    from dining_kg.llm import menu_resolver
+    seen = []
+
+    def reply(user):
+        j = json.loads(user)
+        seen.append(len(j["items"]) if "items" in j else 1)
+        one = {"ingredients": ["rice"], "allergens": [], "terms": {"zorbo": "rice", "blarg": "rice"}, "confident": True}
+        return json.dumps({"results": [dict(one, id=it["id"]) for it in j["items"]]} if "items" in j else one)
+    llm = _FakeLLM(tmp_path, reply)
+    onto = O.load()
+    resolver = menu_resolver(llm, onto, "gpt-oss-120b", batch=20)
+    ing = Ingestor(onto, resolver)
+    rows = [(0, 1, "Tiramisu — mascarpone, zorbo  $9"), (1, 1, "Margherita Pizza — tomato, blarg  $12"),   # known dishes
+            (2, 1, "Mystery Plate — zorbo  $9")]                                                             # unknown dish
+    facts, _ = ing.run(rows)
+    assert sorted(seen) == [1, 2]                         # one call for the two known dishes, one for the unknown
+    assert resolver.stats["batched_lines"] == 2 and all(f.source == "llm" for f in facts)
+    Ingestor(onto, resolver).run(rows)
+    assert len(seen) == 2 and resolver.stats["stored"] == 3     # second ingest: every answer comes from the store

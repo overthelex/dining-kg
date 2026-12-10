@@ -20,7 +20,7 @@ import pyarrow.parquet as pq
 
 from . import ontology as O
 from .ingest import visible_to, DishFact, Ingestor
-from .llm import (LLM, MODELS, cost_usd, menu_system_prompt, menu_user_prompt, query_system_prompt,
+from .llm import (LLM, MODELS, cost_usd, menu_resolver, menu_system_prompt, menu_user_prompt, query_system_prompt,
                   read_menu_answer, read_query_answer)
 from .parsers.menu import MenuParser
 from .parsers.merchant import MerchantResolver
@@ -109,13 +109,26 @@ def _menu_sample(world: Path, n: int, seed: int = 11) -> list[dict]:
     return pool["unknown_dish"][:n // 2] + pool["unknown_term"][:n - n // 2]
 
 
-def _run_menu(llm: LLM, onto, model: str, items: list[dict], workers: int, regime: str | None = None) -> list[dict]:
-    system = menu_system_prompt(onto, regime)
-
+def _run_menu(llm: LLM, onto, model: str, items: list[dict], workers: int, regime: str | None = None,
+              batch: int = 1) -> list[dict]:
     def one(it):
-        r = llm.chat(model, system, menu_user_prompt(it["name"], it["description"], it["unresolved"]))
-        return r, read_menu_answer(onto, r["content"]) if not r["error"] else None
-    return llm.map(one, items, workers)
+        return llm.menu(model, onto, it["name"], it["description"], it["unresolved"], regime)
+    if batch <= 1:
+        return llm.map(one, items, workers)
+
+    def chunk(its):
+        outs = llm.menu_batch(model, onto, [(it["name"], it["description"], it["unresolved"]) for it in its], regime)
+        fixed = []
+        for it, (r, ans) in zip(its, outs):
+            if ans is None:                 # the batch lost this line: ask for it alone and pay for both
+                r1, ans = one(it)
+                r = dict(r1, prompt_tokens=r["prompt_tokens"] + r1["prompt_tokens"],
+                         completion_tokens=r["completion_tokens"] + r1["completion_tokens"],
+                         latency_ms=r["latency_ms"] + r1["latency_ms"], fallback=True)
+            fixed.append((r, ans))
+        return fixed
+    chunks = [items[i:i + batch] for i in range(0, len(items), batch)]
+    return [x for c in llm.map(chunk, chunks, max(2, workers // 2)) for x in c]
 
 
 def _menu_metrics(model: str, items, outs) -> dict:
@@ -167,7 +180,7 @@ def _menu_metrics(model: str, items, outs) -> dict:
     }
 
 
-def bench_menu(world: Path, models: list[str], n: int = 400, workers: int = 12) -> dict:
+def bench_menu(world: Path, models: list[str], n: int = 400, workers: int = 12, batch: int = 1) -> dict:
     onto, llm = O.load(), LLM()
     path = Path("bench_sets/menu_eval.jsonl")
     if path.exists():                      # the evaluation set is fixed once built
@@ -178,9 +191,12 @@ def bench_menu(world: Path, models: list[str], n: int = 400, workers: int = 12) 
         path.write_text("\n".join(json.dumps(it, ensure_ascii=False) for it in items) + "\n")
     res = {"sample": len(items), "sample_tags": dict(Counter(t for it in items for t in it["tags"])), "models": {}}
     for m in models:
-        res["models"][m] = _menu_metrics(m, items, _run_menu(llm, onto, m, items, workers))
+        outs = _run_menu(llm, onto, m, items, workers, batch=batch)
+        res["models"][m] = _menu_metrics(m, items, outs)
+        res["models"][m]["asked_again_alone_share"] = round(sum(bool(r.get("fallback")) for r, _ in outs) / len(items), 4)
         print(m, {k: v for k, v in res["models"][m].items() if k != "missed_examples"}, flush=True)
-    return _save("menu", res)
+    res["lines_per_call"] = batch
+    return _save("menu" if batch <= 1 else f"menu_batch{batch}", res)
 
 
 # ---------------------------------------------------------------------------
@@ -288,17 +304,6 @@ def bench_query(world: Path, models: list[str], workers: int = 12) -> dict:
 
 
 # ---------------------------------------------------------------------------
-def _resolver(llm: LLM, onto, model: str, workers: int):
-    system = menu_system_prompt(onto)
-
-    def resolve(parsed_lines):
-        def one(p):
-            r = llm.chat(model, system, menu_user_prompt(p.name, p.description, p.unresolved))
-            return p.key, (read_menu_answer(onto, r["content"]) if not r["error"] else None)
-        return dict(llm.map(one, parsed_lines, workers))
-    return resolve
-
-
 def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_metro: str = "Honolulu",
               workers: int = 16) -> dict:
     rest_all = _table(world, "restaurant")
@@ -429,8 +434,11 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
     learn = {}
     for m in models:
         onto = O.load()
-        ing = Ingestor(onto, _resolver(llm, onto, m, workers), default_regime=regime)
+        resolver = menu_resolver(llm, onto, m, workers)
+        ing = Ingestor(onto, resolver, default_regime=regime)
         facts, st = ing.run(rows)
+        res.setdefault("model_stage", {})[m] = dict(resolver.stats, usd=cost_usd(m, resolver.stats["prompt_tokens"], resolver.stats["completion_tokens"]))
+        print("model stage", m, res["model_stage"][m], flush=True)
         evaluate(f"parser+{m}", facts, llm_calls=st.llm_requests)
         evaluate(f"parser+{m}_trust_inferred", facts, llm_calls=st.llm_requests, strict=False)
         # learning loop: promote what this model taught us, then look at a metro it has never seen
@@ -598,7 +606,7 @@ def bench_real(models: list[str], workers: int = 12) -> dict:
 
 # ---------------------------------------------------------------------------
 def bench_gold(models: list[str], workers: int = 12, pattern: str = "seeds/chain_allergens/*.json",
-               out: str = "gold", by_language: bool = False) -> dict:
+               out: str = "gold", by_language: bool = False, batch: int = 1) -> dict:
     """Real chain allergen tables: the restaurant's own declaration is the truth.
 
     Only allergens the chain's table has a column for are scored. A "may contain" mark is not
@@ -609,12 +617,12 @@ def bench_gold(models: list[str], workers: int = 12, pattern: str = "seeds/chain
         res = {}
         langs = sorted({json.loads(f.read_text()).get("language", "en") for f in Path().glob(pattern)})
         for lang in langs:
-            res[lang] = _gold(models, workers, pattern, lang)
+            res[lang] = _gold(models, workers, pattern, lang, batch)
         return _save(out, res)
-    return _save(out, _gold(models, workers, pattern, None))
+    return _save(out if batch <= 1 else f"{out}_batch{batch}", _gold(models, workers, pattern, None, batch))
 
 
-def _gold(models, workers, pattern, lang) -> dict:
+def _gold(models, workers, pattern, lang, batch=1) -> dict:
     jp = lang == "ja"
     onto, llm = O.load(overlays=("jp",) if jp else ()), LLM()
     regime = "JP" if jp else None
@@ -664,7 +672,7 @@ def _gold(models, workers, pattern, lang) -> dict:
            "parser_resolved_share": round(len(resolved) / len(items), 4),
            "parser_on_resolved": score([(it, it["parser_mask"]) for it in resolved]), "models": {}}
     for m in models:
-        outs = _run_menu(llm, onto, m, [dict(it, line=it["name"], tags=[]) for it in items], workers, regime)
+        outs = _run_menu(llm, onto, m, [dict(it, line=it["name"], tags=[]) for it in items], workers, regime, batch)
         pairs = [(it, (it["parser_mask"] | a["mask"]) & AMX if a and a["confident"] else None)
                  for it, (_, a) in zip(items, outs)]
         lat = [r["latency_ms"] for r, _ in outs if r["latency_ms"]]

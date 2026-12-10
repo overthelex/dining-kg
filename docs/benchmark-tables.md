@@ -82,6 +82,17 @@ Metrics are for the pipeline (parser facts plus the model answer) on lines the m
 | grok-4.7 | 98.8% | 1.2% | 0.0% | 99.5% | 86.5% | 0.0% | 1.3% | 12400.17 | 27789.62 | 824.5 | 7.0395 |
 | grok-4.7@default-reasoning | 98.5% | 1.5% | 0.0% | 99.5% | 84.6% | 0.0% | 1.7% | 24763.22 | 64401.11 | 55.1 | – |
 
+## 3a. Several menu lines per model call
+
+| model | lines per call | answered | missed | missed, all listed | missed, recipe needed | asked again alone | $ / 1k lines | p50 ms per call |
+|---|---|---|---|---|---|---|---|---|
+| DeepSeek-V4-Pro | 10 | 98.5% | 4.6% | 0.0% | 6.0% | 0.0% | – | 5309.78 |
+| Mistral-Large-3 | 10 | 87.8% | 10.8% | 0.0% | 14.6% | 0.0% | 0.1949 | 11308.94 |
+| gpt-oss-120b | 10 | 98.8% | 16.5% | 0.0% | 21.7% | 0.0% | 0.1192 | 4121.25 |
+| DeepSeek-V4-Pro | 20 | 99.8% | 3.3% | 0.0% | 4.3% | 0.0% | – | 10288.39 |
+| Mistral-Large-3 | 20 | 91.5% | 10.9% | 0.0% | 14.5% | 0.0% | 0.1588 | 24739.85 |
+| gpt-oss-120b | 20 | 96.8% | 18.4% | 0.0% | 24.3% | 0.0% | 0.0957 | 5713.99 |
+
 ## 4. Free-text requests (n = 548: {'paraphrase': 148, 'template': 400})
 
 Rule parser:
@@ -110,17 +121,17 @@ Models (every request sent to the model) and the hybrid (rules first, model for 
 
 | knowledge graph built by | allergy violations shown | any violation shown | of dishes shown | safe choice kept | empty results | hit@10 | hit@10 no history | p50 ms | p99 ms | model calls |
 |---|---|---|---|---|---|---|---|---|---|---|
-| oracle_ground_truth | 0 | 0 | 1640 | 100.0% | 0.0% | 87.0% | 45.4% | 3.91 | 8.78 | 0 |
-| parser+gpt-oss-120b | 0 | 19 | 3949 | 18.6% | 15.8% | 68.1% | 39.6% | 2.83 | 7.03 | 12544 |
-| parser+gpt-oss-120b_trust_inferred | 60 | 80 | 4824 | 96.2% | 0.0% | 85.6% | 45.1% | 3.18 | 7.0 | 12544 |
-| parser_only | 0 | 0 | 3946 | 16.5% | 15.8% | 67.9% | 39.1% | 2.85 | 7.2 | 0 |
-| parser_only_trust_inferred | 0 | 0 | 4807 | 71.3% | 0.0% | 85.3% | 45.4% | 3.13 | 7.11 | 0 |
+| oracle_ground_truth | 0 | 0 | 1640 | 100.0% | 0.0% | 87.0% | 45.4% | 3.8 | 8.51 | 0 |
+| parser+gpt-oss-120b | 0 | 18 | 3947 | 18.6% | 15.8% | 68.1% | 39.6% | 2.8 | 6.97 | 12544 |
+| parser+gpt-oss-120b_trust_inferred | 60 | 79 | 4823 | 96.2% | 0.0% | 85.6% | 44.9% | 3.22 | 7.05 | 12544 |
+| parser_only | 0 | 0 | 3946 | 16.5% | 15.8% | 67.9% | 39.1% | 2.83 | 7.05 | 0 |
+| parser_only_trust_inferred | 0 | 0 | 4807 | 71.3% | 0.0% | 85.3% | 45.4% | 3.1 | 7.05 | 0 |
 
 Learning loop (promote model answers into lexicon/gazetteer, then parse a metro never seen):
 
 | model | terms added | dishes added | escalated before | escalated after | missed allergen on resolved, before | after |
 |---|---|---|---|---|---|---|
-| gpt-oss-120b | 33 | 43 | 29.9% | 11.7% | 0 | 0 |
+| gpt-oss-120b | 27 | 43 | 29.9% | 13.2% | 0 | 0 |
 
 ## 6. Real menus (22 restaurants, 571 items, no ground truth)
 

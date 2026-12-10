@@ -5,8 +5,12 @@ Two single-shot functions (no tools, no loops, no agent state):
   parse_query(text)                            -> intent JSON
 
 Every call is content-addressed (model + full request) and stored in SQLite, so
-a repeated call returns the stored answer: the model is asked about each unique
-input at most once, and replays are bit-for-bit identical.
+a repeated call returns the stored answer and replays are bit-for-bit identical.
+
+Menu answers have a second, longer-lived store keyed by the menu line itself
+(``LLM.menu``): the instruction lists the whole ingredient vocabulary, so the
+request text changes whenever the vocabulary grows, and a cache keyed on the
+request alone would forget every line each time one ingredient is added.
 """
 from __future__ import annotations
 
@@ -90,6 +94,8 @@ class LLM:
         self.db = sqlite3.connect(cache_path, check_same_thread=False)
         self.db.execute("create table if not exists call (k text primary key, model text, content text, "
                         "prompt_tokens int, completion_tokens int, latency_ms real, error text)")
+        self.db.execute("create table if not exists menu_answer (k text primary key, model text, vocab text, "
+                        "content text, prompt_tokens int, completion_tokens int, latency_ms real)")
         self.lock = threading.Lock()
         self.timeout = timeout
         self.ssl = ssl.create_default_context(cafile=certifi.where())
@@ -146,6 +152,73 @@ class LLM:
             self.db.commit()
         return dict(out, cached=False)
 
+    # ---- menu lines: asked once per line, kept across vocabulary changes ------------
+    @staticmethod
+    def _menu_key(model: str, regime, user: str) -> str:
+        public = {k: v for k, v in MODELS[model][1].items() if not k.startswith("_")}
+        return hashlib.sha256(json.dumps([MENU_PROMPT_VERSION, model, public, regime, user], sort_keys=True).encode()).hexdigest()
+
+    def menu_get(self, model: str, onto: O.Ontology, name: str, description: str, unresolved, regime: str | None = None):
+        """Stored answer for this line, or None if there is none or asking again could improve it."""
+        k = self._menu_key(model, regime, menu_user_prompt(name, description, unresolved))
+        with self.lock:
+            row = self.db.execute("select vocab, content, prompt_tokens, completion_tokens, latency_ms "
+                                  "from menu_answer where k=?", (k,)).fetchone()
+        if not row:
+            return None
+        ans, vocab = read_menu_answer(onto, row[1]), vocab_id(onto)
+        if row[0] != vocab and _may_improve(onto, row[1], ans, unresolved):
+            return None
+        return ({"content": row[1], "prompt_tokens": row[2], "completion_tokens": row[3], "latency_ms": row[4],
+                 "error": None, "cached": True, "vocab_changed": row[0] != vocab}, ans)
+
+    def menu_put(self, model: str, onto: O.Ontology, name: str, description: str, unresolved, regime, r: dict) -> None:
+        k = self._menu_key(model, regime, menu_user_prompt(name, description, unresolved))
+        with self.lock:
+            self.db.execute("insert or replace into menu_answer values (?,?,?,?,?,?,?)",
+                            (k, model, vocab_id(onto), r["content"], r["prompt_tokens"], r["completion_tokens"], r["latency_ms"]))
+            self.db.commit()
+
+    def menu(self, model: str, onto: O.Ontology, name: str, description: str, unresolved, regime: str | None = None):
+        """-> (call record, validated answer or None).
+
+        Stored under (prompt version, model settings, regime, the line). When the vocabulary has
+        changed since the answer was stored, the answer is kept unless the change could improve it:
+        the model was not confident, left an unresolved term unmapped, or used an id that no longer
+        exists. The ``allergens`` list of an answer does not depend on the vocabulary at all."""
+        hit = self.menu_get(model, onto, name, description, unresolved, regime)
+        if hit:
+            return hit
+        r = self.chat(model, menu_system_prompt(onto, regime), menu_user_prompt(name, description, unresolved))
+        if not r["error"]:
+            self.menu_put(model, onto, name, description, unresolved, regime, r)
+        return r, (read_menu_answer(onto, r["content"]) if not r["error"] else None)
+
+    def menu_batch(self, model: str, onto: O.Ontology, items, regime: str | None = None, store: bool = False) -> list:
+        """Several lines in one call: the instruction (about 1,000 tokens) is paid once per call.
+
+        items: [(name, description, unresolved)] -> [(call record with tokens split evenly, answer or None)].
+        None = the model returned no usable result for that item; the caller asks again one by one."""
+        n = len(items)
+        user = json.dumps({"items": [{"id": i, "name": a, "description": b, "unresolved_terms": list(c)}
+                                     for i, (a, b, c) in enumerate(items)]}, ensure_ascii=False)
+        r = self.chat(model, menu_batch_system_prompt(onto, regime), user, max_tokens=400 + 220 * n)
+        got = {}
+        j = extract_json(r["content"] or "") if not r["error"] else None
+        if isinstance(j, dict) and isinstance(j.get("results"), list):
+            for x in j["results"]:
+                if isinstance(x, dict) and isinstance(x.get("id"), int):
+                    got.setdefault(x["id"], x)
+        share = dict(r, prompt_tokens=r["prompt_tokens"] / n, completion_tokens=r["completion_tokens"] / n)
+        out = []
+        for i, (name, description, unresolved) in enumerate(items):
+            ans = _read_menu_obj(onto, got.get(i))
+            if store and ans is not None:      # keep it per line, so that the next batch never has to contain it
+                self.menu_put(model, onto, name, description, unresolved, regime,
+                              dict(share, content=json.dumps(got[i], ensure_ascii=False)))
+            out.append((share, ans))
+        return out
+
     def map(self, fn, items, workers: int = 12) -> list:
         with ThreadPoolExecutor(workers) as ex:
             return list(ex.map(fn, items))
@@ -180,6 +253,85 @@ confident: false if you do not recognise the dish or cannot tell what is in it. 
 Ingredient vocabulary: {ids}"""
 
 
+def menu_resolver(llm: "LLM", onto: O.Ontology, model: str, workers: int = 12, batch: int = 20, regime: str | None = None):
+    """The model stage of ingest: parsed lines -> {line key: answer or None}.
+
+    Lines are sent several per call only when the model's job is reading: the parser already knows
+    the dish (the recipe comes from the gazetteer) or the line prints an ingredient list. Measured:
+    0 % missed allergens there at 1, 10 and 20 lines per call, at about a third of the cost. Lines
+    whose recipe the model has to supply go one per call: batching doubled the misses there.
+    ``resolve.stats`` counts lines, calls and tokens actually spent (stored answers cost nothing)."""
+    stats = {"lines": 0, "stored": 0, "batched_lines": 0, "calls": 0, "prompt_tokens": 0.0, "completion_tokens": 0.0}
+
+    def spent(r, calls=1.0):
+        stats["calls"] += calls; stats["prompt_tokens"] += r["prompt_tokens"]; stats["completion_tokens"] += r["completion_tokens"]
+
+    def solo(p):
+        r, ans = llm.menu(model, onto, p.name, p.description, p.unresolved, regime)
+        return p, r, ans
+
+    def group(ps):
+        outs = llm.menu_batch(model, onto, [(p.name, p.description, p.unresolved) for p in ps], regime, store=True)
+        return [(p, r, ans) for p, (r, ans) in zip(ps, outs)]
+
+    def resolve(parsed_lines):
+        out, one, many = {}, [], []
+        for p in parsed_lines:
+            stats["lines"] += 1
+            hit = llm.menu_get(model, onto, p.name, p.description, p.unresolved, regime)
+            if hit:
+                stats["stored"] += 1
+                out[p.key] = hit[1]
+            elif batch > 1 and (p.gazetteer or p.listed):
+                many.append(p)
+            else:
+                one.append(p)
+        chunks = [many[i:i + batch] for i in range(0, len(many), batch)]
+        for chunk in llm.map(group, chunks, max(2, workers // 2)):
+            for p, r, ans in chunk:
+                stats["batched_lines"] += 1
+                spent(r, 1 / len(chunk))
+                if ans is None:
+                    one.append(p)          # the batch lost it: ask for it alone
+                else:
+                    out[p.key] = ans
+        for p, r, ans in llm.map(solo, one, workers):
+            spent(r)
+            out[p.key] = ans
+        return out
+    resolve.stats = stats
+    return resolve
+
+
+MENU_PROMPT_VERSION = "menu-1"      # bump when the instruction text changes its meaning
+
+
+def vocab_id(onto: O.Ontology) -> str:
+    return hashlib.sha256(",".join(sorted(onto.ingredients)).encode()).hexdigest()[:12]
+
+
+def _may_improve(onto: O.Ontology, content: str, ans: dict | None, unresolved) -> bool:
+    """Could asking again with the current vocabulary give a better answer than the stored one?"""
+    if ans is None or not ans["confident"]:
+        return True
+    if any(t not in ans["terms"] for t in unresolved):
+        return True
+    raw = (extract_json(content) or {}).get("ingredients") or []
+    return any(i not in onto.ingredients for i in raw if isinstance(i, str))
+
+
+def menu_batch_system_prompt(onto: O.Ontology, regime: str | None = None) -> str:
+    base = menu_system_prompt(onto, regime)
+    one = "You extract food-safety facts from one restaurant menu item."
+    shape = 'Return one JSON object and nothing else:\n{"ingredients": [...], "allergens": [...], "terms": {...}, "confident": true}'
+    assert one in base and shape in base
+    base = base.replace(one, 'You extract food-safety facts from restaurant menu items. The input is a JSON object '
+                             '{"items": [...]}; each item has an "id" and is judged on its own, as if it were the only one.')
+    return base.replace(shape, 'Return one JSON object and nothing else, with exactly one result per input item, in the '
+                               'same order and with the same "id":\n{"results": [{"id": 0, "ingredients": [...], '
+                               '"allergens": [...], "terms": {...}, "confident": true}, ...]}')
+
+
 def menu_user_prompt(name: str, description: str, unresolved) -> str:
     return json.dumps({"name": name, "description": description, "unresolved_terms": list(unresolved)},
                       ensure_ascii=False)
@@ -187,7 +339,10 @@ def menu_user_prompt(name: str, description: str, unresolved) -> str:
 
 def read_menu_answer(onto: O.Ontology, content: str) -> dict | None:
     """Validate the model answer against the closed vocabulary. None = unusable."""
-    j = extract_json(content or "")
+    return _read_menu_obj(onto, extract_json(content or ""))
+
+
+def _read_menu_obj(onto: O.Ontology, j) -> dict | None:
     if not isinstance(j, dict) or not isinstance(j.get("ingredients"), list):
         return None
     ings = [i for i in j["ingredients"] if isinstance(i, str) and i in onto.ingredients]
