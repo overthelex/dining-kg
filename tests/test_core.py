@@ -312,7 +312,16 @@ def test_recommender_applies_strict_mode_and_reports_filters():
     sesame = O.BIT["sesame"]
     ids = lambda p, q: [r["restaurant_id"] for r in index.recommend(p, q)]
     assert ids(Profile(), Request(40.0, -74.0)) == [0, 1]
-    assert ids(Profile(block_mask=sesame), Request(40.0, -74.0)) == [1]                 # strict by default
+    strict = index.recommend(Profile(block_mask=sesame), Request(40.0, -74.0))        # strict by default
+    assert [(r["restaurant_id"], r["evidence"], len(r["dishes"])) for r in strict] == \
+        [(1, "confirmed", 3), (0, "ask_restaurant", 0)]       # no dish is vouched for at restaurant 0: none is shown
+    assert ids(Profile(block_mask=sesame), Request(40.0, -74.0, ask_fallback=False)) == [1]
+    # a diet is a choice: inferred facts are enough unless strict_diets asks for a printed ingredient list
+    veg = Profile(block_mask=O.DIETS["pescatarian"], allergy_mask=0)
+    got = index.recommend(veg, Request(40.0, -74.0, strict_diets=True))
+    # restaurant 1 lists chicken in every dish; restaurant 0 has meat-free dishes but only by inference
+    assert [(r["restaurant_id"], r["evidence"]) for r in got] == [(0, "ask_restaurant")]
+    assert "evidence" not in index.recommend(veg, Request(40.0, -74.0))[0]
     assert 0 in ids(Profile(block_mask=sesame), Request(40.0, -74.0, strict=False))
     assert 0 in ids(Profile(block_mask=O.DIETS["pescatarian"], allergy_mask=0), Request(40.0, -74.0))
     f = applied_filters(Profile(block_mask=sesame), Request(40.0, -74.0, block_mask=O.BIT["peanut"], max_price=30), "model")
@@ -395,3 +404,22 @@ def test_resolver_batches_only_lines_the_model_just_reads(tmp_path):
     assert resolver.stats["batched_lines"] == 2 and all(f.source == "llm" for f in facts)
     Ingestor(onto, resolver).run(rows)
     assert len(seen) == 2 and resolver.stats["stored"] == 3     # second ingest: every answer comes from the store
+
+
+def test_ingredient_list_restaurants_do_not_disturb_the_rest_of_the_world(world, tmp_path, parser):
+    import pyarrow.parquet as pq
+    generate(tmp_path, restaurants=600, users=200, requests=200, seed=5, ingredient_lists=0.3)
+    lines = pq.read_table(tmp_path / "menu_line.parquet").to_pylist()
+    truth = pq.read_table(tmp_path / "truth_dish.parquet").to_pylist()
+    base = world[0]["menu_line"]
+    assert len(lines) == len(base)
+    changed = {l["restaurant_id"] for l, b in zip(lines, base) if l["line"] != b["line"]}
+    assert 0.15 < len(changed) / 600 < 0.45
+    for l, b, t in zip(lines, base, truth):
+        if l["restaurant_id"] not in changed:
+            assert l["line"] == b["line"]
+            continue
+        p = parser.parse(l["line"])
+        assert "Ingredients:" in l["line"] and "listed" in t["tags"] and p.listed
+        if p.status == "resolved":                       # every ingredient is printed, so nothing can be missed
+            assert t["true_mask"] & ~p.block_mask == 0

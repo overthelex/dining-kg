@@ -49,6 +49,9 @@ class Request:
     party: int = 2
     book: bool = False       # True = only restaurants with a free table to book
     allergy_mask: int | None = None   # allergies within block_mask; None = all its allergen bits
+    ask_fallback: bool = True  # when strict mode leaves fewer than k restaurants, fill the list with
+                               # restaurants that fit but have no vouched-for dish, marked "ask the restaurant"
+    strict_diets: bool = False  # treat a diet like an allergy: only dishes with a printed ingredient list
     strict: bool = True      # a diner with an allergy sees only dishes backed by a declaration or a
                              # printed ingredient list (False = trust inferred facts too)
 
@@ -90,6 +93,7 @@ class Index:
         self.d_block = np.fromiter((f.block_mask for f in facts), np.uint32, m)
         self.d_name = [O.normalize(f.name) for f in facts]
         self.d_tier = np.fromiter((EVIDENCE_TIER.get(f.evidence, 3) for f in facts), np.int8, m)
+        self.d_listed = np.fromiter((bool(getattr(f, "listed", False)) or f.evidence == "truth" for f in facts), bool, m)
         self.d_price = np.fromiter((f.price if f.price is not None else 0.0 for f in facts), float, m)
         self.d_ing = np.full((m, MAX_ING), self.pad, np.int16)
         df = np.zeros(n_ing + 1)
@@ -143,41 +147,62 @@ class Index:
         if not len(cand):
             return []
         want_idx = [self.ing_idx[w] for w in q.want if w in self.ing_idx]
-        out = []
-        for rid, d in zip(cand.tolist(), dist.tolist()):
-            s, e = self.start[rid], self.end[rid]
-            ok = (self.d_block[s:e] & block) == 0
-            if q.strict and allergy:
-                ok &= self.d_tier[s:e] <= ALLERGEN_EVIDENCE_MAX_TIER
-            if q.max_price is not None:
-                ok &= self.d_price[s:e] <= q.max_price
-            n_safe = int(ok.sum())
-            if want_idx:
-                ok &= np.isin(self.d_ing[s:e], want_idx).any(axis=1)
-            if n_safe < MIN_SAFE_DISHES or not ok.any():
-                continue
-            rows = np.nonzero(ok)[0] + s
-            # dishes to show: best-evidenced first (declared > listed > inferred), then stable id order
-            dishes, seen = [], set()
-            for j in np.lexsort((self.d_id[rows], self.d_tier[rows])):
-                name = self.d_name[rows[j]]
-                if name not in seen:
-                    seen.add(name); dishes.append(int(self.d_id[rows[j]]))
-                    if len(dishes) == 3:
-                        break
-            score = (0.40 * float(profile.cuisine_w[self.cuisine[rid]])
-                     + 0.20 * math.tanh(profile.visits.get(rid, 0) / 2)
-                     + 0.15 * self.rating[rid] / 5.0
-                     + 0.15 * math.exp(-d / 2.5)
-                     + 0.10 * (1.0 if profile.tier in (0, int(self.tier[rid])) else 0.4))
-            out.append({"restaurant_id": rid, "score": round(score, 6), "distance_km": round(d, 3),
-                        "rating": float(self.rating[rid]), "safe_dishes": n_safe, "dishes": dishes})
-        if q.sort == "distance":
-            out.sort(key=lambda r: (r["distance_km"], r["restaurant_id"]))
-        elif q.sort == "rating":
-            out.sort(key=lambda r: (-r["rating"], -r["score"], r["restaurant_id"]))
-        else:
-            out.sort(key=lambda r: (-r["score"], r["restaurant_id"]))
+        diet_only = block & ~allergy          # restrictions that are a choice, not a medical need
+        check_allergy = bool(q.strict and allergy)
+        check_diet = bool(q.strict_diets and diet_only)
+
+        def consider(strict: bool) -> list[dict]:
+            found = []
+            for rid, d in zip(cand.tolist(), dist.tolist()):
+                s, e = self.start[rid], self.end[rid]
+                ok = (self.d_block[s:e] & block) == 0
+                if strict and check_allergy:
+                    ok &= self.d_tier[s:e] <= ALLERGEN_EVIDENCE_MAX_TIER
+                if strict and check_diet:
+                    # a declaration is about allergens; only an ingredient list says there is no meat
+                    ok &= self.d_listed[s:e]
+                if q.max_price is not None:
+                    ok &= self.d_price[s:e] <= q.max_price
+                n_safe = int(ok.sum())
+                if want_idx:
+                    ok &= np.isin(self.d_ing[s:e], want_idx).any(axis=1)
+                if n_safe < MIN_SAFE_DISHES or not ok.any():
+                    continue
+                rows = np.nonzero(ok)[0] + s
+                # dishes to show: best-evidenced first (declared > listed > inferred), then stable id order
+                dishes, seen = [], set()
+                for j in np.lexsort((self.d_id[rows], self.d_tier[rows])):
+                    name = self.d_name[rows[j]]
+                    if name not in seen:
+                        seen.add(name); dishes.append(int(self.d_id[rows[j]]))
+                        if len(dishes) == 3:
+                            break
+                score = (0.40 * float(profile.cuisine_w[self.cuisine[rid]])
+                         + 0.20 * math.tanh(profile.visits.get(rid, 0) / 2)
+                         + 0.15 * self.rating[rid] / 5.0
+                         + 0.15 * math.exp(-d / 2.5)
+                         + 0.10 * (1.0 if profile.tier in (0, int(self.tier[rid])) else 0.4))
+                found.append({"restaurant_id": rid, "score": round(score, 6), "distance_km": round(d, 3),
+                              "rating": float(self.rating[rid]), "safe_dishes": n_safe, "dishes": dishes})
+            return found
+
+        def ranked(rs: list[dict]) -> list[dict]:
+            if q.sort == "distance":
+                return sorted(rs, key=lambda r: (r["distance_km"], r["restaurant_id"]))
+            if q.sort == "rating":
+                return sorted(rs, key=lambda r: (-r["rating"], -r["score"], r["restaurant_id"]))
+            return sorted(rs, key=lambda r: (-r["score"], r["restaurant_id"]))
+
+        out = ranked(consider(True))
+        if check_allergy or check_diet:
+            out = [dict(r, evidence="confirmed") for r in out]
+            if q.ask_fallback and len(out) < q.k:
+                # Not enough restaurants with vouched-for dishes. Rather than an empty list, add
+                # restaurants that fit by everything else and look suitable by inferred facts, with
+                # no dish shown: the diner is told to confirm with the restaurant.
+                have = {r["restaurant_id"] for r in out}
+                out += [dict(r, evidence="ask_restaurant", safe_dishes=0, dishes=[])
+                        for r in ranked(consider(False)) if r["restaurant_id"] not in have]
         if q.slot < 0 or self.availability is None:
             return out[:q.k]
         # live availability: ask only for the best candidates, in rank order, until k are found
@@ -242,6 +267,8 @@ def applied_filters(profile: Profile, q: Request, request_from: str = "request")
                                          "party": q.party, "bookable_only": q.book},
         "request_from": request_from,
     }
+    if q.strict_diets and block & ~allergy:
+        out["diet_evidence"] = "printed ingredient list only"
     if allergy:
         out["allergen_evidence"] = ("declaration or printed ingredient list only" if q.strict
                                     else "includes dishes inferred from the dish name")

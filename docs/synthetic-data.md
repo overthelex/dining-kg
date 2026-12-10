@@ -66,6 +66,15 @@ availability is a simulated live service: a pure function of restaurant, day,
 half-hour and party size, busiest at 18:30–21:00, on weekends and at
 highly rated places.
 
+### Restaurants that print ingredient lists
+
+`dining-kg generate --ingredient-lists 0.15` makes that share of restaurants
+(a chain counts once) print the full ingredient list of every dish:
+`Pad Thai — Ingredients: rice noodles, shrimp, egg, peanut, fish sauce  $16`.
+The choice is a hash of the restaurant, and the wording uses its own random
+stream, so every other restaurant, diner and request is identical to the world
+without the option. The default is 0; the real share is not known.
+
 ## Menu lines
 
 Each restaurant uses one format:

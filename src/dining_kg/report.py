@@ -121,11 +121,22 @@ def write_report() -> str:
         md += [f"## 5. End to end, one metro ({e['metro']}: {e['restaurants']} restaurants, {e['dishes']:,} dishes, "
                f"{e['users']} users)", "",
                _tbl(["knowledge graph built by", "allergy violations shown", "any violation shown", "of dishes shown", "safe choice kept",
+                     "no confirmed restaurant", "confirmed in top 10",
                      "empty results", "hit@10", "hit@10 no history", "p50 ms", "p99 ms", "model calls"],
                     [[k, v.get("of_which_allergen", "–"), v["unsafe_dishes_shown"], v["dishes_shown_to_restricted_users"],
-                      pct(v["safe_choice_kept_share"]), pct(v["empty_result_share"]), pct(v["hit_at_10_holdout"]),
+                      pct(v["safe_choice_kept_share"]), pct(v.get("no_confirmed_restaurant_share")),
+                      v.get("confirmed_restaurants_avg", "–"), pct(v["empty_result_share"]), pct(v["hit_at_10_holdout"]),
                       pct(v["hit_at_10_no_history_baseline"]), v["latency_ms_p50"], v["latency_ms_p99"], v["llm_calls"]]
                      for k, v in e["variants"].items()]), ""]
+        sc = [(sh, json.loads(f.read_text())) for sh in (0, 15, 30)
+              if (f := R / f"e2e_real_world_il{sh}.json").exists()]
+        if sc:
+            md += ["Same metro, a share of restaurants printing full ingredient lists (strict mode):", "",
+                   _tbl(["share", "variant", "allergy violations", "any violation", "safe choice kept",
+                         "no confirmed restaurant", "confirmed in top 10", "hit@10"],
+                        [[f"{sh}%", k, v["of_which_allergen"], v["unsafe_dishes_shown"], pct(v["safe_choice_kept_share"]),
+                          pct(v["no_confirmed_restaurant_share"]), v["confirmed_restaurants_avg"], pct(v["hit_at_10_holdout"])]
+                         for sh, e2 in sc for k, v in e2["variants"].items() if k.startswith("parser+")]), ""]
         if e.get("learning_loop"):
             md += ["Learning loop (promote model answers into lexicon/gazetteer, then parse a metro never seen):", "",
                    _tbl(["model", "terms added", "dishes added", "escalated before", "escalated after",

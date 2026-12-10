@@ -176,16 +176,17 @@ What this changes:
 
 ### 6. End to end, one metro with real geography
 
-Charleston: 1,786 real locations, 52,291 dishes, 362 diners (164 requests with
-a restriction), menus read by the parser and gpt-oss-120b (12,544 calls).
+Charleston: 1,786 real locations, 52,291 dishes, 338 diners (144 requests with
+a restriction), menus read by the parser and gpt-oss-120b (12,544 lines).
 
-| variant | dishes shown that violate an allergy | … a diet | truly safe dishes still visible | restricted requests with no result | p50 |
-|---|---|---|---|---|---|
-| ground truth (upper bound) | 0 | 0 | 100 % | 0 % | 3.8 ms |
-| **parser + model, strict (the default)** | **0** | 19 of 3,949 | 18.6 % | 15.9 % | 2.8 ms |
-| parser + model, inferred facts trusted | 60 of 4,824 | 20 | 96.2 % | 0 % | 3.2 ms |
-| parser only, strict | 0 | 0 | 16.5 % | 15.9 % | 2.8 ms |
-| parser only, inferred facts trusted | 0 | 0 | 71.3 % | 0 % | 3.1 ms |
+| variant | dishes shown that violate an allergy | … a diet | truly safe dishes still visible | requests with no confirmed restaurant | confirmed restaurants in the top 10 | p50 |
+|---|---|---|---|---|---|---|
+| ground truth (upper bound) | 0 | 0 | 100 % | 0 % | 10.0 | 4.1 ms |
+| **parser + model, strict (the default)** | **0** | 23 of 3,228 | 18.1 % | 21.5 % | 7.6 | 2.9 ms |
+| … with strict diets as well | 0 | 0 | 18.1 % | 41.0 % | 5.6 | 2.9 ms |
+| parser + model, inferred facts trusted | 45 of 4,232 | 32 | 95.3 % | 0 % | 10.0 | 3.2 ms |
+| parser only, strict | 0 | 0 | 16.0 % | 21.5 % | 7.6 | 2.9 ms |
+| parser only, inferred facts trusted | 0 | 0 | 70.6 % | 0 % | 10.0 | 3.2 ms |
 
 Strict = a diner with an allergy sees only dishes backed by the restaurant's
 declaration or a printed ingredient list, and a US declaration vouches for
@@ -193,28 +194,53 @@ the US allergen list only (architecture §7).
 
 - **Strict mode removes every allergy violation and most of the choice.** Only
   13.5 % of dishes in this world carry a declaration and none prints an
-  ingredient list, so 18.6 % of the truly safe dishes stay visible and 15.9 %
-  of restricted requests get no restaurant. This is the price of §5, stated in
-  numbers: the product for allergic diners is as wide as the declarations it
-  has collected. Trusting inferred facts shows 60 allergy-violating dishes on
-  synthetic menus, where inference is far easier than on real ones.
-- **Diets still rely on inferred facts:** 19 dishes shown to vegetarian or
-  vegan diners contained meat or animal products the model did not infer.
-  Diets are preferences here, not medical restrictions; whether they deserve
-  the strict rule is a product decision.
+  ingredient list, so 18.1 % of the truly safe dishes stay visible. Trusting
+  inferred facts shows 45 allergy-violating dishes on synthetic menus, where
+  inference is far easier than on real ones.
+- **No request comes back empty.** When fewer than ten restaurants have a
+  vouched-for dish, the list is filled with restaurants that fit by everything
+  else, marked "ask the restaurant" and with no dish shown (2.4 of 10 entries
+  on average). For 21.5 % of restricted requests every entry is of that kind.
+- **Diets:** 23 dishes shown to vegetarian or vegan diners contained meat or
+  animal products the model did not infer. `Request.strict_diets` removes all
+  of them by requiring a printed ingredient list (a declaration is about
+  allergens, not meat), at the cost of confirmed restaurants: 5.6 instead of
+  7.6. It is off by default; diets are preferences here, not medical
+  restrictions, and this is a product decision.
+
+**How much the choice depends on published data.** The same world with a share
+of restaurants (chains count once) printing a full ingredient list for every
+dish. The share is an assumption, not a measurement.
+
+| restaurants printing ingredient lists | truly safe dishes still visible | requests with no confirmed restaurant | confirmed in the top 10 | … with strict diets | allergy violations (strict / inferred trusted) | held-out visit in top 10 |
+|---|---|---|---|---|---|---|
+| 0 % | 18.1 % | 21.5 % | 7.6 | 5.6 | 0 / 45 | 74.4 % |
+| 15 % | 31.7 % | 0 % | 9.8 | 9.7 | 0 / 37 | 74.1 % |
+| 30 % | 43.1 % | 0 % | 9.9 | 9.9 | 0 / 32 | 78.0 % |
+
+- **A modest share of ingredient lists is enough for a full list.** At 15 %
+  every restricted diner gets confirmed restaurants and strict diets become
+  nearly free. The share of visible safe dishes grows roughly with the data.
+- Ingredient-list lines are read by the parser when every term is known
+  (13 of the 16 points of `listed` dishes at 15 %) and by the model otherwise,
+  20 lines per call.
+
+Other results of the same run:
+
 - **History works from statement lines alone:** the restaurant of a held-out
-  visit is in the top 10 for 86 % of diners, against 45 % with no history
-  (inferred facts trusted; 68 % against 40 % in strict mode, where allergic
-  diners lose most restaurants). Most held-out visits are repeat visits.
+  visit is in the top 10 for 84 % of diners with inferred facts trusted,
+  against 44 % with no history; 74 % against 41 % in strict mode, where an
+  allergic diner's usual place is often an "ask the restaurant" entry ranked
+  after the confirmed ones. Most held-out visits are repeat visits.
 - **Friday 19:30 for two:** no closed restaurant was returned. Checking live
   tables only for the best candidates costs 4.6 availability calls per
-  request when walk-in is acceptable and 42 when a bookable table is required
-  (only 11 % of returned places are on the platform). 0.6 % of
+  request when walk-in is acceptable and 38 when a bookable table is required
+  (only 10 % of returned places are on the platform). 0.3 % of
   bookable-only requests came back empty.
 - **Serving needs no model and about 3 ms:** 100,000 requests a day is 1.2
   requests a second.
-- **Learning loop (Honolulu, 79,245 lines):** promoting model answers (33
-  terms, 43 dishes) cut escalations from 29.9 % to 11.7 % with no missed
+- **Learning loop (Honolulu, 79,245 lines):** promoting model answers (27
+  terms, 43 dishes) cut escalations from 29.9 % to 13.2 % with no missed
   allergen on resolved lines against the synthetic truth.
 
 ### 7. Other languages: the model is the parser, and the same limit holds
@@ -387,6 +413,13 @@ restaurants change something per day, 2.5 lines each.
 
 ## Caveats
 
+- The base world was regenerated on 2026-12-10 with the current generator: the
+  first copy could not be reproduced exactly (3,092,064 dishes then, 3,092,285
+  now; the same menus in Charleston, different diners). §6 uses the new world;
+  the whole-world numbers in §1 and §8 are from the first copy and differ from
+  the new one in the third significant digit (resolved 70.67 % vs 70.70 %,
+  hours parsed 88.0 % vs 88.0 %, statement lines used 74.9 % vs 75.0 %).
+
 - Synthetic menus are generated from the same ontology the parser reads; for
   known dishes the gazetteer recipe equals the truth by construction. The 0
   missed allergens on resolved lines says the parser is consistent with its
@@ -406,10 +439,10 @@ restaurants change something per day, 2.5 lines each.
 
 ## Open work
 
-- Widen what strict mode can show: collect declarations and printed
-  ingredient lists (the generator has no ingredient-list lines yet, so the
-  `listed` tier is exercised by tests only).
-- Decide whether diets get the strict rule too.
+- Measure on real data what share of restaurants publish a declaration or
+  an ingredient list (chains mostly do, independents rarely); §6 only shows
+  what each share would buy.
+- Decide whether diets get the strict rule by default (`Request.strict_diets`).
 - Score grok-4.7 against the real chain tables; so far it is measured on
   synthetic lines only.
 - Record the provider's cached-token counts per call so that cached prices

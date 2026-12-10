@@ -319,6 +319,14 @@ list ("Ingredients: …"); a menu blurb or a known dish name is `inferred`.
 - **Learning does not raise the tier.** A dish promoted from model answers
   makes the parser resolve the line, but the fact stays `inferred`.
 
+- **Never an empty answer.** When strict mode leaves fewer than `k`
+  restaurants, the list is filled with restaurants that fit by everything else
+  and look suitable by inferred facts, marked `ask_restaurant` and carrying no
+  dish: the system recommends the place without vouching for any plate.
+- **Diets can opt into the same rule** (`Request.strict_diets`): only a
+  printed ingredient list says there is no meat, since a declaration covers
+  allergens only. Off by default.
+
 The request path returns what was understood (`recommend.applied_filters`):
 allergens and diet with their origin (profile, rules or model), budget,
 radius, time, and which evidence rule applies, so that a restriction a model

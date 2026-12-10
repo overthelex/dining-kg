@@ -339,23 +339,26 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
     rows = [(l["dish_id"], l["restaurant_id"], l["line"]) for l in lines]
     res = {"metro": metro, "restaurants": len(rest), "dishes": len(rows), "users": len(users), "variants": {}}
 
-    def evaluate(name: str, facts: list[DishFact], stats=None, llm_calls=0, strict=True):
+    def evaluate(name: str, facts: list[DishFact], stats=None, llm_calls=0, strict=True, strict_diets=False):
         onto = O.load()
         index = Index(onto, rest, facts)
         unsafe = unsafe_allergy = shown = n_req = empty = hits = hit_base = n_hold = 0
+        no_confirmed = confirmed = asks = 0
         lat = []
         fact_by = {f.dish_id: f for f in facts}
         kept = possible = 0
         for u in users:
             block, allergy = u["block_mask"], O.allergens_to_mask(u["allergens"])
             prof = index.profile(block, hist.get(u["id"], []), allergy)
-            q = Request(u["lat"], u["lon"], 6.0, 0, k=10, strict=strict)
+            q = Request(u["lat"], u["lon"], 6.0, 0, k=10, strict=strict, strict_diets=strict_diets)
             t0 = time.perf_counter()
             recs = index.recommend(prof, q)
             lat.append((time.perf_counter() - t0) * 1000)
             if block:
                 n_req += 1
                 empty += not recs
+                n_conf = sum(r.get("evidence", "confirmed") == "confirmed" for r in recs)
+                confirmed += n_conf; asks += len(recs) - n_conf; no_confirmed += n_conf == 0
                 for r in recs:
                     for d in r["dishes"]:
                         shown += 1
@@ -366,7 +369,7 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
                 n_hold += 1
                 hits += bool(target & {r["restaurant_id"] for r in recs})
                 base = index.recommend(Profile(block_mask=block, allergy_mask=allergy),
-                                       Request(u["lat"], u["lon"], 6.0, 0, k=10, strict=strict))
+                                       Request(u["lat"], u["lon"], 6.0, 0, k=10, strict=strict, strict_diets=strict_diets))
                 hit_base += bool(target & {r["restaurant_id"] for r in base})
         # choice kept: of the dishes that are truly safe for a restricted user, how many stay visible
         for u in users[:400]:
@@ -388,7 +391,7 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
                 prof = index.profile(u["block_mask"], hist.get(u["id"], []), O.allergens_to_mask(u["allergens"]))
                 t0 = time.perf_counter()
                 recs = index.recommend(prof, Request(u["lat"], u["lon"], 6.0, day=4, slot=39, party=2, book=book,
-                                                     strict=strict))
+                                                     strict=strict, strict_diets=strict_diets))
                 tlat.append((time.perf_counter() - t0) * 1000)
                 n_t += 1; empty_t += not recs; returned += len(recs)
                 for r in recs:
@@ -406,6 +409,9 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
             "restricted_requests": n_req, "dishes_shown_to_restricted_users": shown,
             "unsafe_dishes_shown": unsafe, "of_which_allergen": unsafe_allergy, "unsafe_share": round(unsafe / max(1, shown), 6),
             "empty_result_share": round(empty / max(1, n_req), 4),
+            "no_confirmed_restaurant_share": round(no_confirmed / max(1, n_req), 4),
+            "confirmed_restaurants_avg": round(confirmed / max(1, n_req), 2),
+            "ask_restaurant_entries_avg": round(asks / max(1, n_req), 2),
             "safe_choice_kept_share": round(kept / max(1, possible), 4),
             "hit_at_10_holdout": round(hits / max(1, n_hold), 4),
             "hit_at_10_no_history_baseline": round(hit_base / max(1, n_hold), 4),
@@ -441,6 +447,7 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
         print("model stage", m, res["model_stage"][m], flush=True)
         evaluate(f"parser+{m}", facts, llm_calls=st.llm_requests)
         evaluate(f"parser+{m}_trust_inferred", facts, llm_calls=st.llm_requests, strict=False)
+        evaluate(f"parser+{m}_strict_diets", facts, llm_calls=st.llm_requests, strict_diets=True)
         # learning loop: promote what this model taught us, then look at a metro it has never seen
         other = {r["id"] for r in rest_all if r["metro"] == learn_metro}
         orows = [(l["dish_id"], l["restaurant_id"], l["line"]) for l in _table(world, "menu_line")
@@ -464,7 +471,8 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
                     "before": before, "after": measure(ing)}
         print("learning", m, learn[m], flush=True)
     res["learning_loop"] = learn
-    return _save("e2e", res)
+    res["world"] = world.name
+    return _save("e2e" if world.name == "real_world" else f"e2e_{world.name}", res)
 
 
 # ---------------------------------------------------------------------------

@@ -19,6 +19,8 @@ def main(argv=None) -> None:
     g.add_argument("--users", type=int, default=20_000)
     g.add_argument("--requests", type=int, default=20_000)
     g.add_argument("--seed", type=int, default=7)
+    g.add_argument("--ingredient-lists", type=float, default=0.0,
+                   help="share of restaurants that print a full ingredient list for every dish")
     g.add_argument("--places", default="", help="parquet of real places (scripts/fetch_overture_places.py)")
     for name, hlp in (("bench-parser", "deterministic parser on the whole world"),
                       ("bench-delta", "incremental ingest of day-2 menu changes"),
@@ -43,7 +45,7 @@ def main(argv=None) -> None:
 
     if a.cmd == "generate":
         from .synth.generate import generate
-        print(json.dumps(generate(a.out, a.restaurants, a.users, a.requests, a.seed, a.places or None), indent=2))
+        print(json.dumps(generate(a.out, a.restaurants, a.users, a.requests, a.seed, a.places or None, a.ingredient_lists), indent=2))
         return
     from . import bench
     if a.cmd != "bench-menu" and a.models == DEFAULT_MODELS:

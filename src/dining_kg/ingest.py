@@ -57,6 +57,7 @@ class DishFact:
     source: str                  # who produced it: parser | declared | llm | unknown
     unknown: bool
     evidence: str = "inferred"   # what it was derived from: declared | listed | inferred | unknown
+    listed: bool = False         # the line printed an explicit ingredient list (also true for some declared lines)
 
 
 @dataclass
@@ -115,7 +116,7 @@ class Ingestor:
         if p.listed or not declared:
             covered |= self.readable
         mask |= O.ALL_ALLERGEN_MASK & ~covered
-        return DishFact(dish_id, restaurant_id, p.key, p.name, p.price, ings, mask, source, False, evidence)
+        return DishFact(dish_id, restaurant_id, p.key, p.name, p.price, ings, mask, source, False, evidence, p.listed)
 
     def run(self, rows) -> tuple[list[DishFact], IngestStats]:
         """rows: iterable of (dish_id, restaurant_id, line)."""

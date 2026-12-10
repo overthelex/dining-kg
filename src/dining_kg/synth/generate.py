@@ -17,6 +17,7 @@ Everything is driven by one seed, so the same arguments always give the same wor
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 import random
@@ -217,8 +218,9 @@ def cuisine_of(category: str, alts=()) -> str | None:
 
 
 class World:
-    def __init__(self, seed: int = 7):
+    def __init__(self, seed: int = 7, ingredient_lists: float = 0.0):
         self.rng = random.Random(seed)
+        self.seed, self.ingredient_lists = seed, ingredient_lists
         self.rng_n = random.Random(seed * 1000 + 3)   # restaurant names
         self.rng_u = random.Random(seed * 1000 + 1)   # diners and their visits
         self.rng_q = random.Random(seed * 1000 + 2)   # requests
@@ -303,6 +305,28 @@ class World:
             line += f"  ${price:g}"
         return line, dish.name, known, ings, mask, tags, price
 
+    def listed(self, key: str, item):
+        """Some restaurants print the full ingredient list of every dish ("Ingredients: ...").
+
+        Decided per restaurant (per chain) by a hash, and rendered with its own random stream, so a
+        world with ``ingredient_lists=0`` is unchanged and the other restaurants are identical."""
+        h = int(hashlib.sha256(f"{self.seed}|{key}".encode()).hexdigest(), 16)
+        if not self.ingredient_lists or (h % 10_000) / 10_000 >= self.ingredient_lists:
+            return item
+        line, canon, known, ings, mask, tags, price = item
+        from ..parsers.menu import MenuParser
+        name = MenuParser.split_line(line)[0]
+        rng = random.Random(f"{h}|{line}")
+        keep, terms = {"listed"} | (tags & {"heldout_dish"}), []
+        for i in ings:
+            held = self.held_surface.get(i)
+            if held and rng.random() < 0.10:
+                keep.add("heldout_term"); terms.append(rng.choice(held))
+            else:
+                forms = self.onto.ingredients[i].surfaces
+                terms.append(forms[0] if rng.random() < 0.7 else rng.choice(forms))
+        return f"{name} — Ingredients: {', '.join(terms)}  ${price:g}", canon, known, ings, mask, keep, price
+
     # ---- restaurants and menus ---------------------------------------------
     def build(self, n_restaurants: int, n_users: int, n_requests: int, out: Path,
               places: Path | None = None) -> dict:
@@ -386,7 +410,8 @@ class World:
             R["on_platform"][-1] = self.rng_h.random() < (0.10, 0.30, 0.65, 0.85)[tier - 1]
             HW["restaurant_id"].append(rid); HW["week"].append(week)
             ids = []
-            for line, canon, known, ings, mask, tags, price in menu:
+            lkey = f"chain{chain_id}" if chain_id >= 0 else f"r{rid}"
+            for line, canon, known, ings, mask, tags, price in (self.listed(lkey, it) for it in menu):
                 L["dish_id"].append(dish_id); L["restaurant_id"].append(rid); L["line"].append(line)
                 for k, v in zip(T, (dish_id, canon, known, ings, mask, sorted(tags), price)):
                     T[k].append(v)
@@ -531,5 +556,6 @@ def _km(lat1, lon1, lat2, lon2) -> float:
 
 
 def generate(out: str | Path, restaurants: int = 50_000, users: int = 20_000, requests: int = 20_000,
-             seed: int = 7, places: str | Path | None = None) -> dict:
-    return World(seed).build(restaurants, users, requests, Path(out), Path(places) if places else None)
+             seed: int = 7, places: str | Path | None = None, ingredient_lists: float = 0.0) -> dict:
+    """ingredient_lists: share of restaurants (chains count once) that print full ingredient lists."""
+    return World(seed, ingredient_lists).build(restaurants, users, requests, Path(out), Path(places) if places else None)

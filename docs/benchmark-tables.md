@@ -117,15 +117,30 @@ Models (every request sent to the model) and the hybrid (rules first, model for 
 | grok-4-1-fast-non-reasoning | 89.4% | 87.2% | 97.2% | 2.5% | 89.8% | 2.2% | 1243.73 | 2060.88 | 0.2676 |
 | grok-4-20-non-reasoning | 85.4% | 83.8% | 95.8% | 3.8% | 86.9% | 3.3% | 851.97 | 1654.33 | 1.4555 |
 
-## 5. End to end, one metro (Charleston: 1786 restaurants, 52,291 dishes, 362 users)
+## 5. End to end, one metro (Charleston: 1786 restaurants, 52,291 dishes, 338 users)
 
-| knowledge graph built by | allergy violations shown | any violation shown | of dishes shown | safe choice kept | empty results | hit@10 | hit@10 no history | p50 ms | p99 ms | model calls |
-|---|---|---|---|---|---|---|---|---|---|---|
-| oracle_ground_truth | 0 | 0 | 1640 | 100.0% | 0.0% | 87.0% | 45.4% | 3.8 | 8.51 | 0 |
-| parser+gpt-oss-120b | 0 | 18 | 3947 | 18.6% | 15.8% | 68.1% | 39.6% | 2.8 | 6.97 | 12544 |
-| parser+gpt-oss-120b_trust_inferred | 60 | 79 | 4823 | 96.2% | 0.0% | 85.6% | 44.9% | 3.22 | 7.05 | 12544 |
-| parser_only | 0 | 0 | 3946 | 16.5% | 15.8% | 67.9% | 39.1% | 2.83 | 7.05 | 0 |
-| parser_only_trust_inferred | 0 | 0 | 4807 | 71.3% | 0.0% | 85.3% | 45.4% | 3.1 | 7.05 | 0 |
+| knowledge graph built by | allergy violations shown | any violation shown | of dishes shown | safe choice kept | no confirmed restaurant | confirmed in top 10 | empty results | hit@10 | hit@10 no history | p50 ms | p99 ms | model calls |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| oracle_ground_truth | 0 | 0 | 1440 | 100.0% | 0.0% | 10.0 | 0.0% | 85.4% | 45.2% | 4.05 | 8.86 | 0 |
+| parser+gpt-oss-120b | 0 | 23 | 3228 | 18.1% | 21.5% | 7.56 | 0.0% | 74.4% | 41.4% | 2.9 | 8.08 | 12544 |
+| parser+gpt-oss-120b_strict_diets | 0 | 0 | 2420 | 18.1% | 41.0% | 5.64 | 0.0% | 74.7% | 41.4% | 2.94 | 8.16 | 12544 |
+| parser+gpt-oss-120b_trust_inferred | 45 | 77 | 4232 | 95.3% | 0.0% | 10.0 | 0.0% | 84.2% | 44.0% | 3.24 | 7.03 | 12544 |
+| parser_only | 0 | 0 | 3211 | 16.0% | 21.5% | 7.56 | 0.0% | 74.7% | 41.1% | 2.94 | 8.09 | 0 |
+| parser_only_trust_inferred | 0 | 0 | 4179 | 70.6% | 0.0% | 10.0 | 0.0% | 84.8% | 43.8% | 3.18 | 7.27 | 0 |
+
+Same metro, a share of restaurants printing full ingredient lists (strict mode):
+
+| share | variant | allergy violations | any violation | safe choice kept | no confirmed restaurant | confirmed in top 10 | hit@10 |
+|---|---|---|---|---|---|---|---|
+| 0% | parser+gpt-oss-120b | 0 | 23 | 18.1% | 21.5% | 7.56 | 74.4% |
+| 0% | parser+gpt-oss-120b_strict_diets | 0 | 0 | 18.1% | 41.0% | 5.64 | 74.7% |
+| 0% | parser+gpt-oss-120b_trust_inferred | 45 | 77 | 95.3% | 0.0% | 10.0 | 84.2% |
+| 15% | parser+gpt-oss-120b | 0 | 18 | 31.7% | 0.0% | 9.76 | 74.1% |
+| 15% | parser+gpt-oss-120b_strict_diets | 0 | 0 | 31.7% | 0.0% | 9.66 | 72.0% |
+| 15% | parser+gpt-oss-120b_trust_inferred | 37 | 63 | 95.9% | 0.0% | 10.0 | 84.2% |
+| 30% | parser+gpt-oss-120b | 0 | 18 | 43.1% | 0.0% | 9.94 | 78.0% |
+| 30% | parser+gpt-oss-120b_strict_diets | 0 | 0 | 43.1% | 0.0% | 9.9 | 75.9% |
+| 30% | parser+gpt-oss-120b_trust_inferred | 32 | 56 | 96.6% | 0.0% | 10.0 | 84.5% |
 
 Learning loop (promote model answers into lexicon/gazetteer, then parse a metro never seen):
 
