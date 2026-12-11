@@ -1,5 +1,6 @@
 [project]
 name = "dining-kg"
+license = {text = "MIT"}
 version = "0.1.0"
 description = "Deterministic-first restaurant recommendation on a knowledge graph: parsers do the work, LLMs handle only what parsers cannot explain"
 requires-python = ">=3.11"

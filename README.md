@@ -195,3 +195,10 @@ docker exec dining-kg dining-kg generate --out data/real_world --restaurants 200
 
 All model calls are stored in `.cache/llm.sqlite`; rerunning a benchmark
 replays stored answers and costs nothing.
+
+## License
+
+Code and documentation: [MIT](LICENSE). The files under `seeds/` are excerpts
+of restaurants' own published menus and allergen tables, kept with their
+source links for measurement; they belong to their publishers and are not
+covered by the MIT license.
