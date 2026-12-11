@@ -1,22 +1,90 @@
 # dining-kg
 
-Restaurant recommendation on a knowledge graph, built so that deterministic
-parsers do the work and language models are called only for what parsers
-cannot explain.
+Restaurant recommendation for diners with allergies and diets, built on a
+knowledge graph. Code does the work; language models are used only to read
+what code cannot, once, offline.
 
-Target case: 15 million restaurants with changing menus, 100,000 requests a
-day; each answer must respect the diner's location, history, allergies,
-opening hours and table availability (the American Express dining scenario).
+## The task
 
+A card company wants to recommend restaurants to its customers: 15 million
+restaurants whose menus keep changing, 100,000 requests a day. Each answer
+has to fit where the diner is, what they like, whether the place is open and
+has a table, and above all what they must not eat. Recommending a dish with
+peanuts to a diner with a peanut allergy is the mistake that must not happen.
+
+## What we built
+
+The obvious way is to hand the menus to a language model and ask it what the
+diner can eat. We built the other way and compared the two.
+
+1. **Menus are read once, in advance.** A parser reads every menu line. If it
+   can explain every word, the line is settled by code. If not, one model
+   call translates the line into known ingredients, and the answer is stored.
+2. **Each dish becomes a fact with a source.** What it contains, and how we
+   know: the restaurant declared it, the ingredients were printed, or it was
+   only guessed from the dish name.
+3. **A request is answered by code, without a model.** Near the diner, open
+   at that time, nothing the diner must avoid, ranked by what they liked
+   before.
+4. **A diner with an allergy sees only dishes the restaurant vouched for**
+   (a declaration or a printed ingredient list). Everything else becomes
+   "ask the restaurant" instead of a guess.
+
+## What we measured
+
+- **A synthetic world with known truth:** 106,000 restaurants at real
+  locations, 3 million menu lines, diners with allergies, diets and visit
+  histories. Since we generated it, we know what is in every dish.
+- **Real data where truth exists:** published allergen tables of 23 restaurant
+  chains (US, UK, Japan, Germany) and 2,396 real US menus.
+- **Ten models** deployed on Azure, from cheap open ones to the largest,
+  each on the same fixed sets of menu lines, requests and opening-hours texts.
+- **An A/B test:** the same requests answered with the graph and by a model
+  reading the database directly.
+
+The number we care about most: how often a diner with an allergy is shown a
+dish that contains their allergen.
+
+## What we found
+
+![Requests from allergic diners answered with a dish that contains their allergen](docs/img/ab_metro_allergen.svg)
+
+1. **With the graph, no allergic diner was shown a dish with their
+   allergen.** A model answering from the raw menus showed one in 42–61 % of
+   such requests on the synthetic city, and in 67–79 % on real chain menus.
+2. **A dish name is not evidence.** Against the chains' own allergen tables
+   every model misses a declared allergen on 61–71 % of dishes when only the
+   name is printed, and on 3–7 % when the ingredients are. A more expensive
+   model, a reasoning model or two models together do not change this.
+3. **Models are good at reading and bad at knowing.** They read printed
+   ingredients almost without error, so that is what we use them for. A
+   cheap open model (gpt-oss-120b) is enough for it.
+4. **The graph is fast and cheap to serve.** An answer takes about 3 ms with
+   no model call. A model answering directly takes 2–6 seconds and USD 2–34
+   per 1,000 requests, often returns restaurants that are closed at the
+   requested time, and changes its answer when the same data arrives in another
+   order.
+5. **Safety costs choice.** Restaurants publish little: in real menu text
+   0.1 % of dishes carry an allergen statement. So a strict answer is often
+   "ask the restaurant". If 15 % of restaurants printed ingredient lists,
+   every allergic diner in our test city would get a full list of confirmed
+   places. Collecting declarations is the way to more choice; trusting dish
+   names is not.
+
+## Read more
+
+- [docs/ab-test.md](docs/ab-test.md) — the A/B test: graph against a model reading the database
+- [docs/charts.md](docs/charts.md) — all results as charts
+- [docs/results.md](docs/results.md) — every measurement, with method, caveats and which model is enough for what
 - [docs/architecture.md](docs/architecture.md) — the design
-- [docs/results.md](docs/results.md) — what was measured and which models are sufficient
-- [docs/ab-test.md](docs/ab-test.md) — **A/B test: the same requests answered with the graph and by a model
-  reading the database directly** (allergens, diets, closed restaurants, invented dishes, stability, price)
-- [docs/charts.md](docs/charts.md) — the same in charts: what the graph buys, how the models compare
-- [docs/benchmark-tables.md](docs/benchmark-tables.md) — generated tables
 - [docs/synthetic-data.md](docs/synthetic-data.md) — how the test world is built
+- [docs/benchmark-tables.md](docs/benchmark-tables.md) — generated tables
 
-## The idea in five lines
+---
+
+Everything below is detail.
+
+## How it works, more precisely
 
 1. The ingredient/allergen graph is compiled into a bit mask per ingredient.
 2. A menu line is parsed by code; if every token is explained, no model is involved.
@@ -25,19 +93,11 @@ opening hours and table availability (the American Express dining scenario).
 5. A request is: geo cells → open at that time → `dish_mask & diner_mask == 0` → rank by counted
    preferences → check live table availability for the best few. No model.
 
-## Headline numbers so far
-
-![Requests from allergic diners answered with a dish that contains their allergen](docs/img/ab_metro_allergen.svg)
-
-With the graph in strict mode no allergic diner was shown a dish with their allergen; a model
-answering from the raw menu rows showed one in 42–61 % of such requests on a synthetic city and in
-67–79 % on real chain menus. Full comparison: [docs/ab-test.md](docs/ab-test.md).
+## Numbers
 
 ![Dishes shown to restricted diners that break the restriction](docs/img/kg_e2e_violations.svg)
 
 ![Real chain allergen tables: declared allergens missed](docs/img/models_chain_tables.svg)
-
-More in [docs/charts.md](docs/charts.md).
 
 - Code alone explains 70.7 % of synthetic menu lines with zero missed allergens, but only 0.7 % of
   real menu items: at the start nearly every real line needs a model.
@@ -47,8 +107,8 @@ More in [docs/charts.md](docs/charts.md).
 - gpt-oss-120b is sufficient for request parsing (89 % exact, 0.6 s, $0.23 per 1,000) and for
   mapping printed ingredients to the ontology.
 - Against real chain allergen tables (15 English, 4 Japanese, 4 German chains) every model, the
-  reasoning one and pairs of models included, and the parser's own recipe book, misses a declared allergen on roughly half to three quarters of items
-  when only the dish name is known. A dish name is not allergen evidence; a declaration is.
+  reasoning one and pairs of models included, and the parser's own recipe book, misses a declared
+  allergen on roughly half to three quarters of items when only the dish name is known. A dish name is not allergen evidence; a declaration is.
 - So a diner with an allergy is shown only dishes backed by a declaration or a printed ingredient
   list (strict mode, the default): 0 allergy violations end to end, at the cost of most of the choice
   until declarations are collected. No request comes back empty: restaurants without vouched-for
@@ -89,7 +149,7 @@ results/           raw benchmark output
 
 ```bash
 python -m venv .venv && . .venv/bin/activate && pip install -e '.[dev]'
-pytest                                    # 34 tests, no network
+pytest                                    # 37 tests, no network
 dining-kg generate                        # 50,000 restaurants, 1.44 M dishes → data/world (≈ 75 MB, not committed)
 dining-kg bench-parser                    # no model
 dining-kg bench-delta                     # no model
