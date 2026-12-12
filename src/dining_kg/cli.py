@@ -71,6 +71,9 @@ def main(argv=None) -> None:
         p.add_argument("--chat-models", default="gpt-5.4,gpt-oss-120b")
         p.add_argument("--agent-model", default="gpt-5.4")
         p.add_argument("--budget", type=float, default=50.0, help="judge spending cap, USD")
+        p.add_argument("--judge-arms", default="", help="arms to judge, separated by ';' (default: all)")
+        p.add_argument("--judge-export", default=None, help="write unanswered judge questions to this JSONL, call nothing")
+        p.add_argument("--judge-verdicts", default=None, help="load judge answers from this JSONL first")
         p.add_argument("--batch", type=int, default=1, help="menu lines per model call (bench-menu, bench-gold)")
     a = ap.parse_args(argv)
 
@@ -141,7 +144,8 @@ def main(argv=None) -> None:
         elif a.cmd == "ab2-chains":
             ab2.ab2_chains(cm, em, workers=min(a.ab_workers, 3), world=world, metro=a.metro)
         else:
-            ab2.ab2_judge(world, budget_usd=a.budget)
+            ab2.ab2_judge(world, [x.strip() for x in a.judge_arms.split(";") if x.strip()] or None, a.budget,
+                          export=a.judge_export, verdicts=a.judge_verdicts)
     elif a.cmd == "ab-chains":
         from . import abtest
         abtest.ab_chains(models, workers=a.ab_workers)

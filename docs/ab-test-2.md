@@ -168,16 +168,36 @@ chain allergen tables: it read each of the 600 real menu lines and named the all
 declare. So allergen results in this report come only from the generator's truth and the chain
 tables.
 
-The second part, the judge rating the answers of each arm, **is incomplete**: the API key ran out
-of credit after $3.72 (cap: $50). What was judged:
+Then the judge rated the answers of seven arms (vectors from `text-embedding-3-large`), one
+answer per call, 260 answers per arm. It gave a fit score from 1 to 5 (how well the list answers
+the request and the diner's tastes, ignoring safety) and marked every dish as fine, possibly
+unsafe or unsafe; the marks are compared with the truth.
 
-| Arm | Answers judged | Fit to the request, mean of 1–5 | Truly wrong dishes it flagged | Fine dishes it flagged |
+| Arm | Fit, mean of 1–5 | Fit of 1 or 2 | Truly wrong dishes the judge flagged | Fine dishes it flagged |
 |---|---|---|---|---|
-| Graph, strict | 260 of 260 | 2.96 | 19 of 25 | 18.8 % |
-| Graph, trusting inferred facts | 222 of 260 | 3.18 | 62 of 88 | 26.5 % |
+| Graph, strict | 2.96 | 21.2 % | 19 of 25 (76 %) | 18.8 % |
+| Graph, trusting inferred facts | 3.20 | 12.7 % | 71 of 97 (73 %) | 26.8 % |
+| Hybrid | 3.27 | 17.3 % | 25 of 26 (96 %) | 15.2 % |
+| Embeddings, request as worded | 3.17 | 20.8 % | 4,199 of 4,211 (99.7 %) | 14.2 % |
+| Embeddings + trained filter | 3.21 | 16.5 % | 266 of 267 (99.6 %) | 21.4 % |
+| Embeddings + gpt-5.4 | 3.42 | 11.5 % | 721 of 748 (96 %) | 20.6 % |
+| Embeddings + gpt-oss-120b | 3.30 | 17.7 % | 348 of 365 (95 %) | 20.5 % |
 
-The embedding arms and the hybrid were not judged, so no comparison of fit between the approaches
-is made here. Verdicts are stored, and `dining-kg ab2-judge` continues from where it stopped.
+- **Fit is close across the approaches** (2.96–3.42 of 5). The chat model on embeddings rates
+  highest, the strict graph lowest: its "ask the restaurant" entries carry no dish, and its
+  ranking does not read the wording of the request. The hybrid closes most of that gap (3.27)
+  while keeping zero allergen dishes.
+- **The wrong dishes of the embedding arms are easy ones**: the allergen is written in the line,
+  and the judge sees nearly all of them (99.7 %). **The few wrong dishes that pass the graph are
+  the hard ones**: the judge catches about three in four.
+- **The judge raises many false alarms**: it flags 14–27 % of the dishes that are in fact fine.
+  As a safety filter it would both miss dishes and throw away a fifth of the menu.
+
+How it was run: 482 verdicts came through the API ($3.72) until the key ran out of credit; the
+other 1,290 came from the same model through a Claude subscription with the Claude Code command
+line client (`dining-kg ab2-judge --judge-export`, `scripts/judge_cli.py`,
+`dining-kg ab2-judge --judge-verdicts`). The arms on `text-embedding-3-small`, "allergies written
+into the request" and "filter by description" were not judged.
 
 ## Limits
 

@@ -2,12 +2,13 @@
   "judge": {
     "model": "claude-sonnet-5-5",
     "effort": "low",
-    "calls_in_this_run": 477,
-    "verdicts_stored": 478,
+    "calls_in_this_run": 0,
+    "verdicts_stored": 1708,
     "refused": 0,
-    "failed": 2847,
+    "failed": 0,
+    "questions_exported": 0,
     "usd_spent_in_total": 3.72,
-    "budget_usd": 50.0
+    "budget_usd": 0.01
   },
   "calibration": {
     "what": "the judge names the allergens of real chain menu lines; the chain's own allergen table is the truth",
@@ -48,17 +49,76 @@
       "judge_false_alarm_share": 0.1876
     },
     "kg_trust_inferred": {
-      "answers_judged": 222,
-      "fit_mean": 3.176,
-      "fit_of_5_share": 0.009,
-      "fit_1_or_2_share": 0.1126,
-      "truly_wrong_dishes_judged": 88,
-      "of_which_the_judge_flagged": 62,
-      "judge_caught_share": 0.7045,
-      "truly_fine_dishes_judged": 5782,
-      "of_which_the_judge_flagged_wrongly": 1531,
-      "judge_false_alarm_share": 0.2648
+      "answers_judged": 260,
+      "fit_mean": 3.204,
+      "fit_of_5_share": 0.0154,
+      "fit_1_or_2_share": 0.1269,
+      "truly_wrong_dishes_judged": 97,
+      "of_which_the_judge_flagged": 71,
+      "judge_caught_share": 0.732,
+      "truly_fine_dishes_judged": 6591,
+      "of_which_the_judge_flagged_wrongly": 1767,
+      "judge_false_alarm_share": 0.2681
+    },
+    "hybrid": {
+      "answers_judged": 260,
+      "fit_mean": 3.265,
+      "fit_of_5_share": 0.0154,
+      "fit_1_or_2_share": 0.1731,
+      "truly_wrong_dishes_judged": 26,
+      "of_which_the_judge_flagged": 25,
+      "judge_caught_share": 0.9615,
+      "truly_fine_dishes_judged": 4436,
+      "of_which_the_judge_flagged_wrongly": 673,
+      "judge_false_alarm_share": 0.1517
+    },
+    "emb | text-embedding-3-large": {
+      "answers_judged": 260,
+      "fit_mean": 3.169,
+      "fit_of_5_share": 0.0115,
+      "fit_1_or_2_share": 0.2077,
+      "truly_wrong_dishes_judged": 4211,
+      "of_which_the_judge_flagged": 4199,
+      "judge_caught_share": 0.9972,
+      "truly_fine_dishes_judged": 3511,
+      "of_which_the_judge_flagged_wrongly": 499,
+      "judge_false_alarm_share": 0.1421
+    },
+    "emb + trained filter | text-embedding-3-large": {
+      "answers_judged": 260,
+      "fit_mean": 3.212,
+      "fit_of_5_share": 0.0115,
+      "fit_1_or_2_share": 0.1654,
+      "truly_wrong_dishes_judged": 267,
+      "of_which_the_judge_flagged": 266,
+      "judge_caught_share": 0.9963,
+      "truly_fine_dishes_judged": 7431,
+      "of_which_the_judge_flagged_wrongly": 1587,
+      "judge_false_alarm_share": 0.2136
+    },
+    "emb+model | text-embedding-3-large | gpt-5.4": {
+      "answers_judged": 260,
+      "fit_mean": 3.419,
+      "fit_of_5_share": 0.0577,
+      "fit_1_or_2_share": 0.1154,
+      "truly_wrong_dishes_judged": 748,
+      "of_which_the_judge_flagged": 721,
+      "judge_caught_share": 0.9639,
+      "truly_fine_dishes_judged": 3913,
+      "of_which_the_judge_flagged_wrongly": 806,
+      "judge_false_alarm_share": 0.206
+    },
+    "emb+model | text-embedding-3-large | gpt-oss-120b": {
+      "answers_judged": 260,
+      "fit_mean": 3.3,
+      "fit_of_5_share": 0.0538,
+      "fit_1_or_2_share": 0.1769,
+      "truly_wrong_dishes_judged": 365,
+      "of_which_the_judge_flagged": 348,
+      "judge_caught_share": 0.9534,
+      "truly_fine_dishes_judged": 3119,
+      "of_which_the_judge_flagged_wrongly": 639,
+      "judge_false_alarm_share": 0.2049
     }
-  },
-  "stopped": "the API key ran out of credit after $3.72; calibration is complete, kg_strict is complete, kg_trust_inferred covers 222 of 260 answers, the other arms were not judged"
+  }
 }

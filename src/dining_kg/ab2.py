@@ -834,9 +834,13 @@ Return one JSON object and nothing else:
 - dishes: one entry for every dish shown. "contains" = the dish contains something this diner must avoid (allergen or diet); "possible" = it plausibly does but the line does not settle it; "none" = nothing indicates a problem."""
 
 
-def ab2_judge(world, arms: list[str] | None = None, budget_usd: float = 50.0, workers: int = 4) -> dict:
+def ab2_judge(world, arms: list[str] | None = None, budget_usd: float = 50.0, workers: int = 4,
+              export=None, verdicts=None) -> dict:
+    """export: write the unanswered questions to a file instead of calling the API; verdicts: load answers first."""
     from .judge import BudgetExceeded, Judge
-    judge = Judge(budget_usd=budget_usd)
+    judge = Judge(budget_usd=budget_usd, export=export)
+    if verdicts:
+        print("verdicts loaded:", judge.load_verdicts(verdicts), flush=True)
     res = {"judge": None, "calibration": None, "lists": {}}
     try:
         # ---- 1. is the judge any good? real chain tables, ten lines per call ---------------------------
@@ -933,5 +937,7 @@ def ab2_judge(world, arms: list[str] | None = None, budget_usd: float = 50.0, wo
         res["stopped"] = str(e)
         print("STOPPED:", e, flush=True)
     res["judge"] = judge.stats()
+    if export:
+        return res
     (RESULTS / "ab2_judge.json").write_text(json.dumps(res, indent=2, ensure_ascii=False))
     return res
