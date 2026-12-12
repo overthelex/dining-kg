@@ -257,22 +257,29 @@ class World:
                 s = " ".join(words)
         return s
 
-    def make_dish(self, cuisine: str, fmt: str, mess: float, tier: int):
+    def make_dish(self, cuisine: str, fmt: str, mess: float, tier: int, same_as: tuple | None = None):
+        """same_as = (canonical dish name, name as printed, price): the same dish under the same name and
+        price with its optional ingredients drawn again (a recipe change). Not given: a new dish."""
         rng = self.rng
-        pool = self.by_cuisine[cuisine] if rng.random() < 0.85 else self.by_cuisine[rng.choice(O.CUISINES)]
-        known_pool = [p for p in pool if p[1]]
-        held_pool = [p for p in pool if not p[1]]
-        dish, known = rng.choice(held_pool) if held_pool and rng.random() < 0.18 else rng.choice(known_pool)
         tags: set = set()
+        if same_as:
+            canon, name, price = same_as
+            dish, known = next(p for pool in self.by_cuisine.values() for p in pool if p[0].name == canon)
+        else:
+            pool = self.by_cuisine[cuisine] if rng.random() < 0.85 else self.by_cuisine[rng.choice(O.CUISINES)]
+            known_pool = [p for p in pool if p[1]]
+            held_pool = [p for p in pool if not p[1]]
+            dish, known = rng.choice(held_pool) if held_pool and rng.random() < 0.18 else rng.choice(known_pool)
         if not known:
             tags.add("heldout_dish")
-        name = dish.name if (not dish.aliases or rng.random() < 0.7) else rng.choice(dish.aliases)
-        r = rng.random()
-        if r < 0.05:
-            name = f"Chef's {name}"
-        elif r < 0.08:
-            name = f"House {name}"
-        price = round(dish.price * (0.7 + 0.3 * tier) * rng.uniform(0.9, 1.15) * 2) / 2
+        if not same_as:
+            name = dish.name if (not dish.aliases or rng.random() < 0.7) else rng.choice(dish.aliases)
+            r = rng.random()
+            if r < 0.05:
+                name = f"Chef's {name}"
+            elif r < 0.08:
+                name = f"House {name}"
+            price = round(dish.price * (0.7 + 0.3 * tier) * rng.uniform(0.9, 1.15) * 2) / 2
 
         if fmt == "name_only":
             optional, mentioned = [], []

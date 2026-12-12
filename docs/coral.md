@@ -75,3 +75,13 @@ The hybrid arm of [A/B test 2](ab-test-2.md) uses the loop on a small scale:
 Two things the paper does not do are added: the result is reported on diners the loop never saw
 (the held-out half), and **random search with the same number of measured configurations** is run
 next to the agent. The numbers are in [A/B test 2](ab-test-2.md#the-hybrid-and-the-tuning-loop).
+
+## Drift, measured
+
+The paper's own yardstick, the cumulative shortfall against the best feasible configuration while the world changes,
+was not measured by the A/B tests above: their world stands still. [drift.md](drift.md) makes one metro change for 40
+cycles (menus, openings and closings, diners' tastes, the embedding model) and runs a frozen configuration, two rules,
+random steps and an agent loop with this paper's structure against references that know what changed. Result: the
+frozen configuration loses 2.3 points of the objective per cycle, 89 % of it to menus not yet re-read; neither the
+rules nor the agent loop recover it, because the control units decide how the crawl budget is shared, not which menus
+changed. The agent loop showed the fewest allergen dishes and scored below the frozen configuration.

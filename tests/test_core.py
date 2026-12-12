@@ -634,3 +634,111 @@ def test_ab2_counts_missed_restaurants_and_wrong_dishes():
     assert o["whole_selection"] == {"suitable_restaurants": 3, "missed": 2, "missed_share": round(2 / 3, 4), "selected": 2,
                                     "unsuitable_selected": 1, "unsuitable_share_of_selected": 0.5}
     assert K_REST == 10
+
+
+def _fake_embed(model, texts):
+    import hashlib
+    import numpy as np
+    out = np.zeros((len(texts), 16), np.float32)
+    for i, t in enumerate(texts):
+        out[i] = np.random.default_rng(int(hashlib.sha256((model + t).encode()).hexdigest()[:12], 16)).normal(size=16)
+    return out / np.linalg.norm(out, axis=1, keepdims=True)
+
+
+@pytest.fixture(scope="module")
+def timeline(world):
+    from collections import Counter
+    from dining_kg.drift import Timeline
+    metro = Counter(r["metro"] for r in world[0]["restaurant"]).most_common(1)[0][0]
+    make = lambda: Timeline(world[1], metro, 3, _fake_embed, ("a", "b"),
+                            params={"cycles": 8, "diners": 80, "text_request_pool": 30, "crawl_budget_share": 0.1,
+                                    "menu_event_per_cycle": {"tier1": 0.3, "tier2": 0.3, "tier3": 0.3, "tier4": 0.3, "chains": 0.3}})
+    return make
+
+
+def test_drift_answers_like_the_index_while_nothing_has_changed(timeline, onto):
+    import numpy as np
+    from dining_kg import drift
+    tl = timeline()
+    reqs = tl.step(0)
+    rows = [i for i in range(tl.nv) if tl.v_born[i] == 0]
+    facts, _ = Ingestor(onto, default_regime="US").run((i, int(tl.v_rest[i]), tl.v_line[i]) for i in rows)
+    index = Index(onto, [dict(r, id=i) for i, r in enumerate(tl.rest)], facts)
+    c = np.where(tl.src_open == 0, 0, -1)
+    cfg = {"w_embed": 0.0, "w_taste": 0.0, "fallback_slots": 10, "show_inferred": 0, "max_menu_age": None}
+    checked = 0
+    for q in reqs:
+        if q.pi:
+            continue                                    # a typed request: the index would need the same reading of it
+        d = q.d
+        want = index.recommend(index.profile(d.block, [r for r, k in d.visits.items() for _ in range(k)], d.allergy),
+                               Request(d.lat, d.lon, drift.RADIUS_KM, k=10))
+        cd = tl.candidates(q, c)
+        got = [(int(q.nr[i]), tl.dishes(cd, i, mode) if mode != 2 else []) for i, mode in tl.pick(cd, cfg)]
+        assert [r for r, _ in got] == [r["restaurant_id"] for r in want]
+        assert [ds for _, ds in got] == [r["dishes"] for r in want]
+        checked += 1
+    assert checked > 10
+
+
+def test_drift_stale_menus_cost_and_fresh_ones_do_not(timeline):
+    from dining_kg.drift import Frozen, Priority, Reference, Rule, simulate
+    tl = timeline()
+    res = simulate(tl, [Frozen(tl, "frozen"), Rule(tl, "rule"), Priority(tl, "priority"), Reference(tl, "informed"),
+                        Reference(tl, "unlimited", unlimited=True)], show=None)
+    res = json.loads(json.dumps(res, default=lambda o: o.item()))
+    fresh, frozen = res["policies"]["unlimited"], res["policies"]["frozen"]
+    assert fresh["dishes_no_longer_on_the_menu"] == 0 and fresh["closed_restaurants_listed"] == 0
+    assert fresh["allergen_dishes_after_a_recipe_change_not_yet_crawled"] == 0
+    assert frozen["dishes_no_longer_on_the_menu"] > 0                       # with a tenth of the menus crawled per cycle
+    assert fresh["cumulative_shortfall"] <= 0 <= frozen["cumulative_shortfall"]
+    assert sum(e["lines_changed"] for e in res["events"]) > 0
+    assert all(sum(u["crawled"] for u in c["crawl"].values()) <= res["crawl_budget_per_cycle"]
+               for p in ("frozen", "rule", "priority", "informed") for c in res["policies"][p]["cycles"][1:])
+    tl2 = timeline()
+    again = simulate(tl2, [Frozen(tl2, "frozen"), Reference(tl2, "informed")], show=None)
+    assert [r["objective"] for r in again["policies"]["frozen"]["cycles"]] == [r["objective"] for r in frozen["cycles"]]
+
+
+def test_drift_projection_keeps_the_budget_and_the_guards(timeline):
+    from dining_kg.drift import AGES, MIN_SHARE, Agg, Harness
+    tl = timeline()
+    tl.step(0)
+    h = Harness(tl, "x")
+    new = h.project(h.cfg, {"w_embed": 5, "fallback_slots": -3, "max_menu_age": 1, "show_inferred": 1,
+                            "crawl": {"tier3": 0.9, "chains": 0.0, "new": "a lot"}}, 1)
+    assert abs(sum(new["crawl"].values()) - 1) < 1e-3 and min(new["crawl"].values()) >= MIN_SHARE * 0.9
+    assert new["crawl"]["tier3"] <= 2.2 * h.cfg["crawl"]["tier3"]              # at most doubled, before normalising
+    assert new["w_embed"] == 0.6 and new["fallback_slots"] == 6 and new["max_menu_age"] == AGES[-2] and new["show_inferred"] == 1
+    h.cfg = new
+    a = Agg()
+    a.s["allergen_inferred"] = a.s["allergen_stale"] = 1
+    assert len(h.guard(a, h.deployed(1), 1)) == 2
+    h.cfg = h.project(h.cfg, {"show_inferred": 1, "max_menu_age": "none"}, 2)
+    assert h.cfg["max_menu_age"] is None                                       # what the policy wants is kept
+    assert h.deployed(2)["show_inferred"] == 0 and h.deployed(2)["max_menu_age"] == AGES[-3]
+    assert h.deployed(1 + 5 + 1)["max_menu_age"] is None                       # the hold ends
+
+
+def test_drift_loop_policies_run_and_stay_feasible(timeline):
+    from dining_kg.drift import SEGMENTS, Agent, Climb, Reference, simulate
+    tl = timeline()
+    asked = []
+
+    def chat(model, system, user, max_tokens):
+        asked.append(json.loads(user))
+        return {"error": None, "prompt_tokens": 10, "completion_tokens": 5, "content": json.dumps({
+            "decisions": [{"unit": "crawl.tier3", "value": 0.9}, {"unit": "w_taste", "value": 1}, {"unit": "show_inferred", "value": 1},
+                          {"unit": "max_menu_age", "value": 2}], "assessment": "x"})}
+    res = simulate(tl, [Climb(tl, "climb 1", 1), Agent(tl, "agent", chat, "gpt-5.4"), Reference(tl, "informed")], show=None)
+    res = json.loads(json.dumps(res, default=lambda o: o.item()))
+    rows = res["policies"]["agent"]["cycles"]
+    assert len(asked) == 8 and asked[3]["memory"] and "ab_effect_of_the_serving_units_change" in asked[3]["attribution"]
+    assert rows[1]["ab"] and rows[1]["config"]["w_taste"] == 0.5 and rows[1]["config"]["max_menu_age"] == 8
+    for name in ("climb 1", "agent"):
+        for c in res["policies"][name]["cycles"]:
+            assert abs(sum(c["config"]["crawl"].values()) - 1) < 1e-3 and set(c["config"]["crawl"]) == set(SEGMENTS)
+            assert min(c["config"]["crawl"].values()) >= 0.02
+            assert not c["of_which_backed_by_inference_only"] or c["config"]["show_inferred"]
+    shown = [c["cycle"] for c in rows if c["of_which_backed_by_inference_only"]]
+    assert all(c["config"]["show_inferred"] == 0 for c in rows if shown and c["cycle"] > shown[0])   # removed for good

@@ -54,6 +54,7 @@ def main(argv=None) -> None:
                       ("ab2-metro", "A/B 2: embeddings against the graph on one metro"),
                       ("ab2-chains", "A/B 2: the same on real chain allergen tables"),
                       ("ab2-judge", "A/B 2: a Claude judge, checked against chain tables, on the stored answers"),
+                      ("drift", "a metro that changes every cycle: how far each way of tuning falls behind (after CORAL)"),
                       ("report", "write docs/benchmark-results.md from results/*.json"),
                       ("demo", "one recommendation, end to end")):
         p = sub.add_parser(name, help=hlp)
@@ -75,6 +76,8 @@ def main(argv=None) -> None:
         p.add_argument("--judge-export", default=None, help="write unanswered judge questions to this JSONL, call nothing")
         p.add_argument("--judge-verdicts", default=None, help="load judge answers from this JSONL first")
         p.add_argument("--batch", type=int, default=1, help="menu lines per model call (bench-menu, bench-gold)")
+        p.add_argument("--seeds", default="1,2,3", help="drift: one changing world per seed")
+        p.add_argument("--cycles", type=int, default=40, help="drift: cycles of three days")
     a = ap.parse_args(argv)
 
     if a.cmd == "generate":
@@ -134,6 +137,8 @@ def main(argv=None) -> None:
             made += charts.build()
         if Path("results/ab2_metro.json").exists() and Path("results/ab2_chains.json").exists():
             made += charts.build_ab2()
+        if Path("results/drift.json").exists():
+            made += charts.build_drift()
         for p in made:
             print(p)
     elif a.cmd in ("ab2-metro", "ab2-chains", "ab2-judge"):
@@ -146,6 +151,10 @@ def main(argv=None) -> None:
         else:
             ab2.ab2_judge(world, [x.strip() for x in a.judge_arms.split(";") if x.strip()] or None, a.budget,
                           export=a.judge_export, verdicts=a.judge_verdicts)
+    elif a.cmd == "drift":
+        from . import drift
+        drift.drift(world, a.metro, [int(x) for x in a.seeds.split(",")], a.agent_model,
+                    [x for x in a.embed_models.split(",") if x], params={"cycles": a.cycles})
     elif a.cmd == "ab-chains":
         from . import abtest
         abtest.ab_chains(models, workers=a.ab_workers)

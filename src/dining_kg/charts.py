@@ -5,6 +5,7 @@ colour = which arm (knowledge graph or model without it), every bar labelled wit
 from __future__ import annotations
 
 import json
+import math
 from html import escape
 from pathlib import Path
 
@@ -382,4 +383,105 @@ def build_ab2(results: Path = Path("results"), out: Path = Path("docs/img"), emb
           note, c["arms"], "allergen_dish_share")
     chart("ab2_chains_missed.svg", "Real chains: safe dishes missing from the 10-dish answer", note, c["arms"],
           "safe_dishes_missed_share", vmax=1.0)
+    return made
+
+
+# ---------------------------------------------------------------------------
+# drift: a metro that changes every cycle
+# ---------------------------------------------------------------------------
+DRIFT = [("frozen", "frozen (never revised)", "#666666", ""), ("rule", "rule on shares, no model", "#f47230", ""),
+         ("priority", "priority rule, no model", "#f2a600", ""),
+         ("climb", "random steps", "#00b894", ""), ("agent", "agent loop", "#257de0", ""),
+         ("informed", "reference: knows what changed", "#191919", "5 4"), ("unlimited", "reference: no crawl budget", "#999999", "2 3")]
+
+
+def timeseries(path: Path, title: str, note: str, xs: list[int], series: list[tuple[str, list[float], str, str]], xlabel: str,
+               fmt, ymin: float | None = None, ymax: float | None = None, bands=(), marks=()):
+    """Lines over cycles. series: (name, ys, colour, dash); bands: (x0, x1, label); marks: (x, label)."""
+    left, top, ph, pw = 64, 84, 280, W - 64 - 30
+    h = top + ph + 76
+    vals = [y for _, ys, _, _ in series for y in ys]
+    lo = min(vals) if ymin is None else ymin
+    hi = max(vals) if ymax is None else ymax
+    raw = (hi - lo) / 4 or 1.0                              # round steps between grid lines
+    mag = 10 ** math.floor(math.log10(raw))
+    step = next(m * mag for m in (1, 2, 2.5, 5, 10) if m * mag >= raw)
+    lo, hi = math.floor(lo / step + 1e-9) * step, math.ceil(hi / step - 1e-9) * step
+    ticks = [lo + step * i for i in range(int(round((hi - lo) / step)) + 1)]
+    legend, x, row = [], 16, 0
+    for name, _, color, dash in series:
+        if x + 40 + 6.4 * len(name) > W - 10 and x > 16:        # the legend wraps instead of running off the chart
+            x, row = 16, row + 1
+        legend.append((x, 46 + 18 * row, name, color, dash))
+        x += 40 + 6.4 * len(name)
+    top += 18 * row
+    h += 18 * row
+    o = _frame(title, h)
+    for x, y, name, color, dash in legend:
+        o.append(f'<line x1="{x}" y1="{y}" x2="{x + 22}" y2="{y}" stroke="{color}" stroke-width="2.5"'
+                 + (f' stroke-dasharray="{dash}"' if dash else "") + "/>"
+                 f'<text x="{x + 27}" y="{y + 4}" {FONT} font-size="12" fill="{MUTED}">{escape(name)}</text>')
+    X = lambda v: left + pw * (v - xs[0]) / max(1, xs[-1] - xs[0])
+    Y = lambda v: top + ph * (1 - (v - lo) / (hi - lo))
+    for k, (x0, x1, label) in enumerate(bands):
+        o.append(f'<rect x="{X(x0):.1f}" y="{top}" width="{X(x1) - X(x0):.1f}" height="{ph}" fill="#000000" fill-opacity="0.05"/>'
+                 f'<text x="{X(x0) + 3:.1f}" y="{top + 12 + 12 * k}" {FONT} font-size="10" fill="{MUTED}">{escape(label)}</text>')
+    for v in ticks:
+        o.append(f'<line x1="{left}" y1="{Y(v):.1f}" x2="{left + pw}" y2="{Y(v):.1f}" stroke="{GRID}"/>'
+                 f'<text x="{left - 8}" y="{Y(v) + 4:.1f}" text-anchor="end" {FONT} font-size="11" fill="{MUTED}">{fmt(v)}</text>')
+    for k, (xm, label) in enumerate(marks):
+        o.append(f'<line x1="{X(xm):.1f}" y1="{top}" x2="{X(xm):.1f}" y2="{top + ph}" stroke="{MUTED}" stroke-dasharray="1 3"/>'
+                 f'<text x="{X(xm) + 3:.1f}" y="{top + ph - 6 - 12 * k}" {FONT} font-size="10" fill="{MUTED}">{escape(label)}</text>')
+    for xv in xs:
+        if xv % 5 == 0:
+            o.append(f'<text x="{X(xv):.1f}" y="{top + ph + 16}" text-anchor="middle" {FONT} font-size="11" fill="{MUTED}">{xv}</text>')
+    o.append(f'<text x="{left + pw / 2:.1f}" y="{top + ph + 36}" text-anchor="middle" {FONT} font-size="11" fill="{MUTED}">{escape(xlabel)}</text>')
+    for name, ys, color, dash in series:
+        pts = " ".join(f"{X(a):.1f},{Y(b):.1f}" for a, b in zip(xs, ys))
+        o.append(f'<polyline points="{pts}" fill="none" stroke="{color}" stroke-width="2" stroke-linejoin="round"'
+                 + (f' stroke-dasharray="{dash}"' if dash else "") + f"><title>{escape(name)}</title></polyline>")
+    _note(o, h, note, path)
+
+
+def build_drift(results: Path = Path("results"), out: Path = Path("docs/img")) -> list[Path]:
+    r = json.loads((results / "drift.json").read_text())
+    runs, T = r["runs"], r["parameters"]["cycles"]
+    xs, made = list(range(T)), []
+
+    def of(run, key, value):
+        """One line per policy; the random-step runs are averaged."""
+        rows = []
+        for key_, label, color, dash in DRIFT:
+            names = [n for n in run["policies"] if n.split()[0] == key_]
+            if key and key_ not in key:
+                continue
+            ys = [sum(value(run["policies"][n]["cycles"][t]) for n in names) / len(names) for t in xs]
+            rows.append((label, ys, color, dash))
+        return rows
+
+    run = runs[0]
+    sch = run["schedule"]
+    bands = [(sch["seasonal_menu_wave"][0], sch["seasonal_menu_wave"][0] + sch["seasonal_menu_wave"][1], "seasonal menus"),
+             (sch["opening_burst"][0], sch["opening_burst"][0] + sch["opening_burst"][1], "openings")]
+    marks = [(sch["chain_relaunch"], "chains relaunch menus"), (sch["embedding_model_replaced"], "embedding model replaced")]
+    note = (f"{r['metro']}, world {run['seed']} of {len(runs)}; {run['crawl_budget_per_cycle']} of {run['menu_sources']} menus "
+            f"crawled per cycle of {r['parameters']['cycle_days']} days. Random steps: mean of {sum(n.startswith('climb') for n in run['policies'])} runs.")
+    timeseries(out / "drift_objective.svg", "Objective per cycle while the city changes", note, xs,
+               of(run, None, lambda c: c["objective"]), "cycle", lambda v: f"{v:.2f}", bands=bands, marks=marks)
+    timeseries(out / "drift_off_menu.svg", "Shown dishes that are no longer on the menu, per cycle", note, xs,
+               of(run, ("frozen", "rule", "priority", "climb", "agent", "informed"), lambda c: c["dishes_no_longer_on_the_menu"]), "cycle",
+               lambda v: f"{v:.0f}", ymin=0, bands=bands, marks=marks)
+    series = []
+    for key_, label, color, dash in DRIFT[:5]:
+        ys = [0.0] * T
+        for run_ in runs:
+            names, ref, acc = [n for n in run_["policies"] if n.split()[0] == key_], run_["policies"]["informed"]["cycles"], 0.0
+            for t in xs:
+                acc += sum(ref[t]["objective"] - run_["policies"][n]["cycles"][t]["objective"] for n in names) / len(names)
+                ys[t] += acc / len(runs)
+        series.append((label, ys, color, dash))
+    timeseries(out / "drift_shortfall.svg", "Cumulative shortfall against the informed reference", 
+               f"{r['metro']}; mean of {len(runs)} worlds. Shortfall = sum over cycles of (reference objective - policy objective); lower is better.",
+               xs, series, "cycle", lambda v: f"{v:.2f}")
+    made += [out / "drift_objective.svg", out / "drift_off_menu.svg", out / "drift_shortfall.svg"]
     return made
