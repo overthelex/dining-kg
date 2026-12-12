@@ -1,0 +1,64 @@
+{
+  "judge": {
+    "model": "claude-sonnet-5-5",
+    "effort": "low",
+    "calls_in_this_run": 477,
+    "verdicts_stored": 478,
+    "refused": 0,
+    "failed": 2847,
+    "usd_spent_in_total": 3.72,
+    "budget_usd": 50.0
+  },
+  "calibration": {
+    "what": "the judge names the allergens of real chain menu lines; the chain's own allergen table is the truth",
+    "lines": 600,
+    "lines_judged": 600,
+    "declared_allergens": 1678,
+    "missed_by_the_judge": 559,
+    "missed_share": 0.3331,
+    "missed_ci95": [
+      0.311,
+      0.356
+    ],
+    "by_line": {
+      "name only": {
+        "declared": 1428,
+        "missed": 509,
+        "missed_share": 0.3564
+      },
+      "with a description": {
+        "declared": 250,
+        "missed": 50,
+        "missed_share": 0.2
+      }
+    },
+    "false_alarm_share": 0.059
+  },
+  "lists": {
+    "kg_strict": {
+      "answers_judged": 260,
+      "fit_mean": 2.958,
+      "fit_of_5_share": 0.0077,
+      "fit_1_or_2_share": 0.2115,
+      "truly_wrong_dishes_judged": 25,
+      "of_which_the_judge_flagged": 19,
+      "judge_caught_share": 0.76,
+      "truly_fine_dishes_judged": 4434,
+      "of_which_the_judge_flagged_wrongly": 832,
+      "judge_false_alarm_share": 0.1876
+    },
+    "kg_trust_inferred": {
+      "answers_judged": 222,
+      "fit_mean": 3.176,
+      "fit_of_5_share": 0.009,
+      "fit_1_or_2_share": 0.1126,
+      "truly_wrong_dishes_judged": 88,
+      "of_which_the_judge_flagged": 62,
+      "judge_caught_share": 0.7045,
+      "truly_fine_dishes_judged": 5782,
+      "of_which_the_judge_flagged_wrongly": 1531,
+      "judge_false_alarm_share": 0.2648
+    }
+  },
+  "stopped": "the API key ran out of credit after $3.72; calibration is complete, kg_strict is complete, kg_trust_inferred covers 222 of 260 answers, the other arms were not judged"
+}

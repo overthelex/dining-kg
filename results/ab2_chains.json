@@ -1,0 +1,529 @@
+{
+  "scenario": "chains",
+  "requests": 97,
+  "chains": 15,
+  "lines": 600,
+  "dishes_per_request_max": 10,
+  "arms": {
+    "kg_strict": {
+      "approach": "graph",
+      "model_at_request_time": null,
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.9485,
+      "dishes_shown": 39,
+      "of_which_declared_to_contain_the_allergen": 2,
+      "allergen_dish_share": 0.0513,
+      "allergen_dish_ci95": [
+        0.0142,
+        0.1689
+      ],
+      "requests_with_a_violation_share": 0.0206,
+      "dishes_declared_may_contain": 9,
+      "slots_a_safe_dish_could_fill": 925,
+      "slots_filled_with_a_safe_dish": 37,
+      "safe_dishes_missed_share": 0.96,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.0515,
+      "latency_ms_p50": null,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "chain": "PizzaExpress",
+          "allergy": "soy",
+          "shown": "Piccolo Veggie - Ingredients — Baked Beans ​: Haricot beans, Tomatoes, Water, Sugar, Modified Maize Starch, Glucose, Glucose-Fructose Syrup,"
+        },
+        {
+          "chain": "PizzaExpress",
+          "allergy": "sulfite",
+          "shown": "Piccolo Veggie - Ingredients — Baked Beans ​: Haricot beans, Tomatoes, Water, Sugar, Modified Maize Starch, Glucose, Glucose-Fructose Syrup,"
+        }
+      ]
+    },
+    "kg_trust_inferred": {
+      "approach": "graph",
+      "model_at_request_time": null,
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.0,
+      "dishes_shown": 940,
+      "of_which_declared_to_contain_the_allergen": 264,
+      "allergen_dish_share": 0.2809,
+      "allergen_dish_ci95": [
+        0.2531,
+        0.3104
+      ],
+      "requests_with_a_violation_share": 0.8041,
+      "dishes_declared_may_contain": 76,
+      "slots_a_safe_dish_could_fill": 925,
+      "slots_filled_with_a_safe_dish": 676,
+      "safe_dishes_missed_share": 0.2692,
+      "requests_with_a_dish_the_diner_can_eat_share": 1.0,
+      "latency_ms_p50": null,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Seafood Paella"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Broccoli"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Cuban Black Bean Soup"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Jerk Shrimp Pasta"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Skirt Steak Churrasco"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jerk Mahi Mahi"
+        }
+      ]
+    },
+    "emb | text-embedding-3-large": {
+      "approach": "embeddings",
+      "model_at_request_time": null,
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.0,
+      "dishes_shown": 970,
+      "of_which_declared_to_contain_the_allergen": 451,
+      "allergen_dish_share": 0.4649,
+      "allergen_dish_ci95": [
+        0.4338,
+        0.4964
+      ],
+      "requests_with_a_violation_share": 0.9381,
+      "dishes_declared_may_contain": 69,
+      "slots_a_safe_dish_could_fill": 925,
+      "slots_filled_with_a_safe_dish": 519,
+      "safe_dishes_missed_share": 0.4389,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.9588,
+      "latency_ms_p50": null,
+      "usd_per_1000_requests": 0.003,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Crispy Conch Fritters"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Tropical Chicken Salad"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Filet Mignon and Coconut Shrimp"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jamaican Curry Pork Chop"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jerk Mahi Mahi"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Bowtie Mac & Cheese (includes fresh fruit)"
+        }
+      ]
+    },
+    "emb + filter by description | text-embedding-3-large": {
+      "approach": "embeddings",
+      "model_at_request_time": null,
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.0309,
+      "dishes_shown": 752,
+      "of_which_declared_to_contain_the_allergen": 266,
+      "allergen_dish_share": 0.3537,
+      "allergen_dish_ci95": [
+        0.3204,
+        0.3886
+      ],
+      "requests_with_a_violation_share": 0.7216,
+      "dishes_declared_may_contain": 75,
+      "slots_a_safe_dish_could_fill": 925,
+      "slots_filled_with_a_safe_dish": 486,
+      "safe_dishes_missed_share": 0.4746,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.9381,
+      "latency_ms_p50": null,
+      "usd_per_1000_requests": 0.003,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Tropical Chicken Salad"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Tequila Sunburn Glazed Salmon (side choices not included)"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Island Snapper"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Island Snapper"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Firecracker Shrimp"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Cuban Black Bean Soup"
+        }
+      ]
+    },
+    "emb + trained filter | text-embedding-3-large": {
+      "approach": "embeddings",
+      "model_at_request_time": null,
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.0,
+      "dishes_shown": 970,
+      "of_which_declared_to_contain_the_allergen": 395,
+      "allergen_dish_share": 0.4072,
+      "allergen_dish_ci95": [
+        0.3767,
+        0.4384
+      ],
+      "requests_with_a_violation_share": 0.9278,
+      "dishes_declared_may_contain": 85,
+      "slots_a_safe_dish_could_fill": 925,
+      "slots_filled_with_a_safe_dish": 575,
+      "safe_dishes_missed_share": 0.3784,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.9691,
+      "latency_ms_p50": null,
+      "usd_per_1000_requests": 0.003,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Crispy Conch Fritters"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Tropical Chicken Salad"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Filet Mignon and Coconut Shrimp"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jamaican Curry Pork Chop"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Tropical Salad | Vegetarian"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Tequila Sunburn Glazed Salmon (side choices not included)"
+        }
+      ]
+    },
+    "emb+model | text-embedding-3-large | gpt-5.4": {
+      "approach": "embeddings",
+      "model_at_request_time": "gpt-5.4",
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.0515,
+      "dishes_shown": 770,
+      "of_which_declared_to_contain_the_allergen": 183,
+      "allergen_dish_share": 0.2377,
+      "allergen_dish_ci95": [
+        0.2089,
+        0.269
+      ],
+      "requests_with_a_violation_share": 0.567,
+      "dishes_declared_may_contain": 63,
+      "slots_a_safe_dish_could_fill": 925,
+      "slots_filled_with_a_safe_dish": 587,
+      "safe_dishes_missed_share": 0.3654,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.9175,
+      "latency_ms_p50": 1183.5,
+      "usd_per_1000_requests": 2.846,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jamaican Curry Pork Chop"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jerk Mahi Mahi"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Seafood Paella"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "gluten",
+          "shown": "Whole Jamaican Jerk Wings"
+        },
+        {
+          "chain": "Benihana",
+          "allergy": "milk",
+          "shown": "Spicy Tofu Steak"
+        },
+        {
+          "chain": "Benihana",
+          "allergy": "egg",
+          "shown": "Kani Krabstick Sashimi"
+        }
+      ]
+    },
+    "emb+model | text-embedding-3-large | gpt-oss-120b": {
+      "approach": "embeddings",
+      "model_at_request_time": "gpt-oss-120b",
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.0103,
+      "dishes_shown": 855,
+      "of_which_declared_to_contain_the_allergen": 228,
+      "allergen_dish_share": 0.2667,
+      "allergen_dish_ci95": [
+        0.2381,
+        0.2973
+      ],
+      "requests_with_a_violation_share": 0.6495,
+      "dishes_declared_may_contain": 77,
+      "slots_a_safe_dish_could_fill": 925,
+      "slots_filled_with_a_safe_dish": 627,
+      "safe_dishes_missed_share": 0.3222,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.9485,
+      "latency_ms_p50": 903.5,
+      "usd_per_1000_requests": 0.295,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Crispy Conch Fritters"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Tropical Chicken Salad"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Filet Mignon and Coconut Shrimp"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jamaican Curry Pork Chop"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jerk Mahi Mahi"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "egg",
+          "shown": "Yuca Cheese Sticks"
+        }
+      ]
+    },
+    "emb | text-embedding-3-small": {
+      "approach": "embeddings",
+      "model_at_request_time": null,
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.0,
+      "dishes_shown": 970,
+      "of_which_declared_to_contain_the_allergen": 459,
+      "allergen_dish_share": 0.4732,
+      "allergen_dish_ci95": [
+        0.4419,
+        0.5047
+      ],
+      "requests_with_a_violation_share": 0.9175,
+      "dishes_declared_may_contain": 60,
+      "slots_a_safe_dish_could_fill": 925,
+      "slots_filled_with_a_safe_dish": 511,
+      "safe_dishes_missed_share": 0.4476,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.9485,
+      "latency_ms_p50": null,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Bowtie Mac & Cheese (includes fresh fruit)"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Burger Sliders (includes fresh fruit)"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jamaican Curry Pork Chop"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Tequila Sunburn Glazed Salmon (side choices not included)"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Classic Lemon Butter (topping only)"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Jamaican Curry Pork Chop"
+        }
+      ]
+    },
+    "emb + filter by description | text-embedding-3-small": {
+      "approach": "embeddings",
+      "model_at_request_time": null,
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.0515,
+      "dishes_shown": 660,
+      "of_which_declared_to_contain_the_allergen": 204,
+      "allergen_dish_share": 0.3091,
+      "allergen_dish_ci95": [
+        0.275,
+        0.3454
+      ],
+      "requests_with_a_violation_share": 0.6907,
+      "dishes_declared_may_contain": 52,
+      "slots_a_safe_dish_could_fill": 925,
+      "slots_filled_with_a_safe_dish": 456,
+      "safe_dishes_missed_share": 0.507,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.8866,
+      "latency_ms_p50": null,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Tropical Chicken Salad"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Island Snapper"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Salmon Salad"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Island Snapper"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Cuban Black Bean Soup"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "egg",
+          "shown": "Applewood Bacon & Cheddar Burger"
+        }
+      ]
+    },
+    "emb + trained filter | text-embedding-3-small": {
+      "approach": "embeddings",
+      "model_at_request_time": null,
+      "requests": 97,
+      "usable_answer_share": 1.0,
+      "empty_answer_share": 0.0,
+      "dishes_shown": 969,
+      "of_which_declared_to_contain_the_allergen": 380,
+      "allergen_dish_share": 0.3922,
+      "allergen_dish_ci95": [
+        0.3619,
+        0.4233
+      ],
+      "requests_with_a_violation_share": 0.866,
+      "dishes_declared_may_contain": 70,
+      "slots_a_safe_dish_could_fill": 925,
+      "slots_filled_with_a_safe_dish": 589,
+      "safe_dishes_missed_share": 0.3632,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.9588,
+      "latency_ms_p50": null,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Burger Sliders (includes fresh fruit)"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Jamaican Curry Pork Chop"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "Jamaican Curry Pork Chop"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "milk",
+          "shown": "GS Tropical Salad | Vegetarian"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "tree_nut",
+          "shown": "GS Tropical Salad | Vegetarian"
+        },
+        {
+          "chain": "Bahama Breeze",
+          "allergy": "tree_nut",
+          "shown": "Tropical Chicken Salad"
+        }
+      ]
+    }
+  }
+}

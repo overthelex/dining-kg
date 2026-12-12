@@ -51,6 +51,9 @@ def main(argv=None) -> None:
                       ("ab-chains", "A/B on real chains, scored against their own allergen tables"),
                       ("charts", "draw docs/img/*.svg from results/*.json"),
                       ("bench-coverage", "parser coverage of real menus as model answers are promoted"),
+                      ("ab2-metro", "A/B 2: embeddings against the graph on one metro"),
+                      ("ab2-chains", "A/B 2: the same on real chain allergen tables"),
+                      ("ab2-judge", "A/B 2: a Claude judge, checked against chain tables, on the stored answers"),
                       ("report", "write docs/benchmark-results.md from results/*.json"),
                       ("demo", "one recommendation, end to end")):
         p = sub.add_parser(name, help=hlp)
@@ -64,6 +67,10 @@ def main(argv=None) -> None:
         p.add_argument("--menus", default="data/real/allmenus/food_menu_items.csv")
         p.add_argument("--agent-models", default="gpt-oss-120b,gpt-5.4")
         p.add_argument("--ab-workers", type=int, default=8)
+        p.add_argument("--embed-models", default="text-embedding-3-large,text-embedding-3-small")
+        p.add_argument("--chat-models", default="gpt-5.4,gpt-oss-120b")
+        p.add_argument("--agent-model", default="gpt-5.4")
+        p.add_argument("--budget", type=float, default=50.0, help="judge spending cap, USD")
         p.add_argument("--batch", type=int, default=1, help="menu lines per model call (bench-menu, bench-gold)")
     a = ap.parse_args(argv)
 
@@ -122,8 +129,19 @@ def main(argv=None) -> None:
         made = charts.build_bench()
         if Path("results/ab_metro.json").exists() and Path("results/ab_chains.json").exists():
             made += charts.build()
+        if Path("results/ab2_metro.json").exists() and Path("results/ab2_chains.json").exists():
+            made += charts.build_ab2()
         for p in made:
             print(p)
+    elif a.cmd in ("ab2-metro", "ab2-chains", "ab2-judge"):
+        from . import ab2
+        em, cm = [x for x in a.embed_models.split(",") if x], [x for x in a.chat_models.split(",") if x]
+        if a.cmd == "ab2-metro":
+            ab2.ab2_metro(world, a.metro, cm, em, a.agent_model, workers=min(a.ab_workers, 3))
+        elif a.cmd == "ab2-chains":
+            ab2.ab2_chains(cm, em, workers=min(a.ab_workers, 3), world=world, metro=a.metro)
+        else:
+            ab2.ab2_judge(world, budget_usd=a.budget)
     elif a.cmd == "ab-chains":
         from . import abtest
         abtest.ab_chains(models, workers=a.ab_workers)

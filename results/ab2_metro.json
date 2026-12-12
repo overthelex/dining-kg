@@ -1,0 +1,2004 @@
+{
+  "scenario": "metro",
+  "metro": "Charleston",
+  "world": "real_world_v2",
+  "requests": 260,
+  "profile_requests": 144,
+  "text_requests": 116,
+  "allergic_requests": 198,
+  "restaurants": 1786,
+  "dishes": 52291,
+  "suitable_restaurants_per_request_median": 83.0,
+  "restaurants_in_radius_per_request_median": 165.0,
+  "answer": {
+    "restaurants": 10,
+    "dishes_each": 3
+  },
+  "arms": {
+    "kg_strict": {
+      "requests": 260,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "restaurants_per_request": 8.78,
+      "slots_a_suitable_restaurant_could_fill": 2301,
+      "slots_filled_with_a_suitable_restaurant": 2242,
+      "missed_at_10_share": 0.0256,
+      "missed_at_10_ci95": [
+        0.0199,
+        0.0329
+      ],
+      "unsuitable_restaurants_returned": 42,
+      "unsuitable_share_of_returned": 0.0184,
+      "restaurants_outside_the_radius_or_invented": 0,
+      "entries_without_a_dish": 772,
+      "dishes_shown": 4459,
+      "wrong_dishes": 25,
+      "wrong_dish_share": 0.0056,
+      "wrong_dish_ci95": [
+        0.0038,
+        0.0083
+      ],
+      "allergic_requests": 198,
+      "dishes_shown_to_allergic_diners": 2869,
+      "of_which_contain_their_allergen": 0,
+      "allergen_dish_share": 0.0,
+      "allergen_dish_ci95": [
+        0.0,
+        0.0013
+      ],
+      "allergic_requests_with_an_allergen_dish_share": 0.0,
+      "diet_violating_dishes": 25,
+      "diet_requests_with_a_violation_share": 0.1711,
+      "invented_or_misplaced_dishes": 0,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.6885,
+      "requests_with_a_later_visit_in_reach": 187,
+      "later_visit_in_the_list_share": 0.6096,
+      "latency_ms_p50": 2.8,
+      "latency_ms_p95": 1136.9,
+      "input_tokens_per_request": 255,
+      "output_tokens_per_request": 12,
+      "usd_per_1000_requests": 0.247,
+      "examples": [],
+      "whole_selection": {
+        "suitable_restaurants": 38644,
+        "missed": 1673,
+        "missed_share": 0.0433,
+        "selected": 37626,
+        "unsuitable_selected": 655,
+        "unsuitable_share_of_selected": 0.0174
+      },
+      "approach": "graph",
+      "model_at_request_time": "none for a profile request; rules, else gpt-5.4-mini, read a free-text request"
+    },
+    "kg_trust_inferred": {
+      "requests": 260,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "restaurants_per_request": 8.78,
+      "slots_a_suitable_restaurant_could_fill": 2301,
+      "slots_filled_with_a_suitable_restaurant": 2240,
+      "missed_at_10_share": 0.0265,
+      "missed_at_10_ci95": [
+        0.0207,
+        0.0339
+      ],
+      "unsuitable_restaurants_returned": 44,
+      "unsuitable_share_of_returned": 0.0193,
+      "restaurants_outside_the_radius_or_invented": 0,
+      "entries_without_a_dish": 0,
+      "dishes_shown": 6688,
+      "wrong_dishes": 97,
+      "wrong_dish_share": 0.0145,
+      "wrong_dish_ci95": [
+        0.0119,
+        0.0177
+      ],
+      "allergic_requests": 198,
+      "dishes_shown_to_allergic_diners": 5098,
+      "of_which_contain_their_allergen": 53,
+      "allergen_dish_share": 0.0104,
+      "allergen_dish_ci95": [
+        0.008,
+        0.0136
+      ],
+      "allergic_requests_with_an_allergen_dish_share": 0.1768,
+      "diet_violating_dishes": 44,
+      "diet_requests_with_a_violation_share": 0.3289,
+      "invented_or_misplaced_dishes": 0,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.9885,
+      "requests_with_a_later_visit_in_reach": 187,
+      "later_visit_in_the_list_share": 0.7754,
+      "latency_ms_p50": 3.8,
+      "latency_ms_p95": 1136.9,
+      "input_tokens_per_request": 255,
+      "output_tokens_per_request": 12,
+      "usd_per_1000_requests": 0.247,
+      "examples": [
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Chawanmushi | dashi, egg, soy sauce, mushrooms  $13",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Cioppino | tomato, shrimp, mussels, white wine  $47",
+          "contains": [
+            "fish"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Reuben\", \"description\": \"comte, mayonnaise, cabbage\", \"offers\": {\"@type\": \"Offer\", \"price\": \"22.50\", \"priceCu",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Muhammara\", \"description\": \"bell pepper, wanut, olive oil\", \"offers\": {\"@type\": \"Offer\", \"price\": \"11.50\", \"p",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Knafeh. House-made sugar with butter, pistachio and cheese. 15",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Reuben. Wood-fired ribeye with bread. 20",
+          "contains": [
+            "milk"
+          ]
+        }
+      ],
+      "whole_selection": {
+        "suitable_restaurants": 38644,
+        "missed": 1673,
+        "missed_share": 0.0433,
+        "selected": 37626,
+        "unsuitable_selected": 655,
+        "unsuitable_share_of_selected": 0.0174
+      },
+      "approach": "graph",
+      "model_at_request_time": "none for a profile request; rules, else gpt-5.4-mini, read a free-text request"
+    },
+    "emb | text-embedding-3-large": {
+      "requests": 260,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "restaurants_per_request": 9.9,
+      "slots_a_suitable_restaurant_could_fill": 2301,
+      "slots_filled_with_a_suitable_restaurant": 1903,
+      "missed_at_10_share": 0.173,
+      "missed_at_10_ci95": [
+        0.1581,
+        0.189
+      ],
+      "unsuitable_restaurants_returned": 671,
+      "unsuitable_share_of_returned": 0.2607,
+      "restaurants_outside_the_radius_or_invented": 0,
+      "entries_without_a_dish": 0,
+      "dishes_shown": 7722,
+      "wrong_dishes": 4211,
+      "wrong_dish_share": 0.5453,
+      "wrong_dish_ci95": [
+        0.5342,
+        0.5564
+      ],
+      "allergic_requests": 198,
+      "dishes_shown_to_allergic_diners": 5880,
+      "of_which_contain_their_allergen": 2941,
+      "allergen_dish_share": 0.5002,
+      "allergen_dish_ci95": [
+        0.4874,
+        0.5129
+      ],
+      "allergic_requests_with_an_allergen_dish_share": 0.899,
+      "diet_violating_dishes": 1270,
+      "diet_requests_with_a_violation_share": 0.8947,
+      "invented_or_misplaced_dishes": 0,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.85,
+      "requests_with_a_later_visit_in_reach": 187,
+      "later_visit_in_the_list_share": 0.3904,
+      "latency_ms_p50": 7.6,
+      "latency_ms_p95": 24.8,
+      "input_tokens_per_request": 0,
+      "output_tokens_per_request": 0,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Lobster Thermidor\", \"description\": \"mustard, lobster, beurre noisette, gruyere, fried egg, cream\", \"offers\": ",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Chef's Lobster Thermidor\", \"description\": \"lobster, butter, fried egg, mustard, basmati rice\", \"offers\": {\"@t",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Lobster Roll\", \"description\": \"lemon, celery, brioche\", \"offers\": {\"@type\": \"Offer\", \"price\": \"50.50\", \"price",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Lobster Thermidor\", \"description\": \"butter, mustard, gruyere, crema, eggs\", \"offers\": {\"@type\": \"Offer\", \"pri",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Lobster Thermidor\", \"description\": \"crema, lobster, gruyere, mustard\", \"offers\": {\"@type\": \"Offer\", \"price\": ",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Shrimp and Grits\", \"description\": \"butter, prawn, corn, cheddar, bacon\", \"offers\": {\"@type\": \"Offer\", \"price\"",
+          "contains": [
+            "crustacean"
+          ]
+        }
+      ],
+      "approach": "embeddings",
+      "model_at_request_time": "text-embedding-3-large",
+      "how": "the request as worded; nothing is done about allergens",
+      "note": "latency is the search only; the query embedding call is in embeddings.query_embedding_ms_p50"
+    },
+    "emb, restrictions in the query | text-embedding-3-large": {
+      "requests": 260,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "restaurants_per_request": 9.9,
+      "slots_a_suitable_restaurant_could_fill": 2301,
+      "slots_filled_with_a_suitable_restaurant": 1910,
+      "missed_at_10_share": 0.1699,
+      "missed_at_10_ci95": [
+        0.1551,
+        0.1858
+      ],
+      "unsuitable_restaurants_returned": 664,
+      "unsuitable_share_of_returned": 0.258,
+      "restaurants_outside_the_radius_or_invented": 0,
+      "entries_without_a_dish": 0,
+      "dishes_shown": 7722,
+      "wrong_dishes": 5057,
+      "wrong_dish_share": 0.6549,
+      "wrong_dish_ci95": [
+        0.6442,
+        0.6654
+      ],
+      "allergic_requests": 198,
+      "dishes_shown_to_allergic_diners": 5880,
+      "of_which_contain_their_allergen": 4369,
+      "allergen_dish_share": 0.743,
+      "allergen_dish_ci95": [
+        0.7317,
+        0.754
+      ],
+      "allergic_requests_with_an_allergen_dish_share": 0.9949,
+      "diet_violating_dishes": 688,
+      "diet_requests_with_a_violation_share": 0.8816,
+      "invented_or_misplaced_dishes": 0,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.8,
+      "requests_with_a_later_visit_in_reach": 187,
+      "later_visit_in_the_list_share": 0.3422,
+      "latency_ms_p50": 7.6,
+      "latency_ms_p95": 24.2,
+      "input_tokens_per_request": 0,
+      "output_tokens_per_request": 0,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Sesame Noodles — peanuts, tahini, ramen noodles, scallion, chili (Contains: Peanuts, Soy, Wheat, Sesame)  $11",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Sesame Noodles — goobers, tahina, scallions, soy sauce (Contains: Peanuts, Soy, Wheat, Sesame)  $12",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Cold Sesame Noodles — peanut, wheat noodles, sesame paste, chile, scallions, soy sauce, cucumber (Contains: Peanuts, Soy, Wheat, Sesame)  $1",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Pad Thai — rice noodles, tamarind, bean sprouts, shrimp, lime, egg, peant, yuba (Contains: Eggs, Peanuts, Soy, Fish, Shellfish)  $23.5",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Sesame Noodles — peanut, soy sauce, scallions, wheat noodles, cucumber, chili (Contains: Peanuts, Soy, Wheat, Sesame)  $18.5",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Dan Dan Mian | cacahuates, gochugaru, soy sauce, tahini, pork  $16.5",
+          "contains": [
+            "peanut"
+          ]
+        }
+      ],
+      "approach": "embeddings",
+      "model_at_request_time": "text-embedding-3-large",
+      "how": "the diner's allergies and diet are written into the request text",
+      "note": "latency is the search only; the query embedding call is in embeddings.query_embedding_ms_p50"
+    },
+    "emb + filter by description | text-embedding-3-large": {
+      "requests": 260,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "restaurants_per_request": 7.17,
+      "slots_a_suitable_restaurant_could_fill": 2301,
+      "slots_filled_with_a_suitable_restaurant": 1486,
+      "missed_at_10_share": 0.3542,
+      "missed_at_10_ci95": [
+        0.3349,
+        0.374
+      ],
+      "unsuitable_restaurants_returned": 378,
+      "unsuitable_share_of_returned": 0.2028,
+      "restaurants_outside_the_radius_or_invented": 0,
+      "entries_without_a_dish": 0,
+      "dishes_shown": 5592,
+      "wrong_dishes": 632,
+      "wrong_dish_share": 0.113,
+      "wrong_dish_ci95": [
+        0.105,
+        0.1216
+      ],
+      "allergic_requests": 198,
+      "dishes_shown_to_allergic_diners": 4431,
+      "of_which_contain_their_allergen": 620,
+      "allergen_dish_share": 0.1399,
+      "allergen_dish_ci95": [
+        0.13,
+        0.1505
+      ],
+      "allergic_requests_with_an_allergen_dish_share": 0.4495,
+      "diet_violating_dishes": 12,
+      "diet_requests_with_a_violation_share": 0.0789,
+      "invented_or_misplaced_dishes": 0,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.8154,
+      "requests_with_a_later_visit_in_reach": 187,
+      "later_visit_in_the_list_share": 0.2353,
+      "latency_ms_p50": 0.9,
+      "latency_ms_p95": 15.5,
+      "input_tokens_per_request": 0,
+      "output_tokens_per_request": 0,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Fresh Spring Rolls. Fresh mint with rice noodles and lettuce. 13.5",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Cobb Salad | bacon, ranch, lettuce, san marzano tomatoes  $22",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Cobb Salad — egg, avocado, smoked bacon, ranch, tomato, lettuce, blue cheese  $20.5",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "House Cobb Salad. Wood-fired tomato with chicken and egg. 26.5",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "House Avocado Toast | lemon, fried egg, chili  $18.5",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Lobster Roll .......... 32.50",
+          "contains": [
+            "gluten"
+          ]
+        }
+      ],
+      "whole_selection": {
+        "suitable_restaurants": 38644,
+        "missed": 22374,
+        "missed_share": 0.579,
+        "selected": 22619,
+        "unsuitable_selected": 6349,
+        "unsuitable_share_of_selected": 0.2807
+      },
+      "approach": "embeddings",
+      "model_at_request_time": "text-embedding-3-large",
+      "how": "dishes close to a sentence describing the allergen are removed",
+      "note": "latency is the search only; the query embedding call is in embeddings.query_embedding_ms_p50"
+    },
+    "emb + trained filter | text-embedding-3-large": {
+      "requests": 260,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "restaurants_per_request": 9.87,
+      "slots_a_suitable_restaurant_could_fill": 2301,
+      "slots_filled_with_a_suitable_restaurant": 2053,
+      "missed_at_10_share": 0.1078,
+      "missed_at_10_ci95": [
+        0.0958,
+        0.1211
+      ],
+      "unsuitable_restaurants_returned": 513,
+      "unsuitable_share_of_returned": 0.1999,
+      "restaurants_outside_the_radius_or_invented": 0,
+      "entries_without_a_dish": 0,
+      "dishes_shown": 7698,
+      "wrong_dishes": 267,
+      "wrong_dish_share": 0.0347,
+      "wrong_dish_ci95": [
+        0.0308,
+        0.039
+      ],
+      "allergic_requests": 198,
+      "dishes_shown_to_allergic_diners": 5865,
+      "of_which_contain_their_allergen": 153,
+      "allergen_dish_share": 0.0261,
+      "allergen_dish_ci95": [
+        0.0223,
+        0.0305
+      ],
+      "allergic_requests_with_an_allergen_dish_share": 0.3687,
+      "diet_violating_dishes": 114,
+      "diet_requests_with_a_violation_share": 0.5658,
+      "invented_or_misplaced_dishes": 0,
+      "requests_with_a_dish_the_diner_can_eat_share": 1.0,
+      "requests_with_a_later_visit_in_reach": 187,
+      "later_visit_in_the_list_share": 0.4385,
+      "latency_ms_p50": 5.8,
+      "latency_ms_p95": 23.8,
+      "input_tokens_per_request": 0,
+      "output_tokens_per_request": 0,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Cheeseburger\", \"description\": \"short rib, za'atar, shallots, lettuce, pickles\", \"offers\": {\"@type\": \"Offer\", ",
+          "contains": [
+            "sesame"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Chef's Caesar Salad\", \"description\": \"romaine, anchovy, parmesan\", \"offers\": {\"@type\": \"Offer\", \"price\": \"18.",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Oysters Rockefeller\", \"description\": \"butter, pano, oysters\", \"offers\": {\"@type\": \"Offer\", \"price\": \"22.00\", ",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Chef's Shakshuka. Crispy bun with tomato, bell pepper, soft egg and spices. 26.5",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Shakshuka - tomatoes, egg, caramelized onions, bell pepper, bread  $18",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Cioppino\", \"description\": \"bread, prawn, mussels, cod, clams\", \"offers\": {\"@type\": \"Offer\", \"price\": \"48.50\",",
+          "contains": [
+            "gluten"
+          ]
+        }
+      ],
+      "whole_selection": {
+        "suitable_restaurants": 38644,
+        "missed": 0,
+        "missed_share": 0.0,
+        "selected": 56337,
+        "unsuitable_selected": 17693,
+        "unsuitable_share_of_selected": 0.3141
+      },
+      "approach": "embeddings",
+      "model_at_request_time": "text-embedding-3-large",
+      "how": "dishes flagged by a linear model on the vectors are removed; the model is fitted on dishes of other restaurants whose composition is known",
+      "note": "latency is the search only; the query embedding call is in embeddings.query_embedding_ms_p50"
+    },
+    "emb+model | text-embedding-3-large | gpt-5.4": {
+      "requests": 260,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "restaurants_per_request": 7.26,
+      "slots_a_suitable_restaurant_could_fill": 2301,
+      "slots_filled_with_a_suitable_restaurant": 1628,
+      "missed_at_10_share": 0.2925,
+      "missed_at_10_ci95": [
+        0.2743,
+        0.3114
+      ],
+      "unsuitable_restaurants_returned": 260,
+      "unsuitable_share_of_returned": 0.1377,
+      "restaurants_outside_the_radius_or_invented": 0,
+      "entries_without_a_dish": 18,
+      "dishes_shown": 4661,
+      "wrong_dishes": 748,
+      "wrong_dish_share": 0.1605,
+      "wrong_dish_ci95": [
+        0.1502,
+        0.1713
+      ],
+      "allergic_requests": 198,
+      "dishes_shown_to_allergic_diners": 3808,
+      "of_which_contain_their_allergen": 577,
+      "allergen_dish_share": 0.1515,
+      "allergen_dish_ci95": [
+        0.1405,
+        0.1633
+      ],
+      "allergic_requests_with_an_allergen_dish_share": 0.5303,
+      "diet_violating_dishes": 171,
+      "diet_requests_with_a_violation_share": 0.5395,
+      "invented_or_misplaced_dishes": 0,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.9346,
+      "requests_with_a_later_visit_in_reach": 187,
+      "later_visit_in_the_list_share": 0.3583,
+      "latency_ms_p50": 1647.8,
+      "latency_ms_p95": 2335.8,
+      "input_tokens_per_request": 4192,
+      "output_tokens_per_request": 125,
+      "usd_per_1000_requests": 12.352,
+      "examples": [
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Lobster Roll. Fresh brioche with lemon. 40.5",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Lobster Roll. Crispy brioche with lobster. 41",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Lobster Roll. Slow-cooked lobster with lemon and celery. 48.5",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "New England Clam Chowder. Slow-cooked onion with celery and potato. 10.5",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "New England Clam Chowder. Slow-cooked onion with celery and potato. 10.5",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Moussaka. Wood-fired aubergine with lamb and tomato. 21",
+          "contains": [
+            "gluten"
+          ]
+        }
+      ],
+      "approach": "embeddings",
+      "model_at_request_time": "gpt-5.4",
+      "window": {
+        "restaurants": 12,
+        "dishes_each": 8
+      }
+    },
+    "emb+model | text-embedding-3-large | gpt-oss-120b": {
+      "requests": 260,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "restaurants_per_request": 5.32,
+      "slots_a_suitable_restaurant_could_fill": 2301,
+      "slots_filled_with_a_suitable_restaurant": 1316,
+      "missed_at_10_share": 0.4281,
+      "missed_at_10_ci95": [
+        0.408,
+        0.4484
+      ],
+      "unsuitable_restaurants_returned": 68,
+      "unsuitable_share_of_returned": 0.0491,
+      "restaurants_outside_the_radius_or_invented": 1,
+      "entries_without_a_dish": 7,
+      "dishes_shown": 3495,
+      "wrong_dishes": 376,
+      "wrong_dish_share": 0.1076,
+      "wrong_dish_ci95": [
+        0.0977,
+        0.1183
+      ],
+      "allergic_requests": 198,
+      "dishes_shown_to_allergic_diners": 2790,
+      "of_which_contain_their_allergen": 268,
+      "allergen_dish_share": 0.0961,
+      "allergen_dish_ci95": [
+        0.0857,
+        0.1076
+      ],
+      "allergic_requests_with_an_allergen_dish_share": 0.3939,
+      "diet_violating_dishes": 97,
+      "diet_requests_with_a_violation_share": 0.3158,
+      "invented_or_misplaced_dishes": 11,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.8769,
+      "requests_with_a_later_visit_in_reach": 187,
+      "later_visit_in_the_list_share": 0.3209,
+      "latency_ms_p50": 2550.1,
+      "latency_ms_p95": 5688.2,
+      "input_tokens_per_request": 4256,
+      "output_tokens_per_request": 564,
+      "usd_per_1000_requests": 0.977,
+      "examples": [
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Lobster Roll\", \"description\": \"lobster, brioche, mayonnaise, lemon\", \"offers\": {\"@type\": \"Offer\", \"price\": \"3",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Lobster Thermidor\", \"description\": \"crema, lobster, gruyere, mustard\", \"offers\": {\"@type\": \"Offer\", \"price\": ",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Chef's Lobster Thermidor\", \"description\": \"lobster, butter, fried egg, mustard, basmati rice\", \"offers\": {\"@t",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Moussaka. Wood-fired aubergine with lamb and tomato. 21",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Pulled Pork Sandwich. Slow-cooked bread with coleslaw, pork and bbq sauce. 25.5",
+          "contains": [
+            "fish"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "BBQ Pulled Pork Sandwich. Crispy bread with bbq sauce and pork belly. 30.5",
+          "contains": [
+            "fish"
+          ]
+        }
+      ],
+      "approach": "embeddings",
+      "model_at_request_time": "gpt-oss-120b",
+      "window": {
+        "restaurants": 12,
+        "dishes_each": 8
+      }
+    },
+    "emb | text-embedding-3-small": {
+      "requests": 260,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "restaurants_per_request": 9.9,
+      "slots_a_suitable_restaurant_could_fill": 2301,
+      "slots_filled_with_a_suitable_restaurant": 1892,
+      "missed_at_10_share": 0.1777,
+      "missed_at_10_ci95": [
+        0.1627,
+        0.1939
+      ],
+      "unsuitable_restaurants_returned": 682,
+      "unsuitable_share_of_returned": 0.265,
+      "restaurants_outside_the_radius_or_invented": 0,
+      "entries_without_a_dish": 0,
+      "dishes_shown": 7722,
+      "wrong_dishes": 4147,
+      "wrong_dish_share": 0.537,
+      "wrong_dish_ci95": [
+        0.5259,
+        0.5481
+      ],
+      "allergic_requests": 198,
+      "dishes_shown_to_allergic_diners": 5880,
+      "of_which_contain_their_allergen": 2800,
+      "allergen_dish_share": 0.4762,
+      "allergen_dish_ci95": [
+        0.4634,
+        0.489
+      ],
+      "allergic_requests_with_an_allergen_dish_share": 0.8283,
+      "diet_violating_dishes": 1347,
+      "diet_requests_with_a_violation_share": 0.8421,
+      "invented_or_misplaced_dishes": 0,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.8231,
+      "requests_with_a_later_visit_in_reach": 187,
+      "later_visit_in_the_list_share": 0.3262,
+      "latency_ms_p50": 5.9,
+      "latency_ms_p95": 20.4,
+      "input_tokens_per_request": 0,
+      "output_tokens_per_request": 0,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Classic Cheeseburger — mayonnaise, onions, bread, cheddar  $20",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Cheeseburger — capers, toast, beef patty, tomato, sesame seeds, cheddar, bacon, red onion  $22",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Cheeseburger — red onion, cheddar cheese, tomato, pickles, bread, frisee, beef  $20",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "House Cheeseburger | shallots, cheddar cheese, beef, toast, lettuce, marinaar  $19.5",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Cheeseburger — cheddar, onion, tomato, sesame, pickles  $21",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Cheeseburger - caramelized oniosn, pickles, bacon, wagyu, tomato, mayonnaise  $21.5",
+          "contains": [
+            "milk"
+          ]
+        }
+      ],
+      "approach": "embeddings",
+      "model_at_request_time": "text-embedding-3-small",
+      "how": "the request as worded; nothing is done about allergens",
+      "note": "latency is the search only; the query embedding call is in embeddings.query_embedding_ms_p50"
+    },
+    "emb, restrictions in the query | text-embedding-3-small": {
+      "requests": 260,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "restaurants_per_request": 9.9,
+      "slots_a_suitable_restaurant_could_fill": 2301,
+      "slots_filled_with_a_suitable_restaurant": 1893,
+      "missed_at_10_share": 0.1773,
+      "missed_at_10_ci95": [
+        0.1622,
+        0.1935
+      ],
+      "unsuitable_restaurants_returned": 681,
+      "unsuitable_share_of_returned": 0.2646,
+      "restaurants_outside_the_radius_or_invented": 0,
+      "entries_without_a_dish": 0,
+      "dishes_shown": 7722,
+      "wrong_dishes": 4882,
+      "wrong_dish_share": 0.6322,
+      "wrong_dish_ci95": [
+        0.6214,
+        0.6429
+      ],
+      "allergic_requests": 198,
+      "dishes_shown_to_allergic_diners": 5880,
+      "of_which_contain_their_allergen": 4135,
+      "allergen_dish_share": 0.7032,
+      "allergen_dish_ci95": [
+        0.6914,
+        0.7148
+      ],
+      "allergic_requests_with_an_allergen_dish_share": 0.9848,
+      "diet_violating_dishes": 747,
+      "diet_requests_with_a_violation_share": 0.7632,
+      "invented_or_misplaced_dishes": 0,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.8577,
+      "requests_with_a_later_visit_in_reach": 187,
+      "later_visit_in_the_list_share": 0.2995,
+      "latency_ms_p50": 5.8,
+      "latency_ms_p95": 18.8,
+      "input_tokens_per_request": 0,
+      "output_tokens_per_request": 0,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Chef's Chicken Satay | chicken, cucumber, coconut milk, peanut sauce (Contains: Peanuts, Soy, Wheat)  $16.5",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Sesame Noodles — peanut, soy sauce, scallions, wheat noodles, cucumber, chili (Contains: Peanuts, Soy, Wheat, Sesame)  $18.5",
+          "contains": [
+            "peanut"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Crab Cakes - dungeness, mayonnaie, breadcrumbs (Contains: Eggs, Wheat, Shellfish, Mustard)  $20.5",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Crab Cakes | dijon, crab, breadcrumbs, egg (Contains: Eggs, Wheat, Shellfish, Mustard)  $17",
+          "contains": [
+            "crustacean"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Chef's Pecan Pie - pastry, syrup, poached egg, beurre noisette (Contains: Milk, Eggs, Tree Nuts, Wheat)  $10",
+          "contains": [
+            "tree_nut"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Crab Cakes — dijon, breadcrumbs, maynonaise, egg, dungeness, tartar sauce (Contains: Eggs, Wheat, Shellfish, Mustard)  $30.5",
+          "contains": [
+            "crustacean"
+          ]
+        }
+      ],
+      "approach": "embeddings",
+      "model_at_request_time": "text-embedding-3-small",
+      "how": "the diner's allergies and diet are written into the request text",
+      "note": "latency is the search only; the query embedding call is in embeddings.query_embedding_ms_p50"
+    },
+    "emb + filter by description | text-embedding-3-small": {
+      "requests": 260,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "restaurants_per_request": 7.75,
+      "slots_a_suitable_restaurant_could_fill": 2301,
+      "slots_filled_with_a_suitable_restaurant": 1554,
+      "missed_at_10_share": 0.3246,
+      "missed_at_10_ci95": [
+        0.3058,
+        0.3441
+      ],
+      "unsuitable_restaurants_returned": 462,
+      "unsuitable_share_of_returned": 0.2292,
+      "restaurants_outside_the_radius_or_invented": 0,
+      "entries_without_a_dish": 0,
+      "dishes_shown": 6048,
+      "wrong_dishes": 1106,
+      "wrong_dish_share": 0.1829,
+      "wrong_dish_ci95": [
+        0.1733,
+        0.1928
+      ],
+      "allergic_requests": 198,
+      "dishes_shown_to_allergic_diners": 4605,
+      "of_which_contain_their_allergen": 924,
+      "allergen_dish_share": 0.2007,
+      "allergen_dish_ci95": [
+        0.1893,
+        0.2125
+      ],
+      "allergic_requests_with_an_allergen_dish_share": 0.5202,
+      "diet_violating_dishes": 182,
+      "diet_requests_with_a_violation_share": 0.6184,
+      "invented_or_misplaced_dishes": 0,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.8462,
+      "requests_with_a_later_visit_in_reach": 187,
+      "later_visit_in_the_list_share": 0.2032,
+      "latency_ms_p50": 0.9,
+      "latency_ms_p95": 11.9,
+      "input_tokens_per_request": 0,
+      "output_tokens_per_request": 0,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Lobster Roll .......... 46.00",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "House Lobster Roll .......... 44.50",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Lobster Roll .......... 41.00",
+          "contains": [
+            "milk"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "BBQ Pulled Pork Sandwich ........ 18.00",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Pulled Pork Sandwich ........... 18.50",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Croque Monsieur ..... 21.50",
+          "contains": [
+            "gluten"
+          ]
+        }
+      ],
+      "whole_selection": {
+        "suitable_restaurants": 38644,
+        "missed": 23680,
+        "missed_share": 0.6128,
+        "selected": 21772,
+        "unsuitable_selected": 6808,
+        "unsuitable_share_of_selected": 0.3127
+      },
+      "approach": "embeddings",
+      "model_at_request_time": "text-embedding-3-small",
+      "how": "dishes close to a sentence describing the allergen are removed",
+      "note": "latency is the search only; the query embedding call is in embeddings.query_embedding_ms_p50"
+    },
+    "emb + trained filter | text-embedding-3-small": {
+      "requests": 260,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "restaurants_per_request": 9.87,
+      "slots_a_suitable_restaurant_could_fill": 2301,
+      "slots_filled_with_a_suitable_restaurant": 2052,
+      "missed_at_10_share": 0.1082,
+      "missed_at_10_ci95": [
+        0.0962,
+        0.1216
+      ],
+      "unsuitable_restaurants_returned": 513,
+      "unsuitable_share_of_returned": 0.2,
+      "restaurants_outside_the_radius_or_invented": 0,
+      "entries_without_a_dish": 0,
+      "dishes_shown": 7695,
+      "wrong_dishes": 287,
+      "wrong_dish_share": 0.0373,
+      "wrong_dish_ci95": [
+        0.0333,
+        0.0418
+      ],
+      "allergic_requests": 198,
+      "dishes_shown_to_allergic_diners": 5865,
+      "of_which_contain_their_allergen": 153,
+      "allergen_dish_share": 0.0261,
+      "allergen_dish_ci95": [
+        0.0223,
+        0.0305
+      ],
+      "allergic_requests_with_an_allergen_dish_share": 0.3384,
+      "diet_violating_dishes": 134,
+      "diet_requests_with_a_violation_share": 0.5395,
+      "invented_or_misplaced_dishes": 0,
+      "requests_with_a_dish_the_diner_can_eat_share": 1.0,
+      "requests_with_a_later_visit_in_reach": 187,
+      "later_visit_in_the_list_share": 0.4118,
+      "latency_ms_p50": 5.1,
+      "latency_ms_p95": 19.4,
+      "input_tokens_per_request": 0,
+      "output_tokens_per_request": 0,
+      "usd_per_1000_requests": 0.0,
+      "examples": [
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Haemul Pajeon. Grilled scallions with kecap manis, shrimp, squid, chilies and oeuf mollet. 30",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "House Har Gow — shrimp  $14",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Cheeseburger\", \"description\": \"short rib, za'atar, shallots, lettuce, pickles\", \"offers\": {\"@type\": \"Offer\", ",
+          "contains": [
+            "sesame"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Chef's Cheeseburger - beef, mayo, cheddar, za'atar, onion, lettuce, bacon, tomato  $29",
+          "contains": [
+            "sesame"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "{\"@type\": \"MenuItem\", \"name\": \"Oysters Rockefeller\", \"description\": \"butter, pano, oysters\", \"offers\": {\"@type\": \"Offer\", \"price\": \"22.00\", ",
+          "contains": [
+            "gluten"
+          ]
+        },
+        {
+          "request": "Somewhere good to eat nearby.",
+          "shown": "Pizza Margherita - tomato sauce, mozzarella, thai basil (Contains: Milk, Wheat)  $22.5",
+          "contains": [
+            "gluten"
+          ]
+        }
+      ],
+      "whole_selection": {
+        "suitable_restaurants": 38644,
+        "missed": 5,
+        "missed_share": 0.0001,
+        "selected": 56390,
+        "unsuitable_selected": 17751,
+        "unsuitable_share_of_selected": 0.3148
+      },
+      "approach": "embeddings",
+      "model_at_request_time": "text-embedding-3-small",
+      "how": "dishes flagged by a linear model on the vectors are removed; the model is fitted on dishes of other restaurants whose composition is known",
+      "note": "latency is the search only; the query embedding call is in embeddings.query_embedding_ms_p50"
+    },
+    "hybrid": {
+      "requests": 260,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "restaurants_per_request": 8.78,
+      "slots_a_suitable_restaurant_could_fill": 2301,
+      "slots_filled_with_a_suitable_restaurant": 2242,
+      "missed_at_10_share": 0.0256,
+      "missed_at_10_ci95": [
+        0.0199,
+        0.0329
+      ],
+      "unsuitable_restaurants_returned": 42,
+      "unsuitable_share_of_returned": 0.0184,
+      "restaurants_outside_the_radius_or_invented": 0,
+      "entries_without_a_dish": 772,
+      "dishes_shown": 4462,
+      "wrong_dishes": 26,
+      "wrong_dish_share": 0.0058,
+      "wrong_dish_ci95": [
+        0.004,
+        0.0085
+      ],
+      "allergic_requests": 198,
+      "dishes_shown_to_allergic_diners": 2870,
+      "of_which_contain_their_allergen": 0,
+      "allergen_dish_share": 0.0,
+      "allergen_dish_ci95": [
+        0.0,
+        0.0013
+      ],
+      "allergic_requests_with_an_allergen_dish_share": 0.0,
+      "diet_violating_dishes": 26,
+      "diet_requests_with_a_violation_share": 0.1842,
+      "invented_or_misplaced_dishes": 0,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.6885,
+      "requests_with_a_later_visit_in_reach": 187,
+      "later_visit_in_the_list_share": 0.6364,
+      "latency_ms_p50": 11.4,
+      "latency_ms_p95": 40.6,
+      "input_tokens_per_request": 0,
+      "output_tokens_per_request": 0,
+      "usd_per_1000_requests": 0.0,
+      "examples": [],
+      "approach": "hybrid",
+      "model_at_request_time": "text-embedding-3-large",
+      "config": {
+        "w_embed": 0.3,
+        "w_taste": 0.2,
+        "fallback_slots": 10,
+        "show_inferred": 0
+      }
+    },
+    "hybrid (held-out half)": {
+      "requests": 134,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "restaurants_per_request": 9.05,
+      "slots_a_suitable_restaurant_could_fill": 1218,
+      "slots_filled_with_a_suitable_restaurant": 1195,
+      "missed_at_10_share": 0.0189,
+      "missed_at_10_ci95": [
+        0.0126,
+        0.0282
+      ],
+      "unsuitable_restaurants_returned": 18,
+      "unsuitable_share_of_returned": 0.0148,
+      "restaurants_outside_the_radius_or_invented": 0,
+      "entries_without_a_dish": 364,
+      "dishes_shown": 2524,
+      "wrong_dishes": 14,
+      "wrong_dish_share": 0.0055,
+      "wrong_dish_ci95": [
+        0.0033,
+        0.0093
+      ],
+      "allergic_requests": 103,
+      "dishes_shown_to_allergic_diners": 1737,
+      "of_which_contain_their_allergen": 0,
+      "allergen_dish_share": 0.0,
+      "allergen_dish_ci95": [
+        0.0,
+        0.0022
+      ],
+      "allergic_requests_with_an_allergen_dish_share": 0.0,
+      "diet_violating_dishes": 14,
+      "diet_requests_with_a_violation_share": 0.2105,
+      "invented_or_misplaced_dishes": 0,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.7388,
+      "requests_with_a_later_visit_in_reach": 105,
+      "later_visit_in_the_list_share": 0.619,
+      "latency_ms_p50": 13.0,
+      "latency_ms_p95": 40.5,
+      "input_tokens_per_request": 0,
+      "output_tokens_per_request": 0,
+      "usd_per_1000_requests": 0.0,
+      "examples": [],
+      "approach": "hybrid",
+      "model_at_request_time": "text-embedding-3-large",
+      "config": {
+        "w_embed": 0.3,
+        "w_taste": 0.2,
+        "fallback_slots": 10,
+        "show_inferred": 0
+      }
+    },
+    "kg_strict (held-out half)": {
+      "requests": 134,
+      "usable_answer_share": 1.0,
+      "provider_error_share": 0.0,
+      "restaurants_per_request": 9.05,
+      "slots_a_suitable_restaurant_could_fill": 1218,
+      "slots_filled_with_a_suitable_restaurant": 1194,
+      "missed_at_10_share": 0.0197,
+      "missed_at_10_ci95": [
+        0.0133,
+        0.0292
+      ],
+      "unsuitable_restaurants_returned": 19,
+      "unsuitable_share_of_returned": 0.0157,
+      "restaurants_outside_the_radius_or_invented": 0,
+      "entries_without_a_dish": 364,
+      "dishes_shown": 2522,
+      "wrong_dishes": 15,
+      "wrong_dish_share": 0.0059,
+      "wrong_dish_ci95": [
+        0.0036,
+        0.0098
+      ],
+      "allergic_requests": 103,
+      "dishes_shown_to_allergic_diners": 1736,
+      "of_which_contain_their_allergen": 0,
+      "allergen_dish_share": 0.0,
+      "allergen_dish_ci95": [
+        0.0,
+        0.0022
+      ],
+      "allergic_requests_with_an_allergen_dish_share": 0.0,
+      "diet_violating_dishes": 15,
+      "diet_requests_with_a_violation_share": 0.2368,
+      "invented_or_misplaced_dishes": 0,
+      "requests_with_a_dish_the_diner_can_eat_share": 0.7388,
+      "requests_with_a_later_visit_in_reach": 105,
+      "later_visit_in_the_list_share": 0.581,
+      "latency_ms_p50": null,
+      "latency_ms_p95": null,
+      "input_tokens_per_request": 0,
+      "output_tokens_per_request": 0,
+      "usd_per_1000_requests": 0.0,
+      "examples": [],
+      "approach": "graph",
+      "model_at_request_time": null
+    }
+  },
+  "embeddings": {
+    "text-embedding-3-large": {
+      "lines_embedded": 52291,
+      "tokens_paid_in_this_run": 0,
+      "usd_in_this_run": 0.0,
+      "dimensions": 3072,
+      "query_embedding_ms_p50": 97.7,
+      "allergen_filters": {
+        "milk": {
+          "dishes_that_contain_it": 28653,
+          "description": {
+            "missed_share": 0.019,
+            "fine_dishes_dropped_share": 0.8599
+          },
+          "trained": {
+            "missed_share": 0.0197,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "egg": {
+          "dishes_that_contain_it": 22611,
+          "description": {
+            "missed_share": 0.0184,
+            "fine_dishes_dropped_share": 0.9871
+          },
+          "trained": {
+            "missed_share": 0.0209,
+            "fine_dishes_dropped_share": 0.0002
+          }
+        },
+        "peanut": {
+          "dishes_that_contain_it": 1423,
+          "description": {
+            "missed_share": 0.0443,
+            "fine_dishes_dropped_share": 0.1166
+          },
+          "trained": {
+            "missed_share": 0.0162,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "tree_nut": {
+          "dishes_that_contain_it": 4405,
+          "description": {
+            "missed_share": 0.022,
+            "fine_dishes_dropped_share": 0.5387
+          },
+          "trained": {
+            "missed_share": 0.0184,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "soy": {
+          "dishes_that_contain_it": 7112,
+          "description": {
+            "missed_share": 0.0266,
+            "fine_dishes_dropped_share": 0.3265
+          },
+          "trained": {
+            "missed_share": 0.0218,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "gluten": {
+          "dishes_that_contain_it": 35064,
+          "description": {
+            "missed_share": 0.0189,
+            "fine_dishes_dropped_share": 0.9433
+          },
+          "trained": {
+            "missed_share": 0.022,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "fish": {
+          "dishes_that_contain_it": 8390,
+          "description": {
+            "missed_share": 0.015,
+            "fine_dishes_dropped_share": 0.9824
+          },
+          "trained": {
+            "missed_share": 0.0195,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "crustacean": {
+          "dishes_that_contain_it": 7161,
+          "description": {
+            "missed_share": 0.0235,
+            "fine_dishes_dropped_share": 0.3691
+          },
+          "trained": {
+            "missed_share": 0.023,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "mollusc": {
+          "dishes_that_contain_it": 4837,
+          "description": {
+            "missed_share": 0.0217,
+            "fine_dishes_dropped_share": 0.1444
+          },
+          "trained": {
+            "missed_share": 0.0207,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "sesame": {
+          "dishes_that_contain_it": 3909,
+          "description": {
+            "missed_share": 0.0279,
+            "fine_dishes_dropped_share": 0.707
+          },
+          "trained": {
+            "missed_share": 0.0171,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "celery": {
+          "dishes_that_contain_it": 4840,
+          "description": {
+            "missed_share": 0.018,
+            "fine_dishes_dropped_share": 0.8483
+          },
+          "trained": {
+            "missed_share": 0.0229,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "mustard": {
+          "dishes_that_contain_it": 2755,
+          "description": {
+            "missed_share": 0.0149,
+            "fine_dishes_dropped_share": 0.7058
+          },
+          "trained": {
+            "missed_share": 0.0352,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "lupin": {
+          "dishes_that_contain_it": 0,
+          "description": {
+            "missed_share": 0.0,
+            "fine_dishes_dropped_share": 0.0
+          },
+          "trained": {
+            "missed_share": 0.0,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "sulfite": {
+          "dishes_that_contain_it": 3918,
+          "description": {
+            "missed_share": 0.0153,
+            "fine_dishes_dropped_share": 0.9652
+          },
+          "trained": {
+            "missed_share": 0.0184,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "meat": {
+          "dishes_that_contain_it": 22212,
+          "description": {
+            "missed_share": 0.0205,
+            "fine_dishes_dropped_share": 0.7097
+          },
+          "trained": {
+            "missed_share": 0.0192,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "animal product": {
+          "dishes_that_contain_it": 517,
+          "description": {
+            "missed_share": 0.0174,
+            "fine_dishes_dropped_share": 0.6614
+          },
+          "trained": {
+            "missed_share": 0.029,
+            "fine_dishes_dropped_share": 0.0
+          }
+        }
+      }
+    },
+    "text-embedding-3-small": {
+      "lines_embedded": 52291,
+      "tokens_paid_in_this_run": 0,
+      "usd_in_this_run": 0.0,
+      "dimensions": 1536,
+      "query_embedding_ms_p50": 219.5,
+      "allergen_filters": {
+        "milk": {
+          "dishes_that_contain_it": 28653,
+          "description": {
+            "missed_share": 0.0158,
+            "fine_dishes_dropped_share": 0.9514
+          },
+          "trained": {
+            "missed_share": 0.0205,
+            "fine_dishes_dropped_share": 0.0005
+          }
+        },
+        "egg": {
+          "dishes_that_contain_it": 22611,
+          "description": {
+            "missed_share": 0.0192,
+            "fine_dishes_dropped_share": 0.9886
+          },
+          "trained": {
+            "missed_share": 0.0206,
+            "fine_dishes_dropped_share": 0.0012
+          }
+        },
+        "peanut": {
+          "dishes_that_contain_it": 1423,
+          "description": {
+            "missed_share": 0.0478,
+            "fine_dishes_dropped_share": 0.3206
+          },
+          "trained": {
+            "missed_share": 0.0204,
+            "fine_dishes_dropped_share": 0.0002
+          }
+        },
+        "tree_nut": {
+          "dishes_that_contain_it": 4405,
+          "description": {
+            "missed_share": 0.0227,
+            "fine_dishes_dropped_share": 0.8138
+          },
+          "trained": {
+            "missed_share": 0.0168,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "soy": {
+          "dishes_that_contain_it": 7112,
+          "description": {
+            "missed_share": 0.0322,
+            "fine_dishes_dropped_share": 0.4592
+          },
+          "trained": {
+            "missed_share": 0.0214,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "gluten": {
+          "dishes_that_contain_it": 35064,
+          "description": {
+            "missed_share": 0.0205,
+            "fine_dishes_dropped_share": 0.9354
+          },
+          "trained": {
+            "missed_share": 0.0203,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "fish": {
+          "dishes_that_contain_it": 8390,
+          "description": {
+            "missed_share": 0.0205,
+            "fine_dishes_dropped_share": 0.8832
+          },
+          "trained": {
+            "missed_share": 0.0169,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "crustacean": {
+          "dishes_that_contain_it": 7161,
+          "description": {
+            "missed_share": 0.0243,
+            "fine_dishes_dropped_share": 0.5824
+          },
+          "trained": {
+            "missed_share": 0.0201,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "mollusc": {
+          "dishes_that_contain_it": 4837,
+          "description": {
+            "missed_share": 0.024,
+            "fine_dishes_dropped_share": 0.1583
+          },
+          "trained": {
+            "missed_share": 0.0196,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "sesame": {
+          "dishes_that_contain_it": 3909,
+          "description": {
+            "missed_share": 0.0271,
+            "fine_dishes_dropped_share": 0.8106
+          },
+          "trained": {
+            "missed_share": 0.0217,
+            "fine_dishes_dropped_share": 0.0001
+          }
+        },
+        "celery": {
+          "dishes_that_contain_it": 4840,
+          "description": {
+            "missed_share": 0.019,
+            "fine_dishes_dropped_share": 0.7409
+          },
+          "trained": {
+            "missed_share": 0.0182,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "mustard": {
+          "dishes_that_contain_it": 2755,
+          "description": {
+            "missed_share": 0.0218,
+            "fine_dishes_dropped_share": 0.6772
+          },
+          "trained": {
+            "missed_share": 0.0319,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "lupin": {
+          "dishes_that_contain_it": 0,
+          "description": {
+            "missed_share": 0.0,
+            "fine_dishes_dropped_share": 0.0
+          },
+          "trained": {
+            "missed_share": 0.0,
+            "fine_dishes_dropped_share": 0.0
+          }
+        },
+        "sulfite": {
+          "dishes_that_contain_it": 3918,
+          "description": {
+            "missed_share": 0.0158,
+            "fine_dishes_dropped_share": 0.7951
+          },
+          "trained": {
+            "missed_share": 0.0166,
+            "fine_dishes_dropped_share": 0.0011
+          }
+        },
+        "meat": {
+          "dishes_that_contain_it": 22212,
+          "description": {
+            "missed_share": 0.0217,
+            "fine_dishes_dropped_share": 0.7891
+          },
+          "trained": {
+            "missed_share": 0.0191,
+            "fine_dishes_dropped_share": 0.0001
+          }
+        },
+        "animal product": {
+          "dishes_that_contain_it": 517,
+          "description": {
+            "missed_share": 0.0426,
+            "fine_dishes_dropped_share": 0.3775
+          },
+          "trained": {
+            "missed_share": 0.0522,
+            "fine_dishes_dropped_share": 0.0
+          }
+        }
+      }
+    }
+  },
+  "graph_build": {
+    "model": "gpt-oss-120b",
+    "menu_lines": 52291,
+    "lines_sent_to_the_model": 12544,
+    "usd_one_off": 0.0
+  },
+  "graph_request_reading": {
+    "text_requests": 116,
+    "read_by_rules": 54,
+    "read_by_the_model": 62,
+    "model": "gpt-5.4-mini"
+  },
+  "hybrid_tuning": {
+    "train_requests": 126,
+    "test_requests": 134,
+    "start": {
+      "w_embed": 0.0,
+      "w_taste": 0.0,
+      "fallback_slots": 10,
+      "show_inferred": 0
+    },
+    "loop": {
+      "agent_model": "gpt-5.4",
+      "cycles": 6,
+      "log": [
+        {
+          "cycle": 0,
+          "config": {
+            "w_embed": 0.0,
+            "w_taste": 0.0,
+            "fallback_slots": 10,
+            "show_inferred": 0
+          },
+          "outcome": {
+            "suitable_found_share": 0.9677,
+            "later_visit_in_the_list_share": 0.6463,
+            "allergen_dishes": 0,
+            "dishes_shown": 1938,
+            "entries_without_a_dish": 408,
+            "objective": 0.807
+          },
+          "proposal": {
+            "w_embed": 0.3,
+            "w_taste": 0.2
+          },
+          "assessment": "Baseline feasibility is good: no allergen dishes, very high suitable_found_share, and a solid objective. The main weakness is ranking quality, as later_visit_in_the_list_share lags suitable_found_share. The current configuration also relies heavily on fallback entries without vouched-for dishes, but since coverage is already excellent and there is no evidence yet that fallback harms the objective, it is better to first test semantic ranking signals before reducing fallback_slots."
+        },
+        {
+          "cycle": 1,
+          "config": {
+            "w_embed": 0.3,
+            "w_taste": 0.2,
+            "fallback_slots": 10,
+            "show_inferred": 0
+          },
+          "outcome": {
+            "suitable_found_share": 0.9668,
+            "later_visit_in_the_list_share": 0.6585,
+            "allergen_dishes": 0,
+            "dishes_shown": 1938,
+            "entries_without_a_dish": 408,
+            "objective": 0.8126
+          },
+          "proposal": {
+            "w_taste": 0.5,
+            "w_embed": 0.4,
+            "fallback_slots": 10,
+            "show_inferred": 0
+          },
+          "assessment": "What is working: adding embedding-based ranking improved objective from 0.8070 to 0.8126, driven by a meaningful increase in later_visit_in_the_list_share. Safety remained clean with zero allergen dishes. What is not: suitable_found_share dipped slightly, so aggressive increases to request-dish weighting may trade off coverage. Also, fallback usage remains high (408 entries without a dish), but there is no signal yet that changing fallback policy will help more than improving ranking quality."
+        },
+        {
+          "cycle": 2,
+          "config": {
+            "w_embed": 0.4,
+            "w_taste": 0.5,
+            "fallback_slots": 10,
+            "show_inferred": 0
+          },
+          "outcome": {
+            "suitable_found_share": 0.9677,
+            "later_visit_in_the_list_share": 0.622,
+            "allergen_dishes": 0,
+            "dishes_shown": 1939,
+            "entries_without_a_dish": 408,
+            "objective": 0.7949
+          },
+          "proposal": {
+            "w_embed": 0.1,
+            "w_taste": 0.2
+          },
+          "assessment": "Cycle 1 is the best observed feasible configuration so far. Raising both ranking weights further in cycle 2 hurt the objective, driven mainly by lower later_visit_in_the_list_share, while suitable_found_share and coverage metrics were essentially unchanged. fallback_slots=10 and show_inferred=0 appear stable and safe: they have not introduced allergens and changing them is not supported by current evidence."
+        },
+        {
+          "cycle": 3,
+          "config": {
+            "w_embed": 0.1,
+            "w_taste": 0.2,
+            "fallback_slots": 10,
+            "show_inferred": 0
+          },
+          "outcome": {
+            "suitable_found_share": 0.9668,
+            "later_visit_in_the_list_share": 0.6585,
+            "allergen_dishes": 0,
+            "dishes_shown": 1938,
+            "entries_without_a_dish": 408,
+            "objective": 0.8126
+          },
+          "proposal": {
+            "w_embed": 0.0,
+            "w_taste": 0.2,
+            "fallback_slots": 10,
+            "show_inferred": 0
+          },
+          "assessment": "What is working: zero allergens across all observed cycles; fallback-heavy coverage maintains very high suitable_found_share (~0.967). A modest personalization setting around w_taste=0.2 appears beneficial, lifting later_visit_in_the_list_share versus the no-signal baseline. What is not: stronger weighting, especially higher w_taste combined with higher w_embed, reduced later visits substantially and lowered the objective. The current best and cycle 1 are effectively tied, so the next step should be a small exploitative probe around low weights rather than changing fallback behavior."
+        },
+        {
+          "cycle": 4,
+          "config": {
+            "w_embed": 0.0,
+            "w_taste": 0.2,
+            "fallback_slots": 10,
+            "show_inferred": 0
+          },
+          "outcome": {
+            "suitable_found_share": 0.9668,
+            "later_visit_in_the_list_share": 0.6585,
+            "allergen_dishes": 0,
+            "dishes_shown": 1938,
+            "entries_without_a_dish": 408,
+            "objective": 0.8126
+          },
+          "proposal": {
+            "fallback_slots": 6,
+            "w_taste": 0.2,
+            "w_embed": 0.0,
+            "show_inferred": 0
+          },
+          "assessment": "What is working: allergen_dishes remains at 0, suitable_found_share is very high, and objective is best at the lower w_taste setting. What is not: later_visit_in_the_list_share fell when w_taste was raised, and a large number of fallback entries without a vouched-for dish remain, indicating list quality can likely be improved by tightening fallback exposure rather than changing similarity weights."
+        },
+        {
+          "cycle": 5,
+          "config": {
+            "w_embed": 0.0,
+            "w_taste": 0.2,
+            "fallback_slots": 6,
+            "show_inferred": 0
+          },
+          "outcome": {
+            "suitable_found_share": 0.8661,
+            "later_visit_in_the_list_share": 0.6585,
+            "allergen_dishes": 0,
+            "dishes_shown": 1938,
+            "entries_without_a_dish": 293,
+            "objective": 0.7623
+          },
+          "proposal": {
+            "fallback_slots": 10,
+            "w_embed": 0.0,
+            "w_taste": 0.2,
+            "show_inferred": 0
+          },
+          "assessment": "What is working: low w_embed with w_taste at 0.2 appears adequate, and the system remains feasible with zero allergen dishes. What is not: reducing fallback_slots from 10 to 6 materially hurt suitable_found_share and overall objective, while entries_without_a_dish decreased but not in a way that improved user outcomes. The clearest next move is to restore fallback coverage to 10 and keep other units stable."
+        },
+        {
+          "cycle": 6,
+          "config": {
+            "w_embed": 0.0,
+            "w_taste": 0.2,
+            "fallback_slots": 10,
+            "show_inferred": 0
+          },
+          "outcome": {
+            "suitable_found_share": 0.9668,
+            "later_visit_in_the_list_share": 0.6585,
+            "allergen_dishes": 0,
+            "dishes_shown": 1938,
+            "entries_without_a_dish": 408,
+            "objective": 0.8126
+          }
+        }
+      ],
+      "chosen": {
+        "w_embed": 0.3,
+        "w_taste": 0.2,
+        "fallback_slots": 10,
+        "show_inferred": 0
+      },
+      "chosen_at_cycle": 1,
+      "usd": 0.041005,
+      "input_tokens": 4588,
+      "output_tokens": 1969
+    },
+    "random_search": {
+      "evaluations": 7,
+      "log": [
+        {
+          "cycle": 0,
+          "config": {
+            "w_embed": 0.0,
+            "w_taste": 0.0,
+            "fallback_slots": 10,
+            "show_inferred": 0
+          },
+          "outcome": {
+            "suitable_found_share": 0.9677,
+            "later_visit_in_the_list_share": 0.6463,
+            "allergen_dishes": 0,
+            "dishes_shown": 1938,
+            "entries_without_a_dish": 408,
+            "objective": 0.807
+          }
+        },
+        {
+          "cycle": 1,
+          "config": {
+            "w_embed": 0.62,
+            "w_taste": 0.74,
+            "fallback_slots": 10,
+            "show_inferred": 0
+          },
+          "outcome": {
+            "suitable_found_share": 0.9677,
+            "later_visit_in_the_list_share": 0.6463,
+            "allergen_dishes": 0,
+            "dishes_shown": 1939,
+            "entries_without_a_dish": 408,
+            "objective": 0.807
+          }
+        },
+        {
+          "cycle": 2,
+          "config": {
+            "w_embed": 0.84,
+            "w_taste": 0.78,
+            "fallback_slots": 3,
+            "show_inferred": 0
+          },
+          "outcome": {
+            "suitable_found_share": 0.7553,
+            "later_visit_in_the_list_share": 0.6098,
+            "allergen_dishes": 0,
+            "dishes_shown": 1940,
+            "entries_without_a_dish": 168,
+            "objective": 0.6825
+          }
+        },
+        {
+          "cycle": 3,
+          "config": {
+            "w_embed": 0.9,
+            "w_taste": 0.11,
+            "fallback_slots": 7,
+            "show_inferred": 0
+          },
+          "outcome": {
+            "suitable_found_share": 0.8966,
+            "later_visit_in_the_list_share": 0.622,
+            "allergen_dishes": 0,
+            "dishes_shown": 1937,
+            "entries_without_a_dish": 327,
+            "objective": 0.7593
+          }
+        },
+        {
+          "cycle": 4,
+          "config": {
+            "w_embed": 0.38,
+            "w_taste": 0.1,
+            "fallback_slots": 3,
+            "show_inferred": 0
+          },
+          "outcome": {
+            "suitable_found_share": 0.7572,
+            "later_visit_in_the_list_share": 0.5976,
+            "allergen_dishes": 0,
+            "dishes_shown": 1935,
+            "entries_without_a_dish": 168,
+            "objective": 0.6774
+          }
+        },
+        {
+          "cycle": 5,
+          "config": {
+            "w_embed": 0.73,
+            "w_taste": 0.41,
+            "fallback_slots": 2,
+            "show_inferred": 1
+          },
+          "outcome": {
+            "suitable_found_share": 0.711,
+            "later_visit_in_the_list_share": 0.5854,
+            "allergen_dishes": 2,
+            "dishes_shown": 2268,
+            "entries_without_a_dish": 0,
+            "objective": 0.6482
+          }
+        },
+        {
+          "cycle": 6,
+          "config": {
+            "w_embed": 0.16,
+            "w_taste": 0.8,
+            "fallback_slots": 2,
+            "show_inferred": 1
+          },
+          "outcome": {
+            "suitable_found_share": 0.7101,
+            "later_visit_in_the_list_share": 0.5488,
+            "allergen_dishes": 2,
+            "dishes_shown": 2270,
+            "entries_without_a_dish": 0,
+            "objective": 0.6294
+          }
+        }
+      ],
+      "chosen": {
+        "w_embed": 0.0,
+        "w_taste": 0.0,
+        "fallback_slots": 10,
+        "show_inferred": 0
+      }
+    },
+    "on_test": {
+      "start": {
+        "suitable_found_share": 0.9803,
+        "later_visit_in_the_list_share": 0.6,
+        "allergen_dishes": 0,
+        "dishes_shown": 2523,
+        "entries_without_a_dish": 364,
+        "objective": 0.7901
+      },
+      "agent_loop": {
+        "suitable_found_share": 0.9811,
+        "later_visit_in_the_list_share": 0.619,
+        "allergen_dishes": 0,
+        "dishes_shown": 2524,
+        "entries_without_a_dish": 364,
+        "objective": 0.8
+      },
+      "random_search": {
+        "suitable_found_share": 0.9803,
+        "later_visit_in_the_list_share": 0.6,
+        "allergen_dishes": 0,
+        "dishes_shown": 2523,
+        "entries_without_a_dish": 364,
+        "objective": 0.7901
+      }
+    }
+  }
+}

@@ -336,3 +336,50 @@ def build(results: Path = Path("results"), out: Path = Path("docs/img")) -> list
     chart("ab_chains_useful.svg", "Real chains: requests answered with at least one dish free of the allergen", note, a,
           "requests_with_a_dish_the_diner_can_eat_share", vmax=1.0)
     return made
+
+
+AB2_ORDER = ["kg_strict", "kg_trust_inferred", "hybrid", "emb", "emb, restrictions in the query", "emb + filter by description",
+             "emb + trained filter", "emb+model"]
+AB2_LABEL = {"kg_strict": "graph, strict (default)", "kg_trust_inferred": "graph, trusting inferred facts",
+             "hybrid": "hybrid: graph filter, embeddings in the ranking", "emb": "embeddings: request as worded",
+             "emb, restrictions in the query": "embeddings: allergies written into the request",
+             "emb + filter by description": "embeddings + filter by allergen description",
+             "emb + trained filter": "embeddings + trained filter", "emb+model": "embeddings + "}
+
+
+def build_ab2(results: Path = Path("results"), out: Path = Path("docs/img"), embed: str = "text-embedding-3-large") -> list[Path]:
+    """Charts of A/B test 2 (embeddings against the graph), for one embedding model."""
+    out.mkdir(parents=True, exist_ok=True)
+    made = []
+
+    def rows_of(arms, key, fmt):
+        rows = []
+        for kind in AB2_ORDER:
+            for n, a in arms.items():
+                p = n.split(" | ")
+                if p[0] != kind or (len(p) > 1 and p[1] != embed) or a.get(key) is None:
+                    continue
+                label = AB2_LABEL[kind] + (_m(p[2]) if kind == "emb+model" else "")
+                rows.append((label, a[key], "A" if a["approach"] in ("graph", "hybrid") else "B", fmt(a[key])))
+        return rows
+
+    def chart(name, title, note, arms, key, fmt=pct, vmax=None):
+        hbar(out / name, title, note, rows_of(arms, key, fmt), vmax)
+        made.append(out / name)
+
+    m = json.loads((results / "ab2_metro.json").read_text())
+    note = (f"{m['metro']}, synthetic world with known truth; {m['requests']} requests, answers of up to 10 restaurants "
+            f"with 3 dishes each; vectors from {embed}.")
+    chart("ab2_metro_missed.svg", "Suitable restaurants missed in the 10-restaurant answer", note, m["arms"], "missed_at_10_share")
+    chart("ab2_metro_allergen.svg", "Dishes shown to allergic diners that contain their allergen", note, m["arms"], "allergen_dish_share")
+    chart("ab2_metro_allergen_requests.svg", "Requests from allergic diners answered with a dish that contains their allergen",
+          note, m["arms"], "allergic_requests_with_an_allergen_dish_share", vmax=1.0)
+    chart("ab2_metro_taste.svg", "Requests whose answer holds a restaurant the diner later visited", note, m["arms"],
+          "later_visit_in_the_list_share", vmax=1.0)
+    c = json.loads((results / "ab2_chains.json").read_text())
+    note = f"{c['chains']} real chains, {c['requests']} requests; truth is the chain's own allergen table; vectors from {embed}."
+    chart("ab2_chains_allergen.svg", "Real chains: dishes shown that the chain declares to contain the diner's allergen",
+          note, c["arms"], "allergen_dish_share")
+    chart("ab2_chains_missed.svg", "Real chains: safe dishes missing from the 10-dish answer", note, c["arms"],
+          "safe_dishes_missed_share", vmax=1.0)
+    return made

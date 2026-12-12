@@ -611,3 +611,26 @@ def test_graph_in_the_database_answers_like_the_index_in_memory(world, onto):
     finally:
         with store._connect() as con:
             con.execute(f'DROP SCHEMA IF EXISTS "{schema}" CASCADE')
+
+
+def test_ab2_counts_missed_restaurants_and_wrong_dishes():
+    from types import SimpleNamespace
+    from dining_kg.ab2 import K_REST, Tally
+    peanut, milk = O.BIT["peanut"], O.BIT["milk"]
+    m = SimpleNamespace(holdout={1: [10, 99]}, dish_rest={1: 10, 2: 10, 3: 11, 4: 12}, line_of={1: "a", 2: "b", 3: "c", 4: "d"},
+                        truth={1: 0, 2: peanut, 3: O.MEAT_BIT, 4: 0})
+    q = {"user": {"id": 1}, "suitable": {10, 11, 13}, "near": {10: 1.0, 11: 1.0, 12: 1.0, 13: 2.0}, "allergy": peanut,
+         "block": peanut | O.DIETS["vegetarian"], "diet_only": O.DIETS["vegetarian"] & ~peanut, "query": "x"}
+    t = Tally()
+    # 10 is suitable, 12 is not, 77 is not even in reach; dish 2 has peanut, 3 has meat, 4 is listed under the wrong restaurant
+    t.add(m, q, [(10, [1, 2]), (12, [3]), (77, []), (11, [4])], full={10, 12})
+    o = t.out()
+    assert o["slots_a_suitable_restaurant_could_fill"] == 3 and o["slots_filled_with_a_suitable_restaurant"] == 2
+    assert o["missed_at_10_share"] == round(1 - 2 / 3, 4) and o["unsuitable_restaurants_returned"] == 2
+    assert o["restaurants_outside_the_radius_or_invented"] == 1 and o["entries_without_a_dish"] == 1
+    assert o["of_which_contain_their_allergen"] == 1 and o["diet_violating_dishes"] == 0   # dish 3 is under restaurant 12, not its own
+    assert o["invented_or_misplaced_dishes"] == 2 and o["wrong_dishes"] == 3 and o["dishes_shown"] == 4
+    assert o["later_visit_in_the_list_share"] == 1.0                     # restaurant 10 was visited later and is suitable
+    assert o["whole_selection"] == {"suitable_restaurants": 3, "missed": 2, "missed_share": round(2 / 3, 4), "selected": 2,
+                                    "unsuitable_selected": 1, "unsuitable_share_of_selected": 0.5}
+    assert K_REST == 10
