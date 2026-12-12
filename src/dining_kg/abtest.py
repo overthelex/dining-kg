@@ -27,9 +27,8 @@ import threading
 import time
 from pathlib import Path
 
-import pyarrow.parquet as pq
-
 from . import ontology as O
+from . import store
 from .ingest import EVIDENCE_TIER, Ingestor, visible_to
 from .llm import LLM, cost_usd, extract_json, menu_resolver
 from .recommend import Index, Profile, Request, _km
@@ -58,8 +57,8 @@ CHAIN_RULE = """
 - Evidence rule: list a dish only if its line carries the restaurant's own allergen statement or a full ingredient list ("Ingredients: ..."). A dish name or a short description is not evidence. An empty list tells the diner to ask the restaurant."""
 
 
-def _t(world: Path, name: str) -> list[dict]:
-    return pq.read_table(world / f"{name}.parquet").to_pylist()
+def _t(world, name: str) -> list[dict]:
+    return store.table(world, name)
 
 
 def _bits(x: int) -> int:
@@ -222,7 +221,7 @@ def _agent(llm: LLM, model: str, db: sqlite3.Connection, system: str, user: str,
     return None, lat, pin, pout, calls
 
 
-def ab_metro(world: Path, metro: str, models: list[str], agent_models: list[str], kg_model: str = "gpt-oss-120b",
+def ab_metro(world, metro: str, models: list[str], agent_models: list[str], kg_model: str = "gpt-oss-120b",
              workers: int = 8) -> dict:
     rest = [r for r in _t(world, "restaurant") if r["metro"] == metro]
     by_id = {r["id"]: r for r in rest}
@@ -248,7 +247,7 @@ def ab_metro(world: Path, metro: str, models: list[str], agent_models: list[str]
                 continue
             reqs.append({"user": dict(u, qlat=qlat, qlon=qlon), "cands": cands, "radius": cands[-1]["km"] + 1e-6,
                          "when": TIMED[2] if len(reqs) % 2 else None, "home": j == 0})
-    res = {"scenario": "metro", "metro": metro, "world": world.name, "requests": len(reqs),
+    res = {"scenario": "metro", "metro": metro, "world": store.World.of(world).name, "requests": len(reqs),
            "diners": len(users), "candidates_per_request": N_CAND, "arms": {}}
 
     # ---- arm A: the graph (built once, offline) ----------------------------------------------------

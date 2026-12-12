@@ -542,3 +542,35 @@ def test_ab_scoring_counts_what_hurts(onto):
     assert o["invented_or_misplaced_ids"] == 2                  # restaurant 99, and dish 2 listed under restaurant 8
     assert o["closed_restaurants_returned"] == 1                # restaurant 7 is closed at that time
     assert o["requests_with_a_dish_the_diner_can_eat_share"] == 1.0
+
+
+def test_world_is_named_and_read_the_same_from_files(world):
+    from dining_kg import store
+    w = store.World(world[1])
+    assert w.schema is None and w.name == world[1].name
+    assert w.table("restaurant") == world[0]["restaurant"]
+    assert w.column("menu_line", "line") == [l["line"] for l in world[0]["menu_line"]]
+    db = store.World("pg:real_world_v2")
+    assert db.schema == "real_world_v2" and db.name == "real_world_v2" and str(db) == "pg:real_world_v2"
+    with pytest.raises(ValueError):
+        store.World('pg:x"; drop schema y')
+
+
+def test_database_gives_the_same_rows_in_the_same_order(world):
+    """Needs DINING_PG_DSN; loads the small test world into its own schema and removes it."""
+    import os
+    from dining_kg import store
+    store._env()
+    if not os.environ.get(store.DSN_ENV):
+        pytest.skip("no database configured")
+    schema = f"test_{os.getpid()}"
+    try:
+        counts = store.load(world[1], schema)
+        db, files = store.World(f"pg:{schema}"), store.World(world[1])
+        assert set(counts) == set(store.TABLES)
+        for name in store.TABLES:
+            assert db.table(name) == files.table(name), name
+        assert db.column("truth_dish", "price") == files.column("truth_dish", "price")
+    finally:
+        with store._connect() as con:
+            con.execute(f'DROP SCHEMA IF EXISTS "{schema}" CASCADE')

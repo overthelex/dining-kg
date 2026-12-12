@@ -4,17 +4,16 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-import pyarrow.parquet as pq
-
 from . import ontology as O
+from . import store
 from .ingest import Ingestor
 from .parsers.query import QueryParser
 from .recommend import Index, Request, applied_filters, request_from_intent
 
 
-def demo(world: Path, metro: str, text: str = "") -> None:
+def demo(world, metro: str, text: str = "") -> None:
     onto = O.load()
-    t = lambda n: pq.read_table(world / f"{n}.parquet").to_pylist()
+    t = lambda n: store.table(world, n)
     rest = [r for r in t("restaurant") if r["metro"] == metro]
     rids = {r["id"] for r in rest}
     lines = [(l["dish_id"], l["restaurant_id"], l["line"]) for l in t("menu_line") if l["restaurant_id"] in rids]

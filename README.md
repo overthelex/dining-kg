@@ -136,6 +136,7 @@ src/dining_kg/
   llm.py           the two model functions, stored answers, routed batching, output validation
   ingest.py        hash → parser → model → fail closed; learning loop
   recommend.py     H3 index, profile from visits, ranking, rank-then-check availability
+  store.py         where a world is read from: a folder of Parquet files or a PostgreSQL schema
   availability.py  simulated live reservation service
   synth/           synthetic world with ground truth (seeded, reproducible)
   bench.py         measurements → results/*.json
@@ -149,7 +150,7 @@ results/           raw benchmark output
 
 ```bash
 python -m venv .venv && . .venv/bin/activate && pip install -e '.[dev]'
-pytest                                    # 37 tests, no network
+pytest                                    # 39 tests, no network (one needs a database and is skipped without it)
 dining-kg generate                        # 50,000 restaurants, 1.44 M dishes → data/world (≈ 75 MB, not committed)
 dining-kg bench-parser                    # no model
 dining-kg bench-delta                     # no model
@@ -195,6 +196,26 @@ docker exec dining-kg dining-kg generate --out data/real_world --restaurants 200
 
 All model calls are stored in `.cache/llm.sqlite`; rerunning a benchmark
 replays stored answers and costs nothing.
+
+### Reading the world from PostgreSQL
+
+A world is either a folder of Parquet files or a schema in a PostgreSQL
+database; every command that takes `--world` accepts both.
+
+```bash
+pip install -e '.[pg]'
+echo 'DINING_PG_DSN=postgresql://<user>:<password>@<host>:<port>/<database>' >> .env
+dining-kg db-load --world data/world      # copies the folder into schema "world" (replaces it)
+dining-kg demo --world pg:world --metro Charleston
+dining-kg bench-parser --world data/world # a folder still works
+```
+
+With `DINING_PG_DSN` set and no `--world`, commands read schema
+`real_world_v2`; without it they read `data/world` as before. `db-load` keeps
+the row order of every file, and every read is ordered the same way, so a run
+on the database repeats a run on the files: for the 106,279-restaurant world
+all ten tables compare equal column by column, and `demo` prints the same
+output from both.
 
 ## License
 

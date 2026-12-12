@@ -5,6 +5,7 @@ import argparse
 import json
 from pathlib import Path
 
+from . import store
 from .llm import MODELS, REQUEST_MODELS
 
 DEFAULT_MODELS = ",".join(MODELS)
@@ -22,6 +23,9 @@ def main(argv=None) -> None:
     g.add_argument("--ingredient-lists", type=float, default=0.0,
                    help="share of restaurants that print a full ingredient list for every dish")
     g.add_argument("--places", default="", help="parquet of real places (scripts/fetch_overture_places.py)")
+    d = sub.add_parser("db-load", help="copy a folder of Parquet files into a PostgreSQL schema")
+    d.add_argument("--world", required=True, help="folder written by generate")
+    d.add_argument("--schema", default=None, help="schema name; default: the folder name")
     for name, hlp in (("bench-parser", "deterministic parser on the whole world"),
                       ("bench-delta", "incremental ingest of day-2 menu changes"),
                       ("bench-merchant", "card-statement lines -> restaurants"),
@@ -40,7 +44,9 @@ def main(argv=None) -> None:
                       ("report", "write docs/benchmark-results.md from results/*.json"),
                       ("demo", "one recommendation, end to end")):
         p = sub.add_parser(name, help=hlp)
-        p.add_argument("--world", default="data/world")
+        p.add_argument("--world", default=None,
+                       help="pg:<schema> or a folder of Parquet files; default: the database when "
+                            "DINING_PG_DSN is set, else data/world")
         p.add_argument("--models", default=DEFAULT_MODELS)
         p.add_argument("--n", type=int, default=400)
         p.add_argument("--metro", default="Charleston")
@@ -55,10 +61,13 @@ def main(argv=None) -> None:
         from .synth.generate import generate
         print(json.dumps(generate(a.out, a.restaurants, a.users, a.requests, a.seed, a.places or None, a.ingredient_lists), indent=2))
         return
+    if a.cmd == "db-load":
+        print(json.dumps(store.load(a.world, a.schema), indent=2))
+        return
     from . import bench
     if a.cmd != "bench-menu" and a.models == DEFAULT_MODELS:
         a.models = ",".join(REQUEST_MODELS)          # menu-only models are skipped elsewhere
-    world, models = Path(a.world), [m for m in a.models.split(",") if m]
+    world, models = store.World(a.world or store.default_world()), [m for m in a.models.split(",") if m]
     if a.cmd == "bench-parser":
         print(json.dumps(bench.bench_parser(world), indent=2))
     elif a.cmd == "bench-delta":

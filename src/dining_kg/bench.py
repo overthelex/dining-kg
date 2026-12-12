@@ -20,9 +20,8 @@ from pathlib import Path
 
 import numpy as np
 
-import pyarrow.parquet as pq
-
 from . import ontology as O
+from . import store
 from .ingest import visible_to, DishFact, Ingestor
 from .llm import (LLM, MODELS, cost_usd, menu_resolver, menu_system_prompt, menu_user_prompt, query_system_prompt, hours_resolver,
                   read_menu_answer, read_query_answer)
@@ -57,8 +56,8 @@ def _wilson(k: int, n: int) -> list[float]:
     return [round(max(0.0, (mid - half) / (1 + z * z / n)), 4), round(min(1.0, (mid + half) / (1 + z * z / n)), 4)]
 
 
-def _table(world: Path, name: str) -> list[dict]:
-    return pq.read_table(world / f"{name}.parquet").to_pylist()
+def _table(world, name: str) -> list[dict]:
+    return store.table(world, name)
 
 
 def _bits(mask: int) -> int:
@@ -66,7 +65,7 @@ def _bits(mask: int) -> int:
 
 
 # ---------------------------------------------------------------------------
-def bench_parser(world: Path) -> dict:
+def bench_parser(world) -> dict:
     onto = O.load()
     parser = MenuParser(onto)
     lines, truth = _table(world, "menu_line"), _table(world, "truth_dish")
@@ -103,7 +102,7 @@ def bench_parser(world: Path) -> dict:
 
 
 # ---------------------------------------------------------------------------
-def _menu_sample(world: Path, n: int, seed: int = 11) -> list[dict]:
+def _menu_sample(world, n: int, seed: int = 11) -> list[dict]:
     onto = O.load()
     parser = MenuParser(onto)
     lines, truth = _table(world, "menu_line"), _table(world, "truth_dish")
@@ -195,7 +194,7 @@ def _menu_metrics(model: str, items, outs) -> dict:
     }
 
 
-def bench_menu(world: Path, models: list[str], n: int = 400, workers: int = 12, batch: int = 1) -> dict:
+def bench_menu(world, models: list[str], n: int = 400, workers: int = 12, batch: int = 1) -> dict:
     onto, llm = O.load(), LLM()
     path = Path("bench_sets/menu_eval.jsonl" if n == 400 else f"bench_sets/menu_eval_{n}.jsonl")
     if path.exists():                      # the evaluation set is fixed once built
@@ -218,7 +217,7 @@ def bench_menu(world: Path, models: list[str], n: int = 400, workers: int = 12, 
 PARAPHRASE_SYSTEM = """Rewrite the diner's message the way a real person would type it into a chat: casual, natural, possibly reordered, with small typos or slang allowed. Keep EVERY constraint exactly (cuisine, allergies and who has them, diet, budget number, distance number and unit, wanted food, ordering preference). Do not add or drop constraints. Return JSON: {"text": "..."}"""
 
 
-def build_query_set(world: Path, n_template: int = 400, n_paraphrase: int = 150) -> list[dict]:
+def build_query_set(world, n_template: int = 400, n_paraphrase: int = 150) -> list[dict]:
     path = Path("bench_sets/query_eval.jsonl")
     if path.exists():
         return [json.loads(x) for x in path.read_text().splitlines()]
@@ -285,7 +284,7 @@ def _query_metrics(items, preds, lat=(), pin=0, pout=0, model=None) -> dict:
     return out
 
 
-def bench_query(world: Path, models: list[str], workers: int = 12) -> dict:
+def bench_query(world, models: list[str], workers: int = 12) -> dict:
     onto, llm = O.load(), LLM()
     items = build_query_set(world)
     qp = QueryParser(onto)
@@ -319,7 +318,7 @@ def bench_query(world: Path, models: list[str], workers: int = 12) -> dict:
 
 
 # ---------------------------------------------------------------------------
-def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_metro: str = "Honolulu",
+def bench_e2e(world, models: list[str], metro: str = "Charleston", learn_metro: str = "Honolulu",
               workers: int = 16) -> dict:
     rest_all = _table(world, "restaurant")
     rest = [r for r in rest_all if r["metro"] == metro]
@@ -600,12 +599,13 @@ def bench_e2e(world: Path, models: list[str], metro: str = "Charleston", learn_m
                 "prose_stated_closed_but_open": sum(not bit(index.hours, r["id"]) and not bit(index.hours_maybe, r["id"])
                                                     and is_open(r["id"]) for r in prose)}
             print("hours", label, name, res["hours"]["timed_walk_in_2km"][label][name], flush=True)
+    world = store.World.of(world)
     res["world"] = world.name
     return _save("e2e" if world.name == "real_world" else f"e2e_{world.name}", res)
 
 
 # ---------------------------------------------------------------------------
-def bench_hours(world: Path) -> dict:
+def bench_hours(world) -> dict:
     rest = _table(world, "restaurant")
     truth = {r["restaurant_id"]: r["week"] for r in _table(world, "truth_hours")}
     parsed = wrong = 0
@@ -716,7 +716,7 @@ def bench_hours_model(models: list[str], workers: int = 12) -> dict:
 
 
 # ---------------------------------------------------------------------------
-def bench_merchant(world: Path, n_users: int = 3500) -> dict:
+def bench_merchant(world, n_users: int = 3500) -> dict:
     """Statement lines of a sample of diners (all lines of each, so that their known visits can be used)."""
     rest = _table(world, "restaurant")
     by_id = {r["id"]: r for r in rest}
@@ -731,8 +731,8 @@ def bench_merchant(world: Path, n_users: int = 3500) -> dict:
         if r["user_id"] in users:
             booked.setdefault((r["user_id"], r["day"], r["hour"]), set()).add(r["restaurant_id"])
     cheapest: dict = {}
-    lines = pq.read_table(world / "menu_line.parquet", columns=["restaurant_id"]).column(0).to_pylist()
-    prices = pq.read_table(world / "truth_dish.parquet", columns=["price"]).column(0).to_pylist()
+    lines = store.column(world, "menu_line", "restaurant_id")
+    prices = store.column(world, "truth_dish", "price")
     for rid, p in zip(lines, prices):                 # the printed price of every dish
         if p is not None and (rid not in cheapest or p < cheapest[rid]):
             cheapest[rid] = p
@@ -819,7 +819,7 @@ def bench_merchant(world: Path, n_users: int = 3500) -> dict:
 
 
 # ---------------------------------------------------------------------------
-def bench_delta(world: Path) -> dict:
+def bench_delta(world) -> dict:
     onto = O.load()
     ing = Ingestor(onto)
     lines = _table(world, "menu_line")

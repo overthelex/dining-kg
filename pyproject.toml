@@ -8,6 +8,7 @@ dependencies = ["h3>=4", "numpy", "pyarrow", "certifi"]
 
 [project.optional-dependencies]
 dev = ["pytest"]
+pg = ["psycopg[binary]>=3.1"]
 
 [project.scripts]
 dining-kg = "dining_kg.cli:main"
