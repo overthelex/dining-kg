@@ -574,3 +574,40 @@ def test_database_gives_the_same_rows_in_the_same_order(world):
     finally:
         with store._connect() as con:
             con.execute(f'DROP SCHEMA IF EXISTS "{schema}" CASCADE')
+
+
+def test_graph_in_the_database_answers_like_the_index_in_memory(world, onto):
+    """Needs DINING_PG_DSN. The same facts, filtered and ranked by SQL and by recommend.Index."""
+    import os
+    from dining_kg import kg, store
+    from dining_kg.ingest import Ingestor
+    from dining_kg.recommend import Index, Profile, Request
+    store._env()
+    if not os.environ.get(store.DSN_ENV):
+        pytest.skip("no database configured")
+    w, schema = world[0], f"test_kg_{os.getpid()}"
+    ing = Ingestor(onto, default_regime="US")
+    parsed = [ing.parse(l["line"]) for l in w["menu_line"]]
+    ing.answers.update(kg._stored_answers(onto, "gpt-oss-120b")([p for p in parsed if p.status == "escalate"]))
+    facts = [ing.fact(l["dish_id"], l["restaurant_id"], p) for l, p in zip(w["menu_line"], parsed)]
+    index = Index(onto, w["restaurant"], facts)
+    try:
+        meta = kg.build(world[1], schema)
+        assert meta["dishes"] == len(facts) and meta["restaurants"] == len(w["restaurant"])
+        with store._connect() as con:
+            n_edges = con.execute(f'select count(*) from "{schema}".ingredient_edge').fetchone()[0]
+            assert n_edges == sum(len(i.parents) + len(i.components) for i in onto.ingredients.values())
+            asked = shown = 0
+            for u in w["user"][:120]:
+                allergy = O.allergens_to_mask(u["allergens"])
+                for strict in (True, False):
+                    want = index.recommend(Profile(u["block_mask"], allergy),
+                                           Request(u["lat"], u["lon"], 6.0, strict=strict, ask_fallback=False))
+                    got = kg.search(con, u["lat"], u["lon"], 6.0, u["block_mask"], allergy, strict=strict, schema=schema)
+                    keys = ("restaurant_id", "score", "distance_km", "safe_dishes", "dishes")
+                    assert [[r[k] for k in keys] for r in got] == [[r[k] for k in keys] for r in want]
+                    asked += 1; shown += len(got)
+            assert asked == 240 and shown > 0
+    finally:
+        with store._connect() as con:
+            con.execute(f'DROP SCHEMA IF EXISTS "{schema}" CASCADE')

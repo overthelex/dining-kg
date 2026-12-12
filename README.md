@@ -75,6 +75,7 @@ dish that contains their allergen.
 
 - [docs/ab-test.md](docs/ab-test.md) — the A/B test: graph against a model reading the database
 - [docs/charts.md](docs/charts.md) — all results as charts
+- [docs/kg-database.md](docs/kg-database.md) — the graph as PostgreSQL tables: schema, indexes, search timings
 - [docs/results.md](docs/results.md) — every measurement, with method, caveats and which model is enough for what
 - [docs/architecture.md](docs/architecture.md) — the design
 - [docs/synthetic-data.md](docs/synthetic-data.md) — how the test world is built
@@ -137,6 +138,7 @@ src/dining_kg/
   ingest.py        hash → parser → model → fail closed; learning loop
   recommend.py     H3 index, profile from visits, ranking, rank-then-check availability
   store.py         where a world is read from: a folder of Parquet files or a PostgreSQL schema
+  kg.py            the graph as PostgreSQL tables (ontology, dish facts, H3 cells) and one-statement search
   availability.py  simulated live reservation service
   synth/           synthetic world with ground truth (seeded, reproducible)
   bench.py         measurements → results/*.json
@@ -150,7 +152,7 @@ results/           raw benchmark output
 
 ```bash
 python -m venv .venv && . .venv/bin/activate && pip install -e '.[dev]'
-pytest                                    # 39 tests, no network (one needs a database and is skipped without it)
+pytest                                    # 40 tests, no network (two need a database and are skipped without it)
 dining-kg generate                        # 50,000 restaurants, 1.44 M dishes → data/world (≈ 75 MB, not committed)
 dining-kg bench-parser                    # no model
 dining-kg bench-delta                     # no model
@@ -216,6 +218,19 @@ the row order of every file, and every read is ordered the same way, so a run
 on the database repeats a run on the files: for the 106,279-restaurant world
 all ten tables compare equal column by column, and `demo` prints the same
 output from both.
+
+### The graph in PostgreSQL
+
+```bash
+dining-kg kg-build                        # ontology, dish facts and H3 cells → schema "kg" (no model calls)
+dining-kg kg-search --lat 32.78 --lon -79.93 --allergens peanut
+python scripts/kg_check.py Charleston     # SQL search against the index in memory, timings, plan
+```
+
+On the 106,279-restaurant world the build takes 5 minutes; a search takes
+2.6 ms (median) and returns exactly what the index in memory returns on all
+288 checked requests. Tables, indexes and what is not ported yet:
+[docs/kg-database.md](docs/kg-database.md).
 
 ## License
 

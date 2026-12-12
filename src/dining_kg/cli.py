@@ -26,6 +26,16 @@ def main(argv=None) -> None:
     d = sub.add_parser("db-load", help="copy a folder of Parquet files into a PostgreSQL schema")
     d.add_argument("--world", required=True, help="folder written by generate")
     d.add_argument("--schema", default=None, help="schema name; default: the folder name")
+    kb = sub.add_parser("kg-build", help="build the knowledge graph tables in PostgreSQL from a world (no model calls)")
+    kb.add_argument("--world", default=None)
+    kb.add_argument("--schema", default="kg")
+    ks = sub.add_parser("kg-search", help="one search over the graph tables")
+    ks.add_argument("--lat", type=float, required=True)
+    ks.add_argument("--lon", type=float, required=True)
+    ks.add_argument("--radius", type=float, default=5.0)
+    ks.add_argument("--allergens", default="", help="comma-separated, e.g. peanut,milk")
+    ks.add_argument("--diet", default="")
+    ks.add_argument("--schema", default="kg")
     for name, hlp in (("bench-parser", "deterministic parser on the whole world"),
                       ("bench-delta", "incremental ingest of day-2 menu changes"),
                       ("bench-merchant", "card-statement lines -> restaurants"),
@@ -63,6 +73,20 @@ def main(argv=None) -> None:
         return
     if a.cmd == "db-load":
         print(json.dumps(store.load(a.world, a.schema), indent=2))
+        return
+    if a.cmd == "kg-build":
+        from . import kg
+        print(json.dumps(kg.build(store.World(a.world or store.default_world()), a.schema), indent=2))
+        return
+    if a.cmd == "kg-search":
+        import time
+        from . import kg, ontology as O
+        allergy = O.allergens_to_mask([x for x in a.allergens.split(",") if x])
+        with store._connect() as con:
+            t0 = time.perf_counter()
+            out = kg.search(con, a.lat, a.lon, a.radius, allergy | O.DIETS.get(a.diet, 0), allergy, schema=a.schema)
+            ms = (time.perf_counter() - t0) * 1000
+        print(json.dumps({"milliseconds": round(ms, 1), "restaurants": out}, indent=2))
         return
     from . import bench
     if a.cmd != "bench-menu" and a.models == DEFAULT_MODELS:
