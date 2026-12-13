@@ -36,7 +36,7 @@ is deployed. Our notes on the paper: [docs/coral.md](docs/coral.md).
 | The loop is cheap | $0.013 per call, $6.20 for 480 calls over all runs | **holds** |
 | A frozen configuration falls behind a changing world | it loses 0.023 of the objective per cycle against a reference that knows what changed | **holds** |
 | An agent loop recovers that loss | it scores below the frozen configuration (0.7631 against 0.7690) | **does not hold** |
-| The agent is what produces the gain | a rule without a model does the same or better in every experiment | **does not hold** |
+| The agent is what produces the gain | a rule without a model does the same or better in all four experiments on a changing world | **does not hold** |
 | Per-segment allocation helps low-signal users | the headroom exists (55.1 % → 64.7 %) and no online loop captures it | **upper bound only** |
 | Serving treatment per segment saves cost with the result unchanged | every cheaper assignment scores lower | **does not hold** |
 

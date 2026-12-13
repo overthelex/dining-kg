@@ -219,4 +219,4 @@
 <circle cx="207.9" cy="147.1" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>best fixed assignment within the budget: $0.258, 0.7663</title></circle>
 <circle cx="195.1" cy="162.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>agent loop: $0.235, 0.7581</title></circle>
 <circle cx="201.4" cy="157.1" r="6" fill="#00b386" stroke="#ffffff" stroke-width="2"><title>random steps: $0.246, 0.7610</title></circle>
-<text x="16" y="446" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">Charleston, mean of 3 worlds, 192 assignments: background crawl (20 %, 50 %, 100 %) x a treatment for each of three segments. A menu fetch is priced at $0.001 (assumption).</text></svg>
+<text x="16" y="446" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">Charleston, mean of 3 worlds, 192 assignments: crawl size x a treatment per segment. A menu fetch is priced at $0.001 (assumption).</text></svg>

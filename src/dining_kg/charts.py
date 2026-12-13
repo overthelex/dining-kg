@@ -548,6 +548,6 @@ def build_levers(results: Path = Path("results"), out: Path = Path("docs/img")) 
     for name, sx, sy, color in marks:
         o.append(f'<circle cx="{X(sx):.1f}" cy="{Y(sy):.1f}" r="6" fill="{color}" stroke="{SURFACE}" stroke-width="2">'
                  f'<title>{escape(name)}: ${sx:.3f}, {sy:.4f}</title></circle>')
-    _note(o, h, f"{r['metro']}, mean of {len(runs)} worlds, {len(fr)} assignments: background crawl (20 %, 50 %, 100 %) x a treatment for each of "
-          f"three segments. A menu fetch is priced at ${runs[0]['serve']['prices']['menu_fetch_usd']} (assumption).", out / "levers_frontier.svg")
+    _note(o, h, f"{r['metro']}, mean of {len(runs)} worlds, {len(fr)} assignments: crawl size x a treatment per segment. "
+          f"A menu fetch is priced at ${runs[0]['serve']['prices']['menu_fetch_usd']} (assumption).", out / "levers_frontier.svg")
     return [out / "levers_low_signal.svg", out / "levers_frontier.svg"]
