@@ -548,6 +548,28 @@ def build_levers(results: Path = Path("results"), out: Path = Path("docs/img")) 
     for name, sx, sy, color in marks:
         o.append(f'<circle cx="{X(sx):.1f}" cy="{Y(sy):.1f}" r="6" fill="{color}" stroke="{SURFACE}" stroke-width="2">'
                  f'<title>{escape(name)}: ${sx:.3f}, {sy:.4f}</title></circle>')
+    # inset: the neighbourhood of the budget, where the four marks sit within thousandths of each other
+    mx, my = [m[1] for m in marks], [m[2] for m in marks]
+    x0, x1 = min(mx) - 0.012, max(mx) + 0.012
+    y0, y1 = math.floor((min(my) - 0.002) / 0.005) * 0.005, math.ceil((max(my) + 0.002) / 0.005) * 0.005
+    bx, by, bw, bh = left + pw * 0.44, top + ph * 0.44, pw * 0.54, ph * 0.50
+    IX = lambda v: bx + 52 + (bw - 300) * (v - x0) / (x1 - x0)
+    IY = lambda v: by + 32 + (bh - 46) * (1 - (v - y0) / (y1 - y0))
+    o.append(f'<rect x="{X(x0):.1f}" y="{Y(y1):.1f}" width="{X(x1) - X(x0):.1f}" height="{Y(y0) - Y(y1):.1f}" fill="none" stroke="{MUTED}"/>'
+             f'<line x1="{X(x1):.1f}" y1="{Y(y0):.1f}" x2="{bx:.1f}" y2="{by:.1f}" stroke="{MUTED}" stroke-dasharray="2 3"/>'
+             f'<rect x="{bx:.1f}" y="{by:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="4" fill="{SURFACE}" stroke="{MUTED}"/>'
+             f'<text x="{bx + 8:.1f}" y="{by + 14:.1f}" {FONT} font-size="10" fill="{MUTED}">enlarged: around the budget</text>')
+    for i in range(int(round((y1 - y0) / 0.005)) + 1):
+        v = y0 + 0.005 * i
+        o.append(f'<line x1="{bx + 40:.1f}" y1="{IY(v):.1f}" x2="{bx + bw - 8:.1f}" y2="{IY(v):.1f}" stroke="{GRID}"/>'
+                 f'<text x="{bx + 36:.1f}" y="{IY(v) + 3:.1f}" text-anchor="end" {FONT} font-size="10" fill="{MUTED}">{v:.3f}</text>')
+    for sx, sy, f in fr:
+        if x0 <= sx <= x1 and y0 <= sy <= y1:
+            o.append(f'<circle cx="{IX(sx):.1f}" cy="{IY(sy):.1f}" r="3" fill="#c4c4c4"/>')
+    for name, sx, sy, color in marks:
+        o.append(f'<circle cx="{IX(sx):.1f}" cy="{IY(sy):.1f}" r="6" fill="{color}" stroke="{SURFACE}" stroke-width="2"/>'
+                 f'<text x="{IX(sx) + 10:.1f}" y="{IY(sy) + 4:.1f}" {FONT} font-size="11" fill="{TEXT}">'
+                 f'{escape(name.replace("best fixed assignment within the budget", "best fixed in budget"))}: {sy:.4f}, ${sx:.3f}</text>')
     _note(o, h, f"{r['metro']}, mean of {len(runs)} worlds, {len(fr)} assignments: crawl size x a treatment per segment. "
           f"A menu fetch is priced at ${runs[0]['serve']['prices']['menu_fetch_usd']} (assumption).", out / "levers_frontier.svg")
     return [out / "levers_low_signal.svg", out / "levers_frontier.svg"]

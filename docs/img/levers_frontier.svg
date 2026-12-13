@@ -219,4 +219,17 @@
 <circle cx="207.9" cy="147.1" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"><title>best fixed assignment within the budget: $0.258, 0.7663</title></circle>
 <circle cx="195.1" cy="162.5" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"><title>agent loop: $0.235, 0.7581</title></circle>
 <circle cx="201.4" cy="157.1" r="6" fill="#00b386" stroke="#ffffff" stroke-width="2"><title>random steps: $0.246, 0.7610</title></circle>
+<rect x="188.4" y="130.9" width="27.2" height="37.5" fill="none" stroke="#666666"/><line x1="215.6" y1="168.4" x2="401.0" y2="216.0" stroke="#666666" stroke-dasharray="2 3"/><rect x="401.0" y="216.0" width="413.6" height="150.0" rx="4" fill="#ffffff" stroke="#666666"/><text x="409.0" y="230.0" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#666666">enlarged: around the budget</text>
+<line x1="441.0" y1="352.0" x2="806.7" y2="352.0" stroke="#e6e6e6"/><text x="437.0" y="355.0" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#666666">0.755</text>
+<line x1="441.0" y1="326.0" x2="806.7" y2="326.0" stroke="#e6e6e6"/><text x="437.0" y="329.0" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#666666">0.760</text>
+<line x1="441.0" y1="300.0" x2="806.7" y2="300.0" stroke="#e6e6e6"/><text x="437.0" y="303.0" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#666666">0.765</text>
+<line x1="441.0" y1="274.0" x2="806.7" y2="274.0" stroke="#e6e6e6"/><text x="437.0" y="277.0" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#666666">0.770</text>
+<line x1="441.0" y1="248.0" x2="806.7" y2="248.0" stroke="#e6e6e6"/><text x="437.0" y="251.0" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#666666">0.775</text>
+<circle cx="519.0" cy="299.3" r="3" fill="#c4c4c4"/>
+<circle cx="519.0" cy="301.2" r="3" fill="#c4c4c4"/>
+<circle cx="538.7" cy="279.2" r="3" fill="#c4c4c4"/>
+<circle cx="538.7" cy="279.2" r="6" fill="#666666" stroke="#ffffff" stroke-width="2"/><text x="548.7" y="283.2" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">today: 0.7690, $0.259</text>
+<circle cx="534.6" cy="293.1" r="6" fill="#f47230" stroke="#ffffff" stroke-width="2"/><text x="544.6" y="297.1" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">best fixed in budget: 0.7663, $0.258</text>
+<circle cx="481.0" cy="335.7" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/><text x="491.0" y="339.7" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">agent loop: 0.7581, $0.235</text>
+<circle cx="507.4" cy="320.8" r="6" fill="#00b386" stroke="#ffffff" stroke-width="2"/><text x="517.4" y="324.8" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#191919">random steps: 0.7610, $0.246</text>
 <text x="16" y="446" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#666666">Charleston, mean of 3 worlds, 192 assignments: crawl size x a treatment per segment. A menu fetch is priced at $0.001 (assumption).</text></svg>
