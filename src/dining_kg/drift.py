@@ -280,10 +280,12 @@ class Timeline:
         # ---- requests in free text: a pool, read by the system as it reads any request ------------------
         qrng, parser = random.Random(seed * 7919 + 13), QueryParser(self.onto)
         self.pool_text, self.pool_true, self.pool_sys, by_model = [PLAIN], [{}], [{}], 0
+        self.pool_rules, self.pool_escalated = [{}], [False]            # what the rules alone read; whether they gave up
         for _ in range(p["text_request_pool"]):
             text, intent, _ = make_query(qrng)
             got = parser.parse(text)
             sys = got.intent
+            self.pool_rules.append(got.intent); self.pool_escalated.append(got.status == "escalate")
             if got.status == "escalate" and read_request:
                 sys = read_request(text)          # None: nobody could read it; such a request is not answered
                 by_model += sys is not None
@@ -332,6 +334,7 @@ class Timeline:
         self._season = (s0, slen, up, down)
         self.active: list[Diner] = []
         self.t = -1
+        self.popc = np.zeros(n)                              # visits of all diners, recent cycles weighing more
         self.pop = np.zeros(ns)
         for d in self.diners:
             np.add.at(self.pop, np.unique(self.src_of[d.cand]), 1)
@@ -377,6 +380,7 @@ class Timeline:
         d.visits[r] = d.visits.get(r, 0) + 1
         d.tiers.append(int(self.tier[r]))
         d.cw[self.cuisine[r]] += 1
+        self.popc[r] += 1
         for m in self.models:
             self.tv[m][d.id] += self.R[m][r]
 
@@ -387,6 +391,7 @@ class Timeline:
         self._alive = (self.v_born <= t) & (t < self.v_died)
         self._alive_rest = (self.open_from <= t) & (t < self.closed_at)
         self._safe_memo: dict = {}
+        self.popc *= 0.8
         self.model = self.models[-1] if t >= self.schedule["embedding_model_replaced"] else self.models[0]
         shifted = 0
         for d in self.active:
@@ -419,26 +424,36 @@ class Timeline:
 
     def _request(self, d: Diner, pi: int, future: set) -> Req:
         q, t = Req(), self.t
-        q.d, q.pi, q.low_signal = d, pi, d.n < LOW_SIGNAL
-
-        def read(it):
-            allergy = d.allergy | O.allergens_to_mask(it.get("exclude_allergens", ()))
-            block = d.block | allergy
-            for x in it.get("diets", ()):
-                block |= O.DIETS.get(x, 0)
-            keep = d.km <= float(it.get("radius_km") or RADIUS_KM)
-            if it.get("cuisines"):
-                keep &= np.isin(self.cuisine, [O.CUISINES.index(c) for c in it["cuisines"]])
-            if it.get("exclude_cuisines"):
-                keep &= ~np.isin(self.cuisine, [O.CUISINES.index(c) for c in it["exclude_cuisines"]])
-            return allergy, block, it.get("max_price"), keep
-
-        q.allergy, block, q.cap, keep = read(self.pool_true[pi])                 # the truth
+        q.d, q.pi, q.low_signal, q.n = d, pi, d.n < LOW_SIGNAL, d.n
+        q.allergy, block, q.cap, keep = self._read(d, self.pool_true[pi])       # the truth
         q.diet_only = block & ~q.allergy
         q.T = set(np.nonzero(keep & self._alive_rest & (self._safe(block, q.cap) >= MIN_SAFE_DISHES))[0].tolist())
         q.later = future & q.T
         q.unread = self.pool_sys[pi] is None
-        q.s_allergy, q.s_block, q.s_cap, keep = read(self.pool_sys[pi] or {})    # what the system understood
+        return self._system(q, self.pool_sys[pi] or {})
+
+    def _read(self, d: Diner, it: dict) -> tuple:
+        allergy = d.allergy | O.allergens_to_mask(it.get("exclude_allergens", ()))
+        block = d.block | allergy
+        for x in it.get("diets", ()):
+            block |= O.DIETS.get(x, 0)
+        keep = d.km <= float(it.get("radius_km") or RADIUS_KM)
+        if it.get("cuisines"):
+            keep &= np.isin(self.cuisine, [O.CUISINES.index(c) for c in it["cuisines"]])
+        if it.get("exclude_cuisines"):
+            keep &= ~np.isin(self.cuisine, [O.CUISINES.index(c) for c in it["exclude_cuisines"]])
+        return allergy, block, it.get("max_price"), keep
+
+    def reread(self, q: Req, intent: dict) -> Req:
+        """The same request as the system would hold it after reading the text differently (e.g. by rules alone)."""
+        v = Req()
+        v.__dict__.update(q.__dict__)
+        return self._system(v, intent)
+
+    def _system(self, q: Req, intent: dict) -> Req:
+        """Everything that follows from what the system understood of the request."""
+        d, pi = q.d, q.pi
+        q.s_allergy, q.s_block, q.s_cap, keep = self._read(d, intent)
         if q.unread:
             keep = np.zeros(self.n, bool)
         nr = q.nr = np.nonzero(keep)[0]
@@ -453,6 +468,9 @@ class Timeline:
         tier = max(sorted(set(d.tiers)), key=d.tiers.count) if d.tiers else 0
         cw = d.cw / d.n if d.n else d.cw
         vis = np.array([d.visits.get(int(r), 0) for r in nr])
+        q.hist = 0.40 * cw[self.cuisine[nr]] + 0.20 * np.tanh(vis / 2) + 0.10 * np.where((tier == 0) | (self.tier[nr] == tier), 1.0, 0.4)
+        q.rate, q.dist = self.rating[nr] / 5.0, np.exp(-d.km[nr] / 2.5)
+        q.pop = np.log1p(self.popc[nr]) / max(1e-9, float(np.log1p(self.popc.max())))
         q.base = np.round(0.40 * cw[self.cuisine[nr]] + 0.20 * np.tanh(vis / 2) + 0.15 * self.rating[nr] / 5.0
                           + 0.15 * np.exp(-d.km[nr] / 2.5) + 0.10 * np.where((tier == 0) | (self.tier[nr] == tier), 1.0, 0.4), 6)
         tv = self.tv[self.model][d.id]
@@ -554,14 +572,14 @@ class Timeline:
 
     # ---- crawling ---------------------------------------------------------------------------------------
     def crawl(self, c: np.ndarray, shares: dict | None, informed: bool = False, unlimited: bool = False,
-              rate: dict | None = None) -> dict:
+              rate: dict | None = None, budget: int | None = None) -> dict:
         """Spend the cycle's crawl budget; c is updated in place. -> what the crawler saw, per unit."""
         t = self.t
         el = np.nonzero((self.src_open <= t) & ~(self.src_closed <= c))[0]
         seg = np.where(c[el] < 0, 5, self.src_seg[el])
         changed = self.last_change[t, el] > c[el]
         age = t - np.maximum(c[el], self.src_open[el] - 1)
-        budget = len(el) if unlimited else self.budget
+        budget = len(el) if unlimited else self.budget if budget is None else budget
         if unlimited:
             take = np.arange(len(el))
         elif informed:

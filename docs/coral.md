@@ -85,3 +85,12 @@ random steps and an agent loop with this paper's structure against references th
 frozen configuration loses 2.3 points of the objective per cycle, 89 % of it to menus not yet re-read; neither the
 rules nor the agent loop recover it, because the control units decide how the crawl budget is shared, not which menus
 changed. The agent loop showed the fewest allergen dishes and scored below the frozen configuration.
+
+## Segments and cost levers, measured
+
+The paper's other two case studies, per-segment allocation and serving treatment under a cost budget, are run on
+the same changing metro in [levers.md](levers.md). Per-segment ranking shares have headroom for low-signal diners
+(55.1 % to 64.7 % of requests whose list holds the next visit, with hindsight), and neither a rule nor the agent
+loop captures it online: a segment has about 31 requests per cycle. On cost, today's configuration is on the
+frontier of all 192 assignments: every cheaper one scores lower, and every reallocation within the budget, by fixed
+assignment, random steps or the agent loop, scores lower on average.

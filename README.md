@@ -77,6 +77,7 @@ dish that contains their allergen.
 - [docs/ab-test-2.md](docs/ab-test-2.md) — A/B test 2: search on embeddings against the graph (missed restaurants, wrong dishes), with a hybrid
 - [docs/coral.md](docs/coral.md) — the CORAL paper: what it does and what was taken from it
 - [docs/drift.md](docs/drift.md) — drift: a metro that changes for 40 cycles, and how far a frozen configuration, rules and an agent loop fall behind
+- [docs/levers.md](docs/levers.md) — segments and cost levers: ranking shares per segment of diners, and a serving treatment per segment under a cost budget
 - [docs/charts.md](docs/charts.md) — all results as charts
 - [docs/kg-database.md](docs/kg-database.md) — the graph as PostgreSQL tables: schema, indexes, search timings
 - [docs/results.md](docs/results.md) — every measurement, with method, caveats and which model is enough for what
@@ -155,7 +156,7 @@ results/           raw benchmark output
 
 ```bash
 python -m venv .venv && . .venv/bin/activate && pip install -e '.[dev]'
-pytest                                    # 45 tests, no network (two need a database and are skipped without it)
+pytest                                    # 47 tests, no network (two need a database and are skipped without it)
 dining-kg generate                        # 50,000 restaurants, 1.44 M dishes → data/world (≈ 75 MB, not committed)
 dining-kg bench-parser                    # no model
 dining-kg bench-delta                     # no model
@@ -187,6 +188,7 @@ dining-kg report                          # → docs/benchmark-tables.md
 dining-kg ab-metro  --metro Charleston --models gpt-oss-120b,gpt-5.4    # A/B: graph vs a model reading rows
 dining-kg ab-chains --models gpt-oss-120b,gpt-5.4                       # the same on real chains
 dining-kg drift                           # a metro that changes for 40 cycles → results/drift.json (docs/drift.md)
+dining-kg levers                          # segments and cost levers on the same metro → results/levers.json (docs/levers.md)
 dining-kg charts                          # → docs/img/*.svg (docs/charts.md, docs/ab-test.md)
 ```
 

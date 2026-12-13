@@ -485,3 +485,69 @@ def build_drift(results: Path = Path("results"), out: Path = Path("docs/img")) -
                xs, series, "cycle", lambda v: f"{v:.2f}")
     made += [out / "drift_objective.svg", out / "drift_off_menu.svg", out / "drift_shortfall.svg"]
     return made
+
+
+def build_levers(results: Path = Path("results"), out: Path = Path("docs/img")) -> list[Path]:
+    """Segments (who gains from shares of their own) and the cost frontier of serving treatments."""
+    r = json.loads((results / "levers.json").read_text())
+    runs = r["runs"]
+    rows = []
+    for name in runs[0]["rank"]:
+        hit = sum(round(x["rank"][name]["segments"]["low_signal"]["later_visit_in_list"]
+                        * x["rank"][name]["segments"]["low_signal"]["requests_with_a_later_visit"]) for x in runs)
+        n = sum(x["rank"][name]["segments"]["low_signal"]["requests_with_a_later_visit"] for x in runs)
+        rows.append((name, hit / n, "A", f"{100 * hit / n:.1f} %"))
+    hbar(out / "levers_low_signal.svg", "Low-signal diners: requests whose list holds the restaurant they go to next",
+         f"{r['metro']}, {len(runs)} worlds, {n} requests of diners with fewer than 5 known visits. Hindsight rows are tuned on the requests they are scored on.",
+         rows, vmax=max(v for _, v, _, _ in rows) * 1.15, legend=False)
+
+    mean = lambda vals: sum(vals) / len(vals)
+    fr = [(mean([x["serve"]["frontier"][i]["mean_spend_usd"] for x in runs]), mean([x["serve"]["frontier"][i]["mean_objective"] for x in runs]),
+           f) for i, f in enumerate(runs[0]["serve"]["frontier"])]
+    today = next(p for p in fr if p[2]["background_crawl"] == 1.0 and set(p[2]["treatments"].values()) == {2})
+    cap = [(mean([x["serve"]["within_budget"][i]["mean_spend_usd"] for x in runs]), mean([x["serve"]["within_budget"][i]["mean_objective"] for x in runs]),
+            p) for i, p in enumerate(runs[0]["serve"]["within_budget"])]
+    best = max(cap, key=lambda p: p[1])
+    pol = {n: (mean([x["serve"]["policies"][n]["mean_spend_usd"] for x in runs]), mean([x["serve"]["policies"][n]["mean_objective"] for x in runs]))
+           for n in runs[0]["serve"]["policies"]}
+    climbs = [v for n, v in pol.items() if n.startswith("random")]
+    marks = [("today", today[0], today[1], "#666666"),
+             ("best fixed assignment within the budget", best[0], best[1], "#f47230")]
+    if "agent" in pol:
+        marks.append(("agent loop", *pol["agent"], "#257de0"))
+    if climbs:
+        marks.append(("random steps", mean([c[0] for c in climbs]), mean([c[1] for c in climbs]), "#00b386"))
+    left, top, ph, pw = 64, 84, 300, W - 64 - 30
+    h = top + ph + 76
+    xmax = max(p[0] for p in fr) * 1.04
+    lo = math.floor(min(p[1] for p in fr) / 0.02) * 0.02
+    hi = math.ceil(max(p[1] for p in fr) / 0.02) * 0.02
+    o = _frame("What a cycle costs and what it buys: every fixed assignment of treatments", h)
+    x = 16
+    for name, _, _, color in [("a fixed assignment, no budget cap", 0, 0, "#c4c4c4")] + marks:
+        o.append(f'<circle cx="{x + 5}" cy="46" r="5" fill="{color}"/>'
+                 f'<text x="{x + 15}" y="50" {FONT} font-size="12" fill="{MUTED}">{escape(name)}</text>')
+        x += 32 + 6.4 * len(name)
+    X = lambda v: left + pw * v / xmax
+    Y = lambda v: top + ph * (1 - (v - lo) / (hi - lo))
+    for i in range(int(round((hi - lo) / 0.02)) + 1):
+        v = lo + 0.02 * i
+        o.append(f'<line x1="{left}" y1="{Y(v):.1f}" x2="{left + pw}" y2="{Y(v):.1f}" stroke="{GRID}"/>'
+                 f'<text x="{left - 8}" y="{Y(v) + 4:.1f}" text-anchor="end" {FONT} font-size="11" fill="{MUTED}">{v:.2f}</text>')
+    step = 0.25 if xmax > 1 else 0.1
+    for i in range(int(xmax / step) + 1):
+        o.append(f'<text x="{X(step * i):.1f}" y="{top + ph + 16}" text-anchor="middle" {FONT} font-size="11" fill="{MUTED}">${step * i:.2f}</text>')
+    o.append(f'<line x1="{X(today[0]):.1f}" y1="{top}" x2="{X(today[0]):.1f}" y2="{top + ph}" stroke="{MUTED}" stroke-dasharray="1 3"/>'
+             f'<text x="{X(today[0]) + 4:.1f}" y="{top + ph - 6}" {FONT} font-size="10" fill="{MUTED}">budget = today\'s spend</text>')
+    o.append(f'<text x="{left + pw / 2:.1f}" y="{top + ph + 36}" text-anchor="middle" {FONT} font-size="11" fill="{MUTED}">mean spend per cycle, USD</text>'
+             f'<text x="{left}" y="{top - 10}" {FONT} font-size="11" fill="{MUTED}">mean objective</text>')
+    for sx, sy, f in fr:
+        lv = "/".join(str(v) for v in f["treatments"].values())
+        o.append(f'<circle cx="{X(sx):.1f}" cy="{Y(sy):.1f}" r="3" fill="#c4c4c4"><title>background crawl {f["background_crawl"]}, '
+                 f'treatments {lv}: ${sx:.3f}, {sy:.4f}</title></circle>')
+    for name, sx, sy, color in marks:
+        o.append(f'<circle cx="{X(sx):.1f}" cy="{Y(sy):.1f}" r="6" fill="{color}" stroke="{SURFACE}" stroke-width="2">'
+                 f'<title>{escape(name)}: ${sx:.3f}, {sy:.4f}</title></circle>')
+    _note(o, h, f"{r['metro']}, mean of {len(runs)} worlds, {len(fr)} assignments: background crawl (20 %, 50 %, 100 %) x a treatment for each of "
+          f"three segments. A menu fetch is priced at ${runs[0]['serve']['prices']['menu_fetch_usd']} (assumption).", out / "levers_frontier.svg")
+    return [out / "levers_low_signal.svg", out / "levers_frontier.svg"]

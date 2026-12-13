@@ -742,3 +742,55 @@ def test_drift_loop_policies_run_and_stay_feasible(timeline):
             assert not c["of_which_backed_by_inference_only"] or c["config"]["show_inferred"]
     shown = [c["cycle"] for c in rows if c["of_which_backed_by_inference_only"]]
     assert all(c["config"]["show_inferred"] == 0 for c in rows if shown and c["cycle"] > shown[0])   # removed for good
+
+
+def test_levers_frozen_shares_rank_like_drift_and_projection_is_feasible(timeline):
+    import numpy as np
+    from dining_kg import drift, levers
+    tl = timeline()
+    reqs = tl.step(0)
+    c = np.where(tl.src_open == 0, 0, -1)
+    same = 0
+    for q in reqs:
+        cd = tl.candidates(q, c)
+        same += [i for i, _ in levers.pick(cd, levers.W0)] == [i for i, _ in tl.pick(cd, {**drift.START, "crawl": None})]
+    assert same >= 0.97 * len(reqs)                               # the same formula written as shares (ties may differ)
+    w = levers.project(levers.W0, np.array([0, 0, 0, 0, 0, 1.0]))
+    assert abs(w.sum() - 1) < 1e-3 and w.min() >= 0 and w[5] <= levers.STEP + 1e-6 and w[5] > 0.1
+
+
+def test_levers_cases_run_and_are_consistent(timeline):
+    from dining_kg import levers
+    tl = timeline()
+    prices = levers.Prices(tl, {t: 0.0004 for t in tl.pool_text}, {"a": 0.13, "b": 0.02})
+
+    def chat(model, system, user, max_tokens):
+        seen = json.loads(user)
+        ans = ({"decisions": [{"unit": "active", "value": 0}, {"unit": "allergic", "value": 3}, {"unit": "background_crawl", "value": 0.2}],
+                "assessment": "x"} if "segments" in seen else
+               {"decisions": [{"group": g, "source": "popular", "value": 0.9} for g in seen["groups"]], "assessment": "x"})
+        return {"error": None, "prompt_tokens": 10, "completion_tokens": 5, "content": json.dumps(ans)}
+    res = json.loads(json.dumps(levers.simulate(tl, prices, chat, "gpt-5.4", show=None), default=lambda o: o.item()))
+    rank, serve = res["rank"], res["serve"]
+    fr = {(f["background_crawl"], *f["treatments"].values()): f for f in serve["frontier"]}
+    assert len(fr) == 192 and serve["today"] is not None and serve["today"] == fr[1.0, 2, 2, 2]
+    assert serve["today"]["mean_objective"] == rank["frozen"]["mean_objective"]      # two code paths, one system
+    assert fr[1.0, 3, 3, 3]["dishes_no_longer_on_the_menu"] < serve["today"]["dishes_no_longer_on_the_menu"]
+    assert fr[1.0, 0, 0, 0]["mean_spend_usd"] < serve["today"]["mean_spend_usd"] < fr[1.0, 3, 3, 3]["mean_spend_usd"]
+    assert fr[0.2, 2, 2, 2]["mean_spend_usd"] < fr[0.5, 2, 2, 2]["mean_spend_usd"] < serve["today"]["mean_spend_usd"]
+    assert all(f["allergen_dishes"] <= serve["today"]["allergen_dishes"] + 2 for f in fr.values())   # no treatment trades safety
+    assert len(serve["within_budget"]) == 14
+    for p in (*serve["within_budget"], *serve["policies"].values()):
+        assert p["cycles_over_budget"] == 0
+    for p in serve["policies"].values():
+        assert all(abs(a["levels"][s] - b["levels"][s]) <= 1 for a, b in zip(p["cycles"], p["cycles"][1:]) for s in levers.SEGS)
+    agent = serve["policies"]["agent"]["cycles"]
+    assert [c["background_crawl"] for c in agent[:3]] == [1.0, 0.5, 0.2] and agent[-1]["levels"] == {"low_signal": 2, "allergic": 3, "active": 0}
+    for name, p in rank.items():
+        for c in p["cycles"]:
+            assert all(abs(sum(sh.values()) - 1) < 2e-3 for sh in c["shares"].values()), (name, c["cycle"], c["shares"])
+        assert rank["hindsight, per segment"]["mean_objective"] >= p["mean_objective"] - 0.02
+    step = [abs(a["shares"]["all"]["popular"] - b["shares"]["all"]["popular"]) for a, b in
+            zip(rank["agent, one for all"]["cycles"], rank["agent, one for all"]["cycles"][1:])]
+    assert max(step) <= levers.STEP + 1e-3 and rank["agent, one for all"]["final_shares"]["all"]["popular"] > 0.5
+    assert sum(v["requests"] for v in res["traffic"].values()) == sum(c["requests"] for c in rank["frozen"]["cycles"])
