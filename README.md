@@ -1,75 +1,164 @@
 # dining-kg
 
 Restaurant recommendation for diners with allergies and diets, built on a
-knowledge graph. Code does the work; language models are used only to read
-what code cannot, once, offline.
+knowledge graph, and used here as a test bed: **do the main claims of the
+CORAL paper hold on our data?**
 
-## The task
+Paper: *CORAL: An LLM-Native Harness for Production Recommender Systems*
+(arXiv 2609.02730). It hands the tuning knobs of a production recommender to
+an LLM agent that runs in a closed loop: every 3 days it reads what was
+measured, proposes a change, and code makes the proposal feasible before it
+is deployed. Our notes on the paper: [docs/coral.md](docs/coral.md).
 
-A card company wants to recommend restaurants to its customers: 15 million
-restaurants whose menus keep changing, 100,000 requests a day. Each answer
-has to fit where the diner is, what they like, whether the place is open and
-has a table, and above all what they must not eat. Recommending a dish with
-peanuts to a diner with a peanut allergy is the mistake that must not happen.
+## The system the claims are checked on
 
-## What we built
+- **Menus are read once, in advance.** Code parses each menu line; a model is
+  called only for lines code cannot explain, and the answer is stored.
+- **Each dish is a fact with a source** in a knowledge graph: what it
+  contains, and whether the restaurant declared it, printed the ingredients,
+  or it was only guessed from the name.
+- **A request is answered by code**: near the diner, open, nothing the diner
+  must avoid, ranked by what they liked before. An allergic diner sees only
+  dishes the restaurant vouched for; the rest is "ask the restaurant".
+- **Data**: 106,279 restaurants at real locations with 3.09 million menu
+  lines and known truth; allergen tables of 23 real chains; 2,396 real menus.
+- **For the paper's loop**: one metro (Charleston, 1,786 restaurants) that
+  changes for 40 cycles of 3 days in three worlds: menus, openings and
+  closings, diners' tastes. 51,543 requests. The objective is 0.4 × suitable
+  restaurants found + 0.3 × the list holds the diner's next visit + 0.3 ×
+  value of the dishes shown.
 
-The obvious way is to hand the menus to a language model and ask it what the
-diner can eat. We built the other way and compared the two.
+## Verdict
 
-1. **Menus are read once, in advance.** A parser reads every menu line. If it
-   can explain every word, the line is settled by code. If not, one model
-   call translates the line into known ingredients, and the answer is stored.
-2. **Each dish becomes a fact with a source.** What it contains, and how we
-   know: the restaurant declared it, the ingredients were printed, or it was
-   only guessed from the dish name.
-3. **A request is answered by code, without a model.** Near the diner, open
-   at that time, nothing the diner must avoid, ranked by what they liked
-   before.
-4. **A diner with an allergy sees only dishes the restaurant vouched for**
-   (a declaration or a printed ingredient list). Everything else becomes
-   "ask the restaurant" instead of a guess.
+| Claim of the paper | On our data | |
+|---|---|---|
+| The model proposes, code enforces the constraints | 0 cycles over budget, every step bounded, the safety rule never left to the model | **holds** |
+| The loop is cheap | $0.013 per call, $6.20 for 480 calls over all runs | **holds** |
+| A frozen configuration falls behind a changing world | it loses 0.023 of the objective per cycle against a reference that knows what changed | **holds** |
+| An agent loop recovers that loss | it scores below the frozen configuration (0.7631 against 0.7690) | **does not hold** |
+| The agent is what produces the gain | a rule without a model does the same or better in every experiment | **does not hold** |
+| Per-segment allocation helps low-signal users | the headroom exists (55.1 % → 64.7 %) and no online loop captures it | **upper bound only** |
+| Serving treatment per segment saves cost with the result unchanged | every cheaper assignment scores lower | **does not hold** |
 
-## What we measured
+The knowledge graph is the part that carries the result: it keeps dishes
+with the diner's allergen out of the answer, and no setting of the loop
+changes that.
 
-- **A synthetic world with known truth:** 106,000 restaurants at real
-  locations, 3 million menu lines, diners with allergies, diets and visit
-  histories. Since we generated it, we know what is in every dish.
-- **Real data where truth exists:** published allergen tables of 23 restaurant
-  chains (US, UK, Japan, Germany) and 2,396 real US menus.
-- **Ten models** deployed on Azure, from cheap open ones to the largest,
-  each on the same fixed sets of menu lines, requests and opening-hours texts.
-- **An A/B test:** the same requests answered with the graph and by a model
-  reading the database directly.
-
-The number we care about most: how often a diner with an allergy is shown a
-dish that contains their allergen.
-
-## What we found
+## 1. The knowledge graph
 
 ![Requests from allergic diners answered with a dish that contains their allergen](docs/img/ab_metro_allergen.svg)
 
-1. **With the graph, no allergic diner was shown a dish with their
-   allergen.** A model answering from the raw menus showed one in 42–61 % of
-   such requests on the synthetic city, and in 67–79 % on real chain menus.
-2. **A dish name is not evidence.** Against the chains' own allergen tables
-   every model misses a declared allergen on 61–71 % of dishes when only the
-   name is printed, and on 3–7 % when the ingredients are. A more expensive
-   model, a reasoning model or two models together do not change this.
-3. **Models are good at reading and bad at knowing.** They read printed
-   ingredients almost without error, so that is what we use them for. A
-   cheap open model (gpt-oss-120b) is enough for it.
-4. **The graph is fast and cheap to serve.** An answer takes about 3 ms with
-   no model call. A model answering directly takes 2–6 seconds and USD 2–34
-   per 1,000 requests, often returns restaurants that are closed at the
-   requested time, and changes its answer when the same data arrives in another
-   order.
-5. **Safety costs choice.** Restaurants publish little: in real menu text
-   0.1 % of dishes carry an allergen statement. So a strict answer is often
-   "ask the restaurant". If 15 % of restaurants printed ingredient lists,
-   every allergic diner in our test city would get a full list of confirmed
-   places. Collecting declarations is the way to more choice; trusting dish
-   names is not.
+![Dishes shown to allergic diners that contain their allergen: embeddings against the graph](docs/img/ab2_metro_allergen.svg)
+
+- **With the graph, no allergic diner was shown a dish with their allergen**
+  in a world that stands still: 0 of 2,869 dishes. A model reading the raw
+  menus showed one in 42–61 % of such requests (67–79 % on real chain menus);
+  search on embeddings, in 90 %; embeddings with a trained filter, in 37 %.
+- **A dish name is not evidence.** Against the chains' own tables every model
+  misses a declared allergen on 61–71 % of dishes when only the name is
+  printed, and on 3–7 % when the ingredients are.
+- **In a world that changes, the graph is as safe as it is fresh.** Over 40
+  cycles the frozen configuration showed 34 allergen dishes in 51,543
+  requests, every one from a recipe that changed after the menu was read.
+  Re-reading the menus shown to allergic diners brings it back to 0.
+- **Serving costs nothing next to a model**: 3 ms per request, no model call;
+  a model answering directly takes 2–6 s and $2–34 per 1,000 requests.
+- **Safety costs choice.** 0.1 % of real menu items carry an allergen
+  statement, so a strict answer is often "ask the restaurant".
+
+Details: [docs/ab-test.md](docs/ab-test.md), [docs/ab-test-2.md](docs/ab-test-2.md).
+
+## 2. Drift: does the loop keep up with a changing world?
+
+![Objective by cycle](docs/img/drift_objective.svg)
+
+| Policy | Objective | Cumulative shortfall | Allergen dishes |
+|---|---|---|---|
+| frozen, never revised | 0.7690 | 1.04 | 34 |
+| rule on crawl shares, no model | 0.7697 | 1.01 | 24 |
+| random steps, no model | 0.7598 | 1.41 | 83 |
+| agent loop, gpt-5.4 | 0.7631 | 1.28 | 21 |
+| reference that knows which menus changed | 0.7922 | 0.12 | |
+
+- **The drift is real**: the frozen configuration ends 1.04 below the best
+  feasible one after 40 cycles, and 89 % of that is menus not yet re-read.
+- **Neither the agent nor a rule recovers it.** The control units decide how
+  the crawl budget is shared between kinds of source; the loss comes from not
+  knowing *which* menus changed. A reference told that recovers 89 % of it.
+- The agent showed the fewest allergen dishes and scored below doing nothing.
+
+Details: [docs/drift.md](docs/drift.md).
+
+## 3. Segments: do low-signal users gain from their own allocation?
+
+![Low-signal diners](docs/img/levers_low_signal.svg)
+
+- **In hindsight, yes**: shares tuned per segment put the next visit in the
+  list for 64.7 % of low-signal diners against 55.1 % today.
+- **Online, no**: per-segment shares score the same as one set for everybody
+  (agent 0.7727 against 0.7728; rule 0.7736 against 0.7748). A low-signal
+  segment has about 31 requests per cycle, too few to choose a step on.
+- Revising the shares at all adds 0.004–0.006, and the rule without a model
+  adds the most.
+
+## 4. Cost: can a segment be served more cheaply with the result unchanged?
+
+![Cost frontier](docs/img/levers_frontier.svg)
+
+- **Today's configuration is on the frontier** of all 192 assignments
+  (0.7690 at $0.26 per cycle). The nearest saving cuts 3 % of the spend and
+  0.004 of the objective.
+- **Within the budget every reallocation loses**: the best fixed one 0.7663,
+  random steps 0.7610, the agent 0.7581. In one world of three the agent cut
+  the background crawl, saw the result fall for 38 cycles and did not restore
+  it.
+- **More money does buy more**: re-reading menus before answering costs
+  5.1 × as much and removes every stale and every allergen dish (0.7964).
+- Embeddings cost almost nothing and add nothing; the model that reads
+  requests the rules give up on is the best-priced step (+0.055 for $0.12).
+
+Details: [docs/levers.md](docs/levers.md).
+
+## 5. Is the agent needed?
+
+The paper compares its agent with a hand-tuned configuration only. Every
+experiment here also runs a policy with no model, given the same information.
+
+| Experiment | Agent, gpt-5.4 | Best policy without a model | Nothing changed |
+|---|---|---|---|
+| Hybrid ranking weights, world standing still, held-out diners | 61.9 % | 60.0 % (random search) | 60.0 % |
+| Crawl shares under drift | 0.7631 | 0.7697 (rule) | 0.7690 |
+| Ranking shares, one set | 0.7728 | 0.7748 (rule) | 0.7690 |
+| Ranking shares, per segment | 0.7727 | 0.7736 (rule) | 0.7690 |
+| Treatments and crawl size under a budget | 0.7581 | 0.7610 (random steps) | 0.7690 |
+
+The agent won once, on a world that stands still, by 1.9 points on 134
+requests. In the four experiments on a changing world a rule or random steps
+did as well or better, and under the cost budget changing nothing beat them all.
+
+## Conclusions
+
+1. **The paper's architecture is sound and we kept it**: a model may propose,
+   only code decides. With it no run went over budget and no proposal could
+   weaken the safety rule.
+2. **Its results do not transfer to a system of this size.** The paper tunes
+   a platform with millions of users and slack in its serving cost. Here a
+   segment has tens of requests per cycle and every cheap treatment earns its
+   cost, so there is nothing for the loop to find.
+3. **What limits this system is knowledge, not tuning.** The loss under drift
+   is stale menus; the fix is knowing which menus changed (or paying to
+   re-read them), and no control unit of the loop does that.
+4. **The knowledge graph does what the loop cannot**: it is the reason an
+   allergic diner is not shown their allergen, at 3 ms and no model call. Its
+   weak point is freshness, the same one.
+5. **A baseline without a model belongs in every such experiment.** Without
+   it the gain from revising ranking shares would have been credited to the
+   agent.
+
+Limits: one metro, three worlds, a synthetic change process, an assumed price
+per menu fetch; differences of a few thousandths are within the spread
+between worlds. All numbers can be recomputed with `scripts/verify_drift.py`
+and `scripts/verify_levers.py`.
 
 ## Read more
 
@@ -87,7 +176,7 @@ dish that contains their allergen.
 
 ---
 
-Everything below is detail.
+Everything below is detail about the system itself.
 
 ## How it works, more precisely
 
